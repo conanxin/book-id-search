@@ -42,7 +42,7 @@ const tasks = manifest.tasks.map((task: any) => {
   return { task: task.task, group: task.group, capture_sha256: hash(bytes),
     capture_commit: capture.git?.head ?? null, catalog: capture.catalog, status: capture.status,
     counts: capture.counts, client_sources: capture.trace?.search_client_result?.results?.length ?? 0,
-    search_calls: capture.response?.search?.calls?.length ?? 0,
+    search_calls: capture.response?.search?.calls ?? 0,
     selected_ids: selected, actual_retained_ids: capture.response?.citedSourceIds ?? [],
     baseline_retained_ids: selected.filter(id => rows.some((row: any) => row.id === id && row.baseline.eligible)),
     candidate_retained_ids: selected.filter(id => rows.some((row: any) => row.id === id && row.candidate.eligible)),
