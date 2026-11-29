@@ -1,7 +1,9 @@
 # 书评选源 P5：书目字段比较候选与独立样本结果
 
-**TASK_ID：BOOK_REVIEW_EVIDENCE_P5**  
-**状态：IMPLEMENTED_TESTED_CAPTURED_QUALITY_GATE_NOT_PASSED**  
+**TASK_ID：BOOK_REVIEW_EVIDENCE_P5**
+
+**状态：IMPLEMENTED_TESTED_CAPTURED_QUALITY_GATE_NOT_PASSED**
+
 日期：2026-11-29（北京时间）
 
 本阶段接续 [PR #88](https://github.com/conanxin/book-id-search/pull/88)，累计包含未合并的 #86、#87、#88。主分支仍为 PR #85 的 ce420a3；本阶段没有合并或部署。
