@@ -1,0 +1,75 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P5",
+  "annotation_status": "assistant-provisional / human-review-pending",
+  "input_sha256": "c257283663847f20f2aa19f0eeec528f0ba2834d3ea34f8dacc9ec10106977c9",
+  "snippet_labels_sha256": "951cd45b59d19dcdd56c93f1b7660859b09db86ecc28ed132e5fe33df724a802",
+  "frozen_at": "2026-11-29T03:49:06.203733+00:00",
+  "rows": [
+    {
+      "task": "P5-B1",
+      "sourceId": "W1",
+      "status": "READ",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；目标书小节字面列中国人民大学出版社 2009-11，未锁定目标目录版本。",
+      "reason": "完整返回中，目标书有独立小节，连续评价田野方法、理论突破与研究价值，支持直接评议。相较摘要新增整篇书单的署名、日期及上下文；目标小节的实质评议已在摘要中出现，没有新增论证。",
+      "addsReviewEvidence": false
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W2",
+      "status": "READ",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "未见 ISBN 或可锁定版本的信息。",
+      "reason": "正文新增课程目录、导航与评分，进一步确认该页由简介、推荐理由和署名引用的推荐语组成。没有新增候选自身的独立评论，精彩书评仍是被摘引的第三方文字。",
+      "addsReviewEvidence": false
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W1",
+      "status": "READ",
+      "label": "uncertain",
+      "work": "支持",
+      "review": "不足",
+      "edition": "未见目标作品 ISBN；页面 1984 年、211–243 页及 DOI 属于承载章节的另一部书，不能作为目标作品版本信息。",
+      "reason": "成功抓取只显示与摘要相同的 Summary 和获取全文入口，未取得章节全文。新增作者、承载书名和章节信息，证实是讨论作者史学方法的章节，但没有新增目标书实质评议，不能据此将不确定转为负例或肯定。",
+      "addsReviewEvidence": false
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W2",
+      "status": "READ",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；仅提目标书 1963 年出版，未锁定目标目录版本。",
+      "reason": "返回完整展示对目标书的特征、优点和缺点判断，支持直接评论；未见署名不抵消可见评议。相较摘要只增相关条目及更新时间，主要评议内容相同，没有新的实质证据。",
+      "addsReviewEvidence": false
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W1",
+      "status": "FAILED",
+      "label": "unavailable",
+      "work": "不足",
+      "review": "不足",
+      "edition": "正文不可见；读取失败，不能从正文核验 ISBN 或版本。",
+      "reason": "固定读取返回 BOOK_SOURCE_UNAVAILABLE，未获得正文。失败属于可用性结果，不能作为作品或评论不匹配的内容负例；相较摘要没有新增正文证据。",
+      "addsReviewEvidence": false
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W2",
+      "status": "FAILED",
+      "label": "unavailable",
+      "work": "不足",
+      "review": "不足",
+      "edition": "正文不可见；读取失败，不能从正文核验 ISBN 或版本。",
+      "reason": "固定读取返回 BOOK_SOURCE_UNAVAILABLE，未获得正文。没有从摘要移植正文标签，也未补抓；此次失败不支持对页面评论性质作否定，且没有新增正文证据。",
+      "addsReviewEvidence": false
+    }
+  ]
+}

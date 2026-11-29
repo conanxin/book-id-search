@@ -1,0 +1,26 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P5",
+  "annotation_status": "assistant-provisional / human-review-pending",
+  "snippet_input_sha256": "d7883fe26ea58ff6c833ea229d9493ac6390bff354d4efe52ab3a46bcd4e451e",
+  "snippet_labels_sha256": "951cd45b59d19dcdd56c93f1b7660859b09db86ecc28ed132e5fe33df724a802",
+  "snippet_labels_frozen_at": "2026-11-29T03:47:36.381682+00:00",
+  "reader_input_sha256": "c257283663847f20f2aa19f0eeec528f0ba2834d3ea34f8dacc9ec10106977c9",
+  "reader_labels_sha256": "1f02b836b971263e720bf5b049849046d72b5d823dae620e1976797560be04b3",
+  "reader_labels_frozen_at": "2026-11-29T03:49:06.203733+00:00",
+  "labels_disclosed_in_order": [
+    "title/excerpt only",
+    "fixed reader results after snippet freeze"
+  ],
+  "annotator_saw_model_or_guard_results": false,
+  "snippet_labels_unchanged_after_reader_disclosure": true,
+  "reader_counts": {
+    "yes": 2,
+    "no": 1,
+    "uncertain": 1,
+    "unavailable": 2
+  },
+  "read_success_is_full_article_verification": false,
+  "new_substantive_review_evidence": 0,
+  "unavailable_is_content_negative": false,
+  "method_limit": "Purposeful small sample and one assistant annotator; no human gold standard or online accuracy/recall estimate"
+}

@@ -1,0 +1,103 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P5",
+  "captured_commit": "defcf845558dcd03b96855272be3f6841431691d",
+  "frozen_tree": "177edd4111a6fb48f4a9cf7d41bfa4a3e66d439d",
+  "published_frozen_commit": "a92ef41ea0a090d5cabd816adcce3beed38d1bf5",
+  "protocol_sha256": "0ce026772907f376b164ad04588689315220cb8c36697581cb26cce12ff58d42",
+  "provider_configuration": "existing application MiniMax configuration read once via read-only SSH, process memory only",
+  "capture_scope": "Native application components and public catalog; not logged-in production browser E2E",
+  "native_launcher_started": "2026-11-29T03:42:54.637252+00:00",
+  "native_launcher_finished": "2026-11-29T03:44:18.743593+00:00",
+  "protocol_rule_hash": "d05377556a7a578e67f990f4e414ff27eedca0a359afe64ff2495f32dec54652",
+  "current_rule_hash": "d05377556a7a578e67f990f4e414ff27eedca0a359afe64ff2495f32dec54652",
+  "rule_unchanged_after_freeze": true,
+  "catalog_discovery_requests": 9,
+  "catalog_execution_reads": 3,
+  "search_requests": 3,
+  "selection_requests": 3,
+  "completed_web_search_calls": 26,
+  "application_sources": 31,
+  "page_read_attempts": 6,
+  "page_read_succeeded": 4,
+  "page_read_failed": 2,
+  "automatic_retries": 0,
+  "production_writes": 0,
+  "preflight_failure": {
+    "reason": "candidate not committed",
+    "configuration_reads": 0,
+    "provider_calls": 0,
+    "record": "progress/review-evidence-p5/launcher-preflight-blocked.json"
+  },
+  "raw_receipts": "ignored progress/review-evidence-p5/live/; no transient tokens or provider error bodies persisted",
+  "trials": [
+    {
+      "task": "P5-B1",
+      "capture_sha256": "b0e22e073e9dc5e368839561cdac0cc2295a579912e8a3879472c13bcf2367fa",
+      "search_calls": 10,
+      "client_sources": 57,
+      "sources": 12,
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 2,
+        "page_fetch_calls": 2,
+        "search_latency_ms": 21222,
+        "selection_latency_ms": 1302
+      },
+      "read_summary": {
+        "requested_limit": 2,
+        "attempted": 2,
+        "succeeded": 2,
+        "failed": 0
+      },
+      "catalog_matches_frozen_fields": true
+    },
+    {
+      "task": "P5-B2",
+      "capture_sha256": "899d96b2226824850feabb412c2c06237242dcc01c116dc67fad77849e8c3964",
+      "search_calls": 6,
+      "client_sources": 46,
+      "sources": 10,
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 2,
+        "page_fetch_calls": 2,
+        "search_latency_ms": 21557,
+        "selection_latency_ms": 1182
+      },
+      "read_summary": {
+        "requested_limit": 2,
+        "attempted": 2,
+        "succeeded": 2,
+        "failed": 0
+      },
+      "catalog_matches_frozen_fields": true
+    },
+    {
+      "task": "P5-B3",
+      "capture_sha256": "236ef15b1763b29d28370e603b0387bedb70598c312daae2fa6af1a34881040d",
+      "search_calls": 10,
+      "client_sources": 70,
+      "sources": 9,
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 2,
+        "page_fetch_calls": 2,
+        "search_latency_ms": 15754,
+        "selection_latency_ms": 3829
+      },
+      "read_summary": {
+        "requested_limit": 2,
+        "attempted": 2,
+        "succeeded": 0,
+        "failed": 2
+      },
+      "catalog_matches_frozen_fields": true
+    }
+  ]
+}
