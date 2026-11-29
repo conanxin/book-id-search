@@ -24,6 +24,15 @@ function normalized(value: string): string {
 function titleText(value: string): string {
   return normalized(value).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 }
+function catalogTitle(value: string): string {
+  // Imported records can serialize a title/subtitle boundary with two spaces.
+  // Treat it as a hint, never as permission for an arbitrary word prefix.
+  const raw = value.trim(), parts = raw.split(/ {2,}/u);
+  const main = parts[0] ?? "";
+  const substantive = titleText(main).split(" ").filter(word => !/^(?:a|an|the|of|and|in|on|to|for)$/u.test(word));
+  const usable = /^[\p{Script=Han}\p{N}]{2,}$/u.test(main) || substantive.length >= 2;
+  return parts.length === 2 && usable && !/[:：]/u.test(main) ? main + ": " + parts[1] : raw;
+}
 function mainTitle(value: string): string {
   return value.split(/[:：]/u, 1)[0].trim();
 }
@@ -77,15 +86,77 @@ function headlineTitle(source: string, target: string) {
   return { titleForm: main.length >= 2 && wholeText(headline, main) ? "main_title" as const : "not_seen" as const,
     titleAmbiguous: false };
 }
-function authors(value: string): string[] {
+function initialSpacing(value: string): string {
+  return value.replace(/\b(\p{L})\.(?=\p{L})/gu, "$1. ");
+}
+function framedSpacedTitle(source: string, target: string): boolean {
+  if (source.includes("《")) return true; // headlineTitle already checked complete brackets and subtitle conflicts.
+  const main = titleText(mainTitle(target));
+  const framed = titleText(normalized(source)
+    .replace(/^(?:book review|review)(?:\s+of\b|\s*[:：])\s*/iu, "")
+    .replace(/\s*[:：|—–-]\s*(?:book review|review|书评|書評|读后感|讀後感)\s*$/iu, ""));
+  return framed === main || framed.startsWith(main + " by ");
+}
+type AuthorHint = { text: string; fromMetadata: boolean };
+function explicitMetadataAuthors(value: string): string[] | null {
+  // Some imported English records spill subtitle, author, publisher and year
+  // into author. Accept only a bounded publisher/year suffix, never arbitrary
+  // comma fragments or inferred names from the source page.
+  const parts = value.normalize("NFKC").trim().replace(/,+$/u, "").split(",").map(part => part.trim());
+  if (parts.length < 3 || !/^(?:1[5-9]\d{2}|20\d{2})$/u.test(parts.at(-1) ?? "")
+    || !/\b(?:press|publishing|publishers?|books|house|business)\b/iu.test(parts.at(-2) ?? "")) return null;
+  const credit = parts.at(-3) ?? "";
+  if (/\b(?:editor|edited|translator|translated)\b/iu.test(credit)) return [];
+  const names = credit.split(/\s+(?:and|&)\s+/iu).map(name => initialSpacing(name).trim());
+  const nameShape = (name: string) => name.length <= 100
+    && /^[\p{Script=Latin}\p{M}][\p{Script=Latin}\p{M}.'’ -]+$/u.test(name)
+    && name.split(/\s+/u).length >= 2 && name.split(/\s+/u).length <= 6
+    && !/\b(?:the|of|for|in|on|with|from|by|and|edition|volume|press|publishing|publisher|books|house|business)\b/iu.test(name);
+  const preceding = parts.at(-4) ?? "";
+  // A neighboring name-shaped fragment may be a lost surname, coauthor or
+  // place. Do not silently discard it to manufacture a shorter responsibility.
+  if (preceding && (nameShape(preceding) || /^[\p{Script=Latin}\p{M}.'’-]+$/u.test(preceding))) return [];
+  // Validate each named responsibility, but require the complete joint credit
+  // in the page. A single coauthor or surname is not a replacement anchor.
+  return names.length > 0 && names.length <= 4 && names.every(nameShape) ? [initialSpacing(credit)] : [];
+}
+function authors(value: string): AuthorHint[] {
   // Explicit responsibility segments only. Editors/translators do not become
   // authors just because their name appears on a catalog record.
   return value.split(/[;；]/u).map(part => part.trim())
     .filter(part => !/(?:主编|主編|编者|編者|编辑|編輯|译|譯|editor|translator)\s*[)）]?\s*$/iu.test(part)
       && !/^(?:主编|主編|编者|編者|编辑|編輯|译者|譯者)\s*[:：]/u.test(part)
       && !/^(?:edited|translated)\s+by\b/iu.test(part))
-    .map(part => part.replace(/^(?:作者|著者)\s*[:：]\s*/u, "")
-      .replace(/\s*(?:编著|編著|著)\s*$/u, "").trim()).filter(Boolean);
+    .flatMap(part => {
+      const metadata = explicitMetadataAuthors(part);
+      return metadata === null ? [{ text: part.replace(/^(?:作者|著者)\s*[:：]\s*/u, "")
+        .replace(/\s*(?:编著|編著|著)\s*$/u, "").trim(), fromMetadata: false }]
+        : metadata.map(text => ({ text, fromMetadata: true }));
+    }).filter(hint => !!hint.text);
+}
+function attributedMetadataAuthor(source: Source, target: string, author: string, cuts: Cut): boolean {
+  const escape = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const credit = escape(normalized(initialSpacing(author))), main = escape(normalized(mainTitle(target)));
+  const mainPattern = new RegExp("(?<![\\p{L}\\p{N}])" + main + "(?![\\p{L}\\p{N}])", "gu");
+  const possessive = new RegExp("(?<![\\p{L}\\p{N}])" + credit + "['’]s\\s+[\"“'《]?" + main + "(?![\\p{L}\\p{N}])", "gu");
+  const byCredit = new RegExp("\\bby\\s+" + credit + "(?![\\p{L}\\p{N}])", "gu");
+  for (const key of ["title", "excerpt"] as const) {
+    const text = normalized(initialSpacing(source[key]));
+    if ([...text.matchAll(possessive)].some(match => !cuts[key] || match.index + match[0].length < text.length)) return true;
+    for (const match of text.matchAll(byCredit)) {
+      if (cuts[key] && match.index + match[0].length === text.length) continue;
+      const before = text.slice(0, match.index);
+      const title = [...before.matchAll(mainPattern)].at(-1);
+      if (!title) continue;
+      const tail = before.slice(title.index + title[0].length).trim().replace(/^["'”’》]+|["'”’》]+$/gu, "").trim();
+      // The name must be attached to the work's title, optionally through an
+      // explicit subtitle. A page byline or a place merely occurring is not enough.
+      if (!tail || (tail.length <= 180 && /^[:：—–-]/u.test(tail)
+        && !/[.!?。！？]/u.test(tail)
+        && !/\b(?:review|reviewed|article|post|foreword|preface|afterword|introduction|edited|translated|published|printed|distributed|written)\b/iu.test(tail))) return true;
+    }
+  }
+  return false;
 }
 function withoutTargetTitle(value: string, target: string): string {
   let text = normalized(value).replace(/《([^《》\r\n]+)》/gu, (whole: string, inner: string) =>
@@ -109,13 +180,19 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   // When only the aggregate flag survives, be conservative. snapshotSources
   // supplies the precise cut flags, so an old pageAge cut cannot hide a review.
   const cuts = cut ?? { title: !!source.truncated, excerpt: !!source.truncated };
-  const title = cuts.title ? { titleForm: "not_seen" as const, titleAmbiguous: false }
-    : headlineTitle(source.title, book.title);
+  const targetTitle = catalogTitle(book.title);
+  let title = cuts.title ? { titleForm: "not_seen" as const, titleAmbiguous: false }
+    : headlineTitle(source.title, targetTitle);
+  if (targetTitle !== book.title.trim() && title.titleForm === "main_title" && !framedSpacedTitle(source.title, targetTitle)) {
+    title = { titleForm: "not_seen", titleAmbiguous: true };
+  }
+  const authorSource = { title: initialSpacing(source.title), excerpt: initialSpacing(source.excerpt) };
   const authorTextSeen = authors(book.author).some(author =>
-    deriveBookWebSourceClues({ title: "", author, isbn: "" }, source, cuts).text.includes("author"));
+    deriveBookWebSourceClues({ title: "", author: initialSpacing(author.text), isbn: "" }, authorSource, cuts).text.includes("author")
+    && (!author.fromMetadata || attributedMetadataAuthor(source, targetTitle, author.text, cuts)));
   const isbnText = deriveBookWebSourceClues(book, source, cuts).isbn;
-  const heading = withoutTargetTitle(source.title, book.title);
-  const excerpt = withoutTargetTitle(source.excerpt, book.title);
+  const heading = withoutTargetTitle(source.title, targetTitle);
+  const excerpt = withoutTargetTitle(source.excerpt, targetTitle);
   const reviewHeading = reviewCue(/书评|書評|读后感|讀後感|评介|評介|评述|評述|(?:读|讀|评|評)《|\breview\b/iu, heading, !!cuts.title);
   const reviewExcerpt = reviewCue(/书评|書評|读后感|讀後感|\bbook review\b|\breview(?:ed)? (?:by|of)\b/iu, excerpt, !!cuts.excerpt);
   const nonReviewHeading = /采访|採訪|访谈|訪談|专访|專訪|出版汇总|出版彙總|书目|書目|馆藏|館藏|目录|目錄|商品|购买|購買|\binterview\b|\bcatalog(?:ue)?\b|\bproduct\b|\broundup\b/iu.test(heading);

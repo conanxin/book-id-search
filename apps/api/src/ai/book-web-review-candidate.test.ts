@@ -147,3 +147,80 @@ describe("catalog language is not article genre", () => {
     expect(result.eligible).toBe(false);
   });
 });
+
+describe("catalog field boundaries remain comparison hints", () => {
+  const imported = {
+    title: "THE RIVER CITIES  TRADE AND POWER",
+    author: "IN THE EARLY WORLD,ALICE MORGAN AND ROBERT J.REED,EXAMPLE UNIVERSITY PRESS,2011,",
+    isbn: "9780300078152",
+  };
+  const article = { title: "The River Cities: Book Review", excerpt: "The River Cities by Alice Morgan and Robert J. Reed explores urban history." };
+  it("uses an explicit catalog title separator and publisher/year author envelope", () => {
+    const before = JSON.stringify(imported);
+    expect(assess(article, imported)).toMatchObject({ eligible: true,
+      work: { titleForm: "main_title", authorTextSeen: true } });
+    expect(JSON.stringify(imported)).toBe(before);
+  });
+  it("normalizes initial spacing while requiring the complete joint author credit", () => {
+    expect(assess({ ...article, excerpt: "The River Cities by Alice Morgan and Robert J.Reed. A detailed critique." }, imported).eligible).toBe(true);
+    expect(assess({ ...article, excerpt: "Robert J. Reed. A detailed critique." }, imported).eligible).toBe(false);
+    expect(assess({ ...article, excerpt: "Alice Morgan. A detailed critique." }, imported).eligible).toBe(false);
+  });
+  it("does not treat subtitle words, the publisher, or surnames as author identity", () => {
+    for (const excerpt of ["In the early world.", "Example University Press.", "Morgan and Reed.", "Alice Morganson."]) {
+      expect(assess({ ...article, excerpt }, imported).eligible).toBe(false);
+    }
+  });
+  it.each([
+    "IN THE EARLY WORLD,ALICE MORGAN,UNKNOWN LABEL,2011,",
+    "IN THE EARLY WORLD,ALICE MORGAN,EXAMPLE UNIVERSITY PRESS,",
+    "IN THE EARLY WORLD,ALICE MORGAN,EXAMPLE UNIVERSITY PRESS,unknown,",
+    "IN THE EARLY WORLD,ALICE MORGAN,EXAMPLE UNIVERSITY PRESS,2011,EXTRA",
+    "IN THE EARLY WORLD,THE MAKING OF HISTORY,EXAMPLE UNIVERSITY PRESS,2011,",
+    "IN THE EARLY WORLD,ALICE MORGAN (EDITOR),EXAMPLE UNIVERSITY PRESS,2011,",
+    "IN THE EARLY WORLD,EDITED BY ALICE MORGAN,EXAMPLE UNIVERSITY PRESS,2011,",
+  ])("does not guess a person from an ambiguous or non-author envelope: %s", author => {
+    expect(assess(article, { ...imported, author }).eligible).toBe(false);
+  });
+  it("does not split ordinary single-space titles into arbitrary prefixes", () => {
+    expect(assess(article, { ...imported, title: "THE RIVER CITIES TRADE AND POWER" }).eligible).toBe(false);
+  });
+  it("keeps conflicting explicit subtitles and longer Chinese titles separate", () => {
+    expect(assess({ ...article, title: "《The River Cities: A Different Story》Book Review" }, imported).eligible).toBe(false);
+    const chinese = { title: "河城  商业与社会", author: "陈川著", isbn: "" };
+    expect(assess({ title: "《河城》书评", excerpt: "陈川。" }, chinese).eligible).toBe(true);
+    expect(assess({ title: "《河城续编》书评", excerpt: "陈川。" }, chinese).eligible).toBe(false);
+  });
+  it("does not let corrected identity bypass missing genre, commerce, or cut boundaries", () => {
+    expect(assess({ ...article, title: "The River Cities" }, imported).eligible).toBe(false);
+    expect(assess({ ...article, excerpt: "Alice Morgan and Robert J. Reed. Add to cart." }, imported).eligible).toBe(false);
+    expect(assess(article, imported, { title: true }).eligible).toBe(false);
+    expect(assess({ ...article, excerpt: "Alice Morgan and Robert J. Reed" }, imported, { excerpt: true }).eligible).toBe(false);
+  });
+  it("still needs the author for a main-title match even with the target ISBN", () => {
+    expect(assess({ ...article, excerpt: "ISBN:9780300078152." }, imported).eligible).toBe(false);
+  });
+  it("does not treat places or subtitle fragments as authors merely because they occur", () => {
+    const target = { title: "Urban Change  Society in Motion", author: "SOCIETY IN MOTION,ALICE WALKER,NEW YORK,EXAMPLE PRESS,2020,", isbn: "" };
+    expect(assess({ title: "Urban Change: Review", excerpt: "Published in New York." }, target).eligible).toBe(false);
+    expect(assess({ title: "Urban Change: Review", excerpt: "A review looking at old cities." },
+      { ...target, author: "SOCIAL HISTORY,OLD CITIES,EXAMPLE PRESS,2020," }).eligible).toBe(false);
+  });
+  it("retains ambiguous comma-inverted surnames instead of dropping them", () => {
+    const target = { title: "Urban Change  Society in Motion", author: "SOCIETY IN MOTION,DOE,JANE ANN,EXAMPLE PRESS,2020,", isbn: "" };
+    expect(assess({ title: "Urban Change: Review", excerpt: "Urban Change by Jane Ann." }, target).eligible).toBe(false);
+  });
+  it.each(["Reviewed by", "Review by", "Article by", "Author:", "Published by", "Foreword by"])(
+    "does not substitute page or non-author responsibility: %s", label => {
+      expect(assess({ ...article, excerpt: "The River Cities. " + label + " Alice Morgan and Robert J. Reed." }, imported).eligible).toBe(false);
+    });
+  it("accepts a complete author possessive directly identifying the work", () => {
+    expect(assess({ ...article, excerpt: "Alice Morgan and Robert J. Reed’s The River Cities examines urban change." }, imported).eligible).toBe(true);
+  });
+  it("does not shorten a spacing error into an article or a different longer title", () => {
+    const target = { title: "THE  CITY AND ITS PEOPLE", author: "Alice Walker", isbn: "" };
+    expect(assess({ title: "The Forest: Review", excerpt: "Alice Walker." }, target).eligible).toBe(false);
+    expect(assess({ title: "Urban Change Continues: Review", excerpt: "Alice Walker." },
+      { ...target, title: "Urban Change  Society in Motion" }).eligible).toBe(false);
+  });
+});

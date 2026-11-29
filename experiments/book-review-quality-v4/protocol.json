@@ -1,0 +1,75 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P5",
+  "frozen_at": "2026-11-29T03:42:38.798836+00:00",
+  "status": "FROZEN_BEFORE_FRESH_PROVIDER_CALLS",
+  "parent_commit": "6444683b9478c2b8d49afb19a96ecf65cadacba7",
+  "question": "查找直接评论这本书的书评或研究，并提供可核对的网页来源。",
+  "scope": "direct_book_review",
+  "read_first": 2,
+  "budgets": {
+    "search_requests": 3,
+    "selection_requests": 3,
+    "page_read_attempts": 6,
+    "automatic_retries": 0
+  },
+  "read_policy": "First two application sources in returned order for each task; no replacement after failure",
+  "annotation_policy": "Blind title/excerpt first; freeze labels before receiving page-read results; no model/guard outcomes disclosed; assistant-provisional / human-review-pending",
+  "catalog_discovery_requests": 9,
+  "selection_sha256": "6f2acd93ab94ef46977f7f5ee6e8aba7a7177e47c64733aeee1ab5c8ea3f087d",
+  "tasks": [
+    {
+      "task": "P5-B1",
+      "query": "浮生取义",
+      "book_id": "12418448_000006825958",
+      "expected_catalog": {
+        "id": "12418448_000006825958",
+        "title": "浮生取义  对华北某县自杀现象的文化解读",
+        "author": "吴飞编著",
+        "publisher": "北京市：中国人民大学出版社",
+        "year": null,
+        "pages": 317,
+        "isbn": "9787300113388"
+      }
+    },
+    {
+      "task": "P5-B2",
+      "query": "The Making of the English Working Class",
+      "book_id": "40400627_164008344175",
+      "expected_catalog": {
+        "id": "40400627_164008344175",
+        "title": "The Making of The English Working Class",
+        "author": ",Alfred A.Knope,Inc.,1963,",
+        "publisher": "",
+        "year": null,
+        "pages": 864,
+        "isbn": ""
+      }
+    },
+    {
+      "task": "P5-B3",
+      "query": "The Great Transformation",
+      "book_id": "40753332_164020013700",
+      "expected_catalog": {
+        "id": "40753332_164020013700",
+        "title": "THE GREAT TRANSFORMATION  THE POLITICAL AND ECONOMIC ORIGINS OF OUR TIME",
+        "author": "KARL POLANYI",
+        "publisher": "BEACON PRESS",
+        "year": 2001,
+        "pages": 317,
+        "isbn": "080705643X"
+      }
+    }
+  ],
+  "frozen_source_hashes": {
+    "apps/api/src/ai/book-web-review-candidate.ts": "d05377556a7a578e67f990f4e414ff27eedca0a359afe64ff2495f32dec54652",
+    "apps/api/src/ai/book-web-review-candidate.test.ts": "dc56b0222b0e66117a4d4993b57cdd839f5f01055cd58d16752645e698235123",
+    "apps/api/src/ai/book-web-research.test.ts": "a8f69f51d2e9fb25a99fc5fcafe209b17b934a63323a1854a53d2a8a72ee6c96",
+    "apps/api/src/ai/book-web-research.ts": "5d13968eba7b4481724e425d4ad6dc4db09ebb0ca8c630bf0bad1254adcc8600",
+    "apps/api/src/ai/book-web-source-clues.ts": "fb2f55e494457c8211306cf4fea3a7acfda7c05348652262ed0d09108fe28aa4",
+    "experiments/book-review-quality-v4/baseline-p4.ts": "f8c7220b94681c501aec1b990933b527883417929af635ccd16c1e61712f1ae0",
+    "experiments/book-review-quality-v4/capture.ts": "a2e18f6d43f1a76c68f007ac1a6e419da8cc10c48b1f88cfe659605a19725fd1",
+    "experiments/book-review-quality-v4/evaluate.ts": "ced6eb64d80bdf1f21086b20cea2dd94ee88fb41625387bc2ea169b683f0ce86"
+  },
+  "implementation_semantics_frozen_at": "2026-11-29T03:40:15.199671+00:00",
+  "pre_capture_note": "Implementation semantics frozen at original time; trailing empty-line cleanup and unchanged-file hashes reconciled to Native checkout before provider calls. Tracked code must be committed; symlinked dependencies use byte-identical package manifests and lockfile."
+}

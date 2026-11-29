@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "purpose": "BOOK-ID-SEARCH P5 fresh independent catalogue sample selection",
+  "isolation": {
+    "read_evaluation_rules": false,
+    "read_model_selection_results": false,
+    "read_old_labels": false,
+    "read_new_code": false,
+    "read_provider_search_results": false,
+    "prior_exposure": "Only title strings extracted from 15 v1/v2/v3 experiment JSON files, used only to exclude previously represented works."
+  },
+  "request_limit": 12,
+  "permitted_endpoint": "https://books.conanxin.com/api/search",
+  "query_parameters": {
+    "page": 1,
+    "limit": 20
+  },
+  "selection_policy": "Freeze this ordered list before requests. At most one request per candidate, with no query rewriting or retry. Select the first matching Chinese-language work and first two matching English-language works in candidate order. Keep missing/failed candidates in the ledger. Stop once 1 Chinese and 2 English works are selected. Preserve selected catalogue fields exactly; never replace an edition.",
+  "record_match_policy": "The query must identify the intended work by title and author if returned. Select the first matching record in API order for that work, including dirty/missing bibliographic fields unchanged.",
+  "candidates": [
+    {
+      "priority": 1,
+      "language": "zh",
+      "query": "茶馆",
+      "intended_author": "王笛",
+      "topic": "中国城市社会史"
+    },
+    {
+      "priority": 2,
+      "language": "en",
+      "query": "The Cheese and the Worms",
+      "intended_author": "Carlo Ginzburg",
+      "topic": "社会史与思想史"
+    },
+    {
+      "priority": 3,
+      "language": "en",
+      "query": "The Invention of Nature",
+      "intended_author": "Andrea Wulf",
+      "topic": "科学史与地理思想史"
+    },
+    {
+      "priority": 4,
+      "language": "zh",
+      "query": "浮生取义",
+      "intended_author": "吴飞",
+      "topic": "社会史与社会人类学"
+    },
+    {
+      "priority": 5,
+      "language": "en",
+      "query": "A Distant Mirror",
+      "intended_author": "Barbara W. Tuchman",
+      "topic": "欧洲社会史"
+    },
+    {
+      "priority": 6,
+      "language": "en",
+      "query": "The Making of the English Working Class",
+      "intended_author": "E. P. Thompson",
+      "topic": "英国社会史"
+    },
+    {
+      "priority": 7,
+      "language": "zh",
+      "query": "运河与天津",
+      "intended_author": "冯尔康",
+      "topic": "历史地理"
+    },
+    {
+      "priority": 8,
+      "language": "en",
+      "query": "The Return of Martin Guerre",
+      "intended_author": "Natalie Zemon Davis",
+      "topic": "欧洲微观社会史"
+    },
+    {
+      "priority": 9,
+      "language": "en",
+      "query": "The Mediterranean and the Mediterranean World in the Age of Philip II",
+      "intended_author": "Fernand Braudel",
+      "topic": "历史地理"
+    },
+    {
+      "priority": 10,
+      "language": "zh",
+      "query": "东晋门阀政治",
+      "intended_author": "田余庆",
+      "topic": "中国政治社会史"
+    },
+    {
+      "priority": 11,
+      "language": "en",
+      "query": "The Great Transformation",
+      "intended_author": "Karl Polanyi",
+      "topic": "经济社会思想史"
+    },
+    {
+      "priority": 12,
+      "language": "en",
+      "query": "The Pursuit of Power",
+      "intended_author": "Richard J. Evans",
+      "topic": "欧洲社会史"
+    }
+  ],
+  "excluded_previous_works_titles_only": [
+    "A Little History of the World",
+    "The Great Divergence",
+    "Seeing Like a State",
+    "The Anxious Generation",
+    "The Dawn of Everything",
+    "The Righteous Mind",
+    "The Soul of a New Machine",
+    "The Warmth of Other Suns",
+    "Why Nations Fail",
+    "枢纽：3000年的中国",
+    "大拙至美",
+    "叫魂",
+    "可能性的艺术：比较政治学30讲",
+    "梁思成",
+    "江城",
+    "祥瑞：王莽和他的时代",
+    "置身事内：中国政府与经济发展",
+    "如临大敌",
+    "中国现代国家的起源"
+  ],
+  "selected_count": 3,
+  "selected_languages": {
+    "zh": 1,
+    "en": 2
+  },
+  "request_count": 9,
+  "queries_modified": false,
+  "pagination_used": false,
+  "retry_count": 0,
+  "stop_reason": "After recording the research-interface ID constraint, continued the original candidate order without retrying or rewriting queries. Obtained three executable catalogue records, preserving the earlier unsupported-ID record and the later timeout.",
+  "skipped_candidates": [
+    {
+      "priority": 7,
+      "status": "not_requested_language_quota_already_satisfied"
+    },
+    {
+      "priority": 10,
+      "status": "not_requested_language_quota_already_satisfied"
+    },
+    {
+      "priority": 12,
+      "status": "not_requested_sample_complete_after_execution_constraint"
+    }
+  ],
+  "prior_work_overlap_check": {
+    "title_strings_only": true,
+    "selected_works_found_in_prior_v1_v2_v3_titles": false,
+    "scope": "15 JSON files under experiments/book-review-quality-v1, v2, or v3 naming families."
+  },
+  "request_ledger": [
+    {
+      "priority": 1,
+      "language": "zh",
+      "query": "茶馆",
+      "url": "https://books.conanxin.com/api/search?q=%E8%8C%B6%E9%A6%86&page=1&limit=20",
+      "requested_at": "2026-11-29T03:29:53.467740+00:00",
+      "http_status": 200,
+      "response_total": 195,
+      "returned_count": 20,
+      "response_sha256_of_canonical_json": "a55ffcd3abc812f1ee458d4b059879c13ca92cfd00f50529974986897db09969",
+      "status": "missing_in_bounded_result",
+      "decision_note": "No matching work by Wang Di in the first 20 records; same-title works were not substituted."
+    },
+    {
+      "priority": 2,
+      "language": "en",
+      "query": "The Cheese and the Worms",
+      "url": "https://books.conanxin.com/api/search?q=The+Cheese+and+the+Worms&page=1&limit=20",
+      "requested_at": "2026-11-29T03:29:59.219737+00:00",
+      "http_status": 200,
+      "response_total": 176806,
+      "returned_count": 20,
+      "response_sha256_of_canonical_json": "5c427877ef5060702c1abbce3b0600bdb8f1d9bbb46bafdb9dbdbbd5d3811b35",
+      "status": "missing_in_bounded_result",
+      "decision_note": "No matching intended work in the first 20 records."
+    },
+    {
+      "priority": 3,
+      "language": "en",
+      "query": "The Invention of Nature",
+      "url": "https://books.conanxin.com/api/search?q=The+Invention+of+Nature&page=1&limit=20",
+      "requested_at": "2026-11-29T03:30:00.036641+00:00",
+      "http_status": 200,
+      "response_total": 176806,
+      "returned_count": 20,
+      "response_sha256_of_canonical_json": "e31e62d2132efbd02746d56a526da896be3ab018dd3b28f0e7a307da9b9143cb",
+      "status": "missing_in_bounded_result",
+      "decision_note": "No matching intended work in the first 20 records."
+    },
+    {
+      "priority": 4,
+      "language": "zh",
+      "query": "浮生取义",
+      "url": "https://books.conanxin.com/api/search?q=%E6%B5%AE%E7%94%9F%E5%8F%96%E4%B9%89&page=1&limit=20",
+      "requested_at": "2026-11-29T03:30:46.800344+00:00",
+      "http_status": 200,
+      "response_total": 460,
+      "returned_count": 20,
+      "response_sha256_of_canonical_json": "dc845fd2a3ff57ec7b210b929779e07181fdc9e35a15a809c2c794a6ede06d6f",
+      "status": "selected",
+      "decision_note": "First matching title and author record; missing year retained."
+    },
+    {
+      "priority": 5,
+      "language": "en",
+      "query": "A Distant Mirror",
+      "url": "https://books.conanxin.com/api/search?q=A+Distant+Mirror&page=1&limit=20",
+      "requested_at": "2026-11-29T03:30:47.129855+00:00",
+      "http_status": 200,
+      "response_total": 106121,
+      "returned_count": 20,
+      "response_sha256_of_canonical_json": "49cd7dceacac2f37c57874dba23bb9732d722a501d3526946fdb50194cdb8c24",
+      "status": "missing_in_bounded_result",
+      "decision_note": "No matching intended work in the first 20 records."
+    },
+    {
+      "priority": 6,
+      "language": "en",
+      "query": "The Making of the English Working Class",
+      "url": "https://books.conanxin.com/api/search?q=The+Making+of+the+English+Working+Class&page=1&limit=20",
+      "requested_at": "2026-11-29T03:30:47.429771+00:00",
+      "http_status": 200,
+      "response_total": 176806,
+      "returned_count": 20,
+      "response_sha256_of_canonical_json": "c5cbe4b342c7ec771839171dd37733555fb8c148f96fdc748dd65614e0dca9b6",
+      "status": "selected",
+      "decision_note": "Distinctive exact title match in first record; author field contains malformed publication text, so authorship cannot be confirmed from that field. Raw author, blank publisher and ISBN, and null year retained."
+    },
+    {
+      "priority": 8,
+      "language": "en",
+      "query": "The Return of Martin Guerre",
+      "url": "https://books.conanxin.com/api/search?q=The+Return+of+Martin+Guerre&page=1&limit=20",
+      "requested_at": "2026-11-29T03:31:25.290926+00:00",
+      "http_status": 200,
+      "response_total": 176806,
+      "returned_count": 20,
+      "response_sha256_of_canonical_json": "aeafdcb44295d598b5050c6bd2d7604abff7f5ca075efa60f9f87044c0d06be1",
+      "status": "selected",
+      "decision_note": "First matching title and author record; blank ISBN retained. Second same-work record not substituted.",
+      "execution_eligibility": "ID_UNSUPPORTED_FOR_RESEARCH",
+      "eligibility_checked_at": "2026-11-29T03:32:51.576775+00:00"
+    },
+    {
+      "priority": 9,
+      "language": "en",
+      "query": "The Mediterranean and the Mediterranean World in the Age of Philip II",
+      "url": "https://books.conanxin.com/api/search?q=The+Mediterranean+and+the+Mediterranean+World+in+the+Age+of+Philip+II&page=1&limit=20",
+      "requested_at": null,
+      "attempt_started_after": "2026-11-29T03:32:51.576775+00:00",
+      "failure_recorded_at": "2026-11-29T03:34:11.506554+00:00",
+      "status": "missing_request_timeout",
+      "http_status": null,
+      "error": "CXRE command exited -1 after 20.46 seconds; process group killed after 20-second command timeout; no response or request timestamp returned.",
+      "request_attempts": 1,
+      "retried": false
+    },
+    {
+      "priority": 11,
+      "language": "en",
+      "query": "The Great Transformation",
+      "url": "https://books.conanxin.com/api/search?q=The+Great+Transformation&page=1&limit=20",
+      "requested_at": "2026-11-29T03:34:30.434403+00:00",
+      "http_status": 200,
+      "response_total": 176806,
+      "returned_count": 20,
+      "response_sha256_of_canonical_json": "a1d37742a028aad0136756cc9b67a59d614b9071005d0d796539505ccf081087",
+      "status": "selected",
+      "decision_note": "First matching title and author record; catalog ID satisfies newly recorded research-interface eligibility requirement."
+    }
+  ],
+  "selected_records": [
+    {
+      "candidate_priority": 4,
+      "language": "zh",
+      "response_rank": 1,
+      "catalog_record": {
+        "id": "12418448_000006825958",
+        "ssid": "12418448",
+        "dxid": "000006825958",
+        "title": "浮生取义  对华北某县自杀现象的文化解读",
+        "author": "吴飞编著",
+        "publisher": "北京市：中国人民大学出版社",
+        "year": null,
+        "pages": 317,
+        "isbn": "9787300113388",
+        "parseStatus": "weak",
+        "match": {
+          "type": "title",
+          "label": "书名命中",
+          "score": 0.8,
+          "fields": [
+            "title"
+          ]
+        },
+        "ranking": {
+          "score": 205,
+          "fieldHits": [
+            "title(phrase)",
+            "title(major-terms)"
+          ],
+          "phraseMatch": true,
+          "intentBoosts": [],
+          "intentPenalties": [],
+          "evidence": [
+            "书名完整包含「浮生取义」",
+            "书名包含全部主要词",
+            "记录弱解析（weak）"
+          ]
+        }
+      },
+      "execution_eligibility": "SUPPORTED_ID_FOR_RESEARCH",
+      "eligibility_checked_at": "2026-11-29T03:35:01.742869+00:00"
+    },
+    {
+      "candidate_priority": 6,
+      "language": "en",
+      "response_rank": 1,
+      "catalog_record": {
+        "id": "40400627_164008344175",
+        "ssid": "40400627",
+        "dxid": "164008344175",
+        "title": "The Making of The English Working Class",
+        "author": ",Alfred A.Knope,Inc.,1963,",
+        "publisher": "",
+        "year": null,
+        "pages": 864,
+        "isbn": "",
+        "parseStatus": "weak",
+        "match": {
+          "type": "title",
+          "label": "书名命中",
+          "score": 0.8,
+          "fields": [
+            "title"
+          ]
+        },
+        "ranking": {
+          "score": -15,
+          "fieldHits": [],
+          "phraseMatch": false,
+          "intentBoosts": [],
+          "intentPenalties": [],
+          "evidence": [
+            "记录弱解析（weak）",
+            "标题、作者、出版社均无相关词"
+          ]
+        }
+      },
+      "execution_eligibility": "SUPPORTED_ID_FOR_RESEARCH",
+      "eligibility_checked_at": "2026-11-29T03:35:01.742869+00:00"
+    },
+    {
+      "candidate_priority": 11,
+      "language": "en",
+      "response_rank": 1,
+      "catalog_record": {
+        "id": "40753332_164020013700",
+        "ssid": "40753332",
+        "dxid": "164020013700",
+        "title": "THE GREAT TRANSFORMATION  THE POLITICAL AND ECONOMIC ORIGINS OF OUR TIME",
+        "author": "KARL POLANYI",
+        "publisher": "BEACON PRESS",
+        "year": 2001,
+        "pages": 317,
+        "isbn": "080705643X",
+        "parseStatus": "ok",
+        "match": {
+          "type": "title",
+          "label": "书名命中",
+          "score": 0.8,
+          "fields": [
+            "title"
+          ]
+        },
+        "ranking": {
+          "score": 0,
+          "fieldHits": [],
+          "phraseMatch": false,
+          "intentBoosts": [],
+          "intentPenalties": [],
+          "evidence": [
+            "记录完整（ok）",
+            "标题、作者、出版社均无相关词"
+          ]
+        }
+      },
+      "execution_eligibility": "SUPPORTED_ID_FOR_RESEARCH",
+      "eligibility_checked_at": "2026-11-29T03:35:01.742869+00:00"
+    }
+  ],
+  "field_preservation": "All catalog_record fields are the exact decoded JSON values returned by the API, including nulls, empty strings, capitalization, double spaces, and malformed author text. intended_author in the frozen candidate plan is selection intent, not a correction to the catalog.",
+  "selection_caveat": "The Making of The English Working Class is identified by its distinctive exact title; its malformed catalog author field cannot independently confirm authorship. The record was retained rather than cleaned or replaced.",
+  "label_status": "not_annotated; awaiting a title/excerpt-only blind packet from root",
+  "execution_eligibility_amendment": {
+    "recorded_at": "2026-11-29T03:32:51.576775+00:00",
+    "origin": "Root follow-up before any provider calls; existing research interface requires a supported catalog identifier.",
+    "required_id_regex": "^[0-9]+_[0-9]{12}$",
+    "unchanged_conditions": [
+      "Original 12-candidate priority order",
+      "At most 12 catalogue GET requests in total",
+      "No query rewrites, retries, pagination, dirty-field repair, or version substitution"
+    ],
+    "additional_request_budget": 5,
+    "remaining_english_candidates": [
+      9,
+      11,
+      12
+    ],
+    "completed_at": "2026-11-29T03:35:01.742869+00:00",
+    "additional_requests_used": 2,
+    "outcome": "3 supported catalog IDs selected; 1 original unsupported-ID record retained; 1 additional timeout retained."
+  },
+  "initial_selection_before_execution_constraint": {
+    "selected_catalog_ids": [
+      "12418448_000006825958",
+      "40400627_164008344175",
+      "line_4731891"
+    ],
+    "request_count": 7,
+    "stop_reason": "The first matching Chinese work and first two matching English works from the frozen priority list were obtained."
+  },
+  "retained_ineligible_records": [
+    {
+      "candidate_priority": 8,
+      "language": "en",
+      "response_rank": 1,
+      "catalog_record": {
+        "id": "line_4731891",
+        "ssid": "40310733",
+        "dxid": "",
+        "title": "THE RETURN OF MARTIN GUERRE",
+        "author": "NATALIE ZEMON DAVIS",
+        "publisher": "HARVARD UNIVERSITY PRESS",
+        "year": 1983,
+        "pages": 162,
+        "isbn": "",
+        "parseStatus": "weak",
+        "match": {
+          "type": "title",
+          "label": "书名命中",
+          "score": 0.8,
+          "fields": [
+            "title"
+          ]
+        },
+        "ranking": {
+          "score": -15,
+          "fieldHits": [],
+          "phraseMatch": false,
+          "intentBoosts": [],
+          "intentPenalties": [],
+          "evidence": [
+            "记录弱解析（weak）",
+            "标题、作者、出版社均无相关词"
+          ]
+        }
+      },
+      "execution_eligibility": "ID_UNSUPPORTED_FOR_RESEARCH",
+      "eligibility_checked_at": "2026-11-29T03:32:51.576775+00:00"
+    }
+  ],
+  "remaining_request_budget": 3
+}

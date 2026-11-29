@@ -598,3 +598,29 @@ describe("separate work, genre and edition cues in strict selection", () => {
     expect(output.sources[0].truncated).toBe(true);
   });
 });
+
+describe("catalog boundary repair stays inside strict candidate comparison", () => {
+  it("filters only selected IDs while preserving raw source and catalog clues", async () => {
+    const book = { ...catalog, title: "THE RIVER CITIES  TRADE AND POWER",
+      author: "IN THE EARLY WORLD,ALICE MORGAN AND ROBERT J.REED,EXAMPLE UNIVERSITY PRESS,2011,",
+      isbn: "9780300078152" };
+    const review = { title: "The River Cities: Book Review", excerpt: "The River Cities by Alice Morgan and Robert J. Reed. A review of their argument.",
+      url: "https://example.test/review", pageAge: null };
+    const results = [review, { ...review, url: "https://example.test/unselected" },
+      { ...review, excerpt: "Alice Morgan. Book review.", url: "https://example.test/one-author" },
+      { ...review, excerpt: review.excerpt + " Add to cart.", url: "https://example.test/product" }];
+    const s = setup();
+    s.getCatalogDocument.mockResolvedValueOnce(book);
+    s.search.mockResolvedValueOnce({ ...searchResult(), results });
+    s.provider.mockResolvedValueOnce({ ok: true, model: "fixture",
+      content: JSON.stringify({ sourceIds: ["W1", "W3", "W4"], insufficientEvidence: false }) });
+    const output = await s.service.research(A, { question, scope: "direct_book_review" });
+    expect(output.citedSourceIds).toEqual(["W1"]);
+    expect(output.sources).toHaveLength(4);
+    expect(output.sources[0]).toMatchObject({ title: review.title, excerpt: review.excerpt,
+      bookClues: { text: [], isbn: "not_seen" } });
+    expect(JSON.parse(s.provider.mock.calls[0][0][1].content).book.author).toBe(book.author);
+    expect(s.search).toHaveBeenCalledOnce();
+    expect(s.provider).toHaveBeenCalledOnce();
+  });
+});
