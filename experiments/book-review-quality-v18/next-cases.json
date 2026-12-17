@@ -1,0 +1,7 @@
+[
+  {"task":"P19-B1","id":"W7","expected":true,"contrast":"保留有具体承继论断的评论，排除只罗列同一作者作品的清单。"},
+  {"task":"P19-B2","id":"W4","expected":true,"contrast":"区分围绕小说的叙事判断与战史文章中偶尔引用的作家观点。"},
+  {"task":"P19-B5","id":"W10","expected":true,"contrast":"区分标题分隔符中的大仲马、小仲马、译者和站名。"},
+  {"task":"P19-B6","id":"W8","author_from":"P19-B7","expected":false,"contrast":"同一文章在高尔基名下漏选，在换成鲁迅后误入。引用他作和人物比较不能充当署名。"},
+  {"task":"P19-B6","id":"W8","expected":true,"contrast":"书名明确，正文解释高尔基如何塑造人物，保留对目标书的独立评价。"}
+]

@@ -1,0 +1,280 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P11",
+  "parent_commit": "a2ef0b9aa23d02769f6f15ce65e602a73d9ccda6",
+  "scope": "direct_book_review",
+  "question": "查找直接评论这本书的书评或研究，并提供可核对的网页来源。",
+  "budgets": {
+    "search_requests": 6,
+    "selection_requests_max": 14,
+    "page_read_attempts_max": 22,
+    "automatic_retries": 0
+  },
+  "selection": "First of up to 20 exact results per ordered query with an 8_12 numeric ID. First responsibility segment must end in 著, excluding 等著/编著/改著/译著/述著/绘著/校著/注著. First three groups require a country-tagged dotted translated name, last three a 2–4 Han name. No substitutions by search or selection outcome.",
+  "comparison": "One real search per title. Alternate selector order. Reuse identical selector messages. Replay all 388 historical positions against archived answers, marking newly nonempty batches without answers separately. Positions are not unique articles.",
+  "rubric": {
+    "yes": "Visible independent analysis or evaluation focused on this work, including a distinct substantial section of a comparative essay.",
+    "no": "Other work, copied description, shopping/catalog/ratings collection, interview, list or course recommendation without distinct independent criticism.",
+    "uncertain": "Insufficient text, uncertain focus, mixed evidence or page type not resolved. Exclude from confusion matrices and retain for review. Mixed compilations of multiple reader essays count as uncertain. Explicit shopping, catalog and rating panels count as no."
+  },
+  "labels": "Developer-assistant annotation of catalog/title/excerpt without viewing model or gate outputs. Frozen labels. Not independently verified. Label the pooled, shuffled visible title/excerpt pairs once per exact SHA-256. Source and article counts differ. Use the catalog author as well as the title. Exclude a different book with the same title. No page reads.",
+  "screen": "Provisional selected yes must increase overall with no decrease by title, no total increase in selected negatives or uncertain and no incomplete arms. Report historical losses, negative challenges and page disagreements separately. No tuning on fresh outcomes, no release inference.",
+  "groups": [
+    [
+      "自私的基因",
+      "社会契约论",
+      "论美国的民主",
+      "道德情操论",
+      "梦的解析",
+      "娱乐至死",
+      "逃避主义",
+      "枪炮、病菌与钢铁"
+    ],
+    [
+      "傲慢与偏见",
+      "追风筝的人",
+      "局外人",
+      "鼠疫"
+    ],
+    [
+      "了不起的盖茨比",
+      "一九八四",
+      "罪与罚",
+      "双城记"
+    ],
+    [
+      "水浒传",
+      "三国演义",
+      "西游记",
+      "儒林外史",
+      "聊斋志异",
+      "金瓶梅",
+      "茶馆"
+    ],
+    [
+      "白鹿原",
+      "平凡的世界",
+      "长恨歌"
+    ],
+    [
+      "呼兰河传",
+      "子夜",
+      "四世同堂"
+    ]
+  ],
+  "attempts": [
+    {
+      "query": "自私的基因",
+      "count": 20
+    },
+    {
+      "query": "社会契约论",
+      "count": 20,
+      "position": 7
+    },
+    {
+      "query": "傲慢与偏见",
+      "count": 20,
+      "position": 3
+    },
+    {
+      "query": "了不起的盖茨比",
+      "count": 20
+    },
+    {
+      "query": "一九八四",
+      "count": 20,
+      "position": 1
+    },
+    {
+      "query": "水浒传",
+      "count": 20
+    },
+    {
+      "query": "三国演义",
+      "count": 20
+    },
+    {
+      "query": "西游记",
+      "count": 20,
+      "position": 3
+    },
+    {
+      "query": "白鹿原",
+      "count": 20,
+      "position": 1
+    },
+    {
+      "query": "呼兰河传",
+      "count": 20,
+      "position": 1
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P11-B1",
+      "query": "社会契约论",
+      "book_id": "13679636_000015281098",
+      "expected_catalog": {
+        "id": "13679636_000015281098",
+        "title": "社会契约论",
+        "author": "（法）让·雅克·卢梭著",
+        "publisher": "天津：天津人民出版社",
+        "year": 2014,
+        "pages": 203,
+        "isbn": "9787201086385"
+      },
+      "order": [
+        "P10",
+        "P11"
+      ]
+    },
+    {
+      "task": "P11-B2",
+      "query": "傲慢与偏见",
+      "book_id": "13182465_000006779631",
+      "expected_catalog": {
+        "id": "13182465_000006779631",
+        "title": "傲慢与偏见",
+        "author": "（英）简·奥斯丁著",
+        "publisher": "北京：中国对外翻译出版公司",
+        "year": 2009,
+        "pages": 272,
+        "isbn": "9787500122081"
+      },
+      "order": [
+        "P11",
+        "P10"
+      ]
+    },
+    {
+      "task": "P11-B3",
+      "query": "一九八四",
+      "book_id": "13237021_000008427260",
+      "expected_catalog": {
+        "id": "13237021_000008427260",
+        "title": "一九八四",
+        "author": "（英）乔治·奥威尔著；刘绍铭译",
+        "publisher": "北京：北京十月文艺出版社",
+        "year": 2013,
+        "pages": 297,
+        "isbn": "9787530212721"
+      },
+      "order": [
+        "P10",
+        "P11"
+      ]
+    },
+    {
+      "task": "P11-B4",
+      "query": "西游记",
+      "book_id": "13031427_000008064400",
+      "expected_catalog": {
+        "id": "13031427_000008064400",
+        "title": "西游记",
+        "author": "吴承恩著；《世界名著》编委会编",
+        "publisher": "延吉：延边大学出版社",
+        "year": 2010,
+        "pages": 149,
+        "isbn": "9787563430420"
+      },
+      "order": [
+        "P11",
+        "P10"
+      ]
+    },
+    {
+      "task": "P11-B5",
+      "query": "白鹿原",
+      "book_id": "13184109_000008353501",
+      "expected_catalog": {
+        "id": "13184109_000008353501",
+        "title": "白鹿原",
+        "author": "陈忠实著",
+        "publisher": "北京：人民文学出版社",
+        "year": 2012,
+        "pages": 682,
+        "isbn": "9787020090297"
+      },
+      "order": [
+        "P10",
+        "P11"
+      ]
+    },
+    {
+      "task": "P11-B6",
+      "query": "呼兰河传",
+      "book_id": "13070060_000008338778",
+      "expected_catalog": {
+        "id": "13070060_000008338778",
+        "title": "呼兰河传",
+        "author": "萧红著",
+        "publisher": "北京：北京理工大学出版社",
+        "year": 2012,
+        "pages": 258,
+        "isbn": "9787564060237"
+      },
+      "order": [
+        "P11",
+        "P10"
+      ]
+    }
+  ],
+  "baseline_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "8bbf7c747d06b1eab8c6f9f83257a4cf45f8ff753d1e130c1b66b87d2e9f8c7c",
+    "apps/api/src/ai/book-web-review-candidate.ts": "79cb5a86902b2facfa88495712f57401933f0ccef5a8273d71b92f3e9ea2ca7c",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358",
+    "apps/api/src/ai/book-web-review-duplicates.ts": "7458ec34a9dca1564cf4688f63529ada0a74e219cbf31ef0191d750eccf67958"
+  },
+  "frozen_at": "2026-12-17T02:33:26Z",
+  "pages": "After freezing shuffled excerpt labels, use the existing local application reader. Per fresh book take in source order the first new P11 selection, first shared selection and first no (else uncertain, else first unselected by both). The three strata are disjoint, skip previously sampled rows. Also check four historical examples P10-B3 W8, P10-B6 W12 (previous misses), P10-B5 W12 and P10-B6 W1 (commercial and interview controls). One attempt per URL. Keep failures. Check exact visible title text and longest excerpt overlap in normalized extracted text. Independently report developer review of readable page text, never change labels or a selection based on a page audit.",
+  "diagnostic": {
+    "tasks": [
+      "P10-B3",
+      "P10-B6"
+    ],
+    "description": "At most two additional live selector calls on archived searches that had no P10 answer. Report separately, no new searches."
+  },
+  "historical_pages": [
+    [
+      "P10-B3",
+      "W8"
+    ],
+    [
+      "P10-B6",
+      "W12"
+    ],
+    [
+      "P10-B5",
+      "W12"
+    ],
+    [
+      "P10-B6",
+      "W1"
+    ]
+  ],
+  "frozen_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "8bbf7c747d06b1eab8c6f9f83257a4cf45f8ff753d1e130c1b66b87d2e9f8c7c",
+    "apps/api/src/ai/book-web-review-candidate.ts": "1b252406d26164d37589a1bc903f607726e08cd3815d3c62f15a030500779664",
+    "apps/api/src/ai/book-web-research.test.ts": "4c4dc670bf7dbd862540025681442daaa2d398fdb586b9836a829b4e6248e2e9",
+    "apps/api/src/ai/book-web-review-candidate.test.ts": "c0df94b1bd8ae90d5e27df3a8ee0e32ed8a0202236df10148b2042f101f6c565",
+    "apps/api/src/ai/book-web-source-clues.ts": "fb2f55e494457c8211306cf4fea3a7acfda7c05348652262ed0d09108fe28aa4",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358",
+    "apps/api/src/ai/minimax-web-search.ts": "da57fbc0991c38793f0b53fe95252331de0e0a23e0c3ec746679502976272cc0",
+    "experiments/book-review-quality-v10/baseline.ts": "716ed5b1475da9d4a5e0b537e87f9b2e900ca67dbfd7646626750047562477a6",
+    "experiments/book-review-quality-v10/capture.ts": "056ed8f1436ee842de61433ddf56fbb03100c15701e579199ed380f428fbae2b",
+    "experiments/book-review-quality-v10/evaluate.ts": "5ceafe9f2fa5a6836a17064133a4b3b20444b55b1880fd3b6ce6e7b2fa940fbd",
+    "experiments/book-review-quality-v6/results.json": "e1ca08832aee7b9180e5ae82d81fe533b9ce60988d769ec2a01728c6f5ef90c4",
+    "apps/api/src/ai/book-web-source-text-context.ts": "533f811159e4febb4156385915e7940ebea9dd53dc2b56c4179b63863d529ad0",
+    "apps/api/src/ai/minimax.ts": "02a58c0727a98d0473b6accc32c9562dba0f4530a0a53f4bd5d3660940a88b06",
+    "experiments/book-review-quality-v7/results.json": "6f27f07c1433aee22e91a2d67c3a6a917e9df2e03220b82b7bf7d2874ea2529c",
+    "apps/api/src/ai/book-web-review-duplicates.ts": "7458ec34a9dca1564cf4688f63529ada0a74e219cbf31ef0191d750eccf67958",
+    "experiments/book-review-quality-v8/results.json": "b14911a1aa02c2702bd9ab22476f01c0ae1823660dfe090376e117d83dee4071",
+    "experiments/book-review-quality-v8/replay.json": "83c2d7ef10a5dbf8513e3b1cdffd01ec7908b4f23f957b1dae10dd9dec0d712c",
+    "experiments/book-review-quality-v9/results.json": "f04047dd39fd3c3e2bf1b4a0a6673791473eef36166de91ac5e9a55d4418f596",
+    "experiments/book-review-quality-v9/replay.json": "52cbc9378233167a6ce1991e7c26b292254b5e6107a1d19eb5ecdae75e96f37d",
+    "apps/api/src/ai/book-web-source.ts": "e97aa0546e6cd2083f1a7d19d07233d20ad76813526f52740fbad282d3af6a62",
+    "apps/api/src/ai/web-source-fetch.ts": "c6e556e88f11586c5bd67eb9f196757b71566a7160d3b6cb40c59895ec966cd0",
+    "experiments/book-review-quality-v10/archived-selection.ts": "cc296cef48ce3ca53863699ce288a684a695c00766ceca7fe65b5f5c2fff2a8e",
+    "experiments/book-review-quality-v10/check-pages.ts": "231a2737d6c57c3ba4a7c3b0a9f9a6481376a2727864332398ee91778780106e"
+  }
+}
