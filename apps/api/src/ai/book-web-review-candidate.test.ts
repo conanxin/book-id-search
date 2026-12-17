@@ -666,3 +666,55 @@ describe("commerce and guide entries versus criticism",()=>{
     expect(examine(title,text).eligible).toBe(true);
   });
 });
+
+describe("P19 writer, critic and return to a work", () => {
+  const novel = { title:"白痴",author:"（俄罗斯）费奥多尔·陀斯妥耶夫斯基著；耿济之译",isbn:"" };
+  const don = { title:"静静的顿河",author:"（苏联）米哈依尔·肖洛霍夫著",isbn:"" };
+  const bell = { title:"丧钟为谁而鸣",author:"（美）欧内斯特·海明威著",isbn:"" };
+  const read = (book:typeof novel, excerpt:string, title="读《"+book.title+"》") => assess({title,excerpt},book);
+  const critique = "《丧钟为谁而鸣》这本书中，故事从人物的沉默开始。海明威在这里用寥寥几笔的描写，却让读者看清人物复杂的心理。";
+  const comparison = "《乱世佳人》中也写了战争与爱情。";
+  const essay = "阅读《白痴》让我思考作者对幸福的理解。这个观点也遭到了鲁迅的批判。";
+
+  it("binds a documented alternate surname to creative action", () => {
+    const e="陀思妥耶夫斯基在创作《白痴》时，试图探讨理想与现实的冲突。";
+    expect(read(novel,e,"从《白痴》看人物的命运").eligible).toBe(true);
+    expect(read({...novel,author:"（日）坂口安吾著"},e).eligible).toBe(false);
+    expect(read({...novel,author:"（俄）米哈伊尔·陀思妥耶夫斯基著"},e).eligible).toBe(false);
+    expect(read(novel,e.replace("思","绥")).eligible).toBe(false);
+  });
+  it("links the English work only with a full author credit", () => {
+    const title="Book Review: The Idiot by Fyodor Dostoevsky";
+    expect(read(novel,"A discussion of the novel.",title).eligible).toBe(true);
+    expect(read(novel,"A discussion of the novel.",title.replace("Fyodor ","")).eligible).toBe(false);
+    expect(read({...novel,author:"（日）坂口安吾著"},"A discussion of the novel.",title).eligible).toBe(false);
+  });
+  it("uses two independent narrative cues", () => {
+    expect(read(don,"肖洛霍夫以笔墨写下时代。肖洛霍夫的文字带着悲悯。").eligible).toBe(true);
+    expect(read(don,"作为作家，肖洛霍夫深知其中的分寸。到小说结尾，肖洛霍夫让他独自离去。").eligible).toBe(true);
+    expect(read(don,"肖洛霍夫写出了《静静的顿河》。").eligible).toBe(true);
+  });
+  it.each(["肖洛霍夫的文字值得研究。","译者肖洛霍夫的文字流畅。肖洛霍夫的笔触优美。",
+    "肖洛霍夫的文字引人深思。肖洛霍夫的文字来自《另一部》。","作者：伊万肖洛霍夫。肖洛霍夫以笔墨写下时代。肖洛霍夫的叙事出色。",
+    "肖洛霍夫的文字动人。作者：伊万·肖洛霍夫。肖洛霍夫的文字准确。",
+    "《他的故事》中肖洛霍夫写出了《另一部》。","参考文献：肖洛霍夫写出了《静静的顿河》。"])("does not borrow ambiguous credits %#", e => {
+    expect(read(don,e).eligible).toBe(false);
+  });
+  it("binds the critic's argument to the return after a comparison",()=>{
+    expect(read(bell,comparison+critique,"《丧钟为谁而鸣》读书分享").eligible).toBe(true);
+    expect(read(bell,comparison+critique.replace("却让读者看清人物复杂的心理","描写了两个主人公"),"《丧钟为谁而鸣》读书分享").eligible).toBe(false);
+  });
+  it.each([comparison+critique.replace("丧钟为谁而鸣","别的书"),critique.replace("海明威","译者海明威"),
+    critique.replace("海明威","小约翰·海明威"),critique.replace("海明威","《另一部》里，海明威"),
+    critique.replace("《丧钟为谁而鸣》",""),"参考文献："+critique,critique.replace("海明威","评论者海明威"),critique.slice(0,-1)])("requires intact local authorship evidence %#", e=>{
+    expect(read(bell,e,"《丧钟为谁而鸣》读书分享").eligible).toBe(false);
+  });
+  it.each(["遭到了鲁迅的批判","受到鲁迅的批评","遭受过鲁迅的质疑","受到鲁迅的反驳"])("excludes critic-only mentions %s", phrase=>{
+    const wrong = {...novel,author:"鲁迅著"};
+    expect(read(wrong,essay.replace("遭到了鲁迅的批判",phrase)).eligible).toBe(false);
+  });
+  it("keeps a separately credited writer even when also named as critic",()=>{
+    const actual={...novel,title:"故乡",author:"鲁迅著"};
+    expect(read(actual,"鲁迅的《故乡》将过去与现在并置。旧礼教受到鲁迅的批判。").eligible).toBe(true);
+  });
+});

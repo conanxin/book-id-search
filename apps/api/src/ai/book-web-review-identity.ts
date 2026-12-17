@@ -1,6 +1,8 @@
 // Local concordance from paired catalog records (see the experiment notes).
 // Never use these forms to expand queries, correct metadata or infer an ISBN.
+const dostoevskyForms = ["费奥多尔·陀斯妥耶夫斯基", "费奥多尔·陀思妥耶夫斯基", "陀思妥耶夫斯基", "fyodor dostoevsky"];
 const works = [
+  { titles: ["白痴", "the idiot"], writers: dostoevskyForms },
   { titles: ["傲慢与偏见", "pride and prejudice"], writers: ["简·奥斯汀", "简·奥斯丁", "jane austen"] },
   { titles: ["一九八四", "1984", "nineteen eighty-four"], writers: ["乔治·奥威尔", "george orwell"] },
 ];
@@ -124,4 +126,53 @@ export function declaredWriter(heading: string, excerpt: string, credits: Credit
   if (new RegExp("[\\p{L}·] *" + surname, "u").test(unresolved)) return;
   if (new RegExp("(?:并非|不是)[^。!?;]{0,16}" + surname, "u").test(otherText)) return;
   return surname;
+}
+
+// Only recognize a surname as an agent of writing, never as a free keyword.
+// A new work in a comparison ends the scope of every prior attribution.
+export function narrativeCredit(heading: string, excerpt: string, credits: Credit[], title: string) {
+  const writer = credits[0];
+  if (credits.length !== 1 || writer.fromMetadata || !writer.countryTagRemoved || !heading.includes("《》")) return;
+  if (!/^(?:\p{Script=Han}{1,8}·){1,3}\p{Script=Han}{3,9}$/u.test(writer.text)) return;
+  const work = normalize(title);
+  const family = writer.text.split("·").at(-1)!;
+  const knownIdiot = work === "白痴" && dostoevskyForms.includes(writer.text);
+  if (!knownIdiot && work.length < 3) return;
+  const names = knownIdiot ? ["陀思妥耶夫斯基", "陀斯妥耶夫斯基"] : [family];
+  const name = "(?:" + names.join("|") + ")";
+  const body = excerpt.split(/原标题\s*:|参考文献|参考书目|特别声明/u,1)[0];
+  const text = (heading + "。" + body).replace(/ ?[·•・] ?/gu,"·");
+  if (/译者|翻译|主编|改写者|编者|书评人|评论家|评论者|书评作者|撰文|并非作者|作者另有|作者不是|不是.{0,10}所著/u.test(text)) return;
+  if (new RegExp("[·.]" + name,"u").test(text.replaceAll(writer.text,""))) return;
+  if (new RegExp("(?:作者|著者|作家)\\s*[:是为]?\\s*\\p{Script=Han}{1,8}" + name,"u").test(text)) return;
+  const boundary = "(?:^|[\\s。!?,;:、”」]|作家|小说家)";
+  const credit = new RegExp(boundary + name + "(?:在创作|写出|写下|创作|撰写)(?:了)?《》", "u");
+  const direct = new RegExp("《》(?:。?这)?(?:是|为)(?:前苏联|苏联|俄国|法国|英国|美国)?(?:著名)?(?:作家|小说家)?" +
+    name + "的(?:一部)?(?:长篇|中篇|短篇)?(?:小说|作品)", "u");
+  const single = !/《[^《》]+》/u.test(body);
+  const analysis = new RegExp(boundary + name + "在创作《》时[^。!?《》]{0,28}(?:试图|意在|旨在)(?:探讨|揭示|表现|展现)[^。!?《》]{6,}", "u");
+  if (analysis.test(body) && !/(?:并非|不是|没有|未曾)[^。!?;]{0,14}在创作/u.test(body)) return {family, critical:true};
+  if (single && !/(?:并非|不是|未曾|没有)(?:由|作家)?[^。!?;]{0,14}《》/u.test(body)) {
+    if (credit.test(body) || direct.test(body)) {
+      return { family, critical:false };
+    }
+    const mentions = [...body.matchAll(new RegExp(boundary + name, "gu"))];
+    const writing = new RegExp(boundary + name + "(?:以笔墨|的(?:文字|笔触|叙述|叙事|文笔)|将[^。!?《》]{1,18}(?:描写|刻画|塑造)为)", "gu");
+    const effects = new Set([...body.matchAll(writing)].map(m => m[0].slice(m[0].indexOf(family))));
+    const ending = new RegExp("小说(?:的)?(?:结尾|结局)[, ]*" + name + "[^。!?《》]{0,18}(?:把|让|安排|塑造|描写|刻画)", "u");
+    const pairedHeading = knownIdiot && heading.includes("评《》") && names.some(n=>heading.includes(n));
+    if ((pairedHeading && effects.size) || (mentions.length >= 2 && (effects.size >= 2 ||
+      (ending.test(body) && new RegExp("作家[, ]*" + name,"u").test(body))))) {
+      return {family, critical:false};
+    }
+  }
+  // A comparative review must explicitly return to this novel. An evaluation
+  // must accompany the observation about technique in the same sentence.
+  if (!body.includes("《》")) return;
+  const passage = body.split("《》").at(-1)!;
+  if (!/^(?:这本书|这部小说|这部作品|一书)(?:中|里)/u.test(passage)) return;
+  const local = passage.split(/《|作者\s*:|译者|书评人/u,1)[0].slice(0,560);
+  const criticism = new RegExp(boundary + name + "在(?:这里|此处|此段|这一段|这段)[^。!?“”]{0,22}" +
+    "(?:描写|笔墨|刻画|对话|笔触)[^。!?“”]{0,28}(?:但|却|反而|使得|让读者)[^。!?“”]{4,70}。","u");
+  if (criticism.test(local)) return {family,critical:true};
 }

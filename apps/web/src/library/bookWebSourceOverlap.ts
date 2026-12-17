@@ -33,12 +33,24 @@ export function excerptCheck(source: { title: string; excerpt: string }, page: {
     if (body.includes(fragment)) return "match";
   }
   if (!usable) return "short";
-  return page.truncated || page.text.length > 30000 ? "partial" : "absent";
+  if (page.truncated || page.text.length > 30000) return "partial";
+  // Check only after the full excerpt comparison. A real review may have
+  // unrelated headlines and a feed attached below the article.
+  const works = [...source.title.matchAll(/《([^《》]+)》/gu)].map(m => clean(m[1]));
+  if (title && !body.includes(title) && !works.some(work => work && body.includes(work))) {
+    const lines = raw.split(/\r?\n/u).map(s => s.trim()).filter(Boolean);
+    const dates = lines.filter((s,i) => s === "推荐" && /^\d{4}-\d\d-\d\d \d\d:\d\d$/u.test(lines[i+1] ?? ""));
+    if (dates.length >= 2 && lines.includes("点击加载更多") && lines.includes("友情链接")) return "feed";
+    if (raw.length <= 120 && lines.length >= 3 && lines.length <= 5 &&
+      /^\d+跟[贴帖]$/u.test(lines.at(-2)!) && lines.at(-1) === "app专享") return "feed";
+  }
+  return "absent";
 }
 
 export const excerptMessages = {
   match: "网页文字与搜索节选有连续相同的内容，仍需判断是否为本书书评。",
   navigation: "可能只读到导航或栏目名称，未取得可核对的正文。请打开原网页查看。",
+  feed: "可能只读到推荐列表或其他文章的卡片，未确认正文。请打开原网页查看。",
   intro: "可能只读到导语，未确认正文。请打开原网页查看。",
   placeholder: "读到的可能只是加载或跳转提示，请打开原网页查看。",
   short: "去掉标题后，节选中可供比对的文字不足。",

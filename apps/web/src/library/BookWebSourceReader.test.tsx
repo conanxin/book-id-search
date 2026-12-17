@@ -251,3 +251,38 @@ describe("intro-only pages",()=>{
     expect(readBookWebSource).toHaveBeenCalledOnce();
   });
 });
+
+describe("article feeds and unrelated cards",()=>{
+  const body="人物在离开家乡多年之后重新回到童年生活的地方，看到熟悉又陌生的街道，才明白作者如何通过叙事视角的转换来写出时间流逝带来的失落。";
+  const source={title:"重读《海底两万里》",excerpt:body};
+  const feed=["新闻甲","推荐","2026-10-11 14:35","新闻乙","推荐","2026-10-11 15:35","点击加载更多","友情链接"].join("\n\n");
+  const card="另一个新闻标题\n媒体名称\n2568跟贴\nAPP专享";
+  it.each([feed,card,card.replace("跟贴","跟帖")])("flags only unmatched page furniture %#", text=>{
+    expect(excerptCheck(source,{text,truncated:false})).toBe("feed");
+    expect(excerptCheck(source,{text,truncated:true})).toBe("partial");
+    expect(excerptCheck({...source,excerpt:"短节选"},{text,truncated:false})).toBe("short");
+  });
+  it.each([feed.replace("友情链接",""),feed.replace("点击加载更多",""),card.replace("跟贴","评论"),
+    "海底两万里\n"+card, "APP专享", "正文\n推荐\n2026-10-11 14:35\n点击加载更多\n友情链接"])("keeps inconclusive pages unresolved %#",text=>{
+    expect(excerptCheck(source,{text,truncated:false})).toBe("absent");
+  });
+  it("prefers positive correspondence before considering a feed",()=>{
+    expect(excerptCheck(source,{text:body+"\n"+feed,truncated:false})).toBe("match");
+  });
+  it("displays the page warning only after a reader requests the text",async()=>{
+    vi.mocked(generateBookWebResearch).mockImplementationOnce(async (id,input)=>{
+      const result=answer(id,input.question);
+      Object.assign(result.sources[0],source);
+      return {...result,scope:"direct_book_review"};
+    });
+    vi.mocked(readBookWebSource).mockImplementationOnce(async(id,s)=>({...extracted(id,s),text:card,truncated:false}));
+    render(view());
+    await click("联网研究"); await click("本书书评"); await click("联网查资料");
+    await click("查看网页依据 W1");
+    expect(readBookWebSource).not.toHaveBeenCalled();
+    await click("读取网页正文 W1");
+    expect(within(reader("W1")).getByLabelText("节选核对 W1").textContent).toContain("推荐列表");
+    expect(within(reader("W1")).getByText("未确认正文")).toBeTruthy();
+    expect(readBookWebSource).toHaveBeenCalledOnce();
+  });
+});
