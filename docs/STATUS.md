@@ -1,6 +1,13 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Literary review evidence and page checks
+## Current — 2026-12-17 — Cross-language review evidence and excerpt checks
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P12` follows unmerged drafts #86–#95. No merge or deployment.
+- Six fresh titles, 72 positions. Provisional positive selections rose from 10 to 11 and coverage from four to five titles. The one addition returned navigation text only in the app. A separate copy supports the excerpt. Three negatives and no human verification.
+- Historical replay added ten positive candidates. Two previously empty titles yielded selections in a separate diagnostic. Eleven of fifteen sampled pages had matching substantive text. Manual reads now show excerpt correspondence in strict review mode.
+- Native 1,006/1,006 tests across 13 files, API/Web builds and experiment type check passed. Prior root-suite issues remain. See [P12 results and limitations](../experiments/book-review-quality-v11/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Literary review evidence and page checks
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P11` follows unmerged drafts #86–#94. No merge or deployment.
 - The new-book screen failed. Over 72 fresh positions, provisional positive candidates rose from 10 to 11, but selections stayed at 9 across three of six titles. One positive replaced another. Only two negatives. No human validation.
