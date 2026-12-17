@@ -717,4 +717,39 @@ describe("P19 writer, critic and return to a work", () => {
     const actual={...novel,title:"故乡",author:"鲁迅著"};
     expect(read(actual,"鲁迅的《故乡》将过去与现在并置。旧礼教受到鲁迅的批判。").eligible).toBe(true);
   });
+  it("preserves the known author's two full transliterations", () => {
+    for (const surname of ["陀斯妥耶夫斯基", "陀思妥耶夫斯基"]) {
+      const claim = "费奥多尔·" + surname + "在创作《白痴》时，试图探讨理想与现实的冲突。";
+      expect(read(novel, claim, "从《白痴》看人物的命运").eligible).toBe(true);
+    }
+  });
+  it("counts a repeated predicate only once across spelling variants", () => {
+    const first = "陀斯妥耶夫斯基的文字值得研究。";
+    expect(read(novel, first + "陀思妥耶夫斯基的文字值得细读。").eligible).toBe(false);
+    expect(read(novel, first + "陀思妥耶夫斯基的笔触令人难忘。").eligible).toBe(true);
+  });
+  it("applies the established namesake restriction to narrative evidence", () => {
+    const steel = { title:"钢铁是怎样炼成的", author:"（俄）亚历山大·奥斯特洛夫斯基著", isbn:"" };
+    const claim = "奥斯特洛夫斯基写出了《钢铁是怎样炼成的》。";
+    expect(read(steel, claim).eligible).toBe(false);
+    expect(read({...steel,author:"（苏）尼·奥斯特洛夫斯基著"}, claim).eligible).toBe(true);
+  });
+  it.each(["即伊万肖洛霍夫。", "即伊万·肖洛霍夫。", "全名是伊万肖洛霍夫。"])(
+    "rejects a contrary name after a direct claim %s", detail => {
+      expect(read(don, "肖洛霍夫写出了《静静的顿河》，" + detail).eligible).toBe(false);
+    });
+  it.each([
+    ["《白痴》教案与练习题", "。"], ["《白痴》练习题", "。"],
+    ["从《白痴》看人物的命运", "？"], ["从《白痴》看人物的命运", ""],
+    ["从《白痴》看人物的命运", "……"], ["从《白痴》看人物的命运", "吗？"],
+  ])("requires an assertion in a critical context %#", (title, end) => {
+    const claim = "陀思妥耶夫斯基在创作《白痴》时，试图探讨理想与现实的冲突";
+    expect(read(novel, claim + end, title).eligible).toBe(false);
+  });
+  it.each(["这一观点遭到了鲁迅的严厉批判。", "鲁迅批判了这种主张。", "鲁迅曾公开质疑这一说法。"])(
+    "does not promote a sole critic to author %s", sentence => {
+      const credit = { ...novel, author:"鲁迅著" };
+      expect(read(credit, sentence).eligible).toBe(false);
+      expect(read(credit, "鲁迅的《白痴》是一个假设的测试书名。" + sentence).eligible).toBe(true);
+    });
 });

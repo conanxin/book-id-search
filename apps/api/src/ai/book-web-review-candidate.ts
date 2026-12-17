@@ -52,10 +52,14 @@ function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]
   // works and a competing name is linked to this one. Keep literal clues.
   const text = heading + "\n" + excerpt;
   if (quotedCommentator(text, credit.text)) return true;
-  // Only remove a name if every mention describes the recipient of
-  // criticism and the catalog name is the critic, never the credited writer.
-  const critic = new RegExp("(?:遭到|受到|遭受)(?:了|过)?" + credit.text +
-    "的(?:批判|批评|驳斥|质疑|反驳)(?=$|[\\s。!?,;、])", "gu");
+  // Every occurrence must be accounted for. A separate authorship
+  // credit survives even if the writer also criticized another argument.
+  const criticism = "(?:批判|批评|驳斥|质疑|反驳)";
+  const modifier = "(?:严厉|尖锐|公开|强烈|严肃)?";
+  const end = "(?=$|[\\s。!?,;、])";
+  const passive = "(?:遭到|受到|遭受)(?:了|过)?" + credit.text + "的" + modifier + criticism;
+  const active = credit.text + "(?:曾经|曾)?" + modifier + criticism + "了?(?:这一?|这种|该)(?:主张|观点|说法|论调)";
+  const critic = new RegExp("(?:" + passive + "|" + active + ")" + end, "gu");
   if (text.includes(credit.text) && !text.replace(critic, " ").includes(credit.text)) return true;
   const otherWork = new RegExp(credit.text + "(?=(?:的(?:长篇小说|小说|作品)?|所著|著)\\s*《[^《》]{1,80}》)", "gu");
   if (text.includes(credit.text) && !text.replace(otherWork, " ").includes(credit.text)) {
