@@ -1,6 +1,13 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Distinguish essays from recommendation collections
+## Current — 2026-12-17 — Supplemental review passages
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P7` continues unmerged drafts #86–#90. No merge or deployment.
+- Strict search surfaces bounded review passages with separate navigation and copy. Overlapping leads keep every source ID. P6 selected IDs, drafts and source snapshots are unchanged on all 160 replayed sources.
+- Known 124 sources yielded eight provisional positives in seven supplemental groups. Three new queries produced 36 sources, four selected positives and one extra provisional positive in the guide. Fifteen positives remain only in all sources. Human review pending.
+- Native 643/643 across 11 files and API/Web builds passed. Prior root-suite problems remain. See the phase PR for exact CI and [P7 methods and evidence](../experiments/book-review-quality-v6/README.md).
+
+## Historical development — 2026-12-17 — Distinguish essays from recommendation collections
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P6` continues draft #89 with #86–#88. No merge or deployment.
 - Replaying 67 development sources removed three known false positives at the guard while retaining all six prior final IDs. The first 33 new sources had four additional eligible positives but no final gain.
