@@ -1,0 +1,303 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P13",
+  "locked_at": "2026-12-17T04:23:56.119508+00:00",
+  "method": "One developer-assistant. Shuffled title and excerpt previews per book, expanded ambiguous entries before viewing source IDs, eligibility, selections or pages. Mixed compilations and unresolved focus uncertain. No human verification.",
+  "receipts": {
+    "P13-B1": "4290dc4eb4957663f1f773dcff6b2bd3895e78017749e10aa624f1e4e145ca88",
+    "P13-B2": "ed9a355a6dcb7fae8df1ca93a892aecc71b463a6fdc3b8cbf501682ee3180289",
+    "P13-B3": "b76356bb5b3e0332b3b4765d693f0aa0baee28f52d4f5935da75f3d6605d1168",
+    "P13-B4": "428ec65805c892e66a07fcc884f21cbd8dce689d254119dccad4b70fdae57535",
+    "P13-B5": "0abbc85ac7fea6f982fb2647dbc04d512e42b936606f38d26bc5630f20832f7a",
+    "P13-B6": "e8b6b8a7da606266cee5bec344fbb9378a09699dc3c1f60adaf65345147a84d6"
+  },
+  "items": [
+    {
+      "input_sha256": "012d9a7cb83cdfaaeb39344df7874ab3d8aebe4e797f6f4d4d2def03af2f9519",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "042ce82edd9d80687ef3562fae5a942f076b1f940d920945e2553af1e350cbc7",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "0883b34ec8560fdc3c08749df3aad7e8b68573654291f70b756f4a45670f6dd6",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "094319573c3f4482a22b4d05b91f1060015974470dd8f1fc624645abb33b95a2",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "0a1226456b1e6f986eff58be318c181c287affdbe3c23071d9c35d526a2805f8",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "0a9c9a5942ae1b27e0866418d8aaf397eaae84e14d118fe87f77f1930f592f6d",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "0c6b0cc67f674a4c106f153d4b4c368862890fac0a2de2ee08e482ad3a2676f1",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "11db0026f4c7b1d7e16f63e71ea10400503625914a6e438efda6ee341c4652e0",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "11fa61103c3509b4004e7f0e8b370cd8e6d7ca189ea0db3aba2ba1c3051a156f",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "20f9f47477a975f7de8a31f36b59e4adcbff7ee18fce04a669687df4bbcdb5e6",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "217c272debe76455beddd97f46be72833d6f400c210417d79b046da0f115d16d",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "249700b2a726dcfd4d38947d539c81c504341e1394da807ed94a8aa528fbd1f5",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "2b5a6e830e51b4a8a1471776004703e535e48f0e018fe57f3ad801b32751d7ae",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "33fb26a764c1c3ed67542284b1bfd9ac27e9062e27ff6d2e16708035910234aa",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "368410b6a37a3bb27979f2768e9b4554b769ee68c662b544d979291f12ca1045",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "39503930426e6018eb96eaa101e7d4afc22d6ac1e748f668c80efbddeda0f943",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "428a95fc5698b0651f81ee7b1d63fac621676bfa7de5cd2be3834e080f4235f9",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "4bbd4dd5d1c09c059dbc38d1fdb6219c95a56684b180f0c3d62bcdfe8402838c",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "4c8750da5335364bd308c4ec6fecec9e0e464d31c30ccf6a804fa293bcbdd940",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "4d5cd8c379a4ded0b4830f2c5217bd3b7ca980e9f7348dcc3e4fa0e091834ad0",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "5676a2f90b763be6d1f1ebc0535f826f4305bdbbfa40da1a485ebacefa5ebb56",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "57fd2f7d7b33d9beb5c73ff45a83de9c76b6284a5380530c04a7dd993c89e8ab",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "5814baffc6385cbdcd173a8c65f9452b59395b2cf1bd02510d56b62461fd724f",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "59ad371a219cae7706e73c3050ebfda507b9846158026d53154e9ede2087daa7",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "59e60f9e706d6e366091e473c51d652c77c78095e72259204b251109a956a1be",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "5c19c3d1154679163656cfb9db1ff1324d0fb13587a5cc7c92152441a1eb6926",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "5d3f9f630557b1276f7188ccca947d39fd8377fc33276525db16a3e229ca8ae4",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "618be34a79739c71fad27edc836c0ad13002f08c75a9bc9c3474255951a0196b",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "625f67522d4aa29f8b0aae82a6bea27735a532ac378726dbbadb88f36652e65a",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "6c06742e5035ac6cf92da2b9c1933e1fe12606dad1a1fa0615f587b40492c4ac",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "6d11e522d352334386fccadf29f78d63f60738ddc6e1fe7b7f63dc90bd480ebe",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "7209442d6c3804ed3e4074ffd07f58b7344be9e65a11d9d993a401b7363a76f1",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "723bb437d5b0966718b0c8c5b3bd5fee7d4e4a73ac3a796c4ac574ccf068d962",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "736300627d26f41defb1e74221d9f81022214eab835e55e9a068fe6b2fe78f85",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "78ecbeef22b723b5d9b01643f3da166015dbf86ef699f7b97765303ff1d93281",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "790b0fd4c9301c891f16c6aede6aee609750e5a415c4f1ab5c074326977f2f9a",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "7d9ce56a52090fefff41023fe2eea2e9657ffbee9644e0092cb452381947a2af",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "7f29d30ac77401af5ab11751b06188f419a273a4b0fb1f24638f165a1cad28ea",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "7f2ea1e486ff0974c4573bcd905572946e9db0f3a86b343a672c6c02ca12e2cc",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "7fbdedfc56bcc9a46f9765f48c6909fd52464d36de11e669700eb0a87ab9cfbf",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "81a3d40aa1d641dc8f5fdff3fae0c66450427bfbd481d1d0a66f3c99156f64e2",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "86862a7cf811a8f7663af1fce1bebd0ff6e7eeedf4c411d810151ff3156b4952",
+      "label": "no"
+    },
+    {
+      "input_sha256": "8af1f63f164f1f32fa10f3d40dd680b63502642b95d66910d162573b44b3378f",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "9416d94739ad9e443ab1237f5f57cb30691eae9f476d0ed72b22c111e8f6b125",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "9cf03012ffa65c01a128e326c375e9b37820e4d0ff2e0dee844ea9428e1cf796",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "ac3cae9ac1f763e9ed029e5957737dc4eceb2e9459a76ae4be3d599f0bdd213c",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "ae83560df000d7fee24d696cc4b85a8c2101b317bee60f46b282c66246aca584",
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "b1dee800059517bae1be7eb9d8ee268e6151b97bd02b171b23284fef716c6f1a",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "b1ebc3148bc2b8eac22e731ba3969e7c16d08b1bd72243ad1a72dc00ecb61558",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "b340c42a1cb8f694fe703fcf2f4cf08ee35d5e76839121fe9657112a64ab43f8",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "b6084b6f914600b5d2f9d18afb3ef37622d0d1eb1ef2371ff6d866110ad96843",
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "bd4e2da375dc8bd48ba8053e349322ad79700ef3d98c6ad6bb055c4b41f83720",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "c04a375640252509028d448b19f29f9576ae3c24ad4f9e4bf1e62b01651a8d45",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "c1124877cc324527b287d8cb83b5024c666d8adc351f35fbc467d0d6634c18d8",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "c3980114dfed007cbd83cb3a90a0208c6ef0ad667ac7b26fa25098fb8a0ac7de",
+      "label": "no"
+    },
+    {
+      "input_sha256": "c4a97181a00421b00c905c93beee9014feb0e66d5f6fbf11964b40d3648021ea",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "cd5eb1966a943984cbdb1dc7d0ec4bfeab13e7a10784e3946a96ee2346fd2c12",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "d02daab68fddfde9d883d586cb1fef80600e8fbefa1c1c5c159bc5af67dbc463",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "d0c7203abdd7e7c86bb58b376ba2107484f0179d06b49860b20df7ba9add90ba",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "d15f64ded27c425fa4db76091747ddbfd66c21119aa0143c9990a9f5a7e2e97d",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "d2b6d1f5c9d087a772b54e53df4b263a3f7173eedbc9b1d21217e2f83aeb3142",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "ded689ef17d310f75caeafd2c77f25d8b19beb8b132695ec3e659023e64f48dc",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "e182a8f4123ac75e207c295470c3a29b4954c0709e5716b33dc02f621283982f",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "e38122283fd6aa440409932f34b614f65c3578fc33daef7c4bf7b8eb7b13de59",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "e72381354999a7932231474090d94d6788cbfaa1b10b352895be06f374e61f5d",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "e95c16a413a5ce7b038fdda86379393d42845808963e1f3d2c49ed0849a9ca74",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "ead815affa844a991e9acd8daa34960631f524ec31e64a9df645605020aef2f8",
+      "label": "no"
+    },
+    {
+      "input_sha256": "ec713e5395dc7ce1346c6960042254dd4c09b3e303fd8d16b39802ecd7cdc3dd",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "f42783e46890929c3f46ab662df662a5b388b2e9590a52ec8ab66fc0054ff619",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "fb0942d1ab9a3596414f7cd3d30e75647c3fd0ee319c0acd24a953084de6edc7",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "fb61c694eb36b57ec4745cdf8552ec46c56a170e221d4162e0dd87b6872bb788",
+      "label": "yes"
+    },
+    {
+      "input_sha256": "fbadb57f374da8e882018cb46e29add1f607cea4a17d96fbd68e521f542330fa",
+      "label": "yes"
+    }
+  ]
+}
