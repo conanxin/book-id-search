@@ -1,0 +1,60 @@
+// A completed claim about technique and its effect. Never join disconnected
+// keywords across sentences, quotes, other works or bibliographic sections.
+export function criticalReading(heading: string, excerpt: string): boolean {
+  const all = heading + " " + excerpt;
+  if (/《[^《》]+》|思考题|教学|参考答案|教案|练习题|范文|内容简介|推荐语|编辑推荐|读者来信|作者简介|图书推荐|试读|书摘|导购|馆藏|征稿|拟研究|开题报告|梗概|剧情简介|全文概述|原文摘录|百科|免费编辑|新闻稿|摘编自|述评集|\b(?:study guide|lesson plan|synopsis|editorial reviews|endorsements|quiz|reading questions|praise for)\b/u.test(all)) return false;
+  const body = excerpt.split(/参考文献|参考书目|\bbibliography\b/u, 1)[0];
+  if (heading.includes("《》")) {
+    for (const [s] of body.matchAll(/[^。！？!?\n]+。/gu)) {
+      if (s.length < 22 || s.length > 300 || /[“”「」『』"…]|\.{3}|读者认为|编者按|推荐理由|本文拟|试图分析/u.test(s)) continue;
+      if (!/《》|这部(?:小说|作品|著作)|这本书|本书|全书|书中|小说中|作者(?:在|的|用|以|借|把|将|通过)/u.test(s)) continue;
+      if (/讽喻|寓言|隐喻|象征/u.test(heading) && /《》/u.test(s)
+        && /寓言|讽刺|讽喻|象征|隐喻/u.test(s) && /读来.{0,12}(?:震撼|发人深省|令人|打动|深刻)|依然具有.{0,6}(?:批判|现实)意义/u.test(s)) return true;
+      if (/读书笔记|札记|漫谈|有感/u.test(heading) && /本书中|书中|《》/u.test(s)
+        && /过分强调|一味强调|过于强调/u.test(s) && /却?忽(?:略|视)了.{4,}。/u.test(s)) return true;
+      const craft = /叙述|叙事|结构|笔触|笔法|描写|刻画|人物|语言|视角|意象|隐喻|反讽|象征|写法|对照|论证|文体|塑造|笔下|写作手法/u.exec(s);
+      if (!craft) continue;
+      const effect = s.slice(craft.index + craft[0].length);
+      if (/^.{0,50}(?:揭示了|折射出|凸显了|意味着|使得|使读者|让读者|暗示了|表现出|传达出|展现了|呈现出|反映出|从而|因此|恰恰|而是).{6,}。$/u.test(effect)
+        || /《》|这部(?:小说|作品|著作)|这本书|本书|全书/u.test(s) && /我(?:认为|以为|觉得|最欣赏|最喜欢|最难忘|印象最深)|在我看来|令我|打动我|最精彩|最成功|值得商榷|局限在于|不足在于/u.test(s)) return true;
+    }
+  }
+  for (const [s] of body.matchAll(/[^.!?\n]+\./gu)) {
+    if (s.length < 55 || s.length > 400 || /[“”"]|…/u.test(s)) continue;
+    if (/\b(?:this|the) (?:novel|book|author|novelist)\b/u.test(s)
+      && /\b(?:prose|irony|narrative|narration|structure|imagery|characterization|satire|symbolism|pacing)\b/u.test(s)
+      && /\b(?:i (?:found|admire|loved|think|disliked)|fails to|succeeds in|undermines|exposes|most effective|masterfully|unconvincing|particularly effective)\b/u.test(s)) return true;
+  }
+  return false;
+}
+
+// Keep a local argument tied to the target even when the rest of a
+// comparative essay mentions other works. The clause needs a subject,
+// a literary device or theme, and a claim about its function.
+export function interpretedWork(heading: string, excerpt: string, writers: string[], short?: string): boolean {
+  if (!heading.includes("《》") || /[。!?].{2,}/u.test(heading)
+    || /思考题|教学|练习题|参考答案|教案|范文|课件|考试|招生|考点|试题|讲座|征文|获奖名单|读者来信|好书推荐|推荐理由|编辑推荐|内容简介|作者简介|原文摘录|书摘|读书会预告|开题报告|关键词列表|全文概述|自动摘要|导购|馆藏|书目|图书简介|作者访谈|剧情简介|剧情解析|购书|试读|参考书目推荐/u.test(heading + " " + excerpt)) return false;
+  const body = excerpt.split(/参考文献|参考书目|文献目录/u, 1)[0];
+  const other = /《[^《》]+》/u.test(body);
+  const names = [...writers, short].filter((s):s is string => !!s && /^[\p{Script=Han}·]{2,16}$/u.test(s));
+  const frame = /漫评|感悟|书写|写作|作品|主题|史诗|视野|品格|叙述|叙事|伦理|意蕴|意象|笔调|艺术|人物|阐释|反思|探析|解读|整本阅读|新论|浅析|简析|赏析|文学|重读|如何评价|读书分享|悦读分享|读书心得|读书随笔/u.test(heading);
+  for (const match of body.matchAll(/[^。!?\n]+。/gu)) {
+    const s = match[0];
+    if (s.length < 22 || s.length > 320 || /[“”「」『』"…]|\.{3}|《[^《》]+》|能否|是否|读者说|读者认为|作者自述|推荐语|引用|拟从|本文旨在|试图研究|本文将|有待|拟对|拟通过|将从|计划|关键词|这篇书评|这篇论文|译者按/u.test(s)) continue;
+    const exact = s.includes("《》");
+    // A named writer making an explicit choice in the novel can anchor a
+    // passage before another title is introduced later in the excerpt.
+    if (!exact && other && (!s.includes("在小说中") || /《[^《》]+》/u.test(body.slice(0, match.index)))) continue;
+    const named = names.some(name => s.includes(name));
+    const subject = exact || /这部小说|这部作品|这本书|书中|全书|该书|本书|小说中/u.test(s);
+    if (!(subject || (frame && named))) continue;
+    const device = /叙事|叙述|人物|文体|语言|写法|节奏|手法|笔法|笔调|笔触|象征|隐喻|意象|形象|视角|写实|对话|刻画|塑造|结构|描写|情节|复调|史诗|讽刺|幽默|伦理|对比|艺术|悲剧|表达方式/u;
+    const argument = /揭示|折射|寄托|意味着|表现了|表现出|展现出|呈现出|反映了|构成了|勾勒出|突出[了的]|使得|从而|令读者|让读者|体现了|体现出|凸显|形成了|赋予|塑造成为|经历了.{2,16}嬗变|不是.{2,35}而是|不在于.{2,35}而在于/u;
+    if (frame && named && /在小说中/u.test(s) && /赞扬了|讽刺了|批判了|揭露了/u.test(s)
+      && /塑造了|描绘了|刻画了/u.test(s)) return true;
+    if (device.test(s) && argument.test(s) && (frame || named || (exact && /通过|以.{1,12}为|并非|而是/u.test(s)))) return true;
+    if (frame && exact && /读者|视角|视野|人性|叙述|艺术|人物|主题|思想|意蕴/u.test(s)
+      && /提供了.{1,20}(?:视角|可能|思路)|突破了.{1,20}(?:局限|框架)|表现出|体现着|凸显了|重新审视|改变了.{2,16}(?:理解|认识)/u.test(s)) return true;
+  }
+  return false;
+}

@@ -1,0 +1,130 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P6",
+  "protocol_sha256": "592f549887c5560799eccd541cf23670cbb98ec203c213708a398422bf3fe6d2",
+  "native_capture_commit": "89d0a50b1ce10e601b79142ae1ff159cb8170ffa",
+  "public_freeze_commit": "f056ca8d6a7d5958a19298151f364716a28b98c3",
+  "shared_freeze_tree": "884b63ac1212c7f2cde4a799e298adebfe88b77a",
+  "started_at": "2026-12-17T00:47:28.395057+00:00",
+  "finished_at": "2026-12-17T00:49:00.920739+00:00",
+  "automatic_retries": 0,
+  "production_writes": 0,
+  "captures": [
+    {
+      "sample_task": "P6-B1",
+      "status": "INSUFFICIENT_SOURCES",
+      "started_at": "2026-12-17T00:47:31.314Z",
+      "finished_at": "2026-12-17T00:47:58.866Z",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 2,
+        "page_fetch_calls": 2,
+        "search_latency_ms": 25335,
+        "selection_latency_ms": 1291
+      },
+      "error_code": null,
+      "read_summary": {
+        "requested_limit": 2,
+        "attempted": 2,
+        "succeeded": 1,
+        "failed": 1
+      },
+      "boundaries": {
+        "automatic_retries": 0,
+        "personal_workspace_reads": 0,
+        "database_connections": 0,
+        "content_writes": 0,
+        "production_configuration_writes": 0,
+        "webpage_read_policy": "first N application sources in returned order; no replacement on failure",
+        "webpage_read_limit": 2,
+        "google_http_auth": "CLI_DIRECT_SERVICE_NOT_EXERCISED",
+        "content_review": "PENDING",
+        "human_review": "PENDING"
+      },
+      "receipt_sha256": "88209a4c8404ae000fa9654d61e3b2a7b26ee40622185882cb6205e9005a38db",
+      "matches_frozen_catalog": true,
+      "sources": 12,
+      "completed_web_search": 5,
+      "budget_characters": 10670
+    },
+    {
+      "sample_task": "P6-B2",
+      "status": "STRUCTURAL_PASS_REVIEW_PENDING",
+      "started_at": "2026-12-17T00:47:59.527Z",
+      "finished_at": "2026-12-17T00:48:30.289Z",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 2,
+        "page_fetch_calls": 2,
+        "search_latency_ms": 24689,
+        "selection_latency_ms": 4870
+      },
+      "error_code": null,
+      "read_summary": {
+        "requested_limit": 2,
+        "attempted": 2,
+        "succeeded": 2,
+        "failed": 0
+      },
+      "boundaries": {
+        "automatic_retries": 0,
+        "personal_workspace_reads": 0,
+        "database_connections": 0,
+        "content_writes": 0,
+        "production_configuration_writes": 0,
+        "webpage_read_policy": "first N application sources in returned order; no replacement on failure",
+        "webpage_read_limit": 2,
+        "google_http_auth": "CLI_DIRECT_SERVICE_NOT_EXERCISED",
+        "content_review": "PENDING",
+        "human_review": "PENDING"
+      },
+      "receipt_sha256": "edb2788d6fcafd276141f27452afd49931957ca320d7dea14dd7cb4483e53fb2",
+      "matches_frozen_catalog": true,
+      "sources": 12,
+      "completed_web_search": 5,
+      "budget_characters": 11834
+    },
+    {
+      "sample_task": "P6-B3",
+      "status": "STRUCTURAL_PASS_REVIEW_PENDING",
+      "started_at": "2026-12-17T00:48:30.922Z",
+      "finished_at": "2026-12-17T00:49:00.900Z",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 2,
+        "page_fetch_calls": 2,
+        "search_latency_ms": 24170,
+        "selection_latency_ms": 1250
+      },
+      "error_code": null,
+      "read_summary": {
+        "requested_limit": 2,
+        "attempted": 2,
+        "succeeded": 2,
+        "failed": 0
+      },
+      "boundaries": {
+        "automatic_retries": 0,
+        "personal_workspace_reads": 0,
+        "database_connections": 0,
+        "content_writes": 0,
+        "production_configuration_writes": 0,
+        "webpage_read_policy": "first N application sources in returned order; no replacement on failure",
+        "webpage_read_limit": 2,
+        "google_http_auth": "CLI_DIRECT_SERVICE_NOT_EXERCISED",
+        "content_review": "PENDING",
+        "human_review": "PENDING"
+      },
+      "receipt_sha256": "2c74cb8d9227a66986e4be19e4d5c1e951e433c0df03cab574d3c98bb81ed7c2",
+      "matches_frozen_catalog": true,
+      "sources": 9,
+      "completed_web_search": 4,
+      "budget_characters": 24000
+    }
+  ]
+}
