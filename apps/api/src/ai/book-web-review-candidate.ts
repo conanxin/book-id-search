@@ -128,14 +128,22 @@ function catalogCredit(part: string): AuthorHint {
   if (/^,.*,\s*(?:1[5-9]\d{2}|20\d{2})\s*,*$/u.test(credit)) return { text: "", fromMetadata: false };
   // A country tag may precede a Chinese name in an explicit author credit.
   // Do not unwrap arbitrary parentheses, role descriptions, or initials.
-  const named = /^\((?:美|英|法|德|日|俄|意|加|澳|西|荷|瑞|苏|蘇|奥|奧|印度|美国|英國|英国|美國)\)\s*([\p{Script=Han}]{2,4})\s*著$/u.exec(credit);
+  const named = /^\((?:美|英|法|德|日|俄|意|加|澳|西|荷|瑞|苏|蘇|奥|奧|印度|美国|英國|英国|美國)\)\s*([\p{Script=Han}]{2,4}|[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3})\s*著$/u.exec(credit);
   if (named && !/[编編译譯校注述]/u.test(named[1])) return { text: named[1], fromMetadata: false, countryTagRemoved: true };
   return { text: credit.replace(/\s*(?:编著|編著|著)\s*$/u, "").trim(), fromMetadata: false };
 }
 function authors(value: string): AuthorHint[] {
   // Explicit responsibility segments only. Editors/translators do not become
   // authors just because their name appears on a catalog record.
-  return value.split(/[;；]/u).map(part => part.trim())
+  const parts = value.split(/[;；]/u).map(part => part.trim()).filter(Boolean);
+  const hasWriter = parts.some(part => /(?:[^译譯]著|[撰作])$/u.test(part) || /^(?:作者|著者)\s*[:：]/u.test(part));
+  return parts
+    // In a mixed credit prefer explicit writers. Never strip a final 书
+    // from an unmarked name such as 钱钟书 or from a coauthor marked 著.
+    .filter(part => !hasWriter || !/[\p{Script=Han}]{2,}\s*[书書]$/u.test(part) || /^(?:作者|著者)\s*[:：]/u.test(part))
+    .filter(part => !/(?:校勘|校注|校訂|校订|校点|校點|点校|點校|整理|注释|註釋|译著|譯著|编译|編譯|书法|書法|书写|書寫|插图|插圖|绘|繪|绘画|繪畫|编|編|注|註|illustrator|calligrapher)\s*$/iu.test(part)
+      && !/^(?:校勘|校注|点校|點校|书法|書法|书写|書寫|插图|插圖|绘者|繪者)\s*[:：]/u.test(part)
+      && !/^(?:illustrated|annotated)\s+by\b/iu.test(part))
     .filter(part => !/(?:主编|主編|编者|編者|编辑|編輯|译|譯|editor|translator)\s*[)）]?\s*$/iu.test(part)
       && !/^(?:主编|主編|编者|編者|编辑|編輯|译者|譯者)\s*[:：]/u.test(part)
       && !/^(?:edited|translated)\s+by\b/iu.test(part))
@@ -145,15 +153,26 @@ function authors(value: string): AuthorHint[] {
         : metadata.map(text => ({ text, fromMetadata: true }));
     }).filter(hint => !!hint.text);
 }
+
+/** Search hints only. Never fragment a long or ambiguous credit, or put
+ * publisher/year spillover back into a work-level query. */
+export function reviewSearchAuthor(value: string): string {
+  if (value.length > 300) return "";
+  const names = authors(value).map(hint => hint.text);
+  if (!names.length || names.some(name => /[,，:：\n]|https?:|\b(?:press|publishing|publishers?)\b/iu.test(name))) return "";
+  const joined = [...new Set(names)].join("；");
+  return joined.length <= 300 ? joined : "";
+}
+
 function visibleTaggedName(source: Source, name: string, cuts: Cut): boolean {
-  // The derived name contains Han characters only. Avoid shortening a longer
+  // The derived name contains only Han characters and literal middle dots. Avoid shortening a longer
   // personal name, or counting an attributed translator or reviewer as author.
   const occurrence = new RegExp(name, "gu");
   for (const key of ["title", "excerpt"] as const) {
     const text = normalized(source[key]);
     for (const match of text.matchAll(occurrence)) {
       const left = text.slice(0, match.index), right = text.slice(match.index + name.length);
-      if ((cuts[key] && !right) || /(?:书评人|書評人|译者|譯者|撰文|主编|主編|评者|評者)\s*[:：]?\s*$/u.test(left)
+      if ((cuts[key] && !right) || /[·•]$/u.test(left) || /^[·•]/u.test(right) || /(?:书评人|書評人|译者|譯者|撰文|主编|主編|评者|評者)\s*[:：]?\s*$/u.test(left)
         || /^(?:译|譯|编译|編譯|主编|主編|评介|評介)/u.test(right)) continue;
       if (/\p{Script=Han}$/u.test(left) && !/(?:作者|作家|学者|學者|史家|教授|先生|所著|历史学家|歷史學家|读|讀|评|評|对|對|由|在|与|與|从|從|关于|關於)$/u.test(left)) continue;
       if (!/^\p{Script=Han}/u.test(right) || /^(?:的|著|所著|撰写|撰寫|在|以|用|将|將|把|笔下|筆下|先生|教授|认为|認為|通过|通過|围绕|圍繞|这本|這本)/u.test(right)) return true;

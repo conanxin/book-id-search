@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { assessBookReviewCandidate as assess } from "./book-web-review-candidate.js";
+import { assessBookReviewCandidate as assess, reviewSearchAuthor } from "./book-web-review-candidate.js";
 
 const book = { title: "置身事内：中国政府与经济发展", author: "兰小欢著；其他人主编", isbn: "9787208171336" };
 const source = { title: "读《置身事内》：书评", excerpt: "兰小欢的这部作品值得讨论。" };
@@ -307,4 +307,37 @@ describe("complete responsibility between the reading verb and quoted work", () 
     expect(assess({ title, excerpt: "王海。" }, target, { title: true }).eligible).toBe(false);
     expect(assess({ title, excerpt: "内容简介 作者简介 推荐理由。" }, target).eligible).toBe(false);
   });
+});
+
+describe("work discovery credits", () => {
+  it.each([
+    ["王国维著；孙晓云书", "王国维"], ["鲁迅著；陈漱渝校勘", "鲁迅"],
+    ["（美）鲁思·本尼迪克特著；潘星汉译", "鲁思·本尼迪克特"],
+    ["钱钟书", "钱钟书"], ["钱钟书著；杨绛著；李秋绘", "钱钟书；杨绛"],
+    ["作者：钱钟书；张华校注", "钱钟书"], ["王海著；书法：李江", "王海"],
+    ["蘇軾著；張華校訂；葉明書", "蘇軾"], ["张华点校；吴海主编", ""],
+    ["Alice Hill; illustrated by Amy Green", "Alice Hill"],
+    ["James C. Scott", "James C. Scott"], ["Jane Doe; John Smith", "Jane Doe；John Smith"],
+    ["Alice Hill,Acme Press,2002,", "Alice Hill"], [",Acme Publishing,Inc.,1970,", ""],
+    ["Publisher fragment,2004", ""], ["甲".repeat(301), ""], ["", ""],
+  ])("uses complete work credits for %s", (catalog, expected) => {
+    expect(reviewSearchAuthor(catalog)).toBe(expected);
+  });
+  it.each(["杜文校勘","林山书","王江书写","钱文绘","郑秋点校","安华注释","吴叶译","校订者主编"])(
+    "does not anchor an otherwise unsupported review with %s", credit => {
+      const result = assess({ title: "《河流史》书评", excerpt: credit + "，讨论沿江的城市。" },
+        { title: "河流史", author: "周清著；" + credit, isbn: "" });
+      expect(result.work.authorTextSeen).toBe(false);
+      expect(result.eligible).toBe(false);
+    });
+  const translated = { title: "世界的边缘", author: "（美）莉亚·史密斯著；黄山译", isbn: "" };
+  it("requires the full dotted author name and preserves the edition check", () => {
+    const result = assess({ title: "《世界的边缘》书评", excerpt: "莉亚·史密斯的史料。ISBN 9787208171336" }, translated);
+    expect(result.eligible).toBe(true);
+    expect(result.edition.isbnText).toBe("unavailable");
+  });
+  it.each(["史密斯。","莉亚史密斯。","莉亚·史密斯·李。","安·莉亚·史密斯。","译者：莉亚·史密斯。","书评人：莉亚·史密斯。","黄山译。"])(
+    "does not infer a dotted author from %s", excerpt => {
+      expect(assess({ title: "《世界的边缘》书评", excerpt }, translated).eligible).toBe(false);
+    });
 });

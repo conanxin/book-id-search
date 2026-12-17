@@ -713,3 +713,57 @@ describe("strict supplementary passages never act as recommendations", () => {
     expect(s.provider).toHaveBeenCalledOnce();
   });
 });
+
+describe("work-first strict discovery and constrained selection", () => {
+  const target = { ...catalog, title: "河流史", author: "王海著；赵江校勘；李文涛书", isbn: "9787208171336" };
+  const results = [
+    { title: "《河流史》书评", excerpt: "李文涛书。本次收录书法作品。" },
+    { title: "读《河流史》", excerpt: "王海通过一手材料研究航运。" },
+    { title: "《河流史》书评", excerpt: "赵江校勘。本次收录。" },
+    { title: "《河流史》读后感", excerpt: "王海著作。ISBN 9787112124534。" },
+  ].map((r,index) => ({ ...r, url:"https://example.test/" + index, pageAge:null }));
+  function fixture(selection: string[]) {
+    const s = setup();
+    s.getCatalogDocument.mockResolvedValueOnce(target);
+    s.search.mockResolvedValueOnce({ ...searchResult(), results });
+    s.provider.mockResolvedValueOnce({ ok:true, model:"fixture", content:JSON.stringify({
+      sourceIds:selection, insufficientEvidence:selection.length === 0,
+    }) });
+    return s;
+  }
+  it("separates work lookup, edition clues and advisory IDs without reordering the source cards", async () => {
+    const s = fixture(["W4","W1","W2"]);
+    const value = await s.service.research(A, {question, scope:"direct_book_review"});
+    const sent = userPayload(s.provider.mock.calls[0][0]);
+    expect(userPayload(s.search.mock.calls[0][0])).toEqual({book:{title:"河流史",author:"王海"},question});
+    expect(s.search.mock.calls[0][0][0].content).not.toContain("优先用可辨识的 ISBN");
+    expect(sent.book).toMatchObject({ author:target.author, isbn:target.isbn, publisher:target.publisher });
+    expect(sent.candidateIds).toEqual(["W2","W4"]);
+    expect(sent.sources.map((x:any) => x.id)).toEqual(["W1","W2","W3","W4"]);
+    expect(value.sources.map(source => source.title)).toEqual(results.map(source => source.title));
+    expect(value.sources[3].bookClues?.isbn).toBe("other_only");
+    expect(value.citedSourceIds).toEqual(["W4","W2"]);
+    expect(JSON.stringify(value)).not.toContain("candidateIds");
+    expect(JSON.stringify([s.search.mock.calls,s.provider.mock.calls,value])).not.toMatch(/RAW_INFO|PERSONAL_|PRIVATE_METADATA|private-resource/);
+    expect(s.provider).toHaveBeenCalledOnce();
+    expect(s.search).toHaveBeenCalledOnce();
+  });
+  it.each([[], ["W1","W3"], ["W2"], ["W4","W2"]].map(ids => ({ ids })))("never fills a selection from hints: $ids", async ({ ids }) => {
+    const s = fixture(ids);
+    const value = await s.service.research(A, {question, scope:"direct_book_review"});
+    expect(value.citedSourceIds).toEqual(ids.filter(id => ["W2","W4"].includes(id)));
+    expect(value.sources).toHaveLength(4);
+  });
+  it("keeps a malformed response unselected even when eligible IDs exist", async () => {
+    const s = fixture(["W2","W99"]);
+    const value = await s.service.research(A, { question, scope:"direct_book_review" });
+    expect(value).toMatchObject({source:"unselected_sources", citedSourceIds:[]});
+  });
+  it("leaves ordinary research, including the full credit and edition lookup, alone", async () => {
+    const s = fixture(["W1"]);
+    const value = await s.service.research(A, {question});
+    expect(userPayload(s.search.mock.calls[0][0]).book).toMatchObject({author:target.author,isbn:target.isbn});
+    expect(userPayload(s.provider.mock.calls[0][0])).not.toHaveProperty("candidateIds");
+    expect(value.citedSourceIds).toEqual(["W1"]);
+  });
+});
