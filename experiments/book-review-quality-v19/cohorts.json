@@ -1,0 +1,173 @@
+{
+  "stages": [
+    {
+      "stage": 18,
+      "coverage": {
+        "matched": 8,
+        "distinct": 8,
+        "books": 5,
+        "duplicates": 0
+      }
+    },
+    {
+      "stage": 19,
+      "coverage": {
+        "matched": 4,
+        "distinct": 3,
+        "books": 2,
+        "duplicates": 0
+      }
+    },
+    {
+      "stage": 20,
+      "coverage": {
+        "matched": 12,
+        "distinct": 12,
+        "books": 7,
+        "duplicates": 0
+      }
+    }
+  ],
+  "groups": {
+    "all": {
+      "titles": 24,
+      "positions": 288,
+      "provisional": 200,
+      "eligible_positive": 38,
+      "p20_replay_positive": 50,
+      "selected_positive": 32,
+      "missing": 162,
+      "reasons": {
+        "author+genre": 44,
+        "author": 20,
+        "title+author+genre": 43,
+        "title+author": 11,
+        "author+genre+non_review": 2,
+        "genre": 31,
+        "genre+non_review": 1,
+        "title+genre": 9,
+        "title": 1
+      }
+    },
+    "P18": {
+      "titles": 8,
+      "positions": 96,
+      "provisional": 76,
+      "eligible_positive": 17,
+      "p20_replay_positive": 24,
+      "selected_positive": 13,
+      "missing": 59,
+      "reasons": {
+        "author+genre": 16,
+        "author": 13,
+        "title+author+genre": 11,
+        "title+author": 2,
+        "author+genre+non_review": 2,
+        "genre": 14,
+        "genre+non_review": 1
+      }
+    },
+    "P19": {
+      "titles": 8,
+      "positions": 96,
+      "provisional": 61,
+      "eligible_positive": 6,
+      "p20_replay_positive": 11,
+      "selected_positive": 5,
+      "missing": 55,
+      "reasons": {
+        "title+author+genre": 18,
+        "author+genre": 13,
+        "title+author": 8,
+        "genre": 6,
+        "author": 3,
+        "title+genre": 6,
+        "title": 1
+      }
+    },
+    "P20": {
+      "titles": 8,
+      "positions": 96,
+      "provisional": 63,
+      "eligible_positive": 15,
+      "p20_replay_positive": 15,
+      "selected_positive": 14,
+      "missing": 48,
+      "reasons": {
+        "title+author+genre": 14,
+        "author+genre": 15,
+        "author": 4,
+        "title+author": 1,
+        "title+genre": 3,
+        "genre": 11
+      }
+    },
+    "dotted_two": {
+      "titles": 3,
+      "positions": 36,
+      "provisional": 23,
+      "eligible_positive": 0,
+      "p20_replay_positive": 5,
+      "selected_positive": 0,
+      "missing": 23,
+      "reasons": {
+        "author+genre": 13,
+        "author": 4,
+        "title+author+genre": 4,
+        "title+author": 2
+      }
+    },
+    "dotted_longer": {
+      "titles": 11,
+      "positions": 132,
+      "provisional": 91,
+      "eligible_positive": 9,
+      "p20_replay_positive": 14,
+      "selected_positive": 9,
+      "missing": 82,
+      "reasons": {
+        "author": 9,
+        "author+genre+non_review": 2,
+        "author+genre": 26,
+        "title+author+genre": 34,
+        "genre": 3,
+        "title+author": 8
+      }
+    },
+    "other_two": {
+      "titles": 6,
+      "positions": 72,
+      "provisional": 52,
+      "eligible_positive": 16,
+      "p20_replay_positive": 18,
+      "selected_positive": 12,
+      "missing": 36,
+      "reasons": {
+        "genre": 23,
+        "genre+non_review": 1,
+        "title+author+genre": 3,
+        "author+genre": 1,
+        "author": 2,
+        "title+genre": 5,
+        "title": 1
+      }
+    },
+    "other_longer": {
+      "titles": 4,
+      "positions": 48,
+      "provisional": 34,
+      "eligible_positive": 13,
+      "p20_replay_positive": 13,
+      "selected_positive": 11,
+      "missing": 21,
+      "reasons": {
+        "author": 5,
+        "author+genre": 4,
+        "genre": 5,
+        "title+author": 1,
+        "title+author+genre": 2,
+        "title+genre": 4
+      }
+    }
+  }
+}
