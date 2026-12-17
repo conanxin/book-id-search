@@ -1,0 +1,55 @@
+{
+  "positions": 93,
+  "added": [
+    {
+      "task": "P21-B1",
+      "id": "W7",
+      "label": "yes"
+    },
+    {
+      "task": "P21-B1",
+      "id": "W9",
+      "label": "yes"
+    },
+    {
+      "task": "P21-B1",
+      "id": "W10",
+      "label": "yes"
+    },
+    {
+      "task": "P21-B1",
+      "id": "W11",
+      "label": "yes"
+    },
+    {
+      "task": "P21-B3",
+      "id": "W2",
+      "label": "uncertain"
+    },
+    {
+      "task": "P21-B5",
+      "id": "W8",
+      "label": "yes"
+    },
+    {
+      "task": "P21-B5",
+      "id": "W10",
+      "label": "uncertain"
+    },
+    {
+      "task": "P21-B6",
+      "id": "W4",
+      "label": "yes"
+    },
+    {
+      "task": "P21-B6",
+      "id": "W6",
+      "label": "yes"
+    },
+    {
+      "task": "P21-B6",
+      "id": "W9",
+      "label": "yes"
+    }
+  ]
+}

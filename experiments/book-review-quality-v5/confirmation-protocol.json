@@ -1,0 +1,75 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P6B",
+  "frozen_at": "2026-12-17T00:55:00.900278+00:00",
+  "parent_commit": "f056ca8d6a7d5958a19298151f364716a28b98c3",
+  "scope": "direct_book_review",
+  "question": "查找直接评论这本书的书评或研究，并提供可核对的网页来源。",
+  "read_first": 0,
+  "budgets": {
+    "search_requests": 2,
+    "selection_requests": 2,
+    "page_read_attempts": 0,
+    "automatic_retries": 0
+  },
+  "read_policy": "No reader calls in this confirmation.",
+  "labels": "Developer-assistant annotation of catalog/title/excerpt without viewing model or gate outputs. Frozen labels. Not independently verified.",
+  "rubric": {
+    "yes": "Visible independent analysis or evaluation focused on this work, including a distinct substantial section of a comparative essay.",
+    "no": "Other work, copied description, shopping/catalog/ratings collection, interview, list or course recommendation without distinct independent criticism.",
+    "uncertain": "Insufficient text, uncertain focus, mixed evidence or page type not resolved. Exclude from confusion matrices and retain for review."
+  },
+  "gate": "Known labeled negatives newly admitted or known final positives lost => fail. Fresh provisional screen requires at least one additional selected yes, no lost selected yes, no newly admitted no at either layer and no newly selected uncertain. Missing provider trials or no measurable improvement => not demonstrated. This is a diagnostic screen, never a release authorization.",
+  "selection_observation": "Phase A is now development data. Only the two new works are confirmation inputs. No further tuning in this round.",
+  "tasks": [
+    {
+      "task": "P6B-B1",
+      "query": "中国大历史",
+      "book_id": "13260099_000011671854",
+      "expected_catalog": {
+        "id": "13260099_000011671854",
+        "title": "中国大历史",
+        "author": "吕思勉著",
+        "publisher": "北京：新世界出版社",
+        "year": 2012,
+        "pages": 406,
+        "isbn": "9787510435874"
+      }
+    },
+    {
+      "task": "P6B-B2",
+      "query": "美的历程",
+      "book_id": "13514706_000030004563",
+      "expected_catalog": {
+        "id": "13514706_000030004563",
+        "title": "美的历程",
+        "author": "李泽厚著",
+        "publisher": "北京：生活·读书·新知三联书店",
+        "year": 2014,
+        "pages": 217,
+        "isbn": "7108030373"
+      }
+    }
+  ],
+  "frozen_source_hashes": {
+    "apps/api/src/ai/book-web-review-candidate.ts": "42e44884f536c68908421a11cee4686f54e461902d3b4eb9b58d740c382c3dc1",
+    "apps/api/src/ai/book-web-review-candidate.test.ts": "a90e26b2c6716ea99004e0613b2ecd6d19b74df2cfe128961c4fdbb896fdde6f",
+    "apps/api/src/ai/book-web-research.test.ts": "b65e34e8f1606a214af214b1bcb452b8f1e7149c9109daa0ffbf546da374fb38",
+    "apps/api/src/ai/book-web-research.ts": "5d13968eba7b4481724e425d4ad6dc4db09ebb0ca8c630bf0bad1254adcc8600",
+    "apps/api/src/ai/book-web-source-clues.ts": "fb2f55e494457c8211306cf4fea3a7acfda7c05348652262ed0d09108fe28aa4",
+    "apps/api/src/ai/minimax-web-search.ts": "da57fbc0991c38793f0b53fe95252331de0e0a23e0c3ec746679502976272cc0",
+    "experiments/book-review-quality-v5/baseline-p5.ts": "14fc7d70062eeeba95169e1739483ec7a8ec07e8dfca90111bbe1346a21603db",
+    "experiments/book-review-quality-v5/capture.ts": "beccb60b72e0462c87f9b4554155668dcba148862b907f35e44f55159a0bd38e",
+    "experiments/book-review-quality-v5/evaluate.ts": "df59fc0790dc30370a7ff5f1a7b2f1232b215c134c5ae2812fbf0d1b0275717c",
+    "experiments/book-review-quality-v5/catalog-selection.json": "6f5a4b98294056709f0cec7eed43753a340e3e2e1693a3a8340238a98b5cf9aa",
+    "scripts/book-web-research-live-trial.ts": "8ca6f8676efac009faf2a38d907bfc15e253959ebfc0d1a77386bfa0838de4ef",
+    "experiments/book-review-quality-v4/pipeline-results.json": "4156bc741fee6b9993e9c404afaf3ceb1261b83a95c09e51a4e465dd43368cba",
+    "experiments/book-review-quality-v5/confirmation-evaluate.ts": "4f92309fe67dab4b746bc094a330d4966336eca9ab046863ad2da21aafe787d2",
+    "experiments/book-review-quality-v5/confirmation-capture.ts": "f045705636996a7526746be5355ea2c262a7a5f6aece81db3fd049eee886362d",
+    "experiments/book-review-quality-v5/confirmation-selection.json": "beb522204bcc15b5c9883d14f5602aa6eda932c2cbd13c2c9e69ba8c732ce60b",
+    "experiments/book-review-quality-v5/pipeline-results.json": "cae2714f69fcfe4ea34922288f5398eccc4c9027deedc6e5073e01a6eb288099",
+    "experiments/book-review-quality-v5/snippet-labels-frozen.json": "a0859ceaaf6fef574f95266bf55f6cf4b7bb75d04ddee6ed8c12220c1c675abb",
+    "experiments/book-review-quality-v5/reader-labels-frozen.json": "85e157df203cff5a7c302dcd5b41dc849a453f708a156a4f2071939459392216"
+  },
+  "first_freeze_commit": "f056ca8d6a7d5958a19298151f364716a28b98c3",
+  "change": "Only the explicit Chinese reading verb + complete credited name + quoted target title pattern. Keep all other exclusions."
+}

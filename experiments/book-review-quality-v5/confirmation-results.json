@@ -1,0 +1,1703 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P6B",
+  "comparison": "frozen P6 vs named reading rule, same sources and same selector IDs",
+  "summaries": [
+    {
+      "group": "development",
+      "before_guard": {
+        "total": 100,
+        "judged": 79,
+        "excluded": 21,
+        "tp": 18,
+        "fp": 0,
+        "tn": 21,
+        "fn": 40,
+        "precision": 1,
+        "recall": 0.3103448275862069,
+        "falsePositiveRate": 0
+      },
+      "after_guard": {
+        "total": 100,
+        "judged": 79,
+        "excluded": 21,
+        "tp": 19,
+        "fp": 0,
+        "tn": 21,
+        "fn": 39,
+        "precision": 1,
+        "recall": 0.3275862068965517,
+        "falsePositiveRate": 0
+      },
+      "before_final": {
+        "total": 100,
+        "judged": 79,
+        "excluded": 21,
+        "tp": 9,
+        "fp": 0,
+        "tn": 21,
+        "fn": 49,
+        "precision": 1,
+        "recall": 0.15517241379310345,
+        "falsePositiveRate": 0
+      },
+      "after_final": {
+        "total": 100,
+        "judged": 79,
+        "excluded": 21,
+        "tp": 10,
+        "fp": 0,
+        "tn": 21,
+        "fn": 48,
+        "precision": 1,
+        "recall": 0.1724137931034483,
+        "falsePositiveRate": 0
+      }
+    },
+    {
+      "group": "confirmation",
+      "before_guard": {
+        "total": 24,
+        "judged": 19,
+        "excluded": 5,
+        "tp": 0,
+        "fp": 0,
+        "tn": 10,
+        "fn": 9,
+        "precision": null,
+        "recall": 0,
+        "falsePositiveRate": 0
+      },
+      "after_guard": {
+        "total": 24,
+        "judged": 19,
+        "excluded": 5,
+        "tp": 1,
+        "fp": 0,
+        "tn": 10,
+        "fn": 8,
+        "precision": 1,
+        "recall": 0.1111111111111111,
+        "falsePositiveRate": 0
+      },
+      "before_final": {
+        "total": 24,
+        "judged": 19,
+        "excluded": 5,
+        "tp": 0,
+        "fp": 0,
+        "tn": 10,
+        "fn": 9,
+        "precision": null,
+        "recall": 0,
+        "falsePositiveRate": 0
+      },
+      "after_final": {
+        "total": 24,
+        "judged": 19,
+        "excluded": 5,
+        "tp": 1,
+        "fp": 0,
+        "tn": 10,
+        "fn": 8,
+        "precision": 1,
+        "recall": 0.1111111111111111,
+        "falsePositiveRate": 0
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P4-B1",
+      "group": "development",
+      "capture_sha256": "d8ba849be90a9e29510c77ab242b7af6da2c49a4b3492ee73f159e72fa03ada7",
+      "selected": [
+        "W4",
+        "W10",
+        "W9",
+        "W6"
+      ],
+      "before": [],
+      "after": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        }
+      ]
+    },
+    {
+      "task": "P4-B3-CATALOG",
+      "group": "development",
+      "capture_sha256": "6f40324fd75f79f12741230bf6a1f4020a2385b7a8646a91b7044f242ed489d6",
+      "selected": [
+        "W4",
+        "W6",
+        "W9",
+        "W12"
+      ],
+      "before": [
+        "W4",
+        "W6"
+      ],
+      "after": [
+        "W4",
+        "W6"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        }
+      ]
+    },
+    {
+      "task": "P4-B5-CATALOG",
+      "group": "development",
+      "capture_sha256": "c627c2d56b403521f0cb10418c3f6374e568f8d1f448ea2919e825eea67e3731",
+      "selected": [
+        "W5",
+        "W3",
+        "W10",
+        "W11"
+      ],
+      "before": [
+        "W5",
+        "W10"
+      ],
+      "after": [
+        "W5",
+        "W10"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "selected": false,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        }
+      ]
+    },
+    {
+      "task": "P5-B1",
+      "group": "development",
+      "capture_sha256": "b0e22e073e9dc5e368839561cdac0cc2295a579912e8a3879472c13bcf2367fa",
+      "selected": [
+        "W10",
+        "W7",
+        "W5",
+        "W9"
+      ],
+      "before": [
+        "W10",
+        "W7"
+      ],
+      "after": [
+        "W10",
+        "W7"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        }
+      ]
+    },
+    {
+      "task": "P5-B2",
+      "group": "development",
+      "capture_sha256": "899d96b2226824850feabb412c2c06237242dcc01c116dc67fad77849e8c3964",
+      "selected": [
+        "W4",
+        "W8",
+        "W9",
+        "W1"
+      ],
+      "before": [],
+      "after": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        }
+      ]
+    },
+    {
+      "task": "P5-B3",
+      "group": "development",
+      "capture_sha256": "236ef15b1763b29d28370e603b0387bedb70598c312daae2fa6af1a34881040d",
+      "selected": [
+        "W4"
+      ],
+      "before": [],
+      "after": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        }
+      ]
+    },
+    {
+      "task": "P6-B1",
+      "group": "development",
+      "capture_sha256": "88209a4c8404ae000fa9654d61e3b2a7b26ee40622185882cb6205e9005a38db",
+      "selected": [
+        "W9",
+        "W7",
+        "W1"
+      ],
+      "before": [],
+      "after": [
+        "W1"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": true
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "selected": false,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "selected": false,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "selected": false,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "selected": false,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        }
+      ]
+    },
+    {
+      "task": "P6-B2",
+      "group": "development",
+      "capture_sha256": "edb2788d6fcafd276141f27452afd49931957ca320d7dea14dd7cb4483e53fb2",
+      "selected": [
+        "W1",
+        "W5",
+        "W7",
+        "W11"
+      ],
+      "before": [
+        "W1",
+        "W5",
+        "W7",
+        "W11"
+      ],
+      "after": [
+        "W1",
+        "W5",
+        "W7",
+        "W11"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "selected": false,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "selected": false,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "selected": false,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "selected": false,
+          "before": true,
+          "after": true
+        }
+      ]
+    },
+    {
+      "task": "P6-B3",
+      "group": "development",
+      "capture_sha256": "2c74cb8d9227a66986e4be19e4d5c1e951e433c0df03cab574d3c98bb81ed7c2",
+      "selected": [
+        "W2",
+        "W5",
+        "W6",
+        "W7"
+      ],
+      "before": [
+        "W5"
+      ],
+      "after": [
+        "W5"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "selected": true,
+          "before": true,
+          "after": true
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false
+        }
+      ]
+    },
+    {
+      "task": "P6B-B1",
+      "group": "confirmation",
+      "capture_sha256": "69027ce456dfada2ec720572d56bfe40ed2b5c3d9e38eb45a816df16f6c1c918",
+      "selected": [
+        "W5",
+        "W10",
+        "W9",
+        "W3"
+      ],
+      "before": [],
+      "after": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "中国大历史(全新精校版)",
+          "url": "https://baike.baidu.com/planet/issue?issueId=7503083",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "fcfa37331890fe3f15d760ce739e7bda3b809efe5de88ec7cb3783f4bc1f3b7f",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "沐浴经典 香溢校园 好书推荐 第五期:《中国大历史》",
+          "url": "https://www.xaepi.edu.cn/Information/news/36526",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "231c13bdb9d552997b436aad0c679ce80e217edd43355007b07c1dbeccfefe57",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false,
+          "title": "吕思勉《中国大历史》读书笔记",
+          "url": "https://github.com/zhuli19901106/reading-note-zhong-guo-da-li-shi-lv-simian",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "2f5bd139f95aed2558de920c8a98ea3ac38d8c20bb27b055cdacf9ecff1f24bc",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "中国大历史",
+          "url": "https://www.cxstar.com/Book/Detail?_cx&ruid=1bd52a1e000f5aXXXX",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "920b108cacac60baec47e0c7d32c992e4fde2306d3faa59b37ff367e71e43544",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "matched"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false,
+          "title": "新民艺评丨陈保平:何来中国——写在吕思勉《中国大历史》出版100周年之际",
+          "url": "https://news.xinmin.cn/2023/10/07/32490752.html",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "94db3870fe51bc23110c843242700439e4cad2a4d09669191172e6755c171117",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "中国大历史",
+          "url": "https://www.cxstar.com/Book/Detail?ruid=1bd52a1e000f5aXXXX&pinst=1ad691ca0000cc0bce&packageruid=",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "d254a1151851d99b8ab3962625b9bf17ddbf4e7484e08210225c63e0364bdec7",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "中国大历史:全2册 - 2015年新世界出来自版社出版社出版张荫麟,吕思勉编著图书 免费编辑 修改义项360百科名",
+          "url": "https://baike.so.com/doc/23941084-24507069.html",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "ce9f8b4c1cfdd557ccbe99aaba301fc028ae23ee618ba17c1d6985b060e0a14f",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "other_only"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "达哥旅图:我对历史简直爱到骨子里,最近又买了一本历史书,那种翻开书页仿佛穿越时空的感觉,实在太美妙了｡ 适合大众阅读的历史书有不少｡比如《万历十五年》,透过明朝这一年发生的事情,能一窥整个明代的社会风貌,用现代视角解读传统历史,观点十分独到｡还有吕思勉的《中国大历史》,以时间为线索串联起中国历史,文字浅显易懂｡在世界史领域,《人类简史》从宏观视角讲述人类发展历程,既幽默又富有哲理｡另外,严耕望的《...",
+          "url": "https://www.toutiao.com/w/1860616388804611/?channel=",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "125ef11f7716ea033b96516369d2c0563c3b5b8b0a6819fc480efc24fe8ea5d3",
+          "evidence": {
+            "work": {
+              "titleForm": "not_seen",
+              "titleAmbiguous": true,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "selected": true,
+          "before": false,
+          "after": false,
+          "title": "中国大历史",
+          "url": "https://www.book345.com/detail/9787510435874-%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%8E%86%E5%8F%B2",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "8e6d17f4c1c4bfdafb6c4cbda2889e82c8805a270bd67f1b0a14c51e77ee0ee9",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "matched"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false,
+          "title": "陈保平:写在吕思勉《中国大历史》出版100周年之际",
+          "url": "https://app.bjtitle.com/8816/newshow.php?mood=wx&newsid=6420555",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "2aae12cbb52a468fde777304815afe62195cb067186be07ff5d7c9ff0b22c80e",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "中国大历史(全新精校版)",
+          "url": "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%8E%86%E5%8F%B2%EF%BC%88%E5%85%A8%E6%96%B0%E7%B2%BE%E6%A0%A1%E7%89%88%EF%BC%89/57524586",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "843081fae9fe06c83a23e9aa9972958aadd621afd118158056479d560fb35ed5",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "中国大历史",
+          "url": "https://m.dushu.com/book/12579436",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "ee53a52f1c38507a7cb6f0ec294963c4da5947ac4e7ed2336b075a18a48890d3",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "matched"
+            },
+            "eligible": false
+          }
+        }
+      ]
+    },
+    {
+      "task": "P6B-B2",
+      "group": "confirmation",
+      "capture_sha256": "abc32477bd8408419c1827040f3a1048079e64cc14f80155c3f81b74fcdb210c",
+      "selected": [
+        "W6",
+        "W12",
+        "W11",
+        "W1"
+      ],
+      "before": [],
+      "after": [
+        "W12"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false,
+          "title": "《美的历程》",
+          "url": "https://daily.cnnb.com.cn/nbrb/html/2015-03/23/content_847107.htm",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "9c4c6415e804ee4f5db23ae4a94ac85ad3a39e009b315c0f252e5ba048f461c3",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "美的历程",
+          "url": "https://www.book345.com/detail/9787108058744-%E7%BE%8E%E7%9A%84%E5%8E%86%E7%A8%8B",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "e2f1e027e4eb7d332035845dfa8791a0873c02beef20ca10efce4f995e4e8cb0",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "other_only"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "美的历程(2009年生活·读书·新知三联书店出版的图书)",
+          "url": "https://baike.sogou.com/v6028022.htm",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "9455f6a47569e6dd7756d50bd4af9fb0c7366b8ccdd86840d48e0d39f1fc17a9",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "美的历程 — 李泽厚著",
+          "url": "https://www.clcindex.com/book/view/03D6807AD401DD60DC394A197512230D",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "2bf2a9056676f9d8ff0a7c2882bc31138140d392a1e653bab0bef6c9afb52bab",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "other_only"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "2019年4月18日《美的历程 》",
+          "url": "https://synubook.icoc.in/pd.jsp?id=1613",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "9a685a63b5ca22b5a38595d14a9db4c893062fa1586e8a0b8b542952f012f672",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": true
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": false,
+          "title": "美的历程:常读常新是另一种形式的补偿",
+          "url": "http://leftfm.com/41909.html",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "e8fff8252767ed15597cbf9208fbd7391506c0a1b2b8062d5b62e8dfb7653526",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "《美的历程》读书笔记",
+          "url": "http://www.lyps.wj.czedu.cn/html/article444376.html",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "84de3a8ea6c9127bd69b431356ac6e34b28095f3580d7caf2cde0105f10519c6",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "《美的历程》",
+          "url": "http://www.qec.com.cn/bD2025/04/01/3296.shtml",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "a13a7e9cc7bbda9bd5d0c875bbff9d3ec496bd37decb5abd95dcc60d9bb1e863",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": true,
+              "nonReviewTextSeen": true
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "美的历程",
+          "url": "https://www.book345.com/detail/9787108030375-%E7%BE%8E%E7%9A%84%E5%8E%86%E7%A8%8B",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "889c8501ed2c41c5e9b7e151def3a379c2c0f8199e44383ba19fcf15fc25c031",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "other_only"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "selected": false,
+          "before": false,
+          "after": false,
+          "title": "匠心《美的历程》:波澜壮阔的中国美",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=b7f93dd6a154fad7ab3eaf4f",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "93c7c4e370cd43f8fbb5ded10a9f17bcca8f9ba61b0331fbbef74ee535d13c58",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "selected": true,
+          "before": false,
+          "after": false,
+          "title": "《美的历程》",
+          "url": "https://wxx.gzhs.edu.cn/info/2073/3718.htm",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "d0ac3010903592e1783896e32e8d4a4852adfb3ffc76d547ee67c74ab1886d55",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": false,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "selected": true,
+          "before": false,
+          "after": true,
+          "title": "开启美的行程—— 读李泽厚《美的历程》",
+          "url": "https://swj.xxz.gov.cn/jgdj/201912/t20191220_1489694.html",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "input_sha256": "91b91b9b9e3d9ed85bdf0ce4e6799ca38f8b27a30c502d7a40148a4fe09ed03f",
+          "evidence": {
+            "work": {
+              "titleForm": "full",
+              "titleAmbiguous": false,
+              "authorTextSeen": true
+            },
+            "genre": {
+              "reviewTextSeen": true,
+              "nonReviewTextSeen": false
+            },
+            "edition": {
+              "isbnText": "not_seen"
+            },
+            "eligible": true
+          }
+        }
+      ]
+    }
+  ]
+}

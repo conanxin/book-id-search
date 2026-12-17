@@ -1,0 +1,289 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P20",
+  "screen": false,
+  "safe": true,
+  "P19": {
+    "matched": 12,
+    "distinct": 12,
+    "books": 7,
+    "duplicates": 0
+  },
+  "P20": {
+    "matched": 12,
+    "distinct": 12,
+    "books": 7,
+    "duplicates": 0
+  },
+  "tasks": [
+    {
+      "task": "P20-B1",
+      "P19": {
+        "matched": [],
+        "independent": []
+      },
+      "P20": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P20-B2",
+      "P19": {
+        "matched": [
+          "W4"
+        ],
+        "independent": [
+          [
+            "W4"
+          ]
+        ]
+      },
+      "P20": {
+        "matched": [
+          "W4"
+        ],
+        "independent": [
+          [
+            "W4"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P20-B3",
+      "P19": {
+        "matched": [
+          "W1",
+          "W12"
+        ],
+        "independent": [
+          [
+            "W1"
+          ],
+          [
+            "W12"
+          ]
+        ]
+      },
+      "P20": {
+        "matched": [
+          "W1",
+          "W12"
+        ],
+        "independent": [
+          [
+            "W1"
+          ],
+          [
+            "W12"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P20-B4",
+      "P19": {
+        "matched": [
+          "W8"
+        ],
+        "independent": [
+          [
+            "W8"
+          ]
+        ]
+      },
+      "P20": {
+        "matched": [
+          "W8"
+        ],
+        "independent": [
+          [
+            "W8"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P20-B5",
+      "P19": {
+        "matched": [
+          "W4"
+        ],
+        "independent": [
+          [
+            "W4"
+          ]
+        ]
+      },
+      "P20": {
+        "matched": [
+          "W4"
+        ],
+        "independent": [
+          [
+            "W4"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P20-B6",
+      "P19": {
+        "matched": [
+          "W1",
+          "W3",
+          "W9"
+        ],
+        "independent": [
+          [
+            "W9"
+          ],
+          [
+            "W3"
+          ],
+          [
+            "W1"
+          ]
+        ]
+      },
+      "P20": {
+        "matched": [
+          "W1",
+          "W3",
+          "W9"
+        ],
+        "independent": [
+          [
+            "W9"
+          ],
+          [
+            "W3"
+          ],
+          [
+            "W1"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P20-B7",
+      "P19": {
+        "matched": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "independent": [
+          [
+            "W2"
+          ],
+          [
+            "W4"
+          ],
+          [
+            "W9"
+          ]
+        ]
+      },
+      "P20": {
+        "matched": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "independent": [
+          [
+            "W2"
+          ],
+          [
+            "W4"
+          ],
+          [
+            "W9"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P20-B8",
+      "P19": {
+        "matched": [
+          "W4"
+        ],
+        "independent": [
+          [
+            "W4"
+          ]
+        ]
+      },
+      "P20": {
+        "matched": [
+          "W4"
+        ],
+        "independent": [
+          [
+            "W4"
+          ]
+        ]
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "task": "P20-B3",
+      "a": "W1",
+      "b": "W12",
+      "left": 874,
+      "right": 1320,
+      "common": 0
+    },
+    {
+      "task": "P20-B6",
+      "a": "W1",
+      "b": "W3",
+      "left": 1141,
+      "right": 630,
+      "common": 0
+    },
+    {
+      "task": "P20-B6",
+      "a": "W1",
+      "b": "W9",
+      "left": 1141,
+      "right": 1706,
+      "common": 0
+    },
+    {
+      "task": "P20-B6",
+      "a": "W3",
+      "b": "W9",
+      "left": 630,
+      "right": 1706,
+      "common": 0
+    },
+    {
+      "task": "P20-B7",
+      "a": "W2",
+      "b": "W4",
+      "left": 17015,
+      "right": 12257,
+      "common": 0
+    },
+    {
+      "task": "P20-B7",
+      "a": "W2",
+      "b": "W9",
+      "left": 17015,
+      "right": 1132,
+      "common": 0
+    },
+    {
+      "task": "P20-B7",
+      "a": "W4",
+      "b": "W9",
+      "left": 12257,
+      "right": 1132,
+      "common": 0
+    }
+  ]
+}
