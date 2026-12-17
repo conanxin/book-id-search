@@ -16,6 +16,11 @@ export function excerptCheck(source: { title: string; excerpt: string }, page: {
     if ((breadcrumb && (controls.size > 0 || divider)) || (divider && controls.size >= 2)
       || (controls.size >= 3 && raw.includes("\n"))) return "navigation";
   }
+  // A teaser may be repeated verbatim in the search excerpt.
+  if (!page.truncated && raw.length <= 100) {
+    const intro = /^(?:【导语】\s*:?|导语\s*:)\s*([^\r\n]+)$/u.exec(raw);
+    if (intro && /小编.{0,12}介绍|来了解一下|阅读全文|点击查看/u.test(intro[1])) return "intro";
+  }
   const title = clean(source.title);
   const excerpt = clean(source.excerpt);
   const snippet = title ? excerpt.replaceAll(title, "") : excerpt;
@@ -34,6 +39,7 @@ export function excerptCheck(source: { title: string; excerpt: string }, page: {
 export const excerptMessages = {
   match: "网页文字与搜索节选有连续相同的内容，仍需判断是否为本书书评。",
   navigation: "可能只读到导航或栏目名称，未取得可核对的正文。请打开原网页查看。",
+  intro: "可能只读到导语，未确认正文。请打开原网页查看。",
   placeholder: "读到的可能只是加载或跳转提示，请打开原网页查看。",
   short: "去掉标题后，节选中可供比对的文字不足。",
   partial: "仅比对了部分网页文字，暂未找到连续相同的内容。",

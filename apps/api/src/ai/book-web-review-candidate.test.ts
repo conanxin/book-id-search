@@ -592,3 +592,77 @@ describe("paired titles and bounded critical reading", () => {
     expect(assess({title:heading, excerpt:"作者：莉亚·史密斯。" + text}, novel).eligible).toBe(false);
   });
 });
+
+describe("explicit original writer with a long transliterated surname", () => {
+  const work={title:"钢铁是怎样炼成的",author:"（苏联）尼·奥斯特洛夫斯基原著；武雪娜改写；刘振君绘画",isbn:""};
+  const title="《钢铁是怎样炼成的》读后感";
+  const review=(excerpt:string, author=work.author, heading=title)=>assess({title:heading,excerpt},{...work,author});
+  it.each([
+    "作者是前苏联著名作家尼古拉奥斯特洛夫斯基，主人翁是保尔。",
+    "本书作者：尼古拉·奥斯特洛夫斯基。他笔下的铁路与风雪令人难忘。",
+    "作家如何写出这段经历？作者奥斯特洛夫斯基称得上是现实的保尔。",
+    "本书的作者是奥斯特洛夫斯基。他让人物有了血肉。",
+    "《钢铁是怎样炼成的》的作者尼古拉・奥斯特洛夫斯基在文中刻画了一代青年。",
+  ])("recognizes a bounded writer credit %#",excerpt=>{
+    expect(review(excerpt)).toMatchObject({work:{authorTextSeen:true},eligible:true});
+  });
+  it("uses the paired short form for a full catalog name, without changing discovery",()=>{
+    expect(review("本书作者是尼·奥斯特洛夫斯基。","（苏联）尼古拉·奥斯特洛夫斯基著").eligible).toBe(true);
+    expect(reviewSearchAuthor(work.author)).toBe("(苏联)尼·奥斯特洛夫斯基原；武雪娜改写");
+  });
+  it("can use a long surname in a direct author statement with another catalog record",()=>{
+    expect(assess({title:"《远方的海岸》书评",excerpt:"本书作者是彼得洛夫。他将回忆分成三个篇章。"},
+      {title:"远方的海岸",author:"（俄）安东·彼得洛夫著",isbn:""}).eligible).toBe(true);
+  });
+  it.each([
+    "作者是尼基塔·奥斯特洛夫斯基。","作者是亚历山大·奥斯特洛夫斯基。",
+    "译者：尼古拉·奥斯特洛夫斯基。","书评作者奥斯特洛夫斯基称得上是出色的读者。",
+    "作者奥斯特洛夫斯基译本很流畅。","作者奥斯特洛夫斯基先生翻译了本书。",
+    "编者说，作者另有其人。","参考文献：本书作者是奥斯特洛夫斯基。",
+    "这部小说让人想起《另一部》。作者是奥斯特洛夫斯基。",
+    "本书作者是奥斯特洛夫斯基诺夫。","本书作者是奥斯特洛夫斯基·尼古拉。",
+    "奥斯特洛夫斯基不知道结局。","有人说作者是奥斯特洛夫斯基。","原作者并非奥斯特洛夫斯基。",
+    "作者：亚历山大·奥斯特洛夫斯基。作者奥斯特洛夫斯基称得上是现实的保尔。",
+    "作者：亚历山大奥斯特洛夫斯基。作者奥斯特洛夫斯基称得上是现实的保尔。",
+    "作者是奥斯特洛夫斯基？当然不是。",
+  ])("does not borrow surnames, alternative given names or other responsibilities %#",excerpt=>{
+    expect(review(excerpt).eligible).toBe(false);
+  });
+  it("does not expand an unverified initial or a different work",()=>{
+    const excerpt="作者是尼古拉·奥斯特洛夫斯基。";
+    expect(review(excerpt,"（俄）亚·奥斯特洛夫斯基著").eligible).toBe(false);
+    expect(assess({title:"《另外一本》读后感",excerpt},{...work,title:"另外一本"}).eligible).toBe(false);
+  });
+  it("requires a complete, single title, one writer and a complete credit",()=>{
+    const excerpt="本书作者是奥斯特洛夫斯基。";
+    expect(review(excerpt,work.author,"钢铁是怎样炼成的读后感").eligible).toBe(false);
+    expect(review(excerpt,work.author,title+" 亚历山大·奥斯特洛夫斯基").eligible).toBe(false);
+    expect(review(excerpt,work.author,title+"与《另一部》").eligible).toBe(false);
+    expect(review(excerpt,work.author+"；王东著").eligible).toBe(false);
+    expect(assess({title,excerpt:excerpt.slice(0,-1)},work,{excerpt:true}).eligible).toBe(false);
+    expect(assess({title,excerpt},work,{title:true}).eligible).toBe(false);
+  });
+});
+
+describe("commerce and guide entries versus criticism",()=>{
+  const novel={title:"复活",author:"（俄罗斯）托尔斯泰原著；孙如意改写",isbn:"9787530154045"};
+  const examine=(title:string,excerpt:string)=>assess({title,excerpt:"托尔斯泰的《复活》书评。"+excerpt},novel);
+  it.each([
+    ["包邮成长文库：复活（青少版）","出版社：某社 图文详情 ISBN:9787530154045 装帧：平装 开本：16开"],
+    ["《复活》书评 免邮","出版社：甲社 ISBN:9787530154045 页数：168 开本：16开"],
+    ["《复活》书评","出版社：甲社 图书品相说明 图文详情 ISBN:9787530154045 装帧：精装 页数：200"],
+    ["复活/经典阅读解读点评","导读与教学应用 该书包含解读内容。概述图册 词条统计 最近更新"],
+    ["《复活》导读版 书评","【书名】复活 【作者】托尔斯泰 词条统计 最近更新"],
+  ])("excludes an edition or listing with multiple markers %#",(title,text)=>{
+    expect(examine(title,text)).toMatchObject({genre:{nonReviewTextSeen:true},eligible:false});
+  });
+  it.each([
+    ["《复活》书评","我买的是包邮本。ISBN:9787530154045。主人公的转变令人信服。"],
+    ["《复活》的导读与教学应用 书评","导读版的编排忽略了小说的宗教背景，人物转变显得突兀。"],
+    ["《复活》书评","出版社：某社 ISBN:9787530154045 装帧：精装 页数：240。这个版本值得细读。"],
+    ["包邮时代重读《复活》书评","我用一件包邮的商品引出这段往事。"],
+    ["《复活》书评","词条统计并不能解释小说中良知的觉醒。"],
+  ])("retains real criticism with incidental metadata %#",(title,text)=>{
+    expect(examine(title,text).eligible).toBe(true);
+  });
+});

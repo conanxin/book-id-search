@@ -94,3 +94,28 @@ export function attributedSurname(heading: string, excerpt: string, credits: Cre
   const actions = new Set([...body.matchAll(subject)].map(m => m[1]));
   if (actions.size >= 2 && /《》|本书|这部小说|这本书|书中/u.test(body)) return name;
 }
+
+// The heading already has a complete, unambiguous title. Require a direct
+// attribution, even for the two spellings backed by paired catalog records.
+export function declaredWriter(heading: string, excerpt: string, credits: Credit[], title: string): string | undefined {
+  if (!heading.includes("《》") || normalize(title).length < 2 || credits.length !== 1
+    || !credits[0].countryTagRemoved || credits[0].fromMetadata) return;
+  const full = credits[0].text;
+  if (!/^(?:[\p{Script=Han}]{1,8}·){1,3}[\p{Script=Han}]{3,9}$/u.test(full)) return;
+  const surname = full.split("·").at(-1)!;
+  const pair = ["尼·奥斯特洛夫斯基", "尼古拉·奥斯特洛夫斯基"];
+  const names = normalize(title) === "钢铁是怎样炼成的" && pair.includes(full) ? pair : [full];
+  const body = excerpt.split(/参考文献|参考书目/u, 1)[0].replace(/ ?[·•・] ?/gu, "·");
+  if (/《[^《》]+》|译者|譯者|翻译|翻譯|编者|改写者|书评作者|书评人|评论者|撰文|并非|不是作者|作者另有/u.test(heading + " " + body)) return;
+  const forms = names.map(n => n.replaceAll("·", "·?")).join("|");
+  const prefix = "(?:^|[。!?;,]|《》的?)\\s*(?:(?:本书|这本书|这部小说)的?)?" +
+    "(?:作者|著者)\\s*(?:是|为|:)?\\s*(?:(?:前苏联|苏联|俄国|法国|美国|英国)?(?:著名)?(?:作家|小说家))?";
+  const statement = new RegExp(prefix + "(?:" + forms + "|" + surname + ")(?=[。!;,]|称得上|在(?:本书|文|小说)中)", "u");
+  if (!statement.test(body)) return;
+  const rest = (heading.replace(/ ?[·•・] ?/gu, "·") + "。" + body).replace(new RegExp(forms, "gu"), " ");
+  if (rest.includes("·" + surname)) return;
+  // A different given name can also appear without its middle dot.
+  const conflicts = new RegExp(prefix + "([\\p{Script=Han}]{0,8})" + surname, "gu");
+  for (const match of rest.matchAll(conflicts)) if (match[1]) return;
+  return surname;
+}

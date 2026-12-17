@@ -2,6 +2,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
+import { excerptCheck } from "./bookWebSourceOverlap";
 import { BookAiAssistant } from "./BookAiAssistant";
 import { __resetWebAuthStoreForTests, __setWebAuthSnapshotForTests } from "../auth/session";
 import { createBookNote, getBookWorkspace, saveBookWorkspace } from "./api";
@@ -223,5 +224,30 @@ describe("read-only webpage text in the research sidebar", () => {
     else await click("联网查资料");
     await act(async () => pending.reject(new DOMException("Denied", "NotAllowedError")));
     expect(screen.queryByLabelText("可复制的网页文字 W1")).toBeNull();
+  });
+});
+
+describe("intro-only pages",()=>{
+  const intro="【导语】：\n《春》是巴金写的一篇很经典的小说，不同的人读完之后有不同的感受，小编来给大家介绍《春》的读后感分享，来了解一下吧。";
+  const source={title:"读《春》",excerpt:intro};
+  it("does not turn repeated teaser text into a confirmed match",()=>{
+    expect(excerptCheck(source,{text:intro,truncated:false})).toBe("intro");
+    expect(excerptCheck(source,{text:"导语：内容节选，点击阅读全文。",truncated:false})).toBe("intro");
+    expect(excerptCheck(source,{text:"导语：点击阅读全文。",truncated:true})).toBe("partial");
+  });
+  it.each([intro+"\n\n这里是正文。", "我读到的导语："+intro, "导语：这段文字介绍了一个普通人的生活。", "小编带大家来了解一下吧。"])("preserves other short text %#",text=>{
+    expect(excerptCheck(source,{text,truncated:false})).not.toBe("intro");
+  });
+  it("shows a separate message on explicit read without refetching",async()=>{
+    vi.mocked(generateBookWebResearch).mockImplementationOnce(async(id,input)=>({...answer(id,input.question),scope:"direct_book_review"}));
+    vi.mocked(readBookWebSource).mockImplementationOnce(async(id,s)=>({...extracted(id,s),text:intro,truncated:false}));
+    render(view());
+    await click("联网研究"); await click("本书书评"); await click("联网查资料");
+    await click("查看网页依据 W1");
+    expect(readBookWebSource).not.toHaveBeenCalled();
+    await click("读取网页正文 W1");
+    expect(within(reader("W1")).getByLabelText("节选核对 W1").textContent).toContain("可能只读到导语");
+    expect(within(reader("W1")).getByText("未确认正文")).toBeTruthy();
+    expect(readBookWebSource).toHaveBeenCalledOnce();
   });
 });

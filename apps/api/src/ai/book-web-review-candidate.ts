@@ -1,5 +1,5 @@
 import { alignedWorkTitle, comparisonText } from "./book-web-review-forms.js";
-import { workForms, pairedCredit, attributedSurname, framedYear } from "./book-web-review-identity.js";
+import { workForms, pairedCredit, declaredWriter, attributedSurname, framedYear } from "./book-web-review-identity.js";
 import { criticalReading, interpretedWork, literaryReading } from "./book-web-review-argument.js";
 import { deriveBookWebSourceClues, type BookWebSourceClues } from "./book-web-source-clues.js";
 
@@ -296,6 +296,14 @@ function reviewCue(pattern: RegExp, text: string, cut: boolean): boolean {
 /** Section combinations describe a page's function more reliably than one
  * word such as "推荐" or "评分". Keep single mentions in signed essays usable.
  * The input is already NFKC-normalized, with the work title masked. */
+function editionListing(heading: string, excerpt: string): boolean {
+  const listing = /包邮|免邮/u.test(heading) || /图书品相|品相说明/u.test(excerpt);
+  if (listing && /出版社\s*:/u.test(excerpt) && /isbn\s*:?\s*\d/u.test(excerpt)
+    && /图文详情|(?:装帧|开本|页数)\s*:/u.test(excerpt)) return true;
+  return /解读点评|导读版/u.test(heading) && excerpt.includes("词条统计")
+    && /最近更新|概述图册|导读与教学应用/u.test(excerpt);
+}
+
 function collectionLayout(text: string): boolean {
   const synopsis = /(?:内容|內容|图书|圖書|作品|本书|本書)简[介述]|(?:內容|圖書|作品|本書)簡[介述]|\b(?:book description|about the book|synopsis)\b/u.test(text);
   const biography = /(?:作者|著者)(?:简介|簡介|介绍|介紹)|\babout the author\b/u.test(text);
@@ -527,6 +535,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const excerpt = withoutTargetTitle(source.excerpt, targetTitle);
   const short = !cuts.title && !title.titleAmbiguous && title.titleForm === "full"
     ? shortCredit(source, targetTitle, credits)
+      ?? declaredWriter(heading, excerpt, credits, targetTitle)
       ?? (normalized(targetTitle).length >= 3 ? attributedSurname(heading, excerpt, credits) : undefined)
     : undefined;
   const variant = !cuts.title && !title.titleAmbiguous && title.titleForm === "full"
@@ -555,7 +564,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
       || interpretedWork(heading, excerpt, credits.map(c => c.text), short));
   const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading || discussion,
     nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || collectionLayout(excerpt)
-      || compiledReviews(heading, excerpt)
+      || editionListing(heading, excerpt) || compiledReviews(heading, excerpt)
       || /电影解说|剧评|话剧版|电影赏析|电影解析|电影《》|《》电影|剧集|改编剧|影视剧|影片赏析|观后感|书评汇总|全部书评及评分|课程讲义|音乐剧|改编版|电影版|电影评论|电影影评|影视改编|影评|电视剧|观影|舞台剧|\b(?:film|movie|tv series|screen adaptation)\b/u.test(heading)
       || /(?:馆藏|借阅)(?:状态|信息|索书号)|索书号\s*[:：]|(?:累计|全部|用户)评分\s*[:\d]|评分及书评\s*\d|给这本书评了\s*\d|(?:条|个)短评\s*(?:热门|最新)|图书定价\s*:|加入书架.{0,24}立即|立即下单|购书链接|馆藏地点|课程讲义|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };
   // Main-title compatibility always needs an author cue. Even an exact ISBN
