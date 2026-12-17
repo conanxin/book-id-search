@@ -1,0 +1,1406 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P7",
+  "summaries": [
+    {
+      "sample": "development",
+      "sources": 124,
+      "groups": 7,
+      "selected": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 2
+      },
+      "guide": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 0
+      },
+      "other": {
+        "yes": 48,
+        "no": 31,
+        "uncertain": 24
+      }
+    },
+    {
+      "sample": "fresh",
+      "sources": 36,
+      "groups": 1,
+      "selected": {
+        "yes": 4,
+        "no": 0,
+        "uncertain": 0
+      },
+      "guide": {
+        "yes": 1,
+        "no": 0,
+        "uncertain": 0
+      },
+      "other": {
+        "yes": 15,
+        "no": 14,
+        "uncertain": 2
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P4-B1",
+      "sample": "development",
+      "capture_sha256": "d8ba849be90a9e29510c77ab242b7af6da2c49a4b3492ee73f159e72fa03ada7",
+      "search_calls": 10,
+      "selected_before": [],
+      "selected_after": [],
+      "groups": [
+        [
+          "W2"
+        ]
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "bucket": "guide",
+          "model_selected": false,
+          "passage": {
+            "kind": "analysis",
+            "start": 320,
+            "end": 370
+          },
+          "passage_sha256": "bff6498c043984c6c4849ed80c3c5298d0b4c92c94efac09e3125a07fb4651f5"
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        }
+      ]
+    },
+    {
+      "task": "P4-B3-CATALOG",
+      "sample": "development",
+      "capture_sha256": "6f40324fd75f79f12741230bf6a1f4020a2385b7a8646a91b7044f242ed489d6",
+      "search_calls": 10,
+      "selected_before": [
+        "W4",
+        "W6"
+      ],
+      "selected_after": [
+        "W4",
+        "W6"
+      ],
+      "groups": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        }
+      ]
+    },
+    {
+      "task": "P4-B5-CATALOG",
+      "sample": "development",
+      "capture_sha256": "c627c2d56b403521f0cb10418c3f6374e568f8d1f448ea2919e825eea67e3731",
+      "search_calls": 10,
+      "selected_before": [
+        "W5",
+        "W10"
+      ],
+      "selected_after": [
+        "W5",
+        "W10"
+      ],
+      "groups": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        }
+      ]
+    },
+    {
+      "task": "P5-B1",
+      "sample": "development",
+      "capture_sha256": "b0e22e073e9dc5e368839561cdac0cc2295a579912e8a3879472c13bcf2367fa",
+      "search_calls": 10,
+      "selected_before": [
+        "W10",
+        "W7"
+      ],
+      "selected_after": [
+        "W10",
+        "W7"
+      ],
+      "groups": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        }
+      ]
+    },
+    {
+      "task": "P5-B2",
+      "sample": "development",
+      "capture_sha256": "899d96b2226824850feabb412c2c06237242dcc01c116dc67fad77849e8c3964",
+      "search_calls": 6,
+      "selected_before": [],
+      "selected_after": [],
+      "groups": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        }
+      ]
+    },
+    {
+      "task": "P5-B3",
+      "sample": "development",
+      "capture_sha256": "236ef15b1763b29d28370e603b0387bedb70598c312daae2fa6af1a34881040d",
+      "search_calls": 10,
+      "selected_before": [],
+      "selected_after": [],
+      "groups": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        }
+      ]
+    },
+    {
+      "task": "P6-B1",
+      "sample": "development",
+      "capture_sha256": "88209a4c8404ae000fa9654d61e3b2a7b26ee40622185882cb6205e9005a38db",
+      "search_calls": 5,
+      "selected_before": [
+        "W1"
+      ],
+      "selected_after": [
+        "W1"
+      ],
+      "groups": [
+        [
+          "W6"
+        ]
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "bucket": "guide",
+          "model_selected": false,
+          "passage": {
+            "kind": "reflection",
+            "start": 31,
+            "end": 129
+          },
+          "passage_sha256": "4363d44174dccc49d6d1ac339b57cd78ae98c0d5e350fbb863d73bb7eb354a1b"
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        }
+      ]
+    },
+    {
+      "task": "P6-B2",
+      "sample": "development",
+      "capture_sha256": "edb2788d6fcafd276141f27452afd49931957ca320d7dea14dd7cb4483e53fb2",
+      "search_calls": 5,
+      "selected_before": [
+        "W1",
+        "W5",
+        "W7",
+        "W11"
+      ],
+      "selected_after": [
+        "W1",
+        "W5",
+        "W7",
+        "W11"
+      ],
+      "groups": [
+        [
+          "W12"
+        ]
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "bucket": "guide",
+          "model_selected": false,
+          "passage": {
+            "kind": "reflection",
+            "start": 826,
+            "end": 913
+          },
+          "passage_sha256": "b094cfe50becef622f9a20674992425c0fbad5cb80f5e400d9f0c0b6e47bcb7b"
+        }
+      ]
+    },
+    {
+      "task": "P6-B3",
+      "sample": "development",
+      "capture_sha256": "2c74cb8d9227a66986e4be19e4d5c1e951e433c0df03cab574d3c98bb81ed7c2",
+      "search_calls": 4,
+      "selected_before": [
+        "W5"
+      ],
+      "selected_after": [
+        "W5"
+      ],
+      "groups": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "bucket": "selected",
+          "model_selected": true
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        }
+      ]
+    },
+    {
+      "task": "P6B-B1",
+      "sample": "development",
+      "capture_sha256": "69027ce456dfada2ec720572d56bfe40ed2b5c3d9e38eb45a816df16f6c1c918",
+      "search_calls": 5,
+      "selected_before": [],
+      "selected_after": [],
+      "groups": [
+        [
+          "W3"
+        ],
+        [
+          "W5",
+          "W10"
+        ]
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "bucket": "guide",
+          "model_selected": true,
+          "passage": {
+            "kind": "reflection",
+            "start": 163,
+            "end": 208
+          },
+          "passage_sha256": "03dfc3a2835a0402a4ce49d2fcb561c0d6d1c7139a6f1b4dfc3eee16083b8f27"
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "bucket": "guide",
+          "model_selected": true,
+          "passage": {
+            "kind": "analysis",
+            "start": 290,
+            "end": 330
+          },
+          "passage_sha256": "0c659ce3bfc19dce98fcdb17d071f9bb29c0abd40a5a447f4eed91614e7cab31"
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "bucket": "guide",
+          "model_selected": true,
+          "passage": {
+            "kind": "analysis",
+            "start": 280,
+            "end": 320
+          },
+          "passage_sha256": "0c659ce3bfc19dce98fcdb17d071f9bb29c0abd40a5a447f4eed91614e7cab31"
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        }
+      ]
+    },
+    {
+      "task": "P6B-B2",
+      "sample": "development",
+      "capture_sha256": "abc32477bd8408419c1827040f3a1048079e64cc14f80155c3f81b74fcdb210c",
+      "search_calls": 4,
+      "selected_before": [
+        "W12"
+      ],
+      "selected_after": [
+        "W12"
+      ],
+      "groups": [
+        [
+          "W1"
+        ],
+        [
+          "W6"
+        ]
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "bucket": "guide",
+          "model_selected": true,
+          "passage": {
+            "kind": "analysis",
+            "start": 278,
+            "end": 325
+          },
+          "passage_sha256": "2ff7002de97c932c12b937cc2c3007ed70ae797135d13698e07cd00074b44cc8"
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "bucket": "guide",
+          "model_selected": true,
+          "passage": {
+            "kind": "reflection",
+            "start": 246,
+            "end": 300
+          },
+          "passage_sha256": "6c46b2117a9d9cfdfecf241901253d5bdb08ea6c61d70e2e03f5f53e65b636c9"
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": true
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true
+        }
+      ]
+    },
+    {
+      "task": "P7-B1",
+      "sample": "fresh",
+      "capture_sha256": "859a185f7428302a2806815a2210ce2450b061ebfe93cef6ebfade3923d525a5",
+      "search_calls": 4,
+      "selected_before": [
+        "W9",
+        "W4"
+      ],
+      "selected_after": [
+        "W9",
+        "W4"
+      ],
+      "groups": [
+        [
+          "W1"
+        ]
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "bucket": "guide",
+          "model_selected": false,
+          "passage": {
+            "kind": "analysis",
+            "start": 78,
+            "end": 149
+          },
+          "passage_sha256": "1e3284c7487d217f41b2509cc837316425f4e855db6d85cf0d219eecead52277",
+          "title": "乡土社会的深描与文化透视——读费孝通《乡土中国》",
+          "url": "http://bjtime.china.com.cn/2025-08/18/content_43204720.html",
+          "input_sha256": "cc36652a6ddc6ba5309b4a51367905b7cfd61fcf187a9c5077855bdb3f9ae4a8"
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "于乡土间洞察中国社会的根基——读《乡土中国》有感",
+          "url": "https://xyh.univs.cn/a/xyh_xyh_smxywhcbxy/250407/1998111.shtml",
+          "input_sha256": "baaca09c8e395d3aec22350eae33edccd2fc42bb6c51708a72d801cb731f209c"
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true,
+          "title": "年轻时有意识读些“深”一点的书——费孝通《乡土中国》导读",
+          "url": "https://article.xuexi.cn/articles/index.html?art_id=17031802878169448851",
+          "input_sha256": "7b6f19e019316a082194fec081170e98dcd532c9e6c982ab95a3706c892f0a34"
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true,
+          "title": "[人文]【经典阅读】我读《乡土中国》",
+          "url": "https://youth.swjtu.edu.cn/info/1211/136131.htm",
+          "input_sha256": "d5cb7a6ece4b97e693f58787c9bf67187990abb7ad3546a799fa92375a6c9bef"
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "以书润心·以行践诺 章志亮:扎根乡土,读懂中国 —费孝通《乡土中国》读书分享",
+          "url": "http://www.minle.jcy.gov.cn/info/1008/1411.htm",
+          "input_sha256": "510a80d78559a740a441abb2919c1b2a772e056d545c8401538ebe362aec5988"
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true,
+          "title": "刘小峰:《乡土中国》之再检视",
+          "url": "http://jds.cssn.cn/newzxdt/202101/t20210128_5303949.shtml",
+          "input_sha256": "3423b185b806b7087a7a3708682409dd8a6fd95962cbc07900122b9383042707"
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "乡土中国",
+          "url": "https://lib.nuist.edu.cn/info/1391/8399.htm",
+          "input_sha256": "31bd47855fb82b8661384036bac97b0c8e361d5e81a9bd7f803b343c50c85ac4"
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "书香龙江 重读经典乡土里的精神根脉 重读《乡土中国》 2026年11月27日",
+          "url": "http://epaper.hljnews.cn/hljrb/pad/con/202611/27/content_296389.html",
+          "input_sha256": "d890b0b3dad29d95345f40f5a9c53e55cae28429050261b6c8bcc366b7835f98"
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true,
+          "title": "评《乡土中国》与费孝通",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2015-09/16/nw.D110000zhdsb_20150916_1-06.htm",
+          "input_sha256": "cf83f9c86ba56a84e54c640f2816a3a10ee69fd82fbc3d0d49dd67145fe76cea"
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "《乡土中国》——“好书推荐”第五十三期",
+          "url": "https://www.huhst.edu.cn/tsg/info/1117/7461.htm",
+          "input_sha256": "471b425db8dff5554d4ceb425c5a3e0e129a1d3a9d492bf2c316ba7759d56478"
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "乡土中国",
+          "url": "https://www.dedao.cn/ebook/detail?id=qPKdG1m9B8MaveyJdxRzNnKYlqgVZ3k2GJWo5pL7E4m1r26kQjXDAPObGkYgJ4pN&source=douban",
+          "input_sha256": "216ded8dfec31a849e5fafc5271a635daa024d642d5dbd828fe666656ca1830b"
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "乡土中国",
+          "url": "https://www.dedao.cn/ebook/detail?id=2BeEdA94ma8x6VX2zLjQBNq5dKveMw1DKa3JZPAO1lGbpRyYgonDEr97kMoLmlba",
+          "input_sha256": "f160e4e3e2ead62af2ee1756006031dd76f012be6f49bb880ccf0407669f23dd"
+        }
+      ]
+    },
+    {
+      "task": "P7-B2",
+      "sample": "fresh",
+      "capture_sha256": "1b04b3b81474880621eaa6139dddf7ee972465d05f4ef78cadb15e36c58cdee7",
+      "search_calls": 4,
+      "selected_before": [
+        "W10",
+        "W4"
+      ],
+      "selected_after": [
+        "W10",
+        "W4"
+      ],
+      "groups": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "寻找最美书评:围城之悟",
+          "url": "http://www.gzyxlib.cn/hdxx/bgxx/202107/t20210720_317214_mobile.html",
+          "input_sha256": "e08d0b1aed0df44a9518952333c13c89202a07b53733c0b76a56f86fda41608e"
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "《围城》书评: 平易近人的作品,容易使读者柔肠百转",
+          "url": "http://book.newdu.com/c/521846.html",
+          "input_sha256": "8ac1580450146785d763ce16c1b9caa608e58639f0343c6bf9bb7790eb7b5ac2"
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "[原创]又读《围城》",
+          "url": "https://blog.sina.com.cn/s/blog_18301c0070102xneb.html",
+          "input_sha256": "cb1c5cc56c2fd5d1eb339679221a492ab5524ac240dd553537caaf81e28c4b6b"
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true,
+          "title": "钱钟书《围城》书评",
+          "url": "https://www.jzjyyun.cn/studio/index.php?id=8516&r=studio%2Fpost%2Fview&sid=869",
+          "input_sha256": "fea92b280b597c5fd4cb218bd12ab6f1d4366e713170f9c8fe4e7a38507579ad"
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "人生就像围城",
+          "url": "http://rb.lhrb.com.cn/html/2018-10/25/content_36003.htm",
+          "input_sha256": "3d0ca47811a9a8175b06cb4cf2e1334b94e4a77043a5acc2c0ccfe76291ed0e5"
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "为什么《围城》这本书的评价会这么高?",
+          "url": "https://post.smzdm.com/p/ae60dl6k/",
+          "input_sha256": "acb5a8f16244f4a38d3efec3cd7039ebff214b68a04b58205e103818e65e430e"
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "近来无聊,翻了一遍钱钟书先生的《围城》｡之所以用“翻”这个字,是因为我看的不很深刻不很仔细,更没有去思考里面浮现的社会现象人际关系人性薄弱或坚强等等等等｡就单纯的享受了一番钱先生妙语如珠的比喻入木三分的刻画｡比如写傅慎明见苏小姐“褚哲学家害馋痨地看着苏小姐,大眼珠仿佛哲学家",
+          "url": "https://www.sina.cn/news/detail/5070855799047457.html",
+          "input_sha256": "7cd10176ec69fe48aaf889c42261cdcf6c38934303299a0eb64b6f3f750ffc56"
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "《围城》钱锺书",
+          "url": "https://www.yuque.com/timesaving/met7rq/ou37krva7m26dcwz",
+          "input_sha256": "d5ee38ecec14da1dbb5973c3455076b736f5f6ed3fa8f0e3f398f2e8a26fcb48"
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "钱钟书《围城》读后感1200字",
+          "url": "https://www.hujiang.com/c/shuxueriji/p966331/",
+          "input_sha256": "f1360684a45bc794e525626e1bd72a2f927c2219b1e697853a5a1377fb618143"
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "bucket": "selected",
+          "model_selected": true,
+          "title": "《围城》书评",
+          "url": "https://blog.sina.com.cn/s/blog_82929d7a0100zypv.html",
+          "input_sha256": "27baa50d994e7b84c7e4546e3d6ee47f742744f3603aebce1a902436a62feac6"
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "这10本豆瓣8.5分以上的书口碑炸裂,本本都是神作!",
+          "url": "https://www.peopleapp.com/rmharticle/30017038278",
+          "input_sha256": "983fa0962d66c3ddc4a57d355f3b4a9bd4d0641093a5f629eb0a4a06a57dfc29"
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "bucket": "other",
+          "model_selected": true,
+          "title": "《围城》读书心得",
+          "url": "https://www.rzw.com.cn/jxjz/2023-09-07/oGujvtd26A6rTPUZ.html",
+          "input_sha256": "5a0459a2c702d58bdf2adb9f46e43a2749f560b52726b7866e646063060f356c"
+        }
+      ]
+    },
+    {
+      "task": "P7-B3",
+      "sample": "fresh",
+      "capture_sha256": "e22c296838afe4cad07a494945c11587cc616a4ec6086bca885573aba2a0a30c",
+      "search_calls": 4,
+      "selected_before": [],
+      "selected_after": [],
+      "groups": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "实拍 人间词话",
+          "url": "https://book.kongfz.com/911923/9857515335/",
+          "input_sha256": "5ae3b734e05b06e0f2ccdb75bf29034b866c6f85fc1d40ba7c5bf2d841d474e6"
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": true,
+          "title": "《人间词话》书录",
+          "url": "https://blog.sina.com.cn/s/blog_56de3a6f0100ch11.html",
+          "input_sha256": "1c700296a345671bbe53b3a25b4ec6ce85eb145f989abb89c70a5055e4b6a955"
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "人间词话",
+          "url": "https://baike.baidu.com/item/%E4%BA%BA%E9%97%B4%E8%AF%8D%E8%AF%9D/61438040",
+          "input_sha256": "99febdeacb538eb567d1d9538eb59b689d41ffd4cc74f3b0b01dc8b714df4136"
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "人间词话 附王国维小传 精装读书会",
+          "url": "http://www.wsgph.com/bookshow.asp?id=1501430",
+          "input_sha256": "a1e87f6fabcb90db89394f511cca651aee3743c483d341c246f5b5cc84289b21"
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "人间词话(国学巨匠的世纪绝唱 经久不衰的传世经典)",
+          "url": "https://m.bookschina.com/7818528.htm",
+          "input_sha256": "1b36ddfa09b169bdeb93239c64a1c3ad7d367200f40d7d366a9186550d3e4ebc"
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "人间词话",
+          "url": "https://book.cppinfo.cn/Encyclopedias/home/index?id=3437934",
+          "input_sha256": "37e464ce4bd573622358425d95f4ec4a34a25ae2e7c86642415ac52147480660"
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "『簡體書』人间词话 附王国维小传 精装读书会",
+          "url": "https://www.megbook.com.hk/mall/detail.jsp?proID=3196751",
+          "input_sha256": "2feb82c14697ac0e767a84e4c5e5d88cbd53f91adb4b81cdd463267122a21998"
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "人间词话 附王国维传记",
+          "url": "https://book.kongfz.com/241290/8612951840",
+          "input_sha256": "0423dc38296d3ec2929d728cf1eeedea1abf7ca75032fa66b62de5cf0e38de7d"
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "人间词话",
+          "url": "https://reader.hnlib.com/Book/Detail/462989",
+          "input_sha256": "55df7c222884759862c15b4f9c1d0f6034a15f7068859a1ae08fea17d403c6c7"
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "王国维:人间词话",
+          "url": "https://www.aisixiang.com/data/3206.html",
+          "input_sha256": "ce120012e5e80f2db19c9f47eee8472918387432eba93b511396a4671beeaf1f"
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "孙晓云《书法有法》连载(一)",
+          "url": "https://www.toutiao.com/article/7302788084235125283",
+          "input_sha256": "7e13f4b4159ba36194450a8389d05646b483dd101a128d0b322ae9a94345e8d0"
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "bucket": "other",
+          "model_selected": false,
+          "title": "孙晓云书法作品 王国维人间词话",
+          "url": "https://book.kongfz.com/673710/10202960257/",
+          "input_sha256": "a5e5a0a5f49caaee8558dde412551a1b256bf6f951bd81fdf12ddec6fbc7d68e"
+        }
+      ]
+    }
+  ]
+}

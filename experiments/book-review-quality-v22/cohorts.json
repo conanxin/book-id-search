@@ -1,0 +1,370 @@
+{
+  "ablation": {
+    "all": {
+      "author": {
+        "yes": 29,
+        "no": 2,
+        "uncertain": 9
+      },
+      "genre": {
+        "yes": 55,
+        "no": 24,
+        "uncertain": 20
+      },
+      "both": {
+        "yes": 144,
+        "no": 50,
+        "uncertain": 53
+      }
+    },
+    "current": {
+      "author": {
+        "yes": 4,
+        "no": 1,
+        "uncertain": 0
+      },
+      "genre": {
+        "yes": 8,
+        "no": 8,
+        "uncertain": 2
+      },
+      "both": {
+        "yes": 29,
+        "no": 15,
+        "uncertain": 2
+      }
+    }
+  },
+  "planned": 48,
+  "complete": 47,
+  "stages": [
+    {
+      "stage": 18,
+      "complete": 8,
+      "failed": [],
+      "changedCandidates": 0,
+      "changedFinal": 0,
+      "baseline": {
+        "matched": 8,
+        "distinct": 8,
+        "books": 5,
+        "duplicates": 0
+      },
+      "coverage": {
+        "matched": 8,
+        "distinct": 8,
+        "books": 5,
+        "duplicates": 0
+      }
+    },
+    {
+      "stage": 19,
+      "complete": 8,
+      "failed": [],
+      "changedCandidates": 0,
+      "changedFinal": 0,
+      "baseline": {
+        "matched": 4,
+        "distinct": 3,
+        "books": 2,
+        "duplicates": 0
+      },
+      "coverage": {
+        "matched": 4,
+        "distinct": 3,
+        "books": 2,
+        "duplicates": 0
+      }
+    },
+    {
+      "stage": 20,
+      "complete": 8,
+      "failed": [],
+      "changedCandidates": 0,
+      "changedFinal": 0,
+      "baseline": {
+        "matched": 12,
+        "distinct": 12,
+        "books": 7,
+        "duplicates": 0
+      },
+      "coverage": {
+        "matched": 12,
+        "distinct": 12,
+        "books": 7,
+        "duplicates": 0
+      }
+    },
+    {
+      "stage": 21,
+      "complete": 8,
+      "failed": [],
+      "changedCandidates": 0,
+      "changedFinal": 0,
+      "baseline": {
+        "matched": 8,
+        "distinct": 8,
+        "books": 4,
+        "duplicates": 0
+      },
+      "coverage": {
+        "matched": 8,
+        "distinct": 8,
+        "books": 4,
+        "duplicates": 0
+      }
+    },
+    {
+      "stage": 22,
+      "complete": 7,
+      "failed": [
+        "P22-B6"
+      ],
+      "changedCandidates": 0,
+      "changedFinal": 0,
+      "baseline": {
+        "matched": 6,
+        "distinct": 5,
+        "books": 3,
+        "duplicates": 0
+      },
+      "coverage": {
+        "matched": 6,
+        "distinct": 5,
+        "books": 3,
+        "duplicates": 0
+      }
+    },
+    {
+      "stage": 23,
+      "complete": 8,
+      "failed": [],
+      "changedCandidates": 0,
+      "changedFinal": 0,
+      "baseline": {
+        "matched": 5,
+        "distinct": 5,
+        "books": 4,
+        "duplicates": 0
+      },
+      "coverage": {
+        "matched": 5,
+        "distinct": 5,
+        "books": 4,
+        "duplicates": 0
+      }
+    }
+  ],
+  "groups": {
+    "all": {
+      "titles": 47,
+      "positions": 561,
+      "provisional": 380,
+      "baseline_positive": 71,
+      "eligible_positive": 71,
+      "p23_replay_positive": 105,
+      "selected_positive": 58,
+      "missing": 309,
+      "reasons": {
+        "author+genre": 85,
+        "author": 32,
+        "title+author+genre": 77,
+        "title+author": 26,
+        "author+genre+non_review": 2,
+        "genre": 57,
+        "genre+non_review": 2,
+        "title+genre": 25,
+        "title": 2,
+        "title+author+genre+non_review": 1
+      }
+    },
+    "P18": {
+      "titles": 8,
+      "positions": 96,
+      "provisional": 76,
+      "baseline_positive": 17,
+      "eligible_positive": 17,
+      "p23_replay_positive": 24,
+      "selected_positive": 13,
+      "missing": 59,
+      "reasons": {
+        "author+genre": 16,
+        "author": 13,
+        "title+author+genre": 11,
+        "title+author": 2,
+        "author+genre+non_review": 2,
+        "genre": 14,
+        "genre+non_review": 1
+      }
+    },
+    "P19": {
+      "titles": 8,
+      "positions": 96,
+      "provisional": 61,
+      "baseline_positive": 6,
+      "eligible_positive": 6,
+      "p23_replay_positive": 12,
+      "selected_positive": 5,
+      "missing": 55,
+      "reasons": {
+        "title+author+genre": 18,
+        "author+genre": 13,
+        "title+author": 8,
+        "genre": 6,
+        "author": 3,
+        "title+genre": 6,
+        "title": 1
+      }
+    },
+    "P20": {
+      "titles": 8,
+      "positions": 96,
+      "provisional": 63,
+      "baseline_positive": 15,
+      "eligible_positive": 15,
+      "p23_replay_positive": 21,
+      "selected_positive": 14,
+      "missing": 48,
+      "reasons": {
+        "title+author+genre": 14,
+        "author+genre": 15,
+        "author": 4,
+        "title+author": 1,
+        "title+genre": 3,
+        "genre": 11
+      }
+    },
+    "P21": {
+      "titles": 8,
+      "positions": 93,
+      "provisional": 62,
+      "baseline_positive": 14,
+      "eligible_positive": 14,
+      "p23_replay_positive": 21,
+      "selected_positive": 11,
+      "missing": 48,
+      "reasons": {
+        "author+genre": 14,
+        "author": 6,
+        "title+author": 7,
+        "genre": 10,
+        "title+author+genre": 8,
+        "title+genre": 2,
+        "title": 1
+      }
+    },
+    "P22": {
+      "titles": 7,
+      "positions": 84,
+      "provisional": 51,
+      "baseline_positive": 8,
+      "eligible_positive": 8,
+      "p23_replay_positive": 16,
+      "selected_positive": 8,
+      "missing": 43,
+      "reasons": {
+        "genre": 8,
+        "title+author+genre": 10,
+        "author": 2,
+        "author+genre": 10,
+        "title+author": 5,
+        "title+author+genre+non_review": 1,
+        "title+genre": 7
+      }
+    },
+    "P23": {
+      "titles": 8,
+      "positions": 96,
+      "provisional": 67,
+      "baseline_positive": 11,
+      "eligible_positive": 11,
+      "p23_replay_positive": 11,
+      "selected_positive": 7,
+      "missing": 56,
+      "reasons": {
+        "author+genre": 17,
+        "title+author+genre": 16,
+        "title+genre": 7,
+        "author": 4,
+        "title+author": 3,
+        "genre": 8,
+        "genre+non_review": 1
+      }
+    },
+    "dotted_two": {
+      "titles": 10,
+      "positions": 117,
+      "provisional": 64,
+      "baseline_positive": 3,
+      "eligible_positive": 3,
+      "p23_replay_positive": 22,
+      "selected_positive": 3,
+      "missing": 61,
+      "reasons": {
+        "author+genre": 24,
+        "author": 10,
+        "title+author+genre": 14,
+        "title+author": 11,
+        "title+author+genre+non_review": 1,
+        "title+genre": 1
+      }
+    },
+    "dotted_longer": {
+      "titles": 21,
+      "positions": 252,
+      "provisional": 180,
+      "baseline_positive": 19,
+      "eligible_positive": 19,
+      "p23_replay_positive": 30,
+      "selected_positive": 18,
+      "missing": 161,
+      "reasons": {
+        "author": 15,
+        "author+genre+non_review": 2,
+        "author+genre": 56,
+        "title+author+genre": 58,
+        "genre": 9,
+        "title+author": 14,
+        "title+genre": 6,
+        "genre+non_review": 1
+      }
+    },
+    "other_two": {
+      "titles": 9,
+      "positions": 108,
+      "provisional": 74,
+      "baseline_positive": 25,
+      "eligible_positive": 25,
+      "p23_replay_positive": 29,
+      "selected_positive": 19,
+      "missing": 49,
+      "reasons": {
+        "genre": 32,
+        "genre+non_review": 1,
+        "title+author+genre": 3,
+        "author+genre": 1,
+        "author": 2,
+        "title+genre": 8,
+        "title": 2
+      }
+    },
+    "other_longer": {
+      "titles": 7,
+      "positions": 84,
+      "provisional": 62,
+      "baseline_positive": 24,
+      "eligible_positive": 24,
+      "p23_replay_positive": 24,
+      "selected_positive": 18,
+      "missing": 38,
+      "reasons": {
+        "author": 5,
+        "author+genre": 4,
+        "genre": 16,
+        "title+author": 1,
+        "title+author+genre": 2,
+        "title+genre": 10
+      }
+    }
+  }
+}
