@@ -122,17 +122,18 @@ function explicitMetadataAuthors(value: string): string[] | null {
 }
 // A leading empty responsibility field followed only by publishing details
 // is not an author, even if a copied catalog line repeats the entire string.
-function catalogCredit(part: string): AuthorHint {
+function catalogCredit(part: string, comparison: boolean): AuthorHint {
   const credit = part.normalize("NFKC").replace(/^(?:作者|著者)\s*:\s*/u, "").trim()
     .replace(/^〔([^〔〕]+)〕/u, "($1)");
   if (/^,.*,\s*(?:1[5-9]\d{2}|20\d{2})\s*,*$/u.test(credit)) return { text: "", fromMetadata: false };
   // A country tag may precede a Chinese name in an explicit author credit.
   // Do not unwrap arbitrary parentheses, role descriptions, or initials.
-  const named = /^\((?:美|英|法|德|日|俄|意|加|澳|西|荷|瑞|苏|蘇|奥|奧|印度|美国|英國|英国|美國)\)\s*([\p{Script=Han}]{2,4}|[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3})\s*著$/u.exec(credit);
+  const named = (comparison && /^\((?:哥伦|哥倫|哥伦比亚|哥倫比亞|阿根廷|巴西|智利|墨西哥|葡萄牙|爱尔兰|愛爾蘭)\)\s*([\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3})\s*著$/u.exec(credit))
+    || /^\((?:美|英|法|德|日|俄|意|加|澳|西|荷|瑞|苏|蘇|奥|奧|印度|美国|英國|英国|美國)\)\s*([\p{Script=Han}]{2,4}|[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3})\s*著$/u.exec(credit);
   if (named && !/[编編译譯校注述]/u.test(named[1])) return { text: named[1], fromMetadata: false, countryTagRemoved: true };
   return { text: credit.replace(/\s*(?:编著|編著|著)\s*$/u, "").trim(), fromMetadata: false };
 }
-function authors(value: string): AuthorHint[] {
+function authors(value: string, comparison = false): AuthorHint[] {
   // Explicit responsibility segments only. Editors/translators do not become
   // authors just because their name appears on a catalog record.
   const parts = value.split(/[;；]/u).map(part => part.trim()).filter(Boolean);
@@ -149,7 +150,7 @@ function authors(value: string): AuthorHint[] {
       && !/^(?:edited|translated)\s+by\b/iu.test(part))
     .flatMap(part => {
       const metadata = explicitMetadataAuthors(part);
-      return metadata === null ? [catalogCredit(part)]
+      return metadata === null ? [catalogCredit(part, comparison)]
         : metadata.map(text => ({ text, fromMetadata: true }));
     }).filter(hint => !!hint.text);
 }
@@ -268,12 +269,72 @@ function explicitCritique(text: string): boolean {
   return false;
 }
 
+// A final name component alone is not an identity cue. Only compare it in
+// an explicit credit adjacent to the exact work, with one catalog writer.
+function shortCredit(source: Source, target: string, credits: AuthorHint[]): string | undefined {
+  if (credits.length !== 1 || !credits[0].countryTagRemoved) return;
+  const parts = credits[0].text.split("·");
+  const name = parts.at(-1)!;
+  if (parts.length < 2 || !/^[\p{Script=Han}]{2,6}$/u.test(name)) return;
+  const work = normalized(target);
+  if (work.length < 3 || /[《》]/u.test(work)) return;
+  const before = new RegExp(
+    "(?:(?:^|[\\s:|—–,。;!-])(?:重读|重讀|再读|再讀|读|讀|评|評|论|論)" +
+    "|(?:小说家|小說家|作家|学者|學者|作者|著者)\\s*:?|^)" +
+    "\\s*" + name + "(?:的(?:长篇小说|長篇小說|中篇小说|中篇小說|小说|小說|著作)?|所著)?\\s*$", "u");
+  const after = new RegExp("^\\s*的?(?:作者|著者)\\s*:?\\s*" + name + "(?:[\\s,。:;!?]|所著|在书中|在書中)", "u");
+  for (const field of [source.title, source.excerpt]) {
+    const text = normalized(field);
+    for (const match of text.matchAll(/《([^《》]+)》/gu)) {
+      if (match[1].trim() !== work) continue;
+      const left = text.slice(0, match.index);
+      const right = text.slice(match.index + match[0].length);
+      if (/(?:译者|譯者|书评人|書評人|书评作者|書評作者|撰文|评论者|評論者|翻译|翻譯)\s*:?\s*[^。！？!?,;]{0,14}$/u.test(left)) continue;
+      if (/^\s*(?:译本|譯本|译者|譯者|翻译|翻譯)/u.test(right)) continue;
+      if (before.test(left) || after.test(right)) return name;
+    }
+  }
+}
+
+// Require article evidence beyond a scholarly-looking title. Ignore a
+// bibliography on its own and do not take a nearby work's analysis.
+function researchEssay(heading: string, excerpt: string): boolean {
+  // A multi-sentence post preview is not an article title.
+  if (!heading.includes("《》") || /[。！？!?].{2,}/u.test(heading)
+    || /书讯|書訊|试题|試題|考点|考點|教案|课件|課件|练习|練習|征稿|征文|论文题目|論文題目|参考答案|范文|範文|书单|書單|荐书|薦書|活动通知|活動通知/u.test(heading)
+    || /(?:内容|內容)(?:简介|簡介)|编辑推荐|編輯推薦|教学目标|教學目標|标准答案|標準答案|原文摘录|原文摘錄|全文概述|自动摘要|自動摘要/u.test(excerpt)) return false;
+  const argument = /(?:^|[\s:|—–-])(?:试论|試論|浅论|淺論|论|論|重审|重審|解读|解讀|细读|細讀)\s*《》|从《》看|從《》看|《》.{1,36}(?:探析|研究|辨析|阐释|闡釋|解读|解讀|意蕴|意蘊|叙事|敘事|形象|隐喻|隱喻|美学|美學|理想|象征|象徵|视角|視角|思想|结构|結構)/u.test(heading);
+  if (!argument) return false;
+  const body = excerpt.split(/参考文献|參考文獻|参考书目|參考書目/u, 1)[0];
+  for (const [s] of body.matchAll(/[^。！？!?]+。/gu)) {
+    if (s.length < 18 || s.length > 360 || /《[^《》]+》|思考题|思考題|推荐语|推薦語|摘录|摘錄/u.test(s)) continue;
+    if (!/《》|这部小说|這部小說|这部作品|這部作品|本书|本書|作者的|小说中|小說中/u.test(s)) continue;
+    if (/叙事|敘事|形象|审美|審美|意象|结构|結構|象征|象徵|隐喻|隱喻|精神|观念|觀念|理想|悲剧|悲劇|牧歌|视角|視角|文化|历史|歷史|主旨|论证|論證|写法|寫法|语言|語言|价值|價值/u.test(s)
+      && /揭示|表现|表現|呈现|呈現|体现|體現|折射|反映|暗示|寄托|意味着|意味著|根源|原因|源于|源於|并非|並非|不在于|不在於|试图|試圖|与其说|與其說|称作|稱作|探讨|探討|阐释|闡釋|建构|建構|塑造|刻画|刻畫|通过|通過|指出|认为|認為|将其|將其/u.test(s)) return true;
+  }
+  return false;
+}
+
+function compiledReviews(heading: string, excerpt: string): boolean {
+  if (/(?:读后感|讀後感|书评|書評|读书笔记|讀書筆記).{0,16}(?:合集|集锦|集錦|锦集|錦集|汇编|彙編|汇总|彙總|大全|精选集|精選集|[二三四五六七八九十百两兩2-9]\d*篇|1\d+篇)/u.test(heading)) return true;
+  // Two different numbered sections. A repeated heading or a single
+  // installment of a series is not enough to identify a compilation.
+  const numbers = new Set<string>();
+  for (const match of excerpt.matchAll(/(?:读后感|讀後感|书评|書評|读书笔记|讀書筆記)\s*(?:篇\s*|\(\s*|第\s*|\s+)([一二三四五六七八九十百\d]{1,4})(?=\s|[):、.篇]|$)/gu)) {
+    numbers.add(match[1]);
+    if (numbers.size > 1) return true;
+  }
+  return false;
+}
+
 /** Some by-name headlines put the complete author between 读/评 and
  * the quoted work. Only a standalone reading verb plus the catalog credit
  * qualifies. In particular, 荐读, 速读 and 选读 are not this construction. */
-function namedReviewHeading(heading: string, credits: AuthorHint[]): boolean {
-  for (const match of nameDots(heading).matchAll(/(?:^|[\s:|—–-])(?:重读|重讀|再读|再讀|读|讀|评|評)\s*([\p{Script=Han}]{2,4}|[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3})\s*《》/gu)) {
-    if (credits.some(credit => !credit.fromMetadata && credit.text === match[1])) return true;
+function namedReviewHeading(heading: string, credits: AuthorHint[], short?: string): boolean {
+  for (const match of nameDots(heading).matchAll(/(?:^|[\s:|—–-])(?:重读|重讀|再读|再讀|读|讀|评|評)\s*([\p{Script=Han}]{2,7}|[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3}的?)\s*《》/gu)) {
+    const name = match[1];
+    const matches = (value: string) => value === name || value + "的" === name;
+    if ((short && matches(short)) || credits.some(credit => !credit.fromMetadata && matches(credit.text))) return true;
   }
   return false;
 }
@@ -306,8 +367,10 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
     title = { titleForm: "not_seen", titleAmbiguous: true };
   }
   const authorSource = { title: initialSpacing(source.title), excerpt: initialSpacing(source.excerpt) };
-  const credits = authors(nameDots(book.author));
-  const authorTextSeen = credits.some(author => {
+  const credits = authors(nameDots(book.author), true);
+  const short = !cuts.title && !title.titleAmbiguous && title.titleForm === "full"
+    ? shortCredit(source, targetTitle, credits) : undefined;
+  const authorTextSeen = !!short || credits.some(author => {
     // Never interpolate arbitrary metadata into the literal-name matcher.
     if (!author.fromMetadata && /^[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3}$/u.test(author.text)) {
       return visiblePersonalName(source, author.text, cuts);
@@ -326,11 +389,12 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const critique = title.titleForm === "full" && authorTextSeen && source.title.includes("《")
     && !title.titleAmbiguous && !/《[^《》]+》/u.test(excerpt) && explicitCritique(excerpt);
   const namedReading = !cuts.title && authorTextSeen && !title.titleAmbiguous && title.titleForm !== "not_seen"
-    && namedReviewHeading(heading, credits);
+    && namedReviewHeading(heading, credits, short);
   const discussion = !cuts.title && authorTextSeen && title.titleForm === "full" && !title.titleAmbiguous
-    && focusedDiscussion(heading, excerpt);
+    && (focusedDiscussion(heading, excerpt) || researchEssay(heading, excerpt));
   const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading || discussion,
-    nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || collectionLayout(excerpt) };
+    nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || collectionLayout(excerpt)
+      || compiledReviews(heading, excerpt) };
   // Main-title compatibility always needs an author cue. Even an exact ISBN
   // cannot bypass a missing/wrong headline, or certify a mixed-ISBN page.
   const identityCue = title.titleForm !== "not_seen" && !title.titleAmbiguous

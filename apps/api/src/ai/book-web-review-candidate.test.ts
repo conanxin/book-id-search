@@ -404,3 +404,66 @@ describe("focused reflections and literary analysis", () => {
     expect(assess(source, { ...book, title:"海上交通史：港口与商路" }).eligible).toBe(false);
   });
 });
+
+describe("work-bound shortened credits", () => {
+  const book = { title:"雨季纪事", author:"（英）莉亚·史密斯著；黄山译", isbn:"" };
+  it.each([
+    ["重读史密斯《雨季纪事》","作品以语言的节奏展现季节。"],
+    ["札记——读史密斯的《雨季纪事》","正文。"],
+    ["《雨季纪事》书评","英国小说家史密斯的长篇小说《雨季纪事》写出了童年的回忆。"],
+    ["《雨季纪事》书评","作者：史密斯 《雨季纪事》于去年再版。"],
+    ["《雨季纪事》读后感","《雨季纪事》的作者史密斯在书中描绘河谷。"],
+  ])("recognizes a directly credited short form in %s", (title,excerpt)=>{
+    expect(assess({title,excerpt},book).eligible).toBe(true);
+  });
+  it.each([
+    "史密斯曾经到访。","《雨季纪事》留给我的印象很深。史密斯称赞本书。",
+    "作家小史密斯的《雨季纪事》。","作者：安·史密斯《雨季纪事》。","作家史密斯的《别的作品》。",
+    "作者史密斯《雨季纪事：续篇》。","译者：史密斯《雨季纪事》。","撰文：史密斯《雨季纪事》。",
+    "《雨季纪事》的作者史密斯森。","《雨季纪事》译者史密斯。","书评作者：史密斯《雨季纪事》。",
+    "史密斯《雨季纪事》译本。","书评人：史密斯的《雨季纪事》。",
+  ])("rejects incidental and conflicting credits: %s", excerpt=>{
+    expect(assess({title:"《雨季纪事》书评",excerpt},book).eligible).toBe(false);
+  });
+  it("requires a unique explicit credit, the full headline and intact fields",()=>{
+    const s={title:"读史密斯《雨季纪事》", excerpt:"细读。"};
+    for (const author of ["莉亚·史密斯", "（英）莉亚·史密斯译", "（英）莉亚·史密斯著；李山著"]) {
+      expect(assess(s,{...book,author}).eligible).toBe(false);
+    }
+    expect(assess(s,{...book,title:"雨季纪事：笔记"}).eligible).toBe(false);
+    expect(assess(s,book,{title:true}).eligible).toBe(false);
+    expect(assess({...s,title:"读史密斯《雨季纪事》《海岛行》"},book).eligible).toBe(false);
+    expect(assess({...s,title:"荐读史密斯《雨季纪事》"},book).eligible).toBe(false);
+    expect(assess({...s,title:"读沈从文的《雨季纪事》"},{...book,author:"沈从文著"}).eligible).toBe(true);
+  });
+  it("keeps the discovery credit intact for additional explicit country forms",()=>{
+    const author="（哥伦比亚）莉亚·史密斯著";
+    expect(reviewSearchAuthor(author)).toBe("(哥伦比亚)莉亚·史密斯");
+    expect(assess({title:"读史密斯《雨季纪事》",excerpt:"评论。"}, {...book,author}).eligible).toBe(true);
+  });
+});
+
+describe("work-focused research and compilations", () => {
+  const book = { title:"河谷",author:"王海著",isbn:"" };
+  const argument = "王海写道。《河谷》的悲剧根源在于两种文化的冲突，体现了人物的选择。";
+  it.each(["论《河谷》的时空安排","从《河谷》看时代变迁","李山：乡土文学——浅论《河谷》的形象",
+    "王海《河谷》的人物形象探析","《河谷》的历史意蕴"])("keeps critical writing with a complete argument: %s",title=>{
+    expect(assess({title,excerpt:argument},book).eligible).toBe(true);
+  });
+  it.each([
+    ["我又翻开《河谷》。这本书的叙事有很多值得研究之处",argument],
+    ["《河谷》的悲剧形象","全文概述："+argument],
+    ["论《河谷》","王海著。本书主要讨论当地历史。"], ["《河谷》研究","王海著。参考文献：" + argument],
+    ["《河谷》研究","王海著。《山谷》的悲剧根源在于两种文化的冲突，体现了人物的选择。"],
+    ["论《河谷》","王海著。作者的历史观表现为对地方史料的选择"], ["论《河谷》教案",argument],
+    ["论《河谷》","内容简介：" + argument],["论《河谷》","本书的悲剧根源在于两种文化的剧烈冲突。"],
+    ["论《河谷》《山谷》",argument], ["《河谷》书评锦集",argument], ["《河谷》读后感通用16篇",argument],
+    ["《河谷》读后感",argument+" 《河谷》优秀读后感 篇5 本文。 《河谷》优秀读后感 篇6 笔记。"],
+    ["《河谷》读后感",argument+" 《河谷》读后感(一)：分析。 《河谷》读后感(二)：讨论。"],
+  ])("rejects a weak cue or essay collection: %s", (title,excerpt)=>{
+    expect(assess({title,excerpt},book).eligible).toBe(false);
+  });
+  it.each(["《河谷》读后感(一)","《河谷》读后感 篇2","《河谷》书评"])("keeps a single installment: %s",title=>{
+    expect(assess({title,excerpt:title+"。"+argument},book).eligible).toBe(true);
+  });
+});

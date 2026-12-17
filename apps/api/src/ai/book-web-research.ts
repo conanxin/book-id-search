@@ -1,3 +1,4 @@
+import { distinctReviewIds } from "./book-web-review-duplicates.js";
 import { findReviewPassage, type ReviewPassage } from "./book-web-review-passage.js";
 import { createMeiliCatalogBookReader, type GetDocument } from "../s32/catalog/meili-catalog-book-reader.js";
 import type { CatalogBookSnapshot } from "../s32/domain/catalog-promotion.js";
@@ -310,7 +311,7 @@ export function createBookWebResearchService(deps: {
       // Hard stop for the known failure mode: the model cannot turn an
       // unrelated publication roundup into a direct review recommendation.
       if (selected && input.scope === "direct_book_review") {
-        selected = selected.filter(id => reviewCandidates.has(id));
+        selected = distinctReviewIds(selected.filter(id => reviewCandidates.has(id)), sources);
         if (!selected.length) return insufficient();
       }
       return selected ? { ...base, draft: selectedDraft(selected), citedSourceIds: selected,

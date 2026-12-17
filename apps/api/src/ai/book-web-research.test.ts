@@ -797,3 +797,47 @@ describe("work-first strict discovery and constrained selection", () => {
     expect(value.citedSourceIds).toEqual(["W1"]);
   });
 });
+
+describe("likely multiple entry points to one review", () => {
+  const heading = "冲突与乡土的视角——《山谷》书评";
+  const shared = Array.from({length:380},(_,i)=>String.fromCharCode(0x4e00+i)).join("");
+  const first = {title:heading, url:"https://a.example.org/story/abc123def.html", excerpt:"王海著。开篇。" + shared, pageAge:null};
+  const second = {...first,url:"https://b.example.org/page?k=abc123def",excerpt:"王海著。另一入口。" + shared.slice(40,190) + "下文。"};
+  async function check(other:typeof first, strict=true, ids=["W2","W1"]) {
+    const s=setup();
+    s.getCatalogDocument.mockResolvedValueOnce({...catalog,title:"山谷",author:"王海著"});
+    s.search.mockResolvedValueOnce({...searchResult(), results:[first,other,{...first,url:"https://c.example.org/unique",excerpt:"王海著。其他评论。"}]});
+    s.provider.mockResolvedValueOnce({ok:true,model:"fixture",content:JSON.stringify(selectionObject(ids))});
+    const result=await s.service.research(A,{question,...(strict?{scope:"direct_book_review"}:{})});
+    expect(result.sources.map(x=>x.url)).toEqual([first.url,other.url,"https://c.example.org/unique"]);
+    expect(result.sources[1].excerpt).toBe(other.excerpt);
+    expect(s.provider).toHaveBeenCalledOnce();
+    return result;
+  }
+  it("keeps model priority, source numbers and raw links without topping up",async()=>{
+    const result=await check(second);
+    expect(result.citedSourceIds).toEqual(["W2"]);
+    expect(result.draft.content).toContain("[W2]");
+    expect(result.draft.content).not.toContain("[W1]");
+    expect((await check(second,true,["W1","W3","W2"])).citedSourceIds).toEqual(["W1","W3"]);
+    expect((await check(second,false)).citedSourceIds).toEqual(["W2","W1"]);
+  });
+  it("counts an exact 120-character match with different lead-in punctuation", async()=>{
+    expect((await check({...second,excerpt:"王海著！"+shared.slice(0,120)})).citedSourceIds).toEqual(["W2"]);
+  });
+  it("recognizes a full-length identical excerpt on a different site",async()=>{
+    expect((await check({...first,url:"https://news.example.org/independent"})).citedSourceIds).toEqual(["W2"]);
+  });
+  it.each([
+    {...second, title:heading+"（下）"}, {...second,excerpt:"王海著。另一篇短文。"},
+    {...second,url:"https://b.example.org/other?utm_source=abc123def"},
+    {...second,url:"https://b.example.org/other/xyz456def.html"},
+    {...second,url:"https://b.example.org/abc123def/xyz456def.html"},
+    {...second,excerpt:"王海著！"+shared.slice(0,119)},
+  ])("does not collapse a shared quote, heading, tracking code or page identifier alone",async other=>{
+    expect((await check(other)).citedSourceIds).toEqual(["W2","W1"]);
+  });
+  it("never uses an ineligible first choice to suppress another eligible ID",async()=>{
+    expect((await check({...second,excerpt:"加入购物车。"+second.excerpt})).citedSourceIds).toEqual(["W1"]);
+  });
+});

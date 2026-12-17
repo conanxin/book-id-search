@@ -1,0 +1,223 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P10",
+  "parent_commit": "8637dc397bf83cb698d1fe0b10645ce199786ff3",
+  "scope": "direct_book_review",
+  "question": "查找直接评论这本书的书评或研究，并提供可核对的网页来源。",
+  "budgets": {
+    "search_requests": 6,
+    "selection_requests_max": 12,
+    "page_read_attempts": 0,
+    "automatic_retries": 0
+  },
+  "selection": "For each ordered group take the first exact title in the first 20 public results with 8_12 numeric ID and an explicit credited writer ending in 著. First three: dotted translated names. Last three: two to four Han characters. No substitutions by outcome.",
+  "comparison": "Single fresh search per title. Alternate selector order. Reuse identical selector messages. Replay 316 earlier source slots with the archived answer, flag a missing historical answer separately if the old selector was bypassed. Count recommendations, not articles. A duplicate removed after selection is separate from a loss of eligibility.",
+  "rubric": {
+    "yes": "Visible independent analysis or evaluation focused on this work, including a distinct substantial section of a comparative essay.",
+    "no": "Other work, copied description, shopping/catalog/ratings collection, interview, list or course recommendation without distinct independent criticism.",
+    "uncertain": "Insufficient text, uncertain focus, mixed evidence or page type not resolved. Exclude from confusion matrices and retain for review. Mixed compilations of multiple reader essays count as uncertain. Explicit shopping, catalog and rating panels count as no."
+  },
+  "labels": "Developer-assistant annotation of catalog/title/excerpt without viewing model or gate outputs. Frozen labels. Not independently verified. Label the pooled, shuffled visible title/excerpt pairs once per exact SHA-256. Source and article counts differ. Use the catalog author as well as the title. Exclude a different book with the same title. No page reads.",
+  "screen": "Six fresh titles only. Require increased total selected yes, no increase in selected no or uncertain, all arms complete and no title losing a selected positive without a retained duplicate counterpart. Separately disclose any candidate regressions, same-article consolidation and unavailable historical choices. No tuning after new outcomes. No release inference.",
+  "groups": [
+    [
+      "老人与海",
+      "了不起的盖茨比",
+      "傲慢与偏见",
+      "简爱"
+    ],
+    [
+      "百年孤独",
+      "追风筝的人",
+      "不能承受的生命之轻",
+      "双城记"
+    ],
+    [
+      "乌合之众",
+      "论美国的民主",
+      "自私的基因",
+      "看不见的城市"
+    ],
+    [
+      "骆驼祥子",
+      "呼兰河传",
+      "子夜"
+    ],
+    [
+      "活着",
+      "白鹿原",
+      "尘埃落定"
+    ],
+    [
+      "红楼梦",
+      "水浒传",
+      "西游记"
+    ]
+  ],
+  "attempts": [
+    {
+      "query": "老人与海",
+      "count": 20,
+      "position": 5
+    },
+    {
+      "query": "百年孤独",
+      "count": 20,
+      "position": 2
+    },
+    {
+      "query": "乌合之众",
+      "count": 20,
+      "position": 1
+    },
+    {
+      "query": "骆驼祥子",
+      "count": 20,
+      "position": 2
+    },
+    {
+      "query": "活着",
+      "count": 20,
+      "position": 2
+    },
+    {
+      "query": "红楼梦",
+      "count": 20,
+      "position": 2
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P10-B1",
+      "query": "老人与海",
+      "book_id": "13244343_000008259075",
+      "expected_catalog": {
+        "id": "13244343_000008259075",
+        "title": "老人与海",
+        "author": "（美）欧内斯特·海明威著；周胜男译",
+        "publisher": "长春：吉林出版集团有限责任公司",
+        "year": 2012,
+        "pages": 202,
+        "isbn": "9787546383927"
+      },
+      "order": [
+        "P9",
+        "P10"
+      ]
+    },
+    {
+      "task": "P10-B2",
+      "query": "百年孤独",
+      "book_id": "13406902_000000066985",
+      "expected_catalog": {
+        "id": "13406902_000000066985",
+        "title": "百年孤独",
+        "author": "（哥伦）加西亚·马尔克斯著；宋鸿远译",
+        "publisher": "北京：台海出版社",
+        "year": 2001,
+        "pages": 316,
+        "isbn": "7801411277"
+      },
+      "order": [
+        "P10",
+        "P9"
+      ]
+    },
+    {
+      "task": "P10-B3",
+      "query": "乌合之众",
+      "book_id": "13846666_000015447002",
+      "expected_catalog": {
+        "id": "13846666_000015447002",
+        "title": "乌合之众",
+        "author": "（法）居斯塔夫·勒庞著；胡小跃译",
+        "publisher": "杭州：浙江文艺出版社",
+        "year": 2015,
+        "pages": 205,
+        "isbn": "9787533941963"
+      },
+      "order": [
+        "P9",
+        "P10"
+      ]
+    },
+    {
+      "task": "P10-B4",
+      "query": "骆驼祥子",
+      "book_id": "13193113_000006089793",
+      "expected_catalog": {
+        "id": "13193113_000006089793",
+        "title": "骆驼祥子",
+        "author": "老舍著；毛鑫，白云天编",
+        "publisher": "北京：中国对外翻译出版公司",
+        "year": 2006,
+        "pages": 210,
+        "isbn": "7500116608"
+      },
+      "order": [
+        "P10",
+        "P9"
+      ]
+    },
+    {
+      "task": "P10-B5",
+      "query": "活着",
+      "book_id": "13262654_000016396271",
+      "expected_catalog": {
+        "id": "13262654_000016396271",
+        "title": "活着",
+        "author": "余华著",
+        "publisher": "北京：作家出版社",
+        "year": 2009,
+        "pages": 150,
+        "isbn": "9787506348232"
+      },
+      "order": [
+        "P9",
+        "P10"
+      ]
+    },
+    {
+      "task": "P10-B6",
+      "query": "红楼梦",
+      "book_id": "13031434_000008064737",
+      "expected_catalog": {
+        "id": "13031434_000008064737",
+        "title": "红楼梦",
+        "author": "曹雪芹著；《世界名著》编委会编",
+        "publisher": "延吉：延边大学出版社",
+        "year": 2010,
+        "pages": 152,
+        "isbn": "9787563430420"
+      },
+      "order": [
+        "P10",
+        "P9"
+      ]
+    }
+  ],
+  "baseline_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "050b8899b04bfc443976107c786abe9e9a8f97c0f0ced313b0384fc6b31937b3",
+    "apps/api/src/ai/book-web-review-candidate.ts": "dfcb2863cf4d0e221cb0e738c0db375acdabdf679c2e29825574536ac7d213d7",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358"
+  },
+  "frozen_at": "2026-12-17T02:33:26Z",
+  "frozen_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "8bbf7c747d06b1eab8c6f9f83257a4cf45f8ff753d1e130c1b66b87d2e9f8c7c",
+    "apps/api/src/ai/book-web-review-candidate.ts": "79cb5a86902b2facfa88495712f57401933f0ccef5a8273d71b92f3e9ea2ca7c",
+    "apps/api/src/ai/book-web-research.test.ts": "4c4dc670bf7dbd862540025681442daaa2d398fdb586b9836a829b4e6248e2e9",
+    "apps/api/src/ai/book-web-review-candidate.test.ts": "86ca7846f1b2e66baa0c3c6529e94c6a00a3b3f9bc8a41f76b4da8245f3556f0",
+    "apps/api/src/ai/book-web-source-clues.ts": "fb2f55e494457c8211306cf4fea3a7acfda7c05348652262ed0d09108fe28aa4",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358",
+    "apps/api/src/ai/minimax-web-search.ts": "da57fbc0991c38793f0b53fe95252331de0e0a23e0c3ec746679502976272cc0",
+    "experiments/book-review-quality-v9/baseline.ts": "8d65e6ba749c18c4f3ae8815a03f293b692433372423206a14cf1979d15299b4",
+    "experiments/book-review-quality-v9/capture.ts": "bf2c85ab2e233a04f3bbe3c8280fb0b0a6f36b460b030a44886a9b5d542ce551",
+    "experiments/book-review-quality-v9/evaluate.ts": "8f87b2cf267a5c017c055a012439ff01831c7a2cf855bad300690a72cf56bbdd",
+    "experiments/book-review-quality-v6/results.json": "e1ca08832aee7b9180e5ae82d81fe533b9ce60988d769ec2a01728c6f5ef90c4",
+    "apps/api/src/ai/book-web-source-text-context.ts": "533f811159e4febb4156385915e7940ebea9dd53dc2b56c4179b63863d529ad0",
+    "apps/api/src/ai/minimax.ts": "02a58c0727a98d0473b6accc32c9562dba0f4530a0a53f4bd5d3660940a88b06",
+    "experiments/book-review-quality-v7/results.json": "6f27f07c1433aee22e91a2d67c3a6a917e9df2e03220b82b7bf7d2874ea2529c",
+    "apps/api/src/ai/book-web-review-duplicates.ts": "7458ec34a9dca1564cf4688f63529ada0a74e219cbf31ef0191d750eccf67958",
+    "experiments/book-review-quality-v8/results.json": "b14911a1aa02c2702bd9ab22476f01c0ae1823660dfe090376e117d83dee4071",
+    "experiments/book-review-quality-v8/replay.json": "83c2d7ef10a5dbf8513e3b1cdffd01ec7908b4f23f957b1dae10dd9dec0d712c"
+  }
+}
