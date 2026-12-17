@@ -1,3 +1,4 @@
+import { excerptCheck } from "./bookWebSourceOverlap";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { __resetWebAuthStoreForTests, __setWebAuthSnapshotForTests } from "../auth/session";
 import type { BookWebResearchSource } from "./bookWebResearch";
@@ -139,5 +140,26 @@ describe("book webpage source reader client", () => {
     fetchMock.mockResolvedValue({ ok: true, json: () => { decoding.resolve(); return pending.promise; } } as Response);
     const request = readBookWebSource(A, source), rejected = expect(request).rejects.toMatchObject({ name: "AbortError" });
     await decoding.promise; login("replacement-csrf"); pending.resolve(result()); await rejected;
+  });
+});
+
+describe("excerpt correspondence", () => {
+  const excerpt = "这部作品的叙事节奏不断加快，让读者看清了人物的内心变化，也把矛盾冲突从个人推向家庭，最后延伸到整个社会。";
+  const source = {title:"书评", excerpt};
+  const page = {text: "前文 " + excerpt.replaceAll("，","\n") + "后文", truncated:false};
+  it("matches across whitespace and punctuation", () => {
+    expect(excerptCheck(source,page)).toBe("match");
+  });
+  it("ignores headings, short text and boilerplate", () => {
+    expect(excerptCheck({...source,title:excerpt},page)).toBe("short");
+    expect(excerptCheck({...source,excerpt:"正文".repeat(100)},page)).toBe("short");
+  });
+  it.each(["正在加载资源，请稍候", "正在跳转", "Loading..."])("separates interstitials %s", text => {
+    expect(excerptCheck(source,{...page,text})).toBe("placeholder");
+  });
+  it("distinguishes partial and missing evidence", () => {
+    expect(excerptCheck(source,{text:"另文",truncated:true})).toBe("partial");
+    expect(excerptCheck(source,{...page,text:"另文"})).toBe("absent");
+    expect(excerptCheck(source,{...page,text:"字".repeat(30000)+excerpt})).toBe("partial");
   });
 });

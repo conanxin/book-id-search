@@ -1,0 +1,74 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P6",
+  "layer": "reader",
+  "status": "assistant-provisional / human-review-pending",
+  "annotator": "Same assistant as developer. No decisions shown during excerpt annotation. No independent human review.",
+  "input_sha256": "e9c073d0aa6114c2fbd3cf043415dd2269c2d952486134e90bb804c152a434a3",
+  "tasks": [
+    {
+      "task": "P6-B1",
+      "labels": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "reason": "正文另从制度与具体人物关系展开分析，并有读者关于观察尺度的个人结论。节选已能认定为读书文章。",
+          "adds_substantive_review_evidence": true,
+          "reader_status": "READ",
+          "truncated": false
+        },
+        {
+          "id": "W2",
+          "label": "unavailable",
+          "reason": "本次读取不可用，未取得可评价的正文。",
+          "adds_substantive_review_evidence": null,
+          "reader_status": "FAILED",
+          "truncated": null
+        }
+      ]
+    },
+    {
+      "task": "P6-B2",
+      "labels": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "reason": "补充对末章土地问题、家庭再生产与副业的关联评价，节选已含田野方法评论。",
+          "adds_substantive_review_evidence": true,
+          "reader_status": "READ",
+          "truncated": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "reason": "活动前言后有独立读后感。末段进一步评价研究对象转向、本民族研究和功能方法的拓展。",
+          "adds_substantive_review_evidence": true,
+          "reader_status": "READ",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "task": "P6-B3",
+      "labels": [
+        {
+          "id": "W1",
+          "label": "no",
+          "reason": "正文显示分章速读摘要、应用下载引导和划分好的要点，未见独立书评。节选的待定判断单独保留。",
+          "adds_substantive_review_evidence": false,
+          "reader_status": "READ",
+          "truncated": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "reason": "正文是期刊书评的书目索引，只列元数据和访问状态，未提供评论文本。",
+          "adds_substantive_review_evidence": false,
+          "reader_status": "READ",
+          "truncated": false
+        }
+      ]
+    }
+  ],
+  "prior_snippet_labels_sha256": "a0859ceaaf6fef574f95266bf55f6cf4b7bb75d04ddee6ed8c12220c1c675abb",
+  "frozen_at": "2026-12-17T00:51:09.401159+00:00"
+}

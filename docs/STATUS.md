@@ -1,6 +1,76 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-11-17 — Show exact title and edition wording in web sources
+## Current — 2026-12-17 — Cross-language review evidence and excerpt checks
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P12` follows unmerged drafts #86–#95. No merge or deployment.
+- Six fresh titles, 72 positions. Provisional positive selections rose from 10 to 11 and coverage from four to five titles. The one addition returned navigation text only in the app. A separate copy supports the excerpt. Three negatives and no human verification.
+- Historical replay added ten positive candidates. Two previously empty titles yielded selections in a separate diagnostic. Eleven of fifteen sampled pages had matching substantive text. Manual reads now show excerpt correspondence in strict review mode.
+- Native 1,006/1,006 tests across 13 files, API/Web builds and experiment type check passed. Prior root-suite issues remain. See [P12 results and limitations](../experiments/book-review-quality-v11/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Literary review evidence and page checks
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P11` follows unmerged drafts #86–#94. No merge or deployment.
+- The new-book screen failed. Over 72 fresh positions, provisional positive candidates rose from 10 to 11, but selections stayed at 9 across three of six titles. One positive replaced another. Only two negatives. No human validation.
+- Archived replay over 388 positions added ten positive candidates and excluded one retail listing. Two separate selector calls on development searches returned three positions apiece. Ten of fourteen sampled pages had substantive text matching excerpts.
+- Native 959/959 across 12 files, API/Web builds and experiment type check passed. Existing root-suite issues remain. See [P11 results and limitations](../experiments/book-review-quality-v10/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Research essays, translated credits and duplicate reviews
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P10` builds on unmerged drafts #86–#93. No merge or deployment.
+- Strict reviews recognize work-linked short credits and focused research essays, exclude compilations and keep the first likely copy in selection order. All source cards remain available.
+- On 316 archived positions, 9 more positives qualified. Two uncertain compilations and one likely duplicate left the final list. One newly nonempty batch has no archived model answer.
+- Six fresh titles, 72 positions. Selected provisional positives rose from 8 to 12, all gains on two translated works. No negative or uncertain selections. Two titles still had no candidates. Assistant labels, three negatives, no page reads.
+- Native 779/779 across 11 files, API/Web builds and experiment type check passed. Prior root-suite issues remain. See [P10 results and limitations](../experiments/book-review-quality-v9/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Translated review credits and empty shortlists
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P9` builds on unmerged drafts #86–#92. No merge or deployment.
+- Strict reviews compare complete dotted names and recognize focused discussion. Empty shortlists skip selection while retaining the original sources, reading tokens and supplemental passages.
+- Fixed-response replay on 256 positions added 7 eligible positives and 3 selected positives, losing none. Seven of 22 batches skipped selection.
+- Five new titles yielded 4 → 7 selected provisional positives, plus two uncertain in both arms. Two new URLs likely point to one article. One of five P9 selector calls was avoided. Small assistant-labeled sample only.
+- Native 727/727 across 11 files, API build and experiment type check passed. Existing root-suite failures remain. See the phase PR for CI and [P9 results and limitations](../experiments/book-review-quality-v8/README.md).
+
+## Historical development — 2026-12-17 — Work-level review discovery and shortlist guidance
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P8` continues unmerged drafts #86–#91. No merge or deployment.
+- Strict book reviews search by work and writer. The selector receives candidate IDs alongside the original sources and catalog. The server still filters every proposed ID. Other research scopes and the Web UI are unchanged.
+- Three fresh titles yielded 1 → 5 provisionally positive final sources. Switching discovery alone yielded 4. Of 29 provisional positives in the new results, 21 did not qualify and 3 qualified but were not picked. The translated work had no candidates. The separate calligraphy case went from 0 to 4.
+- 8 searches and 16 selections completed. Historical replay on 160 sources preserved all ordered selections. Small assistant-labeled sample, no independent review or release inference. See [P8 methods and evidence](../experiments/book-review-quality-v7/README.md).
+- Native 683/683 across 11 files and API build passed. Previous root-suite issues remain. See the phase PR for exact CI.
+
+## Historical development — 2026-12-17 — Supplemental review passages
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P7` continues unmerged drafts #86–#90. No merge or deployment.
+- Strict search surfaces bounded review passages with separate navigation and copy. Overlapping leads keep every source ID. P6 selected IDs, drafts and source snapshots are unchanged on all 160 replayed sources.
+- Known 124 sources yielded eight provisional positives in seven supplemental groups. Three new queries produced 36 sources, four selected positives and one extra provisional positive in the guide. Fifteen positives remain only in all sources. Human review pending.
+- Native 643/643 across 11 files and API/Web builds passed. Prior root-suite problems remain. See the phase PR for exact CI and [P7 methods and evidence](../experiments/book-review-quality-v6/README.md).
+
+## Historical development — 2026-12-17 — Distinguish essays from recommendation collections
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P6` continues draft #89 with #86–#88. No merge or deployment.
+- Replaying 67 development sources removed three known false positives at the guard while retaining all six prior final IDs. The first 33 new sources had four additional eligible positives but no final gain.
+- A separate frozen reading-headline fix recovered one known case, then one new selected review in a 24-source confirmation. Eight of nine provisional positives were still missed. Same-assistant labels await human review. The narrow improvement does not establish release quality.
+- Native 285/285 tests across seven files and API build passed. Exact published CI is tracked in the PR. Previous root-suite problems remain unresolved.
+- [P6 methods, results and raw catalog audit](../experiments/book-review-quality-v5/README.md).
+
+## Historical development — 2026-11-29 — Field comparison candidate; quality gate not passed
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P5`; continues unmerged PR #88, including #86/#87. No merge or deployment.
+- Source-corroborated catalog title/author hints recover four final candidates in the known P4 development captures; raw catalog fields, public literal clues, prompts and all sources remain intact.
+- Frozen fresh-provider trials: 31 application sources, 3 search requests, 3 selectors, 26 completed web_search calls, 6 fixed-prefix reads (4 succeeded / 2 unavailable). Provisional labels: 13 yes / 12 no / 6 uncertain. Final IDs unchanged; pure guard adds one false positive course recommendation page. `QUALITY_GATE_NOT_PASSED`; no post-holdout rule tuning.
+- Reader labels: 2 yes / 1 no / 1 uncertain / 2 unavailable; zero new substantive review evidence compared with the already-visible snippets. Successful extraction does not establish full-article access.
+- Native integration 233/233 across 7 files and API build passed; independent review reproduced all 67 old/new source decisions. Root-suite 16 failures plus one unhandled error remain. Exact published-head CI is tracked in the phase PR.
+- [P5 method and complete evidence](../experiments/book-review-quality-v4/README.md).
+
+## Historical development — 2026-11-18 — Named-work questions for explicit webpage evidence
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P4`; builds on unmerged PR #87 / `7138bc7`, including PR #86. Development candidate; no merge or deployment in this phase.
+- Strict searches now carry the displayed public title/author/ISBN into editable work-identity, review-content and edition questions after explicit page reading. Presets fill the question only; existing Find/locate/copy actions retain their request and personal-content boundaries.
+- P3 API policy stays unchanged. Three real catalog trials each preserved 12 sources, selected four IDs and retained none after filtering. Fixed first-source reads: one success, one timeout, one unavailable. Keep these limitations; no quality-pass or online-recall claim.
+- Native integrated 250 tests / 6 files and API/Web builds passed. Independent provisional snippet labels: 22 yes / 5 no / 9 uncertain; all 12 model choices are yes, while the guard only admits two negative aggregators that the model did not choose. Exact final-head CI and publication state are tracked in the phase PR; prior root-suite failures remain.
+- Method, frozen task selection and evidence: [P4 report](../experiments/book-review-quality-v3/README.md).
+
+## 2026-11-17 — Show exact title and edition wording in web sources (historical development record)
 
 - `task_id=BOOK_AI_WEB_SOURCE_TEXT_EVIDENCE_V1`; continues draft PR #84 on branch `feat/book-web-source-relevance`, based on deployed PR #83 `7cf7297f5c2f29936fe3b6f6f515134c44f5b1cb`.
 - The previous classification candidate passed engineering checks but failed three real semantic reviews. Those failures remain recorded in PR #84; model relationship/material labels are removed from this revised scope.

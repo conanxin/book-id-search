@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { Copy, ExternalLink } from "lucide-react";
 import { isBookWebResearchAbort, type BookWebResearchSource } from "./bookWebResearch";
 import {
@@ -8,9 +8,12 @@ import {
 import { BookWebSourceEvidence } from "./BookWebSourceEvidence";
 import { useBookWebSourceComparisonRegistration } from "./BookWebSourceComparisonScope";
 import type { BookWebSourcePassage } from "./bookWebSourceEvidence";
+import type { BookWebReviewQuestions } from "./bookWebReviewQuestions";
 import { useLibraryScope } from "./useLibraryScope";
 
-interface Props { bookId: string; generation: number; source: BookWebResearchSource; researchQuestion?: string }
+import { excerptCheck, excerptMessages } from "./bookWebSourceOverlap";
+
+interface Props { checkExcerpt?: boolean; bookId: string; generation: number; source: BookWebResearchSource; researchQuestion?: string; reviewQuestions?: BookWebReviewQuestions | null }
 
 /** Each source belongs to one search result; older responses without a read token remain excerpt-only. */
 export function BookWebSourceReader(props: Props) {
@@ -18,9 +21,11 @@ export function BookWebSourceReader(props: Props) {
   return <SourceReader key={JSON.stringify([props.bookId, props.generation, props.source.id, props.source.url, props.source.readToken])} {...props} />;
 }
 
-function SourceReader({ bookId, generation, source, researchQuestion = "" }: Props) {
+function SourceReader({ checkExcerpt, bookId, generation, source, researchQuestion = "", reviewQuestions }: Props) {
   const { run, current } = useLibraryScope(generation);
   const [response, setResponse] = useState<BookWebSourceReadResponse | null>(null);
+  const correspondence = useMemo(() => checkExcerpt && response ? excerptCheck(source, response) : null,
+    [checkExcerpt, response, source]);
   const [loading, setLoading] = useState(false);
   const [readRevision, setReadRevision] = useState(0);
   const [error, setError] = useState<string | null>(null);
@@ -128,6 +133,9 @@ function SourceReader({ bookId, generation, source, researchQuestion = "" }: Pro
         <p ref={resultHeading} tabIndex={-1} className="book-web-excerpt-label">网页可读文字（自动提取）</p>
         <span className="library-tag">已提取网页文字</span>
       </div>
+      {correspondence && <p className="library-meta" aria-label={"节选核对 " + source.id}>
+        <strong>节选核对</strong>　{excerptMessages[correspondence]}
+      </p>}
       <p className="library-meta">{response.title}</p>
       <a className="library-text-button" href={response.finalUrl} target="_blank" rel="noopener noreferrer"
         aria-label={`查看已读取网页 ${source.id}`}>查看网页 <ExternalLink size={12} aria-hidden="true" /></a>
@@ -154,7 +162,7 @@ function SourceReader({ bookId, generation, source, researchQuestion = "" }: Pro
         <button type="button" className="library-text-button" aria-label={"清除网页正文 " + source.id} onClick={clear}>清除已读文字</button>
       </div>
       {!loading && <BookWebSourceEvidence key={readRevision} snapshot={response} source={source} generation={generation}
-        initialQuestion={researchQuestion} onLocate={locate} />}
+        initialQuestion={reviewQuestions?.initialQuestion ?? researchQuestion} questionPresets={reviewQuestions?.presets} onLocate={locate} />}
     </section>}
     {copyFallback !== null && <label className="library-field"><span>可复制的网页文字 {source.id}</span>
       <textarea ref={copyField} rows={8} value={copyFallback} readOnly onFocus={event => event.currentTarget.select()} />

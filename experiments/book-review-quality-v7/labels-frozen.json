@@ -1,0 +1,473 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P8",
+  "locked_at": "2026-12-17T01:48:09.170108+00:00",
+  "method": "Provisional annotations by the same developer assistant using shuffled title and excerpt previews with longer passages for ambiguous inputs, grouped by book. Search arm, source ID and selections withheld. No human validation.",
+  "receipts": {
+    "P8-B1": "3d043fd57488da8ec9c4a9a9ad46c832a36a84f23ce17c1153555e6bbedf3915",
+    "P8-B2": "33b8e2f6974ae1840685035e01ae4401d32b39d719558252a04500da97131e98",
+    "P8-B3": "fa1fb8aa9036acf6aa3a2eff2bfb5e7e1836e33651a0c5d5de6861e5287d1cbd",
+    "P8-B4": "5a85fba8ba1cea955831cb20f7be46ed23ff88434dce0c536486c779c88d7384"
+  },
+  "items": [
+    {
+      "input_sha256": "de01984917bf4580a8a6f1847ab2dfb30e34f49f0657b1c7af6f4fa4955fda27",
+      "label": "no",
+      "reason": "版本与研究题录"
+    },
+    {
+      "input_sha256": "b417d748c7dec1e52081b36356d0e6d413edc5f5b2551370ea13cf6ddf55db42",
+      "label": "no",
+      "reason": "书城版本销售资料"
+    },
+    {
+      "input_sha256": "56963d75614dde28e5f86f306a67f7ffd712eb140b0abc4bd2269a71a5cb7c13",
+      "label": "yes",
+      "reason": "结合词例阐释境界和人间内涵"
+    },
+    {
+      "input_sha256": "d5694269780fde84f71b062032b524bb5979cfb27f3c19143dc44cd996e0faff",
+      "label": "uncertain",
+      "reason": "主要复述词论并夹有个人选词喜好，评论对象难定"
+    },
+    {
+      "input_sha256": "3b139656708a8bebe597d12d0c32f60c4fa733b5b637fda6cfff8caa09e418e4",
+      "label": "no",
+      "reason": "商品评分与简介"
+    },
+    {
+      "input_sha256": "07a9931fd4d6761d7358f865e7abeb0d5de7a11ddfacccd7dcf503985c2e72b8",
+      "label": "yes",
+      "reason": "有对治学和境界论的阅读体会"
+    },
+    {
+      "input_sha256": "9b80ea06d1471016b809c1167642c8613512c08f7771cf145561a13b14a22b7f",
+      "label": "no",
+      "reason": "馆配推荐与摘录"
+    },
+    {
+      "input_sha256": "6d1c8723d7ea48c9de566e45fde394bf662760c0df7af74fa3ce5b325550f1ee",
+      "label": "yes",
+      "reason": "评价境界说与批评范式"
+    },
+    {
+      "input_sha256": "e02383d523b13b27f9a1e3801b677feee99a221d5f3484761de947d3a5107098",
+      "label": "yes",
+      "reason": "对照词派分析本书思想"
+    },
+    {
+      "input_sha256": "430d904146a99448b24ab23cfb1935391fc22866d67b2ce3d89ae28a1083a025",
+      "label": "yes",
+      "reason": "结合词例评说境界，疑为同文再发"
+    },
+    {
+      "input_sha256": "5118601fcc4e0af74c516edba453993f93d05b7611cf3326989ecfdd04745322",
+      "label": "yes",
+      "reason": "比较传统词派与本书的思想，疑为同文再发"
+    },
+    {
+      "input_sha256": "febf4c3ee88eba68024e07ab025710b3a17c53ba22d3aff99626b28cc678616d",
+      "label": "yes",
+      "reason": "论述两重评价标准并与创作对照"
+    },
+    {
+      "input_sha256": "8e30eaef84e08197bc0de4c9832a836097369294ab086301b9d7250e85df2bcc",
+      "label": "yes",
+      "reason": "用景与情解释作品的境界论"
+    },
+    {
+      "input_sha256": "1fc687db56f292703d2a2bbca38d109e4146da6dd9f1310aa4ea3df1ce2fb441",
+      "label": "no",
+      "reason": "出版信息、库存与评分"
+    },
+    {
+      "input_sha256": "30ec0406277843bd03f3fc3317aaeb1fd92a75238b78f73eb7c88c2257df1ea5",
+      "label": "yes",
+      "reason": "有对结构及理论框架的评价"
+    },
+    {
+      "input_sha256": "7a0e2e4af37ffdb11072e5fc8cbdbdcf891c75256fc1b6c6c0d10e24f7b0bed8",
+      "label": "no",
+      "reason": "书法家艺术节报道"
+    },
+    {
+      "input_sha256": "2180764bb0440d87a1247c128ff0eadfcb0cf2be33adc2ba2708d10796c8e963",
+      "label": "no",
+      "reason": "百科题录"
+    },
+    {
+      "input_sha256": "57936b94e513399c8186048416533d7f126a96b2f29e76f63c62809058a86397",
+      "label": "no",
+      "reason": "书法鉴赏"
+    },
+    {
+      "input_sha256": "2c794aaf951676f93895bb9484e4ebe20b7432910c6e3f07675f4d0f8de2ac5c",
+      "label": "no",
+      "reason": "书法人物与笔法"
+    },
+    {
+      "input_sha256": "9f32d9d4df4f25199d80b4f223a04f1e67f95475356fdfbd00c1817e8f63e6d4",
+      "label": "no",
+      "reason": "馆藏与简介"
+    },
+    {
+      "input_sha256": "f705fa62193bbe6c35cd7d3711fbbc8b64b7f30dbaf2b7258baaf2b77d24539b",
+      "label": "yes",
+      "reason": "从读书经历阐释三重境界"
+    },
+    {
+      "input_sha256": "a2249822ef87bb909b9bb76b9be01fb1a3ac25e536a676a6f20f251c0c09ae80",
+      "label": "yes",
+      "reason": "评价体例、体系和思想"
+    },
+    {
+      "input_sha256": "8271710b3295d74f22a8606fe33c24de9fb4a5f71e6906dfa121c5edee4df583",
+      "label": "no",
+      "reason": "作者小传与词话原文"
+    },
+    {
+      "input_sha256": "5b388b200afa0eac5e5e24f9d07c17569a533aa9da95383b83351b8bc5dab9e0",
+      "label": "no",
+      "reason": "评价书法家笔法"
+    },
+    {
+      "input_sha256": "84f78623257d91cda520a9d5d0137378196e90212a284bcd64669d802b918a72",
+      "label": "yes",
+      "reason": "比较阅读专段解读狂人和孔乙己"
+    },
+    {
+      "input_sha256": "6a0fab241dfa98e084dcc040333e1bad9953a8e9f59ed54d7f127c20c6794a5e",
+      "label": "yes",
+      "reason": "以本书版本差错分析定本与善本"
+    },
+    {
+      "input_sha256": "c17162402e87e20564df29340286046b048fb9f15187b2f6dc2b19914a583542",
+      "label": "yes",
+      "reason": "教学文章有独立的意象细读"
+    },
+    {
+      "input_sha256": "fcf6036eebcf2b1b26986a04cb7b1165ce4fd07139dad0ab699bfd30173bdb04",
+      "label": "no",
+      "reason": "百科简介与目录"
+    },
+    {
+      "input_sha256": "3d8963fef592405041549e9bb4397f4accdffc79aac8ab15685f407f83bf0f59",
+      "label": "yes",
+      "reason": "有专段论证本书的校勘版本取舍"
+    },
+    {
+      "input_sha256": "04014aa50ad47e1871eb9fcfd35227ca7e36c35d2d4f466ba87522f234168f22",
+      "label": "no",
+      "reason": "在线阅读和内容简介"
+    },
+    {
+      "input_sha256": "1909c863194b4193647bf9e14e733099ac40f1407337c4ffa1cc17565ca0d26e",
+      "label": "yes",
+      "reason": "生平文章中有一段针对本书艺术独创性的论述"
+    },
+    {
+      "input_sha256": "33994a7749952f09949fa40211098de91f686d75bd46ba94c16fae85dbcb9a02",
+      "label": "no",
+      "reason": "百科条目和评价汇编"
+    },
+    {
+      "input_sha256": "e785b5c188e6dcccbf7865185848a086bc25bacd9d606b12c083778533f76011",
+      "label": "yes",
+      "reason": "从铁屋子意象讨论百年接受史"
+    },
+    {
+      "input_sha256": "48b94f4c523b6032be127536f8192cf7584a2bdb85fe12202837f1287fa0d1af",
+      "label": "yes",
+      "reason": "评析本书注本的注释与短评"
+    },
+    {
+      "input_sha256": "37e588d7c6284a7d06ccd1a8ed6bed4a2c020c5514b43d4a1bce75bbbd5934cd",
+      "label": "no",
+      "reason": "百科改编和版本汇编"
+    },
+    {
+      "input_sha256": "46c1817f543157055fceeb08340af015bc1e66a4cc72bd72fe7b1d40d90551d2",
+      "label": "yes",
+      "reason": "评析本书评注本及具体篇目"
+    },
+    {
+      "input_sha256": "68f57c3327af272ae3f97fcff4dfe6d3bc761819660fb56d47ac966bcbbd267d",
+      "label": "yes",
+      "reason": "从序言讨论阅读感受"
+    },
+    {
+      "input_sha256": "e33ed109ae930b2d14f96fe3844c1c79e0a0d93b2ab98ace010b23f2d79ddc2e",
+      "label": "no",
+      "reason": "目录、书目信息和摘录"
+    },
+    {
+      "input_sha256": "94efbb5e42670d0a8831ae9fa923c5a24abb5240620e2f4682a9bb326c37585f",
+      "label": "yes",
+      "reason": "讨论小说集的创造力和现代性"
+    },
+    {
+      "input_sha256": "9bef2b3434eb615bb8f52ee47f79d49f7296b9cad94ba594c1c84cb209c83937",
+      "label": "no",
+      "reason": "百科评价摘编与版本介绍"
+    },
+    {
+      "input_sha256": "2fc496a6819e94b2de7e7cdaeb7f253d8de7850ad71d721a4c2080bb817386f9",
+      "label": "uncertain",
+      "reason": "重在作家当年经历和别的杂文，纪念文章对本书的分析不明"
+    },
+    {
+      "input_sha256": "ecf90eb00d200967fdea73648dc8156a816de9919baeebdc6037a9538a0bca8e",
+      "label": "yes",
+      "reason": "从自序出发分析意志和麻醉的含义"
+    },
+    {
+      "input_sha256": "8992639efa854c37353c5d672d8869a36edeace7369c051ec546832ef483d3f0",
+      "label": "yes",
+      "reason": "有本书定本与校勘依据的专段，疑与另一来源同文"
+    },
+    {
+      "input_sha256": "3e93e5c811de34419e5227fee5073bc51d4cf5a12e0002c1d291994430556409",
+      "label": "yes",
+      "reason": "导读分析具体篇章及语言"
+    },
+    {
+      "input_sha256": "0c7b115976a0a3bf858a2ea021e1127dcb4b50556de16364dbd7d0e8880a1081",
+      "label": "uncertain",
+      "reason": "作品接受史以援引早期评论为主，自主判断不够明确"
+    },
+    {
+      "input_sha256": "fb3825a1773a11947e5c2a133696b5df27c846d78aa64d92623d22e6e9d76aaf",
+      "label": "yes",
+      "reason": "个人阅读和人物感悟"
+    },
+    {
+      "input_sha256": "b2045c2d64b12b5c2fe1a8443dcee09f112b607888624a329ded04781ac30b2c",
+      "label": "no",
+      "reason": "百科资料与他人评论汇编"
+    },
+    {
+      "input_sha256": "02892d642285951b1686dc78bc6ad55e03d659f8757a65b8956679751789bf7e",
+      "label": "no",
+      "reason": "百科作品争议汇编"
+    },
+    {
+      "input_sha256": "5f1835f7417ce78c8f8def3262998487936f7277fd7c8b957c162a2a8ae5d852",
+      "label": "yes",
+      "reason": "含读书心得及对历史意见的评价"
+    },
+    {
+      "input_sha256": "a3e4efafd1bf59d8b7d111ca087f3b76cd419972156e7249c8b4056b7158875b",
+      "label": "yes",
+      "reason": "有个人评分、长短处和具体制度案例"
+    },
+    {
+      "input_sha256": "53a510399b1f4db33c8c6af0c81b6c85b4cc25f67a6be56044f07430f0e059db",
+      "label": "no",
+      "reason": "借阅目录"
+    },
+    {
+      "input_sha256": "41ecdd0079cec23a1354bcebbc25dc16f406d8c372e8fe0d9e16a60af1fc2362",
+      "label": "yes",
+      "reason": "从作品论及政体特点和现实"
+    },
+    {
+      "input_sha256": "0a5c8557a75c3c0cbabca0e3be4e25e8f1eda563781841d37acb0f62e3e330b4",
+      "label": "yes",
+      "reason": "含针对本书主旨及制度延续的分析"
+    },
+    {
+      "input_sha256": "214e98a5e571d4c55a37354ffdf88dcd3d59236f06240702fdbe66765ba8ef4f",
+      "label": "yes",
+      "reason": "评述历史视角与读者立场"
+    },
+    {
+      "input_sha256": "77aa7131fce86de151c2cb2c437dfdde7cd364aaab9c2c69f5276afaf83a9b4b",
+      "label": "yes",
+      "reason": "以科举和兵役讨论阅读启发"
+    },
+    {
+      "input_sha256": "03025dd2825c35a44c240144fcb3f95146f4f8fd8f3e6d7fa0b6e5dcc103bdfd",
+      "label": "no",
+      "reason": "百科题录"
+    },
+    {
+      "input_sha256": "1eeefc1d4d8b583e9dea954ca0a27e7e32f819f40930f92299065851eb59c81e",
+      "label": "no",
+      "reason": "电子书信息目录"
+    },
+    {
+      "input_sha256": "1278ee00d62cce4abeb64fbd0feba90cfde3f2da75ead6e6a6768d12c8b9de9c",
+      "label": "yes",
+      "reason": "独立心得讨论历史意见与时代意见，疑有同文"
+    },
+    {
+      "input_sha256": "8169225c872d7bfff6585ccfe3be0b6f3a2a387eaa7bb45cb569407b0f920e5f",
+      "label": "no",
+      "reason": "评分简介与原文摘录"
+    },
+    {
+      "input_sha256": "75773c97fde37e1418beaa92e926e47f3f11d3edc58d5f2b4e77bd4ac56901b1",
+      "label": "yes",
+      "reason": "围绕朝代判断及证据提出问题"
+    },
+    {
+      "input_sha256": "8112588bba6d2c6e0819ee7f108ed725f83039f9d8fb54a59d8323a4de3f67b4",
+      "label": "yes",
+      "reason": "联系制度变迁讨论书中看法"
+    },
+    {
+      "input_sha256": "8e5db8a721c18b1d69daeebb850c3903f13d763687b2a0e65c2829cff517c7fd",
+      "label": "yes",
+      "reason": "独立评说前言和制度人事观"
+    },
+    {
+      "input_sha256": "587f45881b7e8e9276e301eb41e7b66b1d58c1a89cc9566cbc3a9d42b0313831",
+      "label": "yes",
+      "reason": "有评价书的内容、版本及方法的独立段落"
+    },
+    {
+      "input_sha256": "e47eaf1982b954ae5984c23efe9f69c26db20506370ccbda7bdad7ad1e75dc85",
+      "label": "yes",
+      "reason": "个人读后判断和例证，疑为同文不同页"
+    },
+    {
+      "input_sha256": "8625773d8d5884e72cf3d5908568377b71a8e8280824b6a0260c68412094bfe3",
+      "label": "yes",
+      "reason": "重读心得与现实延伸"
+    },
+    {
+      "input_sha256": "260167ea94aa4e785309f7a4c0526e38c247f418acefe17fd8526ba2eeb284f7",
+      "label": "yes",
+      "reason": "从四个特点论证推荐理由"
+    },
+    {
+      "input_sha256": "4cadf122efea12c67d63f0ca6d53963bb580d92ac34e84f3ef6bcfcd89d41341",
+      "label": "yes",
+      "reason": "个人阅读与版本差异比较"
+    },
+    {
+      "input_sha256": "3a21f9dfb0676db9d60b574f89e803b886f9d959e4e4fe716185ab6fa94a7a10",
+      "label": "yes",
+      "reason": "讨论历史意见及个人认同"
+    },
+    {
+      "input_sha256": "bde5cab0065fe7738aaff7823f016ecd0d19d93761ad09d2382103b8809bb285",
+      "label": "yes",
+      "reason": "读者对具体论点提出不同看法"
+    },
+    {
+      "input_sha256": "4e4f600a386c598693022a1b40f9542c3041c6f76c9b85441403392ead74fdd9",
+      "label": "no",
+      "reason": "版本选购导引"
+    },
+    {
+      "input_sha256": "1fce76472e98cb7b94899f5b6d034194a5d2184159b36c420ff4f419bee2599a",
+      "label": "no",
+      "reason": "定价、内容介绍与原文摘录"
+    },
+    {
+      "input_sha256": "5b68ddd7ff48843b018828f558a0f52b0f8af94291194b5737cd661c31cb6494",
+      "label": "yes",
+      "reason": "用个人类比解读书名与性格矛盾"
+    },
+    {
+      "input_sha256": "e983a45362f1e5c9a4497db12c7e5a2e6fdb91a517c0f978a33cf6d9cb6b0807",
+      "label": "yes",
+      "reason": "个人重读比较译文和第一章"
+    },
+    {
+      "input_sha256": "9104a6bdcfc4ca719c74be675a9deea3a06f4811b0537bce453910f193e4ca6a",
+      "label": "yes",
+      "reason": "评价系统性及分析价值"
+    },
+    {
+      "input_sha256": "fb4fc4e76f4bed09478c100218016c827e01a2f9d5779efab6c87ac5d0042089",
+      "label": "no",
+      "reason": "百科版本清单"
+    },
+    {
+      "input_sha256": "82bb5ea6ecb59bca970546cb964cd85e0093f35ac1bd3b1774c3c47f5f9c2d4f",
+      "label": "yes",
+      "reason": "从作者研究立场联系职业体验"
+    },
+    {
+      "input_sha256": "347a57aac49b0190968a26d34938a3f8662b59abbf2ffe9bb33b75f02e4d1f1c",
+      "label": "uncertain",
+      "reason": "主要为生平、推荐和梗概，独立分析不明"
+    },
+    {
+      "input_sha256": "ec4f3ab2af5db043032c274737b9aae8dfbcf0e66af3f67da1335df5aae672c0",
+      "label": "yes",
+      "reason": "对照文化差异思考观察视角"
+    },
+    {
+      "input_sha256": "c2300817c72ec45a16dd47eb8edeac76aeea565fc8de4e28475bbc4fb5ec1ebb",
+      "label": "yes",
+      "reason": "评价研究方法与战后政策关系"
+    },
+    {
+      "input_sha256": "95c0ae25fc4f225ec2e13619a1e05f12f890120ef731fbd2ba3c85e5c62b34ed",
+      "label": "uncertain",
+      "reason": "含实质评价但疑为多位读者的聚合，难辨独立页面"
+    },
+    {
+      "input_sha256": "f74863a357e260fe4e1db6c49f83bbf1ea66fc90eff6711fbd97cbf604c9a4cd",
+      "label": "no",
+      "reason": "电子书下载与编辑推荐"
+    },
+    {
+      "input_sha256": "f1eca4d5439cfb3966e48c7814b3db1831507b795d0588232e5a5efc84698736",
+      "label": "yes",
+      "reason": "有署名评价方法和文献来源"
+    },
+    {
+      "input_sha256": "45d56f745a0f2bf22c0b7207774a239ddab4b499332211f6ecb9831d2b4ffe6d",
+      "label": "no",
+      "reason": "销售页与摘录"
+    },
+    {
+      "input_sha256": "82b9b278cb2e04b2ba74ddcc80ac1029526415b26bfa93935d9bb4f436c626ab",
+      "label": "no",
+      "reason": "商品信息与评论数"
+    },
+    {
+      "input_sha256": "cd9d5155151db623fa067afd2ee81631f1bca7ba80990f8abc7f1492d5be2afd",
+      "label": "yes",
+      "reason": "评选重要章节并比较修炼方法"
+    },
+    {
+      "input_sha256": "ab3981e1c2ad4d39ce944d1e2ce65743d9824aa3a1c8ac3c5ffa5c76753055e6",
+      "label": "yes",
+      "reason": "分析缺乏实地调查及群体概括的局限"
+    },
+    {
+      "input_sha256": "230a41d9bd1f85ffd0f4f5c0f43af976eaac477566e56765349d06052f1b42e0",
+      "label": "uncertain",
+      "reason": "纪念版消息带有概括性评价，独立文体未明"
+    },
+    {
+      "input_sha256": "53de9e01829a76bf3ee529221db9fbcd287eff92f16416718a71df690326ed31",
+      "label": "yes",
+      "reason": "分析写作方法和持续吸引力"
+    },
+    {
+      "input_sha256": "6beec0e3e1b284a440207026919d210cb1dcb41fc14b79d1da6c984ed255c2d6",
+      "label": "yes",
+      "reason": "讨论文化分析及局限"
+    },
+    {
+      "input_sha256": "a3b9dd3af439d344a3144a4414f97874cf6a97d341d4b353aeeb1d5b324f8c12",
+      "label": "yes",
+      "reason": "读书会有单独书评，展开文化比较"
+    },
+    {
+      "input_sha256": "a0d2b06594d79c67eb86690b1d4f2309b789dec9345410b69c52345045c24fe6",
+      "label": "yes",
+      "reason": "对书名和意识结构提出自己的解释"
+    },
+    {
+      "input_sha256": "bcf72ef946f626feba20bc94ea75f96481117967db14ab9e244564d50b977a7e",
+      "label": "no",
+      "reason": "百科条目"
+    }
+  ]
+}
