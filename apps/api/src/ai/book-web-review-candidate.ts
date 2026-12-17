@@ -298,8 +298,8 @@ function reviewCue(pattern: RegExp, text: string, cut: boolean): boolean {
  * The input is already NFKC-normalized, with the work title masked. */
 function editionListing(heading: string, excerpt: string): boolean {
   const listing = /包邮|免邮/u.test(heading) || /图书品相|品相说明/u.test(excerpt);
-  if (listing && /出版社\s*:/u.test(excerpt) && /isbn\s*:?\s*\d/u.test(excerpt)
-    && /图文详情|(?:装帧|开本|页数)\s*:/u.test(excerpt)) return true;
+  if (listing && /出版社(?:\s*:|\s+)/u.test(excerpt) && /isbn\s*:?\s*\d/u.test(excerpt)
+    && /图文详情|(?:装帧|开本|页数)(?:\s*:|\s+)/u.test(excerpt)) return true;
   return /解读点评|导读版/u.test(heading) && excerpt.includes("词条统计")
     && /最近更新|概述图册|导读与教学应用/u.test(excerpt);
 }

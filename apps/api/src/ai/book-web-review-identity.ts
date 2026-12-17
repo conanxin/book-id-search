@@ -104,18 +104,24 @@ export function declaredWriter(heading: string, excerpt: string, credits: Credit
   if (!/^(?:[\p{Script=Han}]{1,8}·){1,3}[\p{Script=Han}]{3,9}$/u.test(full)) return;
   const surname = full.split("·").at(-1)!;
   const pair = ["尼·奥斯特洛夫斯基", "尼古拉·奥斯特洛夫斯基"];
-  const names = normalize(title) === "钢铁是怎样炼成的" && pair.includes(full) ? pair : [full];
+  const knownWork = normalize(title) === "钢铁是怎样炼成的" && surname === "奥斯特洛夫斯基";
+  if (knownWork && !pair.includes(full)) return;
+  const names = knownWork ? pair : [full];
   const body = excerpt.split(/参考文献|参考书目/u, 1)[0].replace(/ ?[·•・] ?/gu, "·");
-  if (/《[^《》]+》|译者|譯者|翻译|翻譯|编者|改写者|书评作者|书评人|评论者|撰文|并非|不是作者|作者另有/u.test(heading + " " + body)) return;
+  if (/《[^《》]+》|译者|譯者|翻译|翻譯|编者|改写者|书评作者|书评人|评论者|撰文|并非(?:本书的?)?(?:作者|著者)|(?:作者|著者)并非|不是作者|作者另有/u.test(heading + " " + body)) return;
   const forms = names.map(n => n.replaceAll("·", "·?")).join("|");
   const prefix = "(?:^|[。!?;,]|《》的?)\\s*(?:(?:本书|这本书|这部小说)的?)?" +
     "(?:作者|著者)\\s*(?:是|为|:)?\\s*(?:(?:前苏联|苏联|俄国|法国|美国|英国)?(?:著名)?(?:作家|小说家))?";
-  const statement = new RegExp(prefix + "(?:" + forms + "|" + surname + ")(?=[。!;,]|称得上|在(?:本书|文|小说)中)", "u");
-  if (!statement.test(body)) return;
-  const rest = (heading.replace(/ ?[·•・] ?/gu, "·") + "。" + body).replace(new RegExp(forms, "gu"), " ");
-  if (rest.includes("·" + surname)) return;
-  // A different given name can also appear without its middle dot.
-  const conflicts = new RegExp(prefix + "([\\p{Script=Han}]{0,8})" + surname, "gu");
-  for (const match of rest.matchAll(conflicts)) if (match[1]) return;
+  const statement = new RegExp(prefix + "(?:" + forms + "|" + surname + ")(?=[。!;,]|称得上|在(?:本书|文|小说)中)", "gu");
+  const remaining = body.replace(statement, " ");
+  if (remaining === body) return;
+
+  // Ignore verified names only at word boundaries. A second name glued to
+  // the surname can contradict the credit even without a middle dot.
+  const otherText = heading.replace(/ ?[·•・] ?/gu, "·") + "。" + remaining;
+  const known = new RegExp("(?<![\\p{L}·])(?:" + forms + ")", "gu");
+  const unresolved = otherText.replace(known, " ");
+  if (new RegExp("[\\p{L}·] *" + surname, "u").test(unresolved)) return;
+  if (new RegExp("(?:并非|不是)[^。!?;]{0,16}" + surname, "u").test(otherText)) return;
   return surname;
 }
