@@ -41,7 +41,8 @@ function readingTitle(title: string): string | undefined {
 function syndicationKey(title: string): string | undefined {
   const frames = [...title.matchAll(/《([^《》]+)》/gu)];
   if (frames.length !== 1) return;
-  const rest = title.replace(/^(?:【[^【】《》]{2,16}】|文学评论|文学批评|文艺评论|[\p{Script=Han}]{2,4}:)/u, "")
+  const rest = title.replace(/^(?:【[^【】《》]{2,16}】|文学评论|文学批评|文艺评论)[|:·•—-]?/u, "")
+    .replace(/^[\p{Script=Han}]{2,4}:/u, "")
     .replace(frames[0][0], "").replace(/[^\p{L}\p{N}]/gu, "");
   if (rest.length >= 8) return frames[0][1] + "|" + rest;
 }
@@ -49,7 +50,20 @@ function syndicated(a: string, b: string): boolean {
   const clean = (s: string) => s.replace(/[“「『"][^”」』"]{64,}[”」』"]/gu, "").replace(/[^\p{L}\p{N}]/gu, "");
   const x = clean(a), y = clean(b);
   const width = Math.max(480, Math.ceil(0.82 * Math.max(x.length, y.length)));
-  return sharesPassage(x, y, width, 80);
+  if (sharesPassage(x, y, width, 80)) return true;
+  // Scattered note markers can split an otherwise identical essay. Require
+  // the same specific title, long varied bodies and high overlap on BOTH
+  // sides. A shared introduction in much longer commentary is insufficient.
+  if (Math.min(x.length, y.length) < width || new Set(x).size < 80 || new Set(y).size < 80) return false;
+  function windows(text: string) {
+    const result = new Set<string>();
+    for (let i = 0; i + 16 <= text.length; i++) result.add(text.slice(i, i + 16));
+    return result;
+  }
+  const left = windows(x), right = windows(y);
+  let common = 0;
+  for (const part of left) if (right.has(part)) common++;
+  return common >= 400 && common >= 0.84 * Math.max(left.size, right.size);
 }
 
 function likelySameArticle(a: Source, b: Source): boolean {

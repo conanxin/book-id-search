@@ -29,6 +29,18 @@ function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]
     if (!name || /^(?:通过|借助|借用|结合|评价|所说|读过|分析|提到|重读|介绍|围绕|从|认为|针对|评论|点评|笔下|曾在|选择|阅读|谈到|阐释|解读|引用|讨论|对比)$/u.test(name)) continue;
     if (name !== credit.text && !name.endsWith(credit.text)) return true;
   }
+  // Here 《》 masks this work, while every other quoted title keeps its name.
+  // Reject a borrowed name only when *all* occurrences visibly credit other
+  // works and a competing name is linked to this one. Keep literal clues.
+  const text = heading + "\n" + excerpt;
+  const otherWork = new RegExp(credit.text + "(?=(?:的(?:长篇小说|小说|作品)?|所著|著)\\s*《[^《》]{1,80}》)", "gu");
+  if (text.includes(credit.text) && !text.replace(otherWork, " ").includes(credit.text)) {
+    const linked = /(?:^|[\s:。!?,;、—》-])(?:而|但|与|如|像|反观|再看|作家|作者)?([\p{Script=Han}]{2,4}?)(?:的(?:长篇小说|小说|作品)?|所著|著)\s*《》/gu;
+    for (const [, name] of text.matchAll(linked)) {
+      if (!name.endsWith(credit.text)
+        && !/我的|自己|笔下|眼中|心中|故乡|读者|我们|时代|记忆|属于|关于|不同|书写|小说|文学|经典|阅读|再版|重读|推荐|喜欢|谈论|所说|这本|这部|难忘|独特|熟悉|版本/u.test(name)) return true;
+    }
+  }
   const named = /^(?:重读|再读|评|读|论)?([\p{Script=Han}]{2,4}?)(?:的|所著|著)《》/u.exec(heading);
   return !!named && named[1] !== credit.text && !named[1].endsWith(credit.text)
     && !/我的|笔下|眼中|心中|故乡|读者|时代|记忆|属于|关于|不同|书写|小说|文学|经典|阅读|再版|重读/u.test(named[1]);
@@ -272,7 +284,7 @@ function collectionLayout(text: string): boolean {
   const download = /下载地址|下載地址|电子书下载|電子書下載|\bdownload (?:epub|mobi|pdf)\b/u.test(text);
   const listing = /(?:定价|定價|装帧|裝幀|页数|頁數|出版年)|\b(?:paperback|hardcover|list price)\b/u.test(text);
   return (synopsis && biography && recommendations)
-    || (score && reviewCount && (synopsis || listing))
+    || (score && reviewCount && (synopsis || listing || /默认\s*(?:最新|最热)|按(?:时间|热度|评分)排序|热门\s*最新/u.test(text)))
     || (userPanel && (score || reviewCount))
     || (download && (synopsis || biography) && listing);
 }
@@ -376,6 +388,16 @@ function compiledReviews(heading: string, excerpt: string): boolean {
   // Two different numbered sections. A repeated heading or a single
   // installment of a series is not enough to identify a compilation.
   const numbers = new Set<string>();
+  // Some collections put the ordinal before a repeated work title. Do not
+  // reject an isolated series installment, a chapter or another book.
+  if (/读后感|读书心得|心得体会|读书笔记|书评/u.test(heading)) {
+    const section = /(?:^|[\s。!?])第\s*([一二三四五六七八九十百\d]{1,4})\s*篇\s*[:、.]\s*《》的?(?:读后感|读书心得|读书笔记|书评)(?=$|[\s:、(])/gu;
+    for (const m of excerpt.matchAll(section)) {
+      numbers.add(m[1]);
+      if (numbers.size > 1 || (m.index >= 64 && /[。!?]/u.test(excerpt.slice(0,m.index)))) return true;
+    }
+    numbers.clear();
+  }
   if (/读后感|读书心得|心得体会|读书笔记/u.test(heading)) {
     for (const match of excerpt.matchAll(/(?:^|\s)篇\s*([一二三四五六七八九十百\d]{1,4})(?=\s|[:、.]|$)/gu)) numbers.add(match[1]);
     if (numbers.size > 1) return true;
