@@ -1,6 +1,12 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Literary reviews, translated titles and reprints
+## Current — 2026-12-17 — Strict review selector context
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P15` follows unmerged drafts #86–#98. No merge or deployment.
+- The strict selector receives eligible sources with original IDs. All reader cards remain available. Across eight new books, off-list proposals fell from four to zero and provisional positive selections rose from 18 to 19. All eight books had recommendations. Only five in each arm had a corresponding readable page. One of three additions matched. An archived retest selected a mixed collection.
+- The excerpt screen passed with four negatives and no independent validation. Native 1,159 tests, builds, type checks, 4,096 candidate subsets and 16 Chromium scenarios passed. Prior root-suite failures remain. See [P15 results](../experiments/book-review-quality-v14/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Literary reviews, translated titles and reprints
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P14` follows unmerged drafts #86–#97. No merge or deployment.
 - The new-book screen failed. Over 96 positions for eight titles, provisional positive candidates rose from 28 to 32. Positive selections stayed at 17 across seven titles, up from six titles. Two additions offset two losses for Brothers, where the new model reply included two ineligible IDs. Both added pages failed the in-app read. Four negatives, no independent human labels.
