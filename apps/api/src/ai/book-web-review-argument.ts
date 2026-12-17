@@ -40,6 +40,12 @@ export function interpretedWork(heading: string, excerpt: string, writers: strin
   const frame = /漫评|感悟|书写|写作|作品|主题|史诗|视野|品格|叙述|叙事|伦理|意蕴|意象|笔调|艺术|人物|阐释|反思|探析|解读|整本阅读|新论|浅析|简析|赏析|文学|重读|如何评价|读书分享|悦读分享|读书心得|读书随笔/u.test(heading);
   for (const match of body.matchAll(/[^。!?\n]+。/gu)) {
     const s = match[0];
+    // Brief quoted terms are common in criticism. Keep the actual claim
+    // outside quotations and require this work on both sides of the link.
+    if (s.length >= 22 && s.length <= 320 && !/推荐语|编者按|本文拟|计划|引述|摘录|《[^《》]+》|[“「『"]《》/u.test(s)) {
+      const terms = s.replace(/“([\p{Script=Han}]{2,6})”/gu, "$1");
+      if (/^\s*《》在(?:文体|结构|叙事|语言|形式)上的[\p{Script=Han}]{2,10}(?:意味着|体现了|揭示了|反映了)《》(?:文本|写作|叙事|结构|语言)的[\p{Script=Han}]{2,16}[,。]/u.test(terms)) return true;
+    }
     if (s.length < 22 || s.length > 320 || /[“”「」『』"…]|\.{3}|《[^《》]+》|能否|是否|读者说|读者认为|作者自述|推荐语|引用|拟从|本文旨在|试图研究|本文将|有待|拟对|拟通过|将从|计划|关键词|这篇书评|这篇论文|译者按/u.test(s)) continue;
     const exact = s.includes("《》");
     // A named writer making an explicit choice in the novel can anchor a
@@ -50,6 +56,8 @@ export function interpretedWork(heading: string, excerpt: string, writers: strin
     if (!(subject || (frame && named))) continue;
     const device = /叙事|叙述|人物|文体|语言|写法|节奏|手法|笔法|笔调|笔触|象征|隐喻|意象|形象|视角|写实|对话|刻画|塑造|结构|描写|情节|复调|史诗|讽刺|幽默|伦理|对比|艺术|悲剧|表达方式/u;
     const argument = /揭示|折射|寄托|意味着|表现了|表现出|展现出|呈现出|反映了|构成了|勾勒出|突出[了的]|使得|从而|令读者|让读者|体现了|体现出|凸显|形成了|赋予|塑造成为|经历了.{2,16}嬗变|不是.{2,35}而是|不在于.{2,35}而在于/u;
+    if (frame && exact && named && device.test(s) && !/推荐理由|改编|导演|演员|编者按|拟分析/u.test(s)
+      && /(?:我认为|在我看来|我以为),?并非.{2,35},而是.{4,}。$/u.test(s)) return true;
     if (frame && named && /在小说中/u.test(s) && /赞扬了|讽刺了|批判了|揭露了/u.test(s)
       && /塑造了|描绘了|刻画了/u.test(s)) return true;
     if (device.test(s) && argument.test(s) && (frame || named || (exact && /通过|以.{1,12}为|并非|而是/u.test(s)))) return true;

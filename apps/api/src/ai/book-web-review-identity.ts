@@ -133,6 +133,7 @@ const differentSubject = /另(?:一|几)?(?:本|部|篇)|别的作品|电影|影
 function contestedCredit(text: string, name: string): boolean {
   const attribution = /《》(?:的?(?:原著)?作者(?:是|为|:)\s*([\p{Script=Han}·]{2,18})(?=[。!,;\s]|$)|是([\p{Script=Han}·]{2,18}?)的(?:长篇|短篇|中篇)?(?:小说|作品))/gu;
   for (const m of text.matchAll(attribution)) {
+    if (m[2] && /^(?:这位作家|该作者|这位作者|这位小说家)$/u.test(m[2])) continue;
     if (!new RegExp("^(?:" + name + ")$", "u").test(m[1] ?? m[2])) return true;
   }
   return /《》(?:并非|不是|并不是)[^。!?]{0,18}(?:所著|所写|创作)/u.test(text);
@@ -186,9 +187,50 @@ function reviewByline(heading: string, body: string, name: string): boolean {
     });
 }
 
+// The title is already exact, complete and bracketed in the heading. For
+// short works, require a syntactic link, not proximity to a bare surname.
+function directWorkCredit(heading: string, body: string, name: string, shortTitle: boolean, cut: boolean) {
+  const text = heading + "。" + body;
+  if (/对谈|访谈|改编者|改编自|编译|译者|编者|读者来信|推荐语|编辑推荐|荐书|书单|内容简介|参考答案|原文摘录|练习题|教案|教学目标|剧情简介/u.test(text)) return;
+  if (/(?:并非|不是|并不是|没有|并未|未曾)(?:由|作家)?[^。!?;]{0,18}《》/u.test(text)) return;
+  // A credited third party anywhere in the text overrides the inference.
+  const declared = /(?:^|[\s。!?,;]|《》的?)(?:(?:本书|该书|原著|这本书|这部小说)的?(?:作者|著者)|原著|作者|著者)\s*(?:是|为|:)\s*([\p{Script=Han}·]{2,18})(?=$|[\s。!?,;])/gu;
+  for (const m of text.matchAll(declared)) {
+    if (!new RegExp("^" + name + "$", "u").test(m[1])) return;
+  }
+  const writtenBy = /《》(?:是|为|由)([\p{Script=Han}·]{2,18}?)(?:所著|创作|写作|所写|撰写|著于)/gu;
+  for (const m of text.matchAll(writtenBy)) {
+    if (!new RegExp("^" + name + "$", "u").test(m[1])) return;
+  }
+  const start = "(?:^|[\\s。!?,;—–-])";
+  const ownership = new RegExp(start + "(?:在|读|重读|再读|论|评|作家|小说家)?" + name +
+    "(?:的(?:(?:长篇|中篇|短篇)?小说|著作|作品)?|所著|写下了?|创作了?)\\s*《》", "gu");
+  const predicate = new RegExp("《》(?:是|为)" + name + "的(?:一部)?(?:长篇|短篇|中篇)?(?:小说|作品)(?=[。!,;]|$)", "u");
+  const essay = new RegExp(start + "(?:试析|浅析|试论|浅谈|谈|论|细读|解读|重读|再读)" + name +
+    "的?《》(?:中|的|里|[。!?,;: ]|$)", "u");
+  if (essay.test(heading) && !/《》的?(?:译本|改编|演出|书评|电影|读后感|舞台剧)/u.test(heading)) return {critical:false};
+  if (!shortTitle) return;
+  for (const [field, truncated] of [[heading, false], [body, cut]] as const) {
+    if (predicate.test(field + (truncated ? "…" : ""))) return {critical:false};
+    for (const m of field.matchAll(ownership)) {
+      const following = field.slice(m.index + m[0].length);
+      if (truncated && !following.trim()) continue;
+      if (/(?:导演|演员|摄影|图|图注|剧照|读者|学者|影评人|记者|改编|翻拍|评论家|评论人|插图|主编|译自|撰稿)[:/\s]*$/u.test(field.slice(0,m.index))) continue;
+      if (/^\s*(?:的\s*)?(?:书评|评论|读后感|译|翻译|导读|改编|改写|续写|剧评|影评|解读|评注|读书笔记|笔记|插图|序言|研究|舞台剧|话剧|演出|电影|剧本改编|新译|翻拍|电视)/u.test(following)) continue;
+      return {critical:false};
+    }
+  }
+  // A choice of narrator must have an interpretation in the same sentence.
+  const narrator = new RegExp("(?:^|[\\s。!?,;]|注)在《》(?:中|里),?\\s*" + name +
+    "(?:把|将)[^《》。!?]{1,20}(?:安排|设置|设定)为(?:第一人称)?叙述者[^《》。!?]{0,108}" +
+    "(?:承担了.{1,22}的功能|使读者|让读者|从而)[^《》。!?]{0,60}。", "u");
+  if (narrator.test(body) && !differentSubject.test(body)) return {critical:true};
+}
+
+
 // Only recognize a surname as an agent of writing, never as a free keyword.
 // A new work in a comparison ends the scope of every prior attribution.
-export function narrativeCredit(heading: string, excerpt: string, credits: Credit[], title: string) {
+export function narrativeCredit(heading: string, excerpt: string, credits: Credit[], title: string, cut = false) {
   const writer = credits[0];
   if (credits.length !== 1 || writer.fromMetadata || !writer.countryTagRemoved || !heading.includes("《》")) return;
   const work = normalize(title);
@@ -219,6 +261,10 @@ export function narrativeCredit(heading: string, excerpt: string, credits: Credi
   const boundary = "(?:^|[\\s。!?,;:、”」]|作家|小说家)";
   const contested = contestedCredit(text, name);
   if (!contested && comparativeArgument(body, name)) return { family, critical: true };
+  if (!contested && /^\p{Script=Han}{2,}$/u.test(work)) {
+    const direct = directWorkCredit(fold(heading), body, name, work.length === 2, cut);
+    if (direct) return {family, ...direct};
+  }
   if (!knownIdiot && work.length < 3) return;
   if (!contested && reviewByline(heading, body, name)) return { family, critical: false };
   const credit = new RegExp(boundary + name + "(?:在创作|写出|写下|创作|撰写)(?:了)?《》", "u");

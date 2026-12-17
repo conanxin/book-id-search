@@ -516,6 +516,15 @@ function focusedDiscussion(heading: string, excerpt: string): boolean {
   return false;
 }
 
+// A discussion of the play can mention its staging. Look for an actual
+// performance as the subject, not a single reference to the theatre.
+function performanceReview(heading: string, excerpt: string): boolean {
+  if (/舞台上|舞台版|剧场里|观剧|观演|演出评论|演出评析|演出赏析|舞台改编|剧场版/u.test(heading)) return true;
+  const body = excerpt.split(/参考文献|参考书目|特别声明/u, 1)[0];
+  return /表演者|演员的表演|登台演出|剧照|本次演出|这场演出|本场演出|这台戏/u.test(body)
+    && /二度创作|舞台调度|导演|原著.{0,12}改编|改编.{0,12}原著/u.test(body);
+}
+
 export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut): BookReviewCandidateEvidence {
   // When only the aggregate flag survives, be conservative. snapshotSources
   // supplies the precise cut flags, so an old pageAge cut cannot hide a review.
@@ -548,7 +557,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const heading = withoutTargetTitle(source.title, targetTitle);
   const excerpt = withoutTargetTitle(source.excerpt, targetTitle);
   const narrative = !cuts.title && !title.titleAmbiguous && title.titleForm === "full"
-    ? narrativeCredit(heading, excerpt, credits, targetTitle) : undefined;
+    ? narrativeCredit(heading, excerpt, credits, targetTitle, cuts.excerpt) : undefined;
   const short = !cuts.title && !title.titleAmbiguous && title.titleForm === "full"
     ? shortCredit(source, targetTitle, credits)
       ?? declaredWriter(heading, excerpt, credits, targetTitle)
@@ -580,7 +589,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
       || literaryReading(heading, excerpt, credits.map(c => c.text))
       || interpretedWork(heading, excerpt, credits.map(c => c.text), short));
   const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading || discussion,
-    nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || collectionLayout(excerpt)
+    nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || performanceReview(heading, excerpt) || collectionLayout(excerpt)
       || editionListing(heading, excerpt) || compiledReviews(heading, excerpt)
       || /电影解说|剧评|话剧版|电影赏析|电影解析|电影《》|《》电影|剧集|改编剧|影视剧|影片赏析|观后感|书评汇总|全部书评及评分|课程讲义|音乐剧|改编版|电影版|电影评论|电影影评|影视改编|影评|电视剧|观影|舞台剧|\b(?:film|movie|tv series|screen adaptation)\b/u.test(heading)
       || /(?:馆藏|借阅)(?:状态|信息|索书号)|索书号\s*[:：]|(?:累计|全部|用户)评分\s*[:\d]|评分及书评\s*\d|给这本书评了\s*\d|(?:条|个)短评\s*(?:热门|最新)|图书定价\s*:|加入书架.{0,24}立即|立即下单|购书链接|馆藏地点|课程讲义|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };

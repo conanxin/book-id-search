@@ -846,3 +846,86 @@ describe("P20 work and author in context", () => {
     expect(read(three, long, meta)).toBe(true);
   });
 });
+
+describe("direct surname evidence and original-work criticism", () => {
+  const work = {title:"罗亭", author:"（俄）伊·屠格涅夫著；译者译", isbn:""};
+  const title = "读《罗亭》有感";
+  const credit = "屠格涅夫的《罗亭》是这位作家的长篇小说。";
+  const read = (excerpt:string, heading=title, book=work) =>
+    assess({title:heading,excerpt},book).eligible;
+  it.each([
+    credit, "回到文本。屠格涅夫的小说《罗亭》写出了一个时代的困境。",
+    "在屠格涅夫的《罗亭》中，书生的失败令人叹息。", "屠格涅夫写下了《罗亭》，结局出人意料。",
+    "《罗亭》是屠格涅夫的长篇小说。", "屠格涅夫所著《罗亭》值得细读。",
+  ])("links a surname to an explicit quoted short title %#", excerpt => expect(read(excerpt)).toBe(true));
+  it.each([
+    "屠格涅夫", "屠格涅夫《罗亭》", "屠格涅夫的罗亭。", "屠格涅夫的《罗亭传》。",
+    "屠格涅夫的《前夜》。", "学者屠格涅夫评价《罗亭》。", "图/屠格涅夫《罗亭》。",
+    "翻译者：" + credit, "评论者：" + credit, "书评作者：" + credit, "编者：" + credit,
+    "改编者：" + credit, "并非" + credit, "并非 " + credit, "不是作家" + credit,
+    "彼得·" + credit, "彼得" + credit, "屠格涅夫的《罗亭》译本。",
+    "《罗亭》由契诃夫创作。" + credit, "原著：契诃夫。" + credit,
+    "这本书的作者是契诃夫。" + credit, "屠格涅夫的《罗亭》舞台剧在法国首演。",
+    "导演 屠格涅夫的《罗亭》荣获本届电影节最佳导演奖。", "屠格涅夫的《罗亭》读书笔记。",
+    "屠格涅夫的《罗亭》改编版。", "屠格涅夫的《罗亭》书评备受争议。",
+    "作者：安东·屠格涅夫。" + credit, "本书作者是安东屠格涅夫。" + credit,
+    "《罗亭》的作者是契诃夫。" + credit, "本书作者：契诃夫。" + credit,
+    "《罗亭》不是屠格涅夫所写。" + credit, "参考文献：" + credit,
+  ])("rejects ambiguity, competing credits and other roles %#", excerpt => expect(read(excerpt)).toBe(false));
+  it("requires an uncut headline and a completed attribution",()=>{
+    expect(assess({title, excerpt:credit},work,{title:true}).eligible).toBe(false);
+    expect(assess({title, excerpt:"屠格涅夫的《罗亭》"},work,{excerpt:true}).eligible).toBe(false);
+    expect(assess({title, excerpt:"《罗亭》是屠格涅夫的小说"},work,{excerpt:true}).eligible).toBe(false);
+    expect(read(credit + "另一个译本的措辞很精妙。")).toBe(true);
+    expect(read(credit,"《罗亭》与《前夜》书评")).toBe(false);
+    expect(read(credit,"《罗亭》资料")).toBe(false);
+  });
+  it.each(["伊·屠格涅夫著","（俄）伊·屠格涅夫译","（俄）伊·屠格涅夫著；其他人著","（俄）安·契诃夫著"])(
+    "requires exactly one validated catalog writer %s", author => expect(read(credit,title,{...work,author})).toBe(false));
+  it("keeps traditional title and caption distinct from the writer", () => {
+    const heading="時代與個人——談屠格涅夫《羅亭》的人物塑造 歐文 圖/李平";
+    const argument="小说中的人物形象揭示了一个时代的矛盾，让读者重新思考理想与行动的关系。";
+    expect(read(argument,heading)).toBe(true);
+    expect(read(argument,heading.replace("談屠格涅夫","談契訶夫").replace("李平","屠格涅夫"))).toBe(false);
+    expect(read("今天出版。",heading)).toBe(false);
+  });
+  it("ties a narrator choice to a local claim about its function",()=>{
+    const text="在《罗亭》中，屠格涅夫把配角安排为叙述者，这个人也承担了反讽的功能。";
+    expect(read(text,"《罗亭》的主题")).toBe(true);
+    expect(read(text.replace("罗亭","前夜"),"《罗亭》的主题")).toBe(false);
+    expect(read(text.replace("承担了反讽的功能","在故事中出现"),"《罗亭》的主题")).toBe(false);
+  });
+  const drama={title:"麦克白",author:"（英）威廉·莎士比亚著",isbn:""};
+  const play="试析莎士比亚《麦克白》的悲剧艺术";
+  const scene="这部作品的情节安排塑造了更为真实的人物形象，让读者感受到人物内心的恐惧。";
+  it.each(["试析","浅析","试论","浅谈"])("accepts %s and a textual interpretation", prefix => {
+    expect(read(scene,play.replace("试析",prefix),drama)).toBe(true);
+    expect(read("仅列出篇名。",play.replace("试析",prefix),drama)).toBe(false);
+  });
+  it.each(["黄某", "译者", "撰文", "记者", "书评作者", "图/"])("rejects an unrelated role %s", prefix => {
+    expect(read(scene,play.replace("试析",prefix),drama)).toBe(false);
+  });
+  it.each(["舞台上的《麦克白》赏析","《麦克白》演出评论","剧场里的《麦克白》"])("excludes performance criticism %s", heading=>{
+    expect(read("莎士比亚的《麦克白》书评。导演通过演员的表演重构了原著。"+scene,heading,drama)).toBe(false);
+  });
+  it("separates performance reviews from discussion of a play as literature",()=>{
+    expect(read("表演者的情绪变化很有意思。这场二度创作背离了原著。"+scene,play,drama)).toBe(false);
+    expect(read("它也曾被改编搬上舞台。"+scene,play,drama)).toBe(true);
+    expect(read("《麦克白》的作者是另一位作家。"+scene,play,drama)).toBe(false);
+  });
+  const essays = {title:"野草",author:"鲁迅著",isbn:""};
+  const style="《野草》在“文体”上的“驳杂”意味着《野草》文本的开放性，这一点很值得留意。";
+  it("distinguishes quoted terms from quoted or proposed arguments", () => {
+    const label="别解《野草》", origin="鲁迅还写过《故乡》。";
+    expect(read(origin+style,label,essays)).toBe(true);
+    for (const s of ["他曾说：“"+style+"”","本文拟分析"+style,style.replace("《野草》文本","《故乡》文本"),"推荐语："+style,style.slice(0,-1)]) {
+      expect(read(origin+s,label,essays)).toBe(false);
+    }
+  });
+  it("distinguishes an assessment of realism from a plot recap",()=>{
+    const b={title:"寒夜",author:"巴金著",isbn:""};
+    const h="《寒夜》，一部平民史诗";
+    expect(read("《寒夜》是巴金的力作，我认为并非技巧的胜利，而是写实手法的胜利。",h,b)).toBe(true);
+    expect(read("《寒夜》是巴金的作品，讲述了一家人在战乱中的命运和离别。",h,b)).toBe(false);
+  });
+});
