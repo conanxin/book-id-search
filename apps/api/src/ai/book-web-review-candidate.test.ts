@@ -290,3 +290,21 @@ describe("page structure and explicit critical reasoning", () => {
       expect(assess({ title: heading, excerpt: "王海围绕港口展开论述。" }, { ...target, author }).eligible).toBe(false);
     });
 });
+
+describe("complete responsibility between the reading verb and quoted work", () => {
+  const target = { title: "江南旧事", author: "（美）王海著", isbn: "" };
+  it.each(["读王海《江南旧事》", "沿河行走——读王海《江南旧事》", "再读王海《江南旧事》", "評王海《江南旧事》"])(
+    "accepts a focused by-name headline: %s", title => {
+      expect(assess({ title, excerpt: "地方文献与口述相互印证。" }, target).eligible).toBe(true);
+    });
+  it.each(["荐读王海《江南旧事》", "速读王海《江南旧事》", "选读王海《江南旧事》", "读王海洋《江南旧事》",
+    "读陈山《江南旧事》", "读王海《江南旧事续编》", "读王海《江南旧事》《水乡》", "读王海《江南旧事"])(
+    "keeps a different verb, credit or work out: %s", title => {
+      expect(assess({ title, excerpt: "王海的文字。" }, target).eligible).toBe(false);
+    });
+  it("never overrides a title cut or an endorsement collection", () => {
+    const title = "读王海《江南旧事》";
+    expect(assess({ title, excerpt: "王海。" }, target, { title: true }).eligible).toBe(false);
+    expect(assess({ title, excerpt: "内容简介 作者简介 推荐理由。" }, target).eligible).toBe(false);
+  });
+});

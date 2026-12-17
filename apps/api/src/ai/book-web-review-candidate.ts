@@ -236,6 +236,16 @@ function explicitCritique(text: string): boolean {
   return false;
 }
 
+/** Some by-name headlines put the complete author between 读/评 and
+ * the quoted work. Only a standalone reading verb plus the catalog credit
+ * qualifies. In particular, 荐读, 速读 and 选读 are not this construction. */
+function namedReviewHeading(heading: string, credits: AuthorHint[]): boolean {
+  for (const match of heading.matchAll(/(?:^|[\s:|—–-])(?:重读|重讀|再读|再讀|读|讀|评|評)\s*([\p{Script=Han}]{2,4})\s*《》/gu)) {
+    if (credits.some(credit => !credit.fromMetadata && credit.text === match[1])) return true;
+  }
+  return false;
+}
+
 export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut): BookReviewCandidateEvidence {
   // When only the aggregate flag survives, be conservative. snapshotSources
   // supplies the precise cut flags, so an old pageAge cut cannot hide a review.
@@ -247,7 +257,8 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
     title = { titleForm: "not_seen", titleAmbiguous: true };
   }
   const authorSource = { title: initialSpacing(source.title), excerpt: initialSpacing(source.excerpt) };
-  const authorTextSeen = authors(book.author).some(author =>
+  const credits = authors(book.author);
+  const authorTextSeen = credits.some(author =>
     deriveBookWebSourceClues({ title: "", author: initialSpacing(author.text), isbn: "" }, authorSource, cuts).text.includes("author")
     && (!author.countryTagRemoved || visibleTaggedName(source, author.text, cuts))
     && (!author.fromMetadata || attributedMetadataAuthor(source, targetTitle, author.text, cuts)));
@@ -260,7 +271,9 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const nonReviewExcerpt = /库存信息|庫存資訊|好评率|好評率|本书口碑|本書口碑|接受采访|接受採訪|采访实录|訪談實錄|访谈实录|出版汇总|出版彙總|商品详情|商品詳情|加入购物车|加入購物車|购买入口|購買入口|购买本书|購買本書|馆藏记录|館藏記錄|不是(?:第三方)?书评|不提供评论正文|\b(?:author interview|interview with|interviewed by|add to cart|buy now|customer reviews|reader reviews|product details)\b/iu.test(excerpt);
   const critique = title.titleForm === "full" && authorTextSeen && source.title.includes("《")
     && !title.titleAmbiguous && !/《[^《》]+》/u.test(excerpt) && explicitCritique(excerpt);
-  const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique,
+  const namedReading = !cuts.title && authorTextSeen && !title.titleAmbiguous && title.titleForm !== "not_seen"
+    && namedReviewHeading(heading, credits);
+  const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading,
     nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || collectionLayout(excerpt) };
   // Main-title compatibility always needs an author cue. Even an exact ISBN
   // cannot bypass a missing/wrong headline, or certify a mixed-ISBN page.
