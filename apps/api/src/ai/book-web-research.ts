@@ -1,3 +1,4 @@
+import { findReviewPassage, type ReviewPassage } from "./book-web-review-passage.js";
 import { createMeiliCatalogBookReader, type GetDocument } from "../s32/catalog/meili-catalog-book-reader.js";
 import type { CatalogBookSnapshot } from "../s32/domain/catalog-promotion.js";
 import { chatCompletion, isAiEnabled, type ChatMessage } from "./minimax.js";
@@ -20,6 +21,7 @@ export interface BookWebResearchSource {
   readToken?: string;
   bookClues?: BookWebSourceClues;
   textContexts?: BookWebSourceTextContexts;
+  reviewPassage?: ReviewPassage;
 }
 export type BookWebResearchScope = "direct_book_review";
 
@@ -124,7 +126,7 @@ function safeUrl(value: unknown): string | null {
   } catch { return null; }
 }
 
-function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnapshot, "title" | "author" | "isbn">) {
+function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnapshot, "title" | "author" | "isbn">, scope?: BookWebResearchScope) {
   const sources: BookWebResearchSource[] = [], seen = new Set<string>(), reviewCandidates = new Set<string>();
   let remaining = BOOK_WEB_RESEARCH_LIMITS.TOTAL_SOURCE_CHARS as number;
   for (const result of results) {
@@ -143,9 +145,13 @@ function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnap
       truncated: excerpt.length < text.length || title.length < rawTitle.length || (pageAge?.length ?? 0) < rawAge.length,
       bookClues: deriveBookWebSourceClues(book, { title, excerpt }, { title: title.length < rawTitle.length, excerpt: excerpt.length < text.length }),
       textContexts: deriveBookWebSourceTextContexts({ title, excerpt }, { title: title.length < rawTitle.length, excerpt: excerpt.length < text.length }) });
-    if (assessBookReviewCandidate(sources[sources.length - 1], book,
-      { title: title.length < rawTitle.length, excerpt: excerpt.length < text.length }).eligible) {
-      reviewCandidates.add(sources[sources.length - 1].id);
+    if (scope === "direct_book_review") {
+      const source = sources[sources.length - 1];
+      const cut = { title: title.length < rawTitle.length, excerpt: excerpt.length < text.length };
+      const evidence = assessBookReviewCandidate(source, book, cut);
+      if (evidence.eligible) reviewCandidates.add(source.id);
+      const passage = findReviewPassage(source, book, evidence, cut.title);
+      if (passage) source.reviewPassage = passage;
     }
     remaining -= excerpt.length;
     seen.add(url);
@@ -254,7 +260,7 @@ export function createBookWebResearchService(deps: {
       checkCancelled(signal);
       if (!searched?.ok) throw upstreamFailure("SEARCH", searched?.status);
       const search = searchEvidence(searched);
-      const { sources, reviewCandidates } = snapshotSources(searched.results, clueBook);
+      const { sources, reviewCandidates } = snapshotSources(searched.results, clueBook, input.scope);
       if (deps.issueSourceReadToken) for (const source of sources) {
         const token = deps.issueSourceReadToken(input.bookId, source);
         if (token) source.readToken = token;

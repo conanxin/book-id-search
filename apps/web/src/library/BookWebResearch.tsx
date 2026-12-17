@@ -1,4 +1,5 @@
-import { useEffect, useId, useRef, useState, type FormEvent } from "react";
+import { bookWebReviewGuide, REVIEW_GUIDE_NOTICE } from "./bookWebReviewGuide";
+import { useEffect, useId, useMemo, useRef, useState, type FormEvent } from "react";
 import { Copy, ExternalLink, Globe } from "lucide-react";
 import { useLibraryScope } from "./useLibraryScope";
 import { BookWebSourceReader } from "./BookWebSourceReader";
@@ -8,7 +9,7 @@ import { BookWebSourceComparisonProvider } from "./BookWebSourceComparisonScope"
 import {
   assertBookWebResearchResponse, BOOK_WEB_RESEARCH_EXCERPTS_NOTICE, BOOK_WEB_RESEARCH_LIMITED_NOTICE,
   BOOK_WEB_RESEARCH_BOOK_CLUES_NOTICE, BOOK_WEB_RESEARCH_SELECTED_ISBN_NOTICE,
-  bookWebResearchContent, bookWebResearchErrorMessage, bookWebResearchNeedsIsbnReview, bookWebSourceCluesText,
+  bookWebReviewGuideContent, bookWebResearchContent, bookWebResearchErrorMessage, bookWebResearchNeedsIsbnReview, bookWebSourceCluesText,
   generateBookWebResearch, isBookWebResearchAbort, bookWebSourceTextContexts, bookWebTextContextHeading,
   BOOK_WEB_DIRECT_REVIEW_NOTICE, BOOK_WEB_TEXT_CONTEXTS_UNAVAILABLE, BOOK_WEB_TEXT_CONTEXTS_EMPTY, BOOK_WEB_TEXT_CONTEXTS_LIMITED,
   type BookWebResearchResponse, type BookWebResearchSource,
@@ -144,10 +145,10 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
       if (request === sequence.current && current()) { active.current = null; setLoading(false); }
     }
   }
-  async function copyResult() {
+  async function copyResult(guideOnly = false) {
     if (!response || response.sources.length === 0 || copying || !current()) return;
     let content: string;
-    try { content = bookWebResearchContent(response); }
+    try { content = guideOnly ? bookWebReviewGuideContent(response) : bookWebResearchContent(response); }
     catch (e) { setError(bookWebResearchErrorMessage(e)); return; }
     const request = sequence.current;
     const stillCurrent = () => request === sequence.current && current();
@@ -155,7 +156,7 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
     try {
       if (!navigator.clipboard?.writeText) throw new Error("Clipboard unavailable");
       await navigator.clipboard.writeText(content);
-      if (stillCurrent()) setMessage(response.source === "unselected_sources"
+      if (stillCurrent()) setMessage(guideOnly ? "已复制待核对片段与出处。" : response.source === "unselected_sources"
         ? "已复制待核对的网页资料与出处。" : response.source === "insufficient_sources"
           ? "已复制现有网页来源与资料不足说明。" : "已复制所选节选与网页来源。");
     } catch {
@@ -168,6 +169,23 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
     setSourcesOpen(true); setActiveSource(id);
     if (sourcesOpen) sourceElements.current[id]?.focus();
   }
+
+  const groups = useMemo(() => response ? bookWebReviewGuide(response) : [], [response]);
+  const reviewGuide = groups.length > 0 && <section className="book-web-review-guide" aria-label="待核对的书评线索">
+    <h4>待核对的书评线索（{groups.length} 组）</h4>
+    <p className="library-meta">{REVIEW_GUIDE_NOTICE}</p>
+    <ol>
+      {groups.map(group => <li key={group[0].source.id}>
+        <span className="library-tag">{group[0].label}</span>
+        <blockquote>{group[0].text}</blockquote>
+        {group.length > 1 && <p className="library-meta">以下 {group.length} 条节选高度重合，展示 {group[0].source.id} 的片段。</p>}
+        {group.map(({ source }) => <button key={source.id} type="button" className="library-text-button"
+          onClick={() => showSource(source.id)}>核对 {source.id} · {source.title}</button>)}
+      </li>)}
+    </ol>
+    <button type="button" className="library-text-button" disabled={copying}
+      onClick={() => void copyResult(true)}>复制待核对片段与出处</button>
+  </section>;
 
   const allSourceCards = response ? <ol className="book-ai-source-list">
     {response.sources.map(source => <li key={source.id} className="book-ai-source" data-web-source-id={source.id}
@@ -234,6 +252,7 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
       <BookWebSourceComparison bookId={bookId} generation={generation} initialQuestion={response.question} />
       {response.source === "unselected_sources" ? <section aria-label="待核对的网页资料">
         <p className="book-web-selection-notice">{response.draft.content}</p>
+        {reviewGuide}
         {allSourceCards}
       </section> : response.source === "insufficient_sources" ? <div className="library-empty">{response.draft.content}</div> : <>
         <div role="region" aria-label="联网研究结果">
@@ -246,6 +265,7 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
           {response.citedSourceIds.map(id => <button key={id} type="button" className="library-text-button" onClick={() => showSource(id)}>查看网页依据 {id}</button>)}
         </div>
       </>}
+      {response.source !== "unselected_sources" && reviewGuide}
       <div className="library-actions">
         {response.sources.length > 0 && <button type="button" className="library-button" disabled={copying} onClick={() => void copyResult()}>
           <Copy size={16} aria-hidden="true" />{response.source === "insufficient_sources" ? "复制现有来源" : "复制结果与来源"}

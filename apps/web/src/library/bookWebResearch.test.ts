@@ -1,6 +1,7 @@
+import { bookWebReviewGuide } from "./bookWebReviewGuide";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { __resetWebAuthStoreForTests, __setWebAuthSnapshotForTests } from "../auth/session";
-import { bookWebResearchContent, bookWebSourceTextContexts, generateBookWebResearch, type BookWebResearchInput, type BookWebResearchResponse, type BookWebResearchSource, type BookWebResearchTextContext, type BookWebResearchTextContexts } from "./bookWebResearch";
+import { bookWebReviewGuideContent, bookWebResearchContent, bookWebSourceTextContexts, generateBookWebResearch, type BookWebResearchInput, type BookWebResearchResponse, type BookWebResearchSource, type BookWebResearchTextContext, type BookWebResearchTextContexts } from "./bookWebResearch";
 
 const A = "14000000_000000000001", B = "14000001_000000000002", QUESTION = "这本书有哪些相关研究？";
 const NOTICE = "已根据本次问题选出相关网页，以下保留搜索工具返回的来源节选。节选不等于网页或原书全文；来源之间可能有不同说法。";
@@ -648,5 +649,58 @@ describe("strict review clipboard regression", () => {
     const value = result();
     Object.assign(value, { scope: "untrusted_scope" });
     expect(() => bookWebResearchContent(value)).toThrow();
+  });
+});
+
+describe("unselected review passages", () => {
+  const text = "我觉得作者先比较四个县的档案再展开论证，这种写法格外有说服力。";
+  const range = { kind: "analysis", start: 2, end: 2 + text.length };
+  function value() {
+    const data = result();
+    data.scope = "direct_book_review";
+    for (const source of data.sources) {
+      source.excerpt = "😀" + text;
+      source.reviewPassage = range;
+    }
+    return data;
+  }
+  it.each([null, false, [], {}, { ...range, extra:"injected" }, { ...range, kind:"injected" },
+    { ...range, start:1 }, { ...range, start:-1 }, { ...range, start:0.5 }, { ...range, end:500 },
+    { ...range, end:range.end-1 }, { ...range, end:6 }, { ...range, text:"injected" }])("ignores invalid optional ranges: %j", bad => {
+    const data = value();
+    data.sources[1].reviewPassage = bad;
+    expect(bookWebReviewGuide(data)).toEqual([]);
+    expect(bookWebResearchContent(data)).not.toContain("injected");
+    expect(() => bookWebReviewGuideContent(data)).toThrow();
+  });
+  it("keeps selected and supplemental copies separate and suppresses ordinary research", () => {
+    const data = value();
+    expect(bookWebResearchContent(data)).not.toContain(data.sources[1].url);
+    expect(bookWebReviewGuideContent(data)).not.toContain(data.sources[0].url);
+    expect(bookWebReviewGuideContent(data)).toContain(text);
+    expect(bookWebReviewGuideContent(data)).not.toContain("😀");
+    delete data.scope;
+    expect(bookWebReviewGuide(data)).toEqual([]);
+    expect(() => bookWebReviewGuideContent(data)).toThrow();
+  });
+  it("requires substantial diverse overlap, not just matching headlines or short boilerplate", () => {
+    const data = value();
+    data.sources.push({ ...data.sources[1], id:"W3", url:"https://example.test/another" });
+    const [,a,b] = data.sources;
+    expect(bookWebReviewGuide(data)).toHaveLength(2);
+    a.excerpt += "重复".repeat(300);
+    b.excerpt = a.excerpt;
+    expect(bookWebReviewGuide(data)).toHaveLength(2);
+    const body = Array.from({length:320}, (_,i) => String.fromCodePoint(0x4e00+i)).join("");
+    a.excerpt += body;
+    b.title = "转载页面";
+    b.excerpt += body.split("").join("，");
+    expect(bookWebReviewGuide(data).map(group=>group.map(entry=>entry.source.id))).toEqual([["W2","W3"]]);
+    const copy = bookWebReviewGuideContent(data);
+    expect(copy).toContain(a.url);
+    expect(copy).toContain(b.url);
+    expect(copy).toContain("节选高度重合");
+    b.excerpt += Array.from({length:320}, (_,i)=>String.fromCodePoint(0x5000+i)).join("");
+    expect(bookWebReviewGuide(data)).toHaveLength(2);
   });
 });

@@ -943,3 +943,35 @@ describe("strict review sidebar copying", () => {
       expect(generateBookWebResearch).toHaveBeenCalledOnce();
     });
 });
+
+describe("strict review supplementary navigation", () => {
+  it.each(["web_research", "insufficient_sources", "unselected_sources"] as const)("opens a preserved source and copies only leads for %s", async kind => {
+    const value = answer({ scope:"direct_book_review", question:"查找直接评论这本书的书评或研究，并提供可核对的网页来源。" });
+    if (kind === "insufficient_sources") Object.assign(value, { source:kind, citedSourceIds:[], draft:{ title:"查到的相关资料", content:INSUFFICIENT } });
+    if (kind === "unselected_sources") Object.assign(value, { source:kind, citedSourceIds:[], draft:{ title:"待核对的网页资料", content:UNSELECTED } });
+    const note = "我认为最精彩的是作者从实地调查出发，用多地史料解释地方经济的发展过程。";
+    const source = value.sources[1];
+    source.reviewPassage = { kind:"reflection", start:0, end:note.length };
+    source.excerpt = note + Array.from({length:240}, (_,i)=>String.fromCodePoint(0x4e00+i)).join("");
+    value.sources.push({ ...source, id:"W3", url:"https://example.test/similar", title:"另一发布页" });
+    vi.mocked(generateBookWebResearch).mockResolvedValueOnce(value);
+    render(<>{privateEditors()}{view()}</>);
+    await click("联网研究"); await click("本书书评"); await click("联网查资料");
+    const panel = within(screen.getByRole("region",{name:"待核对的书评线索"}));
+    expect(panel.getByText(note)).toBeTruthy();
+    expect(panel.getByText(/2 条节选高度重合/)).toBeTruthy();
+    expect(panel.getByText("读书体会")).toBeTruthy();
+    await click("核对 W3 · 另一发布页");
+    expect(document.activeElement?.getAttribute("data-web-source-id")).toBe("W3");
+    await click("复制待核对片段与出处");
+    const copy = writeClipboard.mock.calls[0][0];
+    expect(copy).toContain(note);
+    expect(copy).toContain(source.url);
+    expect(copy).toContain(value.sources[2].url);
+    expect(copy).not.toContain(value.sources[0].url);
+    expect(field("个人笔记草稿").value).toBe("尚未保存的个人笔记");
+    expect(generateBookWebResearch).toHaveBeenCalledOnce();
+    await click("清除结果");
+    expect(screen.queryByRole("region",{name:"待核对的书评线索"})).toBeNull();
+  });
+});

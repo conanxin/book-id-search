@@ -1,3 +1,4 @@
+import { findReviewPassage } from "./book-web-review-passage.js";
 import { assessBookReviewCandidate } from "./book-web-review-candidate.js";
 import { describe, expect, it, vi } from "vitest";
 import { createBookWebResearchService, type BookWebResearchSource } from "./book-web-research.js";
@@ -643,6 +644,71 @@ describe("strict review selection keeps the original public source list", () => 
     expect(response.sources.map(item => item.excerpt)).toEqual(results.map(item => item.excerpt));
     expect(response.sources[1].bookClues.text).not.toContain("author");
     expect(JSON.parse(s.provider.mock.calls[0][0][1].content).book.author).toBe(book.author);
+    expect(s.search).toHaveBeenCalledOnce();
+    expect(s.provider).toHaveBeenCalledOnce();
+  });
+});
+
+describe("strict supplementary passages never act as recommendations", () => {
+  const book = { ...catalog, title: "海上交通史", author: "王海著", isbn: "" };
+  const heading = "王海《海上交通史》";
+  const critique = "全书的叙述条理分明，作者用三地的史料追溯贸易路线，细节有据可查。";
+  const note = "我觉得这一章非常精彩，尤其是作者用港口史料重建贸易路线的论证。";
+  function passage(title: string, excerpt: string, cut = false) {
+    const source = { title, excerpt };
+    return findReviewPassage(source, book, assessBookReviewCandidate(source, book, { title: cut }), cut);
+  }
+  it.each([
+    [heading + "出版百年", critique, "analysis"],
+    [heading + "读书笔记", note, "reflection"],
+    ["航海书单", heading + "。" + critique, "section"],
+    [heading, "I find the author's argument persuasive because of the archival evidence.", "reflection"],
+  ])("finds a bounded source slice in %s", (title, text, kind) => {
+    const excerpt = "😀网站。\n" + text;
+    const hit = passage(title, excerpt);
+    expect(hit?.kind).toBe(kind);
+    expect(excerpt.slice(hit!.start, hit!.end)).toBe(text);
+  });
+  it.each([
+    ["其他人《海上交通史》", critique], [heading, "内容简介 作者简介 推荐理由。" + critique],
+    [heading, "评分: 1 2 3 4 5。用户：" + critique],
+    [heading, critique.slice(0, -1) + "..."],
+    [heading, "AI 导读。" + critique], [heading, "版本推荐。" + critique],
+    [heading, "名家推荐：“" + critique + "”"], [heading, "《另一本书》。" + critique],
+    [heading, "本书精彩极了。\n史料主要由清代的港口档案和贸易报表构成。"],
+    [heading, "作者采用史料等资料研究航海发展，时间跨度极为漫长。"],
+    [heading, "书写得非常精彩，我迫切期待作者的下一本书能够早日出版。"],
+    [heading, critique.slice(0,-1)], [heading, "这一章的论证是否令人信服，是否有足够史料佐证？"],
+    [heading + "读书笔记", "转而讨论《别的书》。本章我觉得有几处值得讨论。" + note],
+    [heading + "读书笔记", "我国的海运。" + critique],
+    [heading + "读书笔记", critique], ["王海的书单", "《海上交通史》。" + critique],
+    ["读书书单", heading + "。《别的书》。" + critique],
+    ["海上交通史采访", "王海。" + critique],
+  ])("leaves weak, quoted, unrelated or non-review material in the source list: %s %s", (title, excerpt) => {
+    expect(passage(title, excerpt)).toBeUndefined();
+  });
+  it("resumes chapter notes after a passing reference but never borrows that reference's critique", () => {
+    const text = "参见《另一作品》。" + critique + "本章我觉得有几处值得讨论。" + note;
+    const hit = passage(heading + "读书笔记", text);
+    expect(text.slice(hit!.start, hit!.end)).toBe(note);
+  });
+  it("rejects a cut headline and bounds the visible sentence", () => {
+    expect(passage(heading, critique, true)).toBeUndefined();
+    expect(passage(heading, "长".repeat(240) + critique)).toBeUndefined();
+  });
+  it.each(["general", "direct_book_review", "unavailable"] as const)("keeps the selection contract for %s", async mode => {
+    const s = setup();
+    s.getCatalogDocument.mockResolvedValueOnce(book);
+    const results = [heading + "读书笔记", heading + "出版百年"].map((title, i) => ({
+      title, excerpt: i ? critique : note, url: "https://article.example.test/" + i, pageAge: null,
+    }));
+    s.search.mockResolvedValueOnce({ ...searchResult(), results });
+    if (mode === "unavailable") s.provider.mockRejectedValueOnce(new Error("failed"));
+    const result = await s.service.research(A, { question, ...(mode === "general" ? {} : {scope:"direct_book_review"}) });
+    expect(result.sources.map(source => source.reviewPassage?.kind)).toEqual(mode === "general" ? [undefined,undefined] : ["reflection","analysis"]);
+    expect(result.citedSourceIds).toEqual(mode === "general" ? ["W1","W2"] : []);
+    expect(result.source).toBe(mode === "general" ? "web_research" : mode === "unavailable" ? "unselected_sources" : "insufficient_sources");
+    expect(JSON.stringify(s.provider.mock.calls)).not.toContain("reviewPassage");
     expect(s.search).toHaveBeenCalledOnce();
     expect(s.provider).toHaveBeenCalledOnce();
   });

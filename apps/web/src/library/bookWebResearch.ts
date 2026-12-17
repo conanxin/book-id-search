@@ -1,3 +1,4 @@
+import { bookWebReviewGuide, REVIEW_GUIDE_NOTICE } from "./bookWebReviewGuide";
 import { ensureAuthSessionLoaded, getWebAuthAuthGeneration, getWebAuthSnapshot } from "../auth/session";
 
 export interface BookWebResearchBookClues {
@@ -30,6 +31,7 @@ export interface BookWebResearchSource {
   bookClues?: BookWebResearchBookClues;
   /** Optional metadata stays untrusted until the shared getter validates its original text ranges. */
   textContexts?: unknown;
+  reviewPassage?: unknown;
 }
 export interface BookWebResearchResponse {
   scope?: "direct_book_review";
@@ -315,4 +317,15 @@ export function bookWebResearchContent(result: BookWebResearchResponse): string 
   const title = result.source === "insufficient_sources" ? "本次搜索资料不足" : result.draft.title;
   const selectedNotice = bookWebResearchNeedsIsbnReview(result) ? `\n\n${BOOK_WEB_RESEARCH_SELECTED_ISBN_NOTICE}` : "";
   return `# ${oneLine(title)}\n\n问题：${result.question}${scopeNotice}\n\n${result.draft.content}\n\n${BOOK_WEB_RESEARCH_BOOK_CLUES_NOTICE}${selectedNotice}\n\n---\n\n### 联网研究来源（搜索时摘录）\n\n生成时间：${result.generatedAt}\n\n${limitedNotice}本次搜索：\n${result.search.queries.map(query => `- ${oneLine(query)}`).join("\n")}\n\n${references}`;
+}
+
+/** Explicit, separate copy action. Never append optional leads to the selected draft. */
+export function bookWebReviewGuideContent(result: BookWebResearchResponse): string {
+  assertBookWebResearchResponse(result, result.bookId, result.question, result.scope);
+  const groups = bookWebReviewGuide(result);
+  if (!groups.length) throw new BookWebResearchError(400, "暂无可复制的待核对片段。");
+  return ["# 待核对的书评线索", REVIEW_GUIDE_NOTICE, "问题：" + oneLine(result.question),
+    ...groups.map(group => (group.length > 1 ? "以下来源的搜索节选高度重合\n\n" : "")
+      + group.map(({ source, label, text }) => "[" + source.id + "] " + oneLine(source.title)
+        + "\n" + source.url + "\n" + label + "（搜索节选）\n" + text).join("\n\n"))].join("\n\n");
 }
