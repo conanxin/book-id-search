@@ -1,6 +1,13 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Research essays, translated credits and duplicate reviews
+## Current — 2026-12-17 — Literary review evidence and page checks
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P11` follows unmerged drafts #86–#94. No merge or deployment.
+- The new-book screen failed. Over 72 fresh positions, provisional positive candidates rose from 10 to 11, but selections stayed at 9 across three of six titles. One positive replaced another. Only two negatives. No human validation.
+- Archived replay over 388 positions added ten positive candidates and excluded one retail listing. Two separate selector calls on development searches returned three positions apiece. Ten of fourteen sampled pages had substantive text matching excerpts.
+- Native 959/959 across 12 files, API/Web builds and experiment type check passed. Existing root-suite issues remain. See [P11 results and limitations](../experiments/book-review-quality-v10/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Research essays, translated credits and duplicate reviews
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P10` builds on unmerged drafts #86–#93. No merge or deployment.
 - Strict reviews recognize work-linked short credits and focused research essays, exclude compilations and keep the first likely copy in selection order. All source cards remain available.
