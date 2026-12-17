@@ -1,6 +1,14 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-11-29 — Field comparison candidate; quality gate not passed
+## Current — 2026-12-17 — Distinguish essays from recommendation collections
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P6` continues draft #89 with #86–#88. No merge or deployment.
+- Replaying 67 development sources removed three known false positives at the guard while retaining all six prior final IDs. The first 33 new sources had four additional eligible positives but no final gain.
+- A separate frozen reading-headline fix recovered one known case, then one new selected review in a 24-source confirmation. Eight of nine provisional positives were still missed. Same-assistant labels await human review. The narrow improvement does not establish release quality.
+- Native 285/285 tests across seven files and API build passed. Exact published CI is tracked in the PR. Previous root-suite problems remain unresolved.
+- [P6 methods, results and raw catalog audit](../experiments/book-review-quality-v5/README.md).
+
+## Historical development — 2026-11-29 — Field comparison candidate; quality gate not passed
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P5`; continues unmerged PR #88, including #86/#87. No merge or deployment.
 - Source-corroborated catalog title/author hints recover four final candidates in the known P4 development captures; raw catalog fields, public literal clues, prompts and all sources remain intact.
