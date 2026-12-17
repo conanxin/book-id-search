@@ -1,0 +1,180 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P6B",
+  "protocol_sha256": "5efe3cb8379b70b6667613237645afa06b2ba0780e6a18649f42b503a99449a4",
+  "native_capture_commit": "3d896e477b596e5300425f79eee0cbda18bcd520",
+  "public_freeze_commit": "dced8f7524f2e8e3fcf80d84075388e2715ecc84",
+  "shared_freeze_tree": "924906b7b64ff05bcaf56c99c1c8dcbdaa70295a",
+  "started_at": "2026-12-17T00:56:18.781437+00:00",
+  "finished_at": "2026-12-17T00:57:21.771073+00:00",
+  "automatic_retries": 0,
+  "production_writes": 0,
+  "captures": [
+    {
+      "task": "P6B-B1",
+      "status": "INSUFFICIENT_SOURCES",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 0,
+        "page_fetch_calls": 0,
+        "search_latency_ms": 32074,
+        "selection_latency_ms": 1301
+      },
+      "catalog_matches_frozen": true,
+      "capture_sha256": "69027ce456dfada2ec720572d56bfe40ed2b5c3d9e38eb45a816df16f6c1c918",
+      "web_search": 5,
+      "sources": 12,
+      "client_sources": 38
+    },
+    {
+      "task": "P6B-B2",
+      "status": "STRUCTURAL_PASS_REVIEW_PENDING",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 0,
+        "page_fetch_calls": 0,
+        "search_latency_ms": 23839,
+        "selection_latency_ms": 1680
+      },
+      "catalog_matches_frozen": true,
+      "capture_sha256": "abc32477bd8408419c1827040f3a1048079e64cc14f80155c3f81b74fcdb210c",
+      "web_search": 4,
+      "sources": 12,
+      "client_sources": 39
+    }
+  ],
+  "scope": "Two unseen catalog works after one targeted change. The 100 sources from P4/P5/first P6 form development data for this comparison.",
+  "annotation_status": "assistant-provisional / human-review-pending",
+  "classification_by_stage": {
+    "P6_first": "NO_FINAL_GAIN",
+    "P6B": "PROVISIONAL_NARROW_SCREEN_PASS",
+    "release": "NOT_ESTABLISHED"
+  },
+  "summaries": [
+    {
+      "group": "development",
+      "before_guard": {
+        "total": 100,
+        "judged": 79,
+        "excluded": 21,
+        "tp": 18,
+        "fp": 0,
+        "tn": 21,
+        "fn": 40,
+        "precision": 1,
+        "recall": 0.3103448275862069,
+        "falsePositiveRate": 0
+      },
+      "after_guard": {
+        "total": 100,
+        "judged": 79,
+        "excluded": 21,
+        "tp": 19,
+        "fp": 0,
+        "tn": 21,
+        "fn": 39,
+        "precision": 1,
+        "recall": 0.3275862068965517,
+        "falsePositiveRate": 0
+      },
+      "before_final": {
+        "total": 100,
+        "judged": 79,
+        "excluded": 21,
+        "tp": 9,
+        "fp": 0,
+        "tn": 21,
+        "fn": 49,
+        "precision": 1,
+        "recall": 0.15517241379310345,
+        "falsePositiveRate": 0
+      },
+      "after_final": {
+        "total": 100,
+        "judged": 79,
+        "excluded": 21,
+        "tp": 10,
+        "fp": 0,
+        "tn": 21,
+        "fn": 48,
+        "precision": 1,
+        "recall": 0.1724137931034483,
+        "falsePositiveRate": 0
+      }
+    },
+    {
+      "group": "confirmation",
+      "before_guard": {
+        "total": 24,
+        "judged": 19,
+        "excluded": 5,
+        "tp": 0,
+        "fp": 0,
+        "tn": 10,
+        "fn": 9,
+        "precision": null,
+        "recall": 0,
+        "falsePositiveRate": 0
+      },
+      "after_guard": {
+        "total": 24,
+        "judged": 19,
+        "excluded": 5,
+        "tp": 1,
+        "fp": 0,
+        "tn": 10,
+        "fn": 8,
+        "precision": 1,
+        "recall": 0.1111111111111111,
+        "falsePositiveRate": 0
+      },
+      "before_final": {
+        "total": 24,
+        "judged": 19,
+        "excluded": 5,
+        "tp": 0,
+        "fp": 0,
+        "tn": 10,
+        "fn": 9,
+        "precision": null,
+        "recall": 0,
+        "falsePositiveRate": 0
+      },
+      "after_final": {
+        "total": 24,
+        "judged": 19,
+        "excluded": 5,
+        "tp": 1,
+        "fp": 0,
+        "tn": 10,
+        "fn": 8,
+        "precision": 1,
+        "recall": 0.1111111111111111,
+        "falsePositiveRate": 0
+      }
+    }
+  ],
+  "changes": [
+    {
+      "task": "P6-B1",
+      "group": "development",
+      "id": "W1",
+      "label": "yes",
+      "selected": true,
+      "before": false,
+      "after": true
+    },
+    {
+      "task": "P6B-B2",
+      "group": "confirmation",
+      "id": "W12",
+      "label": "yes",
+      "selected": true,
+      "before": false,
+      "after": true
+    }
+  ]
+}

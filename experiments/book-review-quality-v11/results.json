@@ -1,0 +1,1455 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P12",
+  "unique_inputs": 72,
+  "summary": {
+    "batches": 6,
+    "sources": 72,
+    "returned": {
+      "yes": 66,
+      "no": 3,
+      "uncertain": 3
+    },
+    "P11": {
+      "selected": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 15,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 4,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P12": {
+      "selected": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 16,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 1,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 1,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "tasks": [
+    {
+      "task": "P12-B1",
+      "capture_sha256": "ac9bea7e3e35be3c8e515dec5739edd975ad2bbf93cf8a9a806f165c7f45da46",
+      "P11": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P12": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "48982e2bf7fbeb261ad2f00184225fc835e5f80bf88d9f09679afe1133bbeb34",
+          "title": "如何评价小说《远大前程》?",
+          "url": "https://www.xunmei365.com/ask/3484396.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "3e2bb8aaee568d120e1b9e2c28ec3fd8fc27d8a6ce69cb1eaf659216387d69af",
+          "title": "远大前程",
+          "url": "https://www.dedao.cn/ebook/reviews?id=5kMLgX2vKGy7x5M8YRoDQbLgqkEeAw275Q50BNn2r6ljVPO1mX9ad4JZpzZn1Rbe",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "79b357dcd89018f7fb4428139d99a14a30b2961c70ab020025abda0eca5e887c",
+          "title": "五月好书推荐——《远大前程》",
+          "url": "https://cuktwxxzx.cukm.edu.cn/dzfw/hstj/webinfo/2025/05/1747727883016628.htm",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "98804649d9db522aa4f52c472b9a5db09303d045bb501bb3de7f0ac5428606f1",
+          "title": "狄更斯《遠大前程》讀後感",
+          "url": "https://kknews.cc/zh-tw/n/636n6gl.amp",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c3e0333e0f3a7b04964b79b0c08234e730413ccd2652d30898c045d3c17efba4",
+          "title": "窥透人性的心见——读狄更斯《远大前程》有感",
+          "url": "https://news.sdust.edu.cn/info/1009/77541.htm",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "0cefc5c1935ea9171aba3e2d56198a775e582b058b54a18d00fea05c60f4668a",
+          "title": "看《远大前程》 悟人生道理",
+          "url": "https://article.xuexi.cn/articles/index.html?art_id=6612231564489326468",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "d98f7b3d97e8ab0537958354b3fe9ac946cd1a66da6ccad9884ee3d99011de84",
+          "title": "书香《远大前程》,请每个追逐梦想的人读一读",
+          "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_0175fd6b89038552&faker=1",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "dd83f8b0707177607029ce9e6059ddaf1d4290acd1336c457667a14159d5ddbe",
+          "title": "远大前程(第5级)(书虫·牛津英汉双语读物)",
+          "url": "https://i.unistudy.top/reviewsController/detail/27274",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "baa93b8cdef99f28b23f98b2d6ba1181e8493f07b2450f596edaff90bcf92f0c",
+          "title": "幻影过后,人还剩下什么——读《远大前程》",
+          "url": "https://www3.jianshu.com/p/cd58b38c8fdc",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "4b29897e390122bf99273cb6af3bad9ed678f349d24adabd86043ba369f500aa",
+          "title": "狄更斯:醒世小说家与“理想现实主义”",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0907/c404091-31851565.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "be5b7cba7f58446f712fb2f4a99dd4756aba2479b60486c7cd7c446bcf715594",
+          "title": "《遠大前程》讀後感",
+          "url": "https://www.mingyanjiaju.org/zuowen/yingyongwen/dhg/2336060.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "48196d2c80e5b995ac018b3d68a25f4cf9273510bf5f0741ec52619a20739a1e",
+          "title": "《远大前程》的优秀读后感",
+          "url": "https://m.ruiwen.com/duhougan/3777404.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "远大前程 狄更斯 书评",
+        "《远大前程》读后感 查尔斯·狄更斯 豆瓣",
+        "远大前程 文学评论 研究 论文 狄更斯 皮普 阶级",
+        "Great Expectations criticism novel review modern classic analysis"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P12-B2",
+      "capture_sha256": "5ba52cd10271c5f71ffe98be7cd6f54c1b246d0feb04a5cfc5fa3d3176fe10a2",
+      "P11": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P12": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "e4021e5c163423cb2e1da6eee103b427be7213a2e8f516351cf34221e0f41ab9",
+          "title": "书评 它的厚重,抵御住了时间的风化",
+          "url": "https://www.shobserver.cn/staticsg/res/html/web/newsDetail.html?id=16746",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "64b6c607596f8f5f2f2567548892a82b4a7cbe1061ae2b276d0361975bd06543",
+          "title": "人心的史诗和颂歌——《悲惨世界》整本阅读",
+          "url": "https://blog.sina.cn/dpool/blog/s/blog_62f7617b0102yvja.html?md=gd",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "976e374bd2d7078ce0a531ff9a812e4ed287ac4a167475a71730e2c32781a180",
+          "title": "A Review of Bewilderness by Karen Tucker",
+          "url": "https://waxwingmag.org/items/issue25/58_Campbell-A-Review-of-Bewilderness.php",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "bfd09249fcd5c15c44309243bc9872c3990ad75c6f6deba1358902fc8dec74df",
+          "title": "投稿書評電子書-悲慘世界",
+          "url": "https://youth.books.com.tw/articles/438883",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0c5d9d055e74ac9f5b41fe3658f583dcfaef623658f2b49a0ec3811af9ebc590",
+          "title": "《悲惨世界》读后感2000字",
+          "url": "https://www.hujiang.com/c/wdmxyyzw/p1030249",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "dee392a38e77b38046be08da140033a246401e0dce0b7b60925a9acacc946df1",
+          "title": "《悲慘世界》讀後感·書評",
+          "url": "http://www.xuoda.com/wgwx/zpj/yuguo/bcsj/567.htm",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "a9cb232f097438bcbdaa9ec3e4176c6fccf67e0c14d4d806eb3fb49977d7c16a",
+          "title": "悲惨世界",
+          "url": "https://readingants.com/zh/books/les-miserables.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "dd1102d6a127011178fd3f9f0833232e7e38276ee663e85b25d7f6af85546063",
+          "title": "雨果:悲慘世界,一本為了激起慈善精神而寫的書",
+          "url": "http://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/476458/gordon-flanders%E9%A6%96%E8%AB%87%E8%88%8A%E4%BD%9C%E8%A2%AB%E5%BC%B5%E9%A6%B3%E8%B1%AA%E7%96%91%E6%8A%84%E8%A5%B2-%E5%81%9A%E8%8F%AF%E6%AD%8C%E7%B4%8D%E6%89%8B%E8%A6%81%E6%85%A3%E8%A2%AB%E6%94%B9%E8%A9%9E",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "93550452a0ae511255248d162cf9ac15fa5a5d522c100e1b5dbd5147e3f07f67",
+          "title": "一块面包,十九年苦役,读懂沙威与芳汀,才算看懂《悲惨世界》",
+          "url": "https://www.toutiao.com/article/7706736802324808230",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "71ad80bd310b6dff1443624e18730cf34be78fadb9fa321d462ad84e28d22d7f",
+          "title": "以善抗恶,行得通吗? ——读长篇小说《悲惨世界》有感",
+          "url": "https://www.wyzxwk.com/Article/zatan/2022/06/456904.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "24d945033181d112897fd682a46c5f0a41cc0b44fb9891a259c9b96480fafe81",
+          "title": "世道凶险,我要善良——《《悲惨世界》读后感",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=c400d7cff79d35d3051ad4c0",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "61af71e385b402628edae0c3f41b4f1181b493ddf6bb949fc5f6cb50e2b4a274",
+          "title": "《悲惨世界》的读书心得",
+          "url": "https://www.cankaozuowen.com/duhougan/763383.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "悲惨世界 维克多·雨果 奇异堡改写 书评",
+        "《悲惨世界》读后感 评价 奇异堡",
+        "奇异堡 改写 悲惨世界 童书 评价",
+        "\"奇异堡\" 悲惨世界 书评 出版社"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P12-B3",
+      "capture_sha256": "0f5196b8a5e111c93143da2edb817aa130949264a6e51fb89f4315974290e83f",
+      "P11": {
+        "candidates": [
+          "W1",
+          "W10"
+        ],
+        "model": [
+          "W1",
+          "W10"
+        ],
+        "final": [
+          "W1",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P12": {
+        "candidates": [
+          "W1",
+          "W10"
+        ],
+        "model": [
+          "W1",
+          "W10"
+        ],
+        "final": [
+          "W1",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "6dd44672956f8dd37ea09b72effed2c6669103cc103a383a4f44520ee4de7992",
+          "title": "读托尔斯泰的《战争与和平》",
+          "url": "http://foreignliterature.cass.cn/wxgh/wxgh_3/202103/t20210324_5792633.html",
+          "P11": {
+            "eligible": true,
+            "selected": true
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "bef9986a5c0fff7bef236b1cab55b07fe28242ee57582010a059e2212ae19e84",
+          "title": "以爱为炬,照见和平",
+          "url": "https://world.people.com.cn/n1/2025/0808/c1002-40538356.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "3d1c118f4c9326d5a3609c1ae7632988a36247eebbd9927da532566c198c93ea",
+          "title": "以爱为炬,照见和平",
+          "url": "https://reader.gmw.cn/2025-08/08/content_38206405.htm",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "3e0457b3443b4e7321585afecc4a6dc8bb5ad9d233cd1d0dc4450e669301886b",
+          "title": "战争与和平解析",
+          "url": "https://baike.baidu.com/planet/issue?issueId=12172428",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "22694f223c00d9879feca76316a645f3d93e0c1b0d32bca3cc38395249f45db1",
+          "title": "《战争与和平》魅力永恒",
+          "url": "https://www.people.com.cn/24hour/n/2013/0519/c25408-21530865.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "041b996f01f358651c03cd41d9028747a58a52da6388b47acc8a2fc118380a95",
+          "title": "《战争与和平》:人民战争的英雄史诗",
+          "url": "https://www.peopleweekly.cn/html/2022/hongsewenhua_0525/127359.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "45305c3b562331de2d709f92f5964cdc959e5181b0bdd2b7096ade3a7ee0a4d3",
+          "title": "恢 弘 的 画 卷——读《战争与和平》有感",
+          "url": "https://jxzyxyb.ihwrm.com/index/article/articleinfo.html?doc_id=2421551",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "51f11288cc835053fe67bf8361f651bbcd7c6c8edf529e75b3fda31c6776031b",
+          "title": "《战争与和平》读后感",
+          "url": "http://qqherbq.hljcourt.gov.cn/public/detail.php?id=26431",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "1add6f011d2488b7fd7553df393a55bac1786426136d58b2d1bf86adabccac7e",
+          "title": "《战争与和平》简析",
+          "url": "http://m.zuojiawang.com/pinglun/74287.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "36ff2f19cbb3985fa248f68780649eda862de7c3571cdbb32464540c0ca7620d",
+          "title": "《战争与和平》的书评",
+          "url": "https://blog.sina.com.cn/s/blog_7c6593dd0100wm2t.html",
+          "P11": {
+            "eligible": true,
+            "selected": true
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "29e59016f2123fc492cbd862f6545d7025d97c07502ea63e94a53e07fc3e9fcc",
+          "title": "War and Peace Helps Us Read History",
+          "url": "https://www.usni.org/magazines/proceedings/2018/august/war-and-peace-helps-us-read-history",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "e221b7a4910194bb7fbcfcf315ddcd3bcc9c1e4ebae9c494423d33a25d0b42b0",
+          "title": "War and Peace",
+          "url": "https://kindredowl.com/reviews/book_war-and-peace_1869",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《战争与和平》托尔斯泰 书评 评析",
+        "War and Peace Tolstoy review criticism analysis",
+        "《战争与和平》 学术论文 研究 评述 外国文学研究",
+        "War and Peace scholarly criticism \"On War and Peace\" essay structure philosophical digression criticism"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P12-B4",
+      "capture_sha256": "d3e3b98ffe185cdbffa1b1a197aa2ad1340a68898d88f56d77ff8b7dde90ca6e",
+      "P11": {
+        "candidates": [
+          "W11"
+        ],
+        "model": [
+          "W11",
+          "W4",
+          "W12",
+          "W6"
+        ],
+        "final": [
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P12": {
+        "candidates": [
+          "W11"
+        ],
+        "model": [
+          "W11",
+          "W4",
+          "W12",
+          "W6"
+        ],
+        "final": [
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "fc6443868df5384432f1ff205d073f200ea12bb0f357a73df5371127347bdc7a",
+          "title": "杨扬:像白杨树那样伫立着丨凤凰书评",
+          "url": "https://www.peopleapp.com/rmharticle/30020810804",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "9d98a0c3309c06c197f4485ab18caccc7471ce3d0b942279fd298636abb8e889",
+          "title": "茅盾:像白杨树那样伫立着",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0329/c404064-32063295.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "4d3eb1873f4504ff661c41706096c4c80e689a8be7664f2b98bee04c8a865a75",
+          "title": "作为畅销书的《子夜》与1930年代的读者趣味",
+          "url": "https://www.chinawriter.com.cn/n1/2017/1128/c404063-29672714.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "991369db8371b07b586a7a19ca841d6308943dfe253c86206ca79639b6c54878",
+          "title": "茅盾的民族主义与《子夜》的叙述伦理",
+          "url": "https://www.cssn.cn/wx/wx_zgxddwx/202208/t20220802_5443000.shtml",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "92eb958b509d32ee65d71da97c8a50856c30e13e188a27cd71a9fecfd64d0c82",
+          "title": "茅盾与20世纪中国文学 杨 扬 2026年01月28日 来源:文艺报",
+          "url": "https://wyb.chinawriter.com.cn/Pad/content/202601/28/content82598.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "1c2ec0aee39e66fd6722f3e183653e478529fa1200190ffbbc6f7fc1febd9884",
+          "title": "《子夜》解读九十年",
+          "url": "https://epaper.gmw.cn/gmrb/html/2023-01/06/nw.D110000gmrb_20230106_1-16.htm",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "9901f2efa6ccc61cb64b5f7c8c460301289ef8ccd0edb2546312b00ad05611ed",
+          "title": "《子夜》",
+          "url": "http://www.sss.net.cn/114004/1182.aspx",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "58ab48bc0e0b0c74226642a936fa36563fb3bdf68474f28b52ae892199df87e9",
+          "title": "《子夜》的史诗性品格及影响",
+          "url": "https://www.chinawriter.com.cn/n1/2023/0906/c404063-40071389.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "51fc7849900ba774a9d19249917cfb436ee97c95dd7a05e6791ff07ec5173698",
+          "title": "《子夜》出版90周年与史诗性创作",
+          "url": "https://m.gmw.cn/baijia/2023-02/15/36366785.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "daf7f9f48abdd0d1090981145f6c17f913b1bd7e5cf5724f4bfa8ac63a70066d",
+          "title": "《子夜》解读九十年",
+          "url": "https://m.gmw.cn/baijia/2023-01/06/36281864.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "2decd3eb26832144c974b06aed9442cbe88f65199e58754a715b8805e4cf3062",
+          "title": "中国现代长篇工人运动小说的杰作——重评《子夜》对工人运动的书写",
+          "url": "https://xbgjxt.swu.edu.cn/article/doi/10.13718/j.cnki.xdsk.2020.05.015",
+          "P11": {
+            "eligible": true,
+            "selected": true
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "d4db760e37641dad9a49211e10bb705a3328a581cfc49aa55333cfae6fa85b72",
+          "title": "人性视野中的《子夜》新论",
+          "url": "https://sdsdwkxb.cnu.edu.cn/gkll/2020n/2021d1q_d42c5c55bed94493a9d317bd5bc85b0b/65988feac7814fdabcd955c8da70d4e0.htm",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "茅盾 子夜 书评 研究 评论",
+        "《子夜》茅盾 小说 评论 赏析 论文"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P12-B5",
+      "capture_sha256": "6a27385dac9f10adf46523386e75f80b746dac1b0489da508f30697b2d7b1b2e",
+      "P11": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W7",
+          "W9",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W3",
+          "W12",
+          "W6"
+        ],
+        "final": [
+          "W3",
+          "W12",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P12": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W7",
+          "W9",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W3",
+          "W12",
+          "W6"
+        ],
+        "final": [
+          "W3",
+          "W12",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "6cc2b56b5eebac27e3d571924c825175b25911dd3830af39a13178f7487137de",
+          "title": "睢宁法院读书分享会 在《平凡的世界》体悟不平凡",
+          "url": "https://xzzy.xzfy.gov.cn/article/detail/2023/08/id/7492870.shtml",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "b6afec73dc0b9d4746e4682c745db9ecfc5d37797dcafcd84d5856d6da2cd4c8",
+          "title": "燃烧的永恒:《平凡的世界》与路遥的殉道式写作",
+          "url": "https://tag.chinawriter.com.cn/member/yjl0823/viewarchives_824467.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "cf357e9f93783e3fa63705613f9d93756dbac4bf55fce6e0876a717b9d43bd91",
+          "title": "黄土地的壮丽史诗——读路遥的《平凡的世界》",
+          "url": "https://news.gmw.cn/2017-03/14/content_23960875.htm",
+          "P11": {
+            "eligible": true,
+            "selected": true
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "741a15f31756d9126e3bc6216c48aaceeb6126c7e0faddf560cdeff273296862",
+          "title": "“书香政协·悦读分享”第一期 路遥——《平凡的世界》",
+          "url": "https://zx.zxy.hunanzx.gov.cn/szxapp/5/74/5279/content_760574.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "049cadf6b0ca40ea5140f2aff0677859452f2ab8c7d5cee7afc701a4052c2e84",
+          "title": "一部永恒的教科書——《平凡的世界》(作者:張峰青)",
+          "url": "https://big5.cctv.com/gate/big5/www.cctv.cn/science/special/C15769/20060721/103984.shtml",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "48994319c82dc62024695b4258a351b8762883fd2e6bc1ea034735b36f1db205",
+          "title": "人生可以平凡,但绝不能平庸——读《平凡的世界》有感",
+          "url": "https://www.syzx.gov.cn/releaseCms/dynamicArticle.do?siteCode=SYSZX&selfSiteSiteId=165519234649244&columnLogicId=16551923464928&navigationSiteId=165519234649244&isWap=0&logicId=168923312730237",
+          "P11": {
+            "eligible": true,
+            "selected": true
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "3bea59cae71ca72e3e90cbc24cd5423469cf7c9daf46e18b77b598d1715e1d7a",
+          "title": "检苑心笺刘奕莹:读懂平凡 奔赴不凡——读《平凡的世界》有感",
+          "url": "https://www.yingkou.jcy.gov.cn/jcwh/202606/t20260629_7794757.shtml",
+          "P11": {
+            "eligible": true,
+            "selected": false
+          },
+          "P12": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "5ad24a2dde3fd963894179da4781fd4f6d141892b6d74c4fb7be1698b95c3f6c",
+          "title": "感悟路遥《平凡的世界》",
+          "url": "https://www.ccdi.gov.cn/shudan/hdjl_sd/201503/t20150313_160255.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "ecd1db6763361a3a73f1f794b6db717265186bee8af407e39f5b6135dcbf37ce",
+          "title": "读《平凡的世界》有感",
+          "url": "https://jxjd.hljjcy.gov.cn/jcdt/202607/t20260709_7812459.shtml",
+          "P11": {
+            "eligible": true,
+            "selected": false
+          },
+          "P12": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "95ed2700da6d23db33b9e901b6fbc0dc789e4777d4dcebde2de331d7f3c71e23",
+          "title": "【书香外事】平凡的世界》读后感",
+          "url": "https://wqb.hunan.gov.cn/wqb/tslm/jgjs/202009/t20200915_13731333.html",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "6a0820ed942f46b36a73be6933edc7225cb6107907dc4eeedec9feeba4dbc1e5",
+          "title": "《平凡的世界》读后感(一)",
+          "url": "https://slt.ah.gov.cn/tsdw/shhhdglj/wmcj/122835361.html",
+          "P11": {
+            "eligible": true,
+            "selected": false
+          },
+          "P12": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "e388b11b4b46ec73231b3621179a45433dc97dd265f4171f298b7d6f71f73d8d",
+          "title": "在平凡中铸就伟大——读《平凡的世界》有感(张叙)",
+          "url": "https://tyxy.cdu.edu.cn/info/1024/8057.htm",
+          "P11": {
+            "eligible": true,
+            "selected": true
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《平凡的世界》路遥 书评 评价",
+        "平凡的世界 路遥 读后感 文学评论",
+        "《平凡的世界》 文学评论 研究 现实主义 茅盾文学奖 论文",
+        "路遥 平凡的世界 人物塑造 艺术特色 评析"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P12-B6",
+      "capture_sha256": "9eb7e246fc45afe145452a03ab6592b9e05f3f6bd948506dd2ddba4329c9299d",
+      "P11": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W6",
+          "W7",
+          "W8",
+          "W9"
+        ],
+        "model": [
+          "W8",
+          "W5",
+          "W7",
+          "W2"
+        ],
+        "final": [
+          "W8",
+          "W5",
+          "W7",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P12": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W6",
+          "W7",
+          "W8",
+          "W9"
+        ],
+        "model": [
+          "W8",
+          "W5",
+          "W7",
+          "W2"
+        ],
+        "final": [
+          "W8",
+          "W5",
+          "W7",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "f83852a240cf59bfa90814aa4af45cc8bc394a9e850ab1f4be03131103d8a4d5",
+          "title": "“杏林书香”名师导读之好书推荐第一百二十七期——《许三观卖血记》",
+          "url": "https://yxy.hpu.edu.cn/info/10499/89977.htm",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "f796646dcbc2acef195977b4e455322e478afb9db53dbe45001de9c7e3a33209",
+          "title": "血肉之间见温度 时代前行有微光 ——《许三观卖血记》读后感",
+          "url": "https://cinic.org.cn/zgzz/qy/1659921.html",
+          "P11": {
+            "eligible": true,
+            "selected": true
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "2df03462f4b88106fe87f889d340fcc353b0a4ec0613c4edfeab937040df1a49",
+          "title": "阳光书屋丨本期推荐余华—《许三观卖血记》",
+          "url": "https://www.peopleapp.com/rmharticle/30028832237",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "9e9a4429edba867feba46ad407ef070ab4b6b9cd51fd4e08d5adcae6f07b2f43",
+          "title": "[阳光漫评]《许三观卖血记》——苦难中的光辉",
+          "url": "https://54shine.neepu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1227&wbnewsid=121880",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "d25b9f344ca6a447b613c155bb537e1c2bab4726076912d72d01a1471ccbe915",
+          "title": "普通人的平等观 ——读《许三观卖血记》有感",
+          "url": "https://zhongwen.hytc.edu.cn/info/1048/16905.htm",
+          "P11": {
+            "eligible": true,
+            "selected": true
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "4ad07c2f4ab660f0c3cb5532fa88621e7a22dff90d1e848aeff37a6f94d05c69",
+          "title": "读《许三观卖血记》有感",
+          "url": "https://glj.guizhou.gov.cn/glzz/gyglglj/xwzx_5377765/xywh/202211/t20221110_77077049.html",
+          "P11": {
+            "eligible": true,
+            "selected": false
+          },
+          "P12": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "3e86b528d792ba949bcc48ec486f55fedbf287868818d3fa6bc8f46be02da3f1",
+          "title": "[读者园地]一曲温暖的苦涩之歌——读《许三观卖血记》有感(2022年第6期,总第109期)",
+          "url": "https://lib.hbuas.edu.cn/info/1221/1912.htm",
+          "P11": {
+            "eligible": true,
+            "selected": true
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "a8f13dca3b7155d29abf3f20c73a4d86b884d8c8f9102c060876d7ceaa8f0954",
+          "title": "先锋的白驹——重读《许三观卖血记》",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0923/c429811-31367269.html",
+          "P11": {
+            "eligible": true,
+            "selected": true
+          },
+          "P12": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "784fdaed58cea187554007bfd091ae11475417cd9bc1e68522129e264e6ccd7c",
+          "title": "重读余华《许三观卖血记》:先锋的白驹",
+          "url": "https://www.chinawriter.com.cn/GB/n1/2019/0920/c404030-31364738.html",
+          "P11": {
+            "eligible": true,
+            "selected": false
+          },
+          "P12": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "175abbc8fcc18ed75aacbb2410a9399cf0ff1fafb962bd0140008c511410368b",
+          "title": "每周一书 《许三观卖血记》:面对生活的狂风暴雨 善良的底色如此可贵",
+          "url": "https://cqtl.cn/news/detail/99925086?columnId=20030",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "546980ee7408c3ac621c24179820225b072c87a08849e6b765be313e002a9324",
+          "title": "《许三观卖血记》:用幽默的笔调,反思人生的荒诞",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=91d7722a64e6024fb11e1f36",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "40e8b5fa3480176763ea19f235036a0a79d1db8727d64472fc29f7b88d8579fe",
+          "title": "疯狂卖血的他,到底图什么呢?",
+          "url": "https://www.peopleapp.com/rmharticle/30028313283",
+          "P11": {
+            "eligible": false,
+            "selected": false
+          },
+          "P12": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "许三观卖血记 余华 书评",
+        "《许三观卖血记》 评论 解读 余华",
+        "余华 许三观卖血记 文学评论 论文 研究 先锋派 小说",
+        "许三观卖血记 豆瓣 读书短评 书评"
+      ],
+      "search_calls": 4
+    }
+  ]
+}
