@@ -21,3 +21,23 @@ describe("reordered review titles", () => {
     expect(distinctReviewIds(["W1","W2"],[{...one,excerpt},{...two,excerpt}])).toHaveLength(2);
   });
 });
+
+describe("syndicated commentary across publishers", () => {
+  const body = Array.from({length:650},(_,i)=>String.fromCodePoint(0x5000+i)).join("");
+  const x = { id:"W1", title:"王海《雪原》：沉默、回响与河流", url:"https://one.test/a", excerpt:"甲报。" + body };
+  const y = { ...x, id:"W2", url:"https://two.test/b", excerpt:"乙报。" + body + "。原文刊载" };
+  it.each(["文学评论 | ","【文艺讲坛】","张帆：",""])("recognizes a shared headline after %s",prefix=>{
+    const src = [x,{...y,title:prefix+y.title.replace("：","")}];
+    expect(distinctReviewIds(["W2","W1"],src)).toEqual(["W2"]);
+    expect(distinctReviewIds(["W1","W2"],src)).toEqual(["W1"]);
+  });
+  it.each([{title:y.title.replace("河流","山川")},{title:y.title.replace("雪原","河谷")},
+    {excerpt:y.excerpt+"不同的文章".repeat(60)},{excerpt:y.excerpt.slice(0,440)}])("keeps unrelated material %#",part=>{
+    expect(distinctReviewIds(["W1","W2"],[x,{...y,...part}])).toHaveLength(2);
+  });
+  it("does not collapse independent essays sharing a long quotation or generic title",()=>{
+    for (const [title,passage] of [[x.title,"“"+body+"”"],["《雪原》读后感",body]]) {
+      expect(distinctReviewIds(["W1","W2"],[{...x,title,excerpt:passage+"甲评"},{...y,title,excerpt:passage+"乙评"}])).toHaveLength(2);
+    }
+  });
+});

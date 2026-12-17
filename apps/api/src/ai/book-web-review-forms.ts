@@ -13,3 +13,17 @@ const forms = new Map(pairs.map(pair => [pair[0], pair[1]]));
 export function comparisonText(value: string): string {
   return value.replace(/讀後/gu, "读后").replace(/\p{Script=Han}/gu, ch => forms.get(ch) ?? ch);
 }
+
+// Treat a missing middle dot as typography only inside an entire quoted
+// translated title. Never strip punctuation from prose, author names or URLs.
+export function alignedWorkTitle(text: string, target: string): string {
+  const dotted = /^[\p{Script=Han}]{1,9}(?:[·•・][\p{Script=Han}]{1,9}){1,2}$/u;
+  const plain = /^[\p{Script=Han}]{2,18}$/u;
+  const key = (s: string) => s.replace(/[·•・]/gu, "");
+  if (!dotted.test(target) && !plain.test(target)) return text;
+  return text.replace(/《([^《》\n]+)》/gu, (whole, inner: string) => {
+    const name = inner.trim().replace(/ *([·•・]) */gu, "$1");
+    if (!((dotted.test(name) && plain.test(target)) || (plain.test(name) && dotted.test(target)))) return whole;
+    return key(name) === key(target) ? "《" + target + "》" : whole;
+  });
+}

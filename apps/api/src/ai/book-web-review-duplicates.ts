@@ -35,10 +35,29 @@ function readingTitle(title: string): string | undefined {
   if (rest.length >= 8) return frames[0][1] + "|" + rest;
 }
 
+// A syndicated version may add a short column label or byline to the
+// same headline. Require a single quoted work plus a substantial common
+// subtitle and an almost complete body match outside long quotations.
+function syndicationKey(title: string): string | undefined {
+  const frames = [...title.matchAll(/《([^《》]+)》/gu)];
+  if (frames.length !== 1) return;
+  const rest = title.replace(/^(?:【[^【】《》]{2,16}】|文学评论|文学批评|文艺评论|[\p{Script=Han}]{2,4}:)/u, "")
+    .replace(frames[0][0], "").replace(/[^\p{L}\p{N}]/gu, "");
+  if (rest.length >= 8) return frames[0][1] + "|" + rest;
+}
+function syndicated(a: string, b: string): boolean {
+  const clean = (s: string) => s.replace(/[“「『"][^”」』"]{64,}[”」』"]/gu, "").replace(/[^\p{L}\p{N}]/gu, "");
+  const x = clean(a), y = clean(b);
+  const width = Math.max(480, Math.ceil(0.82 * Math.max(x.length, y.length)));
+  return sharesPassage(x, y, width, 80);
+}
+
 function likelySameArticle(a: Source, b: Source): boolean {
   const title = compact(a.title);
   const other = compact(b.title);
   const body = (s: Source) => compact(s.excerpt).replace(compact(s.title), "");
+  const common = syndicationKey(title);
+  if (common && common === syndicationKey(other) && syndicated(body(a), body(b))) return true;
   if (title !== other) {
     const key = readingTitle(title);
     if (!key || key !== readingTitle(other)) return false;

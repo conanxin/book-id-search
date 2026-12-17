@@ -1,6 +1,6 @@
-import { comparisonText } from "./book-web-review-forms.js";
+import { alignedWorkTitle, comparisonText } from "./book-web-review-forms.js";
 import { workForms, pairedCredit, attributedSurname, framedYear } from "./book-web-review-identity.js";
-import { criticalReading, interpretedWork } from "./book-web-review-argument.js";
+import { criticalReading, interpretedWork, literaryReading } from "./book-web-review-argument.js";
 import { deriveBookWebSourceClues, type BookWebSourceClues } from "./book-web-source-clues.js";
 
 type Book = { title: string; author: string; isbn: string };
@@ -16,6 +16,22 @@ export interface BookReviewCandidateEvidence {
   genre: { reviewTextSeen: boolean; nonReviewTextSeen: boolean };
   edition: { isbnText: BookWebSourceClues["isbn"] };
   eligible: boolean;
+}
+
+// Disallow a competing explicit attribution for the same Chinese title.
+// The catalog author may only have appeared as a reviewer or in a comparison.
+function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]): boolean {
+  const credit = credits[0];
+  if (credits.length !== 1 || credit.fromMetadata || !/^[\p{Script=Han}]{2,4}$/u.test(credit.text)) return false;
+  const explicit = /(?:^|[\s:。!?;,—-])(?:作者|作家|诗人|原著作者|小说家)\s*:?\s*([\p{Script=Han}]{2,4}?)(?:的|著|所著|创作的|的小说)?《》|《》(?:的作者是|原著作者:|作者:)\s*([\p{Script=Han}]{2,4})(?=$|[\s:。!?;,—-])/gu;
+  for (const m of (heading + "\n" + excerpt).matchAll(explicit)) {
+    const name = m[1] ?? m[2];
+    if (!name || /^(?:通过|借助|借用|结合|评价|所说|读过|分析|提到|重读|介绍|围绕|从|认为|针对|评论|点评|笔下|曾在|选择|阅读|谈到|阐释|解读|引用|讨论|对比)$/u.test(name)) continue;
+    if (name !== credit.text && !name.endsWith(credit.text)) return true;
+  }
+  const named = /^(?:重读|再读|评|读|论)?([\p{Script=Han}]{2,4}?)(?:的|所著|著)《》/u.exec(heading);
+  return !!named && named[1] !== credit.text && !named[1].endsWith(credit.text)
+    && !/我的|笔下|眼中|心中|故乡|读者|时代|记忆|属于|关于|不同|书写|小说|文学|经典|阅读|再版|重读/u.test(named[1]);
 }
 
 /** Text cues for a work-level candidate, never a verified review or edition.
@@ -193,7 +209,7 @@ function visiblePersonalName(source: Source, name: string, cuts: Cut): boolean {
         || /^[\p{Script=Latin}\p{N}\p{M}_]/u.test(right))) continue;
       if ((cuts[key] && !right) || /[·•・]$/u.test(left) || /^[·•・]/u.test(right) || /(?:评论者|評論者|书评作者|書評作者|翻译|翻譯|书评人|書評人|译者|譯者|撰文|主编|主編|评者|評者)\s*[:：]?\s*$/u.test(left)
         || /^\s*(?:译|譯|翻译|翻譯|编译|編譯|主编|主編|评介|評介|撰文|书评人|書評人)/u.test(right)) continue;
-      if (/\p{Script=Han}$/u.test(left) && !(dotted && /(?:小说家|小說家|人类学家|人類學家|社会学家|社會學家|哲学家|哲學家|文学家|文學家|心理学家|心理學家|经济学家|經濟學家|诗人|詩人)$/u.test(left))
+      if (/\p{Script=Han}$/u.test(left) && !(dotted && /(?:读了|品读了|读过|作家之一的|小说家|小說家|人类学家|人類學家|社会学家|社會學家|哲学家|哲學家|文学家|文學家|心理学家|心理學家|经济学家|經濟學家|诗人|詩人)$/u.test(left))
         && !/(?:作者|作家|学者|學者|史家|教授|先生|所著|历史学家|歷史學家|读|讀|评|評|对|對|由|在|与|與|从|從|关于|關於)$/u.test(left)) continue;
       if (dotted && /^(?:是|受(?:到|命|邀|[\p{Script=Han}]{0,18}(?:任命|委托|委託))|写道|寫道|所写|所寫|创作|創作|于\d|於\d|提出|指出|所作|所著)/u.test(right)) return true;
       if (!/^\p{Script=Han}/u.test(right) || /^(?:的|著|所著|撰写|撰寫|在|以|用|将|將|把|笔下|筆下|先生|教授|认为|認為|通过|通過|围绕|圍繞|这本|這本)/u.test(right)) return true;
@@ -445,6 +461,9 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   source = { ...source, title:comparisonText(source.title), excerpt:comparisonText(source.excerpt) };
   const originalTitle = catalogTitle(catalog);
   const credits = authors(nameDots(comparisonText(book.author)), true);
+  if (credits.length === 1 && credits[0].countryTagRemoved && credits[0].text.includes("·") && !cuts.title) {
+    source = { ...source, title:alignedWorkTitle(source.title, originalTitle), excerpt:alignedWorkTitle(source.excerpt, originalTitle) };
+  }
   const forms = workForms(originalTitle, credits);
   const pair = (work: string) => !!forms && (pairedCredit(source.title, work, forms.writers, !!cuts.title)
     || pairedCredit(source.excerpt, work, forms.writers, !!cuts.excerpt));
@@ -488,15 +507,17 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const discussion = !cuts.title && authorTextSeen && title.titleForm === "full" && !title.titleAmbiguous
     && (focusedDiscussion(heading, excerpt) || researchEssay(heading, excerpt) || literaryArgument(heading, excerpt)
       || criticalReading(heading, excerpt)
+      || literaryReading(heading, excerpt, credits.map(c => c.text))
       || interpretedWork(heading, excerpt, credits.map(c => c.text), short));
   const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading || discussion,
     nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || collectionLayout(excerpt)
       || compiledReviews(heading, excerpt)
-      || /课程讲义|音乐剧|改编版|电影版|电影评论|电影影评|影视改编|影评|电视剧|观影|舞台剧|\b(?:film|movie|tv series|screen adaptation)\b/u.test(heading)
-      || /馆藏地点|课程讲义|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };
+      || /电影解说|剧评|话剧版|电影赏析|电影解析|电影《》|《》电影|剧集|改编剧|影视剧|影片赏析|观后感|书评汇总|全部书评及评分|课程讲义|音乐剧|改编版|电影版|电影评论|电影影评|影视改编|影评|电视剧|观影|舞台剧|\b(?:film|movie|tv series|screen adaptation)\b/u.test(heading)
+      || /(?:馆藏|借阅)(?:状态|信息|索书号)|索书号\s*[:：]|(?:累计|全部|用户)评分\s*[:\d]|评分及书评\s*\d|给这本书评了\s*\d|(?:条|个)短评\s*(?:热门|最新)|图书定价\s*:|加入书架.{0,24}立即|立即下单|购书链接|馆藏地点|课程讲义|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };
   // Main-title compatibility always needs an author cue. Even an exact ISBN
   // cannot bypass a missing/wrong headline, or certify a mixed-ISBN page.
-  const identityCue = title.titleForm !== "not_seen" && !title.titleAmbiguous
+  const identityCue = !competingCredit(heading, excerpt, credits)
+    && title.titleForm !== "not_seen" && !title.titleAmbiguous
     && (authorTextSeen || (title.titleForm === "full" && isbnText === "matched"));
   return { work: { ...title, titleForm: alternate ? "alias" : title.titleForm, authorTextSeen }, genre, edition: { isbnText },
     eligible: identityCue && genre.reviewTextSeen && !genre.nonReviewTextSeen };

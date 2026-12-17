@@ -58,3 +58,35 @@ export function interpretedWork(heading: string, excerpt: string, writers: strin
   }
   return false;
 }
+
+// Look for an interpretation within one finished sentence. A named work
+// elsewhere in the paragraph cannot supply the subject of a generic claim.
+export function literaryReading(heading: string, excerpt: string, authors: string[]): boolean {
+  if (/[。!?].{2,}/u.test(heading) || !heading.includes("《》") || /《[^《》]+》/u.test(heading)) return false;
+  const body = excerpt.split(/参考文献|参考书目|文献目录/u, 1)[0];
+  if (/试读|教学|教案|题库|答案|课件|讲座|导购|导读书目|投稿|读书会预告|课程|书摘|图书简介|内容简介|作者简介|本书简介|荐书|好书推荐|推荐语|编辑推荐|馆藏|范文|读后感合集|出版.{0,8}周年|出版纪念|出版回顾|全文概述|自动摘要|作品梗概|剧情简介|开题报告|研究计划|访谈|新闻稿/u.test(heading + " " + body)) return false;
+  const names = authors.filter(x => /^[\p{Script=Han}·]{2,18}$/u.test(x));
+  const signed = names.some(n => heading.includes(n));
+  const critical = /文学评论|文学批评|作品赏析|重读|再读|重温|《》读后|解读|叙事|书写|人物|意象|意蕴|美学|笔下|写作|阐释|细读|评析|批评|文学研究|艺术/u.test(heading);
+  const another = /《[^《》]+》/u.test(body);
+  const anchored = !another && /《》[^。]{0,28}(?:小说|作品|作者|主人公|写作|人物|描写)|(?:作品|小说)《》/u.test(body);
+  // Ignore words printed inside a quotation, including multi-sentence quotes.
+  const prose = body.split(/(?:表示|评论道|曾说|写道|引述|指出|转述|提到|评道|评价道)\s*[:：]/u, 1)[0].replace(/[“「『"][^”」』"]*[”」』"]/gu, "…");
+  for (const [s] of prose.matchAll(/[^。!?\n]+。/gu)) {
+    if (s.length < 22 || s.length > 290 || /["“”「」『』…]|\.{3}|《[^《》]+》|电影|镜头|电视剧|剧集|改编|影片|演员|导演|舞台剧|能否|是否|试图分析|本文拟|拟从|有待|将从|本文将|拟探讨|目的在于|读者认为|自述|译者按|引用|编者按|推荐理由/u.test(s)) continue;
+    const exact = s.includes("《》");
+    if (!exact && (another || !(signed || critical || anchored))) continue;
+    const writer = names.some(n => s.includes(n));
+    const about = /作者|作家|叙述者|笔下|书中|小说|作品|全书|本书|该书/u.test(s);
+    const perspective = (signed || critical) && /以.{1,18}视角.{0,8}(?:阐释|审视|揭示|呈现)/u.test(s);
+    if (!(exact || writer || about || perspective)) continue;
+    const technique = /叙述|叙事|人物|写法|语言|笔法|形象|意象|象征|讽刺|情节|视角|视野|刻画|塑造|描写|笔调|文体|结构|笔墨|对比|隐喻|手法|细节|笔触|用文字|文学性|主题|写作|表现手法/u.exec(s);
+    if (!technique) continue;
+    const rest = s.slice(technique.index + technique[0].length);
+    if (/^.{0,95}(?:揭示|折射|体现|凸显|强化|突出|深化|阐释|呈现|展现|反映|构成|映照|寄托|承载|揭露|讴歌|消解|颠覆|重构|转化为|表现出|传达|勾勒|刻画出|增加了|赋予|使得|让读者|使读者|从而|形成了|营造了|损伤了|削弱了).{6,}。$/u.test(rest)) return true;
+    if ((critical || signed) && /(?:并非|不是|并不|不在于|并无|不仅|既有|固然).{2,80}(?:而是|却|但是|但|而在于|反而|更是|还在于).{4,}。$/u.test(s)) return true;
+    if (exact && /(?:初读|重读|读完|读到|读来|读罢|在我看来|我觉得|我认为|我想|我以为|最令我)/u.test(s)
+      && /(?:细腻|生动|精妙|深刻|高超|动人|独特|欠缺|不足|薄弱|遗憾|缺乏|令人|打动|失望|耐人寻味|感受到|感染力|功力)/u.test(s)) return true;
+  }
+  return false;
+}
