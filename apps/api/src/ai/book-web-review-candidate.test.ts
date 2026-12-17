@@ -467,3 +467,62 @@ describe("work-focused research and compilations", () => {
     expect(assess({title,excerpt:title+"。"+argument},book).eligible).toBe(true);
   });
 });
+
+describe("specific work attribution in translated review prose", () => {
+  const book = { title:"群体心理学", author:"（法）居斯塔夫·勒庞著；陈文译", isbn:"" };
+  const title = "《群体心理学》书评";
+  it.each([
+    "翻开勒庞的《群体心理学》，我看到新的问题。",
+    "法国心理学家古斯塔夫·勒庞的《群体心理学》是一本名著。",
+    "《群体心理学》是法国社会心理学家古斯塔夫·勒庞的一本著作。",
+    "重读古斯塔夫.勒庞所著《群体心理学》。",
+  ])("uses the adjacent credit only: %s", excerpt=>{
+    expect(assess({ title,excerpt },book).eligible).toBe(true);
+    expect(reviewSearchAuthor(book.author)).toBe("居斯塔夫·勒庞");
+  });
+  it.each([
+    "古斯塔夫·勒庞曾写过一本书。","《群体心理学》的书评作者：古斯塔夫·勒庞。",
+    "翻开古斯塔夫·勒庞的《别的书》。","翻开古斯塔夫·勒庞的《群体心理学：续篇》。",
+    "评论者：古斯塔夫·勒庞的《群体心理学》。","译者：古斯塔夫·勒庞的《群体心理学》。",
+    "翻开古斯塔夫·勒庞的《群体心理学》译本。","作家古斯塔夫·勒庞森的《群体心理学》。",
+    "作家安·古斯塔夫·勒庞的《群体心理学》。","作家古斯塔夫·另一个人的《群体心理学》。",
+    "作家加斯塔夫·勒庞的《群体心理学》。","《群体心理学》不是古斯塔夫·勒庞的著作。",
+    "《群体心理学》是古斯塔夫·勒庞的译作。","《群体心理学》由勒庞点评。",
+    "翻开勒庞森的《群体心理学》。","书评人勒庞在本书中指出了错误。"
+  ])("does not infer a credit: %s", excerpt=>expect(assess({title,excerpt},book).eligible).toBe(false));
+  it("rejects multiple writers, cuts and shortened titles",()=>{
+    const s={title,excerpt:"作家古斯塔夫·勒庞的《群体心理学》。"};
+    for (const author of ["居斯塔夫·勒庞著","（法）居斯塔夫·勒庞著；陈文著","（法）居斯塔夫·亚·勒庞著"])
+      expect(assess(s,{...book,author}).eligible).toBe(false);
+    expect(assess(s,book,{title:true}).eligible).toBe(false);
+    expect(assess(s,{...book,title:"群体心理学：社会与时代"}).eligible).toBe(false);
+  });
+});
+
+describe("literary and thesis evidence with competing page types", () => {
+  const book = { title:"河谷", author:"王海著", isbn:"" };
+  const title = "《河谷》文本冲突";
+  const claim = "本文以《河谷》的父子矛盾为切入口，挖掘王海在描写亲情时的反讽手法。";
+  const abstract = "硕士学位论文 关键词 文学 王海 摘要 ";
+  it.each([
+    [title,abstract + claim],
+    ["文学争鸣｜也谈《河谷》的结局","王海的小说。对两位人物的描写，体现出作者对离乡生活的思考。"],
+    ["理解文学价值——以《河谷》为例","王海著。《河谷》不仅写出了人物性格的矛盾，也展现出时代的冲突。"],
+    ["《河谷》与王海的写作","《河谷》不仅反映了王海对故乡的怀念，更展现了人物的苦闷。"],
+    ["《河谷》读后散记","王海著。这本书的标题有迷惑人的局限性，但内里饱含温情。"],
+    ["《河谷》","王海的《河谷》，我以为只是一段回忆，细读过后才看见对人物的深刻剖析。"]
+  ])("accepts a specific reading in %s", (title,excerpt)=>expect(assess({title,excerpt},book).eligible).toBe(true));
+  it.each([
+    abstract, abstract + claim.slice(0,-1), abstract + claim.replace("河谷","深山"),
+    abstract + "本文旨在探讨《河谷》的人物。",abstract + "参考文献：" + claim,
+    abstract + "本文拟揭示《河谷》中的亲情冲突和人物形象。",
+    abstract + "本文的关键词是《河谷》、文本和人物。", abstract + "思考题：" + claim,
+    "记者采访王海。" + abstract + claim,"开题报告 " + abstract + claim,
+    "内容简介：" + abstract + claim,"课程大纲 " + abstract + claim,
+    "王海著。《河谷》里有令人难忘的人物。","王海著。《深山》的人物命运反映乡村的变化。"
+  ])("rejects ungrounded and competing prose: %s",excerpt=>expect(assess({title,excerpt},book).eligible).toBe(false));
+  it.each(["商品评论(2条)","商品编号 001","立即购买","限时抢购","扫码购书","到手价 18 元","接受本报记者采访",
+    "记者问：","专访实录","课程大纲","教学课件"])("blocks explicit competing intent even with a review heading: %s", marker=>{
+    expect(assess({title:"《河谷》书评",excerpt:"王海著。"+marker+"。"+claim},book).eligible).toBe(false);
+  });
+});

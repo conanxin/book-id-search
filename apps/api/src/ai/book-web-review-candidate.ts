@@ -269,6 +269,33 @@ function explicitCritique(text: string): boolean {
   return false;
 }
 
+// Keep the given-name substitution local to an explicit work credit. Never
+// use edit distance, partial family names or these forms in search queries.
+function variantCredit(source: Source, target: string, credits: AuthorHint[]): boolean {
+  if (credits.length !== 1 || !credits[0].countryTagRemoved) return false;
+  const [given, family, extra] = credits[0].text.split("·");
+  if (extra || !family || !/^[\p{Script=Han}]{2,6}$/u.test(family)) return false;
+  const alternate = given === "居斯塔夫" ? "古斯塔夫" : given === "古斯塔夫" ? "居斯塔夫" : "";
+  const work = normalized(target);
+  if (!alternate || work.length < 3 || /[《》]/u.test(work)) return false;
+  const person = alternate + "[·.]" + family;
+  const prefix = "(?:^|[\\s:。!?,;—]|(?:翻开|翻開|重读|重讀|再读|再讀|合上|作家|学家|學家|作者))";
+  const before = new RegExp(prefix + person + "(?:的(?:著作|小说|小說)?|所著|(?:这|那)本(?:薄薄的|厚厚的)?(?:小册子|小说|书))?$", "u");
+  const after = new RegExp("^(?:是|为|為)(?:(?:法国|法國|英国|英國|德国|德國|美国|美國)?(?:社会心理学家|心理学家|社会学家|作家|哲学家))?" +
+    person + "(?:所著|的(?:一部|一本)?(?:经典|經典)?(?:著作|作品|小说|小說))(?=[,。!;\\s])", "u");
+  for (const field of [source.title, source.excerpt]) {
+    const text = nameDots(normalized(field));
+    for (const match of text.matchAll(/《([^《》]+)》/gu)) {
+      if (match[1].trim() !== work) continue;
+      const left = text.slice(0, match.index), right = text.slice(match.index + match[0].length);
+      if (/(?:译|譯|著者另有|书评人|書評人|撰文|编者|編者|评论者|評論者|书评作者|書評作者|并非|并不是|不是)[^。!?;]{0,32}$/u.test(left)
+        || /^\s*(?:译|譯|翻译|翻譯)/u.test(right)) continue;
+      if (before.test(left) || after.test(right)) return true;
+    }
+  }
+  return false;
+}
+
 // A final name component alone is not an identity cue. Only compare it in
 // an explicit credit adjacent to the exact work, with one catalog writer.
 function shortCredit(source: Source, target: string, credits: AuthorHint[]): string | undefined {
@@ -279,7 +306,7 @@ function shortCredit(source: Source, target: string, credits: AuthorHint[]): str
   const work = normalized(target);
   if (work.length < 3 || /[《》]/u.test(work)) return;
   const before = new RegExp(
-    "(?:(?:^|[\\s:|—–,。;!-])(?:重读|重讀|再读|再讀|读|讀|评|評|论|論)" +
+    "(?:(?:^|[\\s:|—–,。;!?-])(?:翻开|翻開|合上|重读|重讀|再读|再讀|读|讀|评|評|论|論)" +
     "|(?:小说家|小說家|作家|学者|學者|作者|著者)\\s*:?|^)" +
     "\\s*" + name + "(?:的(?:长篇小说|長篇小說|中篇小说|中篇小說|小说|小說|著作)?|所著)?\\s*$", "u");
   const after = new RegExp("^\\s*的?(?:作者|著者)\\s*:?\\s*" + name + "(?:[\\s,。:;!?]|所著|在书中|在書中)", "u");
@@ -339,6 +366,36 @@ function namedReviewHeading(heading: string, credits: AuthorHint[], short?: stri
   return false;
 }
 
+// A thesis abstract needs an actual conclusion or a stated interpretation,
+// not just a topic, keyword list or promise to discuss it. For essays require
+// a recognizable critical frame and a complete claim tied to this work.
+function literaryArgument(heading: string, excerpt: string): boolean {
+  if (!heading.includes("《》") || /[。！？!?].{2,}/u.test(heading.replace(/[“「][^”」]*[”」]/gu, ""))
+    || /征稿|征文|书单|書單|课程|課程|教案|课件|試題|试题|练习|教材|推荐语|推荐理由|思考题|参考答案|读者来信|名家推荐|原文摘录|内容简介|內容簡介|编辑推荐|报道|新闻稿|活动通知|讲座预告|范文|文化展|展览|图书介绍|全文概述|自动摘要|自動摘要|内容提要|定价[: ]|开题报告/u.test(heading + " " + excerpt)) return false;
+  const body = excerpt.split(/参考文献|參考文獻|参考书目|參考書目/u, 1)[0];
+  const thesis = /(?:学位论文|论文摘要|论文作者|关键词|關鍵詞|硕士论文|博士论文)/u.test(body)
+    && /摘要/u.test(body);
+  const criticism = /文学争鸣|文学评论|文艺评论|文学价值|(?:小说|小說)视野下的《》|(?:浅评|淺評).{0,16}《》|(?:再谈|也谈|重读|重讀|细读|細讀|论|論|解读|解讀)《》|《》.{0,20}(?:赏析|賞析|解读|解讀|阐释|叙事|敘事|人物|文本|悲剧|写作|读书分享|隱喻|隐喻|意象|写法|冲突|艺术|形象|主题|美学)/u.test(heading);
+  const reflection = /《》\s*(?:读后散记|讀後散記|读书札记|读后随笔|读书随笔|读后有感|阅读札记)/u.test(heading)
+    || /^《》$/u.test(heading.trim());
+  if (!thesis && !criticism && !reflection) return false;
+  const content = thesis ? body.slice(body.indexOf("摘要") + 2) : body;
+  for (const [s] of content.matchAll(/[^。！？!?]+。/gu)) {
+    if (s.length < 18 || s.length > 320 || /《[^《》]+》|(?:读者|推荐人|编者)(?:说|认为|按)|[“「『"](?:《》|本书|作者)/u.test(s)) continue;
+    if (thesis && s.includes("《》") && /本文|本论文|研究发现|研究表明|笔者/u.test(s)
+      && /提出|揭示|认为|表明|阐明|揭露|挖掘|发现|指出|论证了/u.test(s)
+      && /反讽|叙事|文本|结构|意象|象征|隐喻|形象|手法|人物|主题/u.test(s)
+      && !/拟|旨在|计划|试图|尝试|将要|将对|研究现状|文献综述/u.test(s)) return true;
+    if (!thesis && criticism && /《》|这部小说|这部作品|作者对|作者的/u.test(s)
+      && /悲剧|命运|人物|性格|描写|意象|语言|书写|叙事|象征|自传|小说|结构|艺术|复调|隐喻|主旨|笔法|视角|形象/u.test(s)
+      && /揭示|刻画|体现|表现|象征|隐喻|反映|呈现|而是|并非|不仅|意味着|在于|暗示|认为|折射|寄托|展现|塑造|根源|仿佛|对照|展示了/u.test(s)) return true;
+    if (!thesis && reflection && /《》|这本书|本书|该书|这部作品/u.test(s)
+      && /我(?:以为|认为|觉得|最)|在我看来|细读过后|读罢|局限性|最吸引人|值得商榷/u.test(s)
+      && /剖析|论证|观点|提出|批判|叙事|标题|语言|描绘|揭示|人物|笔触|结构|史料/u.test(s)) return true;
+  }
+  return false;
+}
+
 // A reflection or guide needs a finished judgment about this work. Do not
 // turn a generic heading, an exercise, or copied praise into a genre cue.
 function focusedDiscussion(heading: string, excerpt: string): boolean {
@@ -370,7 +427,9 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const credits = authors(nameDots(book.author), true);
   const short = !cuts.title && !title.titleAmbiguous && title.titleForm === "full"
     ? shortCredit(source, targetTitle, credits) : undefined;
-  const authorTextSeen = !!short || credits.some(author => {
+  const variant = !cuts.title && !title.titleAmbiguous && title.titleForm === "full"
+    && variantCredit(source, targetTitle, credits);
+  const authorTextSeen = !!short || variant || credits.some(author => {
     // Never interpolate arbitrary metadata into the literal-name matcher.
     if (!author.fromMetadata && /^[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3}$/u.test(author.text)) {
       return visiblePersonalName(source, author.text, cuts);
@@ -385,13 +444,13 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const reviewHeading = reviewCue(/书评|書評|读后感|讀後感|评介|評介|评述|評述|(?:读|讀|评|評)《|\breview\b/iu, heading, !!cuts.title);
   const reviewExcerpt = reviewCue(/书评|書評|读后感|讀後感|\bbook review\b|\breview(?:ed)? (?:by|of)\b/iu, excerpt, !!cuts.excerpt);
   const nonReviewHeading = /采访|採訪|访谈|訪談|专访|專訪|出版汇总|出版彙總|书目|書目|馆藏|館藏|目录|目錄|商品|购买|購買|\binterview\b|\bcatalog(?:ue)?\b|\bproduct\b|\broundup\b/iu.test(heading);
-  const nonReviewExcerpt = /库存信息|庫存資訊|好评率|好評率|本书口碑|本書口碑|接受采访|接受採訪|采访实录|訪談實錄|访谈实录|出版汇总|出版彙總|商品详情|商品詳情|加入购物车|加入購物車|购买入口|購買入口|购买本书|購買本書|馆藏记录|館藏記錄|不是(?:第三方)?书评|不提供评论正文|\b(?:author interview|interview with|interviewed by|add to cart|buy now|customer reviews|reader reviews|product details)\b/iu.test(excerpt);
+  const nonReviewExcerpt = /库存信息|庫存資訊|好评率|好評率|本书口碑|本書口碑|接受(?:[\p{Script=Han}]{0,14}记者)?采访|接受採訪|记者采访|记者问[: ]|专访实录|商品评论\s*\(\d+条\)|商品编号|立即购买|限时抢购|扫码购书|到手价|课程大纲|教学课件|采访实录|訪談實錄|访谈实录|出版汇总|出版彙總|商品详情|商品詳情|加入购物车|加入購物車|购买入口|購買入口|购买本书|購買本書|馆藏记录|館藏記錄|不是(?:第三方)?书评|不提供评论正文|\b(?:author interview|interview with|interviewed by|add to cart|buy now|customer reviews|reader reviews|product details)\b/iu.test(excerpt);
   const critique = title.titleForm === "full" && authorTextSeen && source.title.includes("《")
     && !title.titleAmbiguous && !/《[^《》]+》/u.test(excerpt) && explicitCritique(excerpt);
   const namedReading = !cuts.title && authorTextSeen && !title.titleAmbiguous && title.titleForm !== "not_seen"
     && namedReviewHeading(heading, credits, short);
   const discussion = !cuts.title && authorTextSeen && title.titleForm === "full" && !title.titleAmbiguous
-    && (focusedDiscussion(heading, excerpt) || researchEssay(heading, excerpt));
+    && (focusedDiscussion(heading, excerpt) || researchEssay(heading, excerpt) || literaryArgument(heading, excerpt));
   const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading || discussion,
     nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || collectionLayout(excerpt)
       || compiledReviews(heading, excerpt) };
