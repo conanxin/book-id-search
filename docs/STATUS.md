@@ -1,6 +1,14 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Translated review credits and empty shortlists
+## Current — 2026-12-17 — Research essays, translated credits and duplicate reviews
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P10` builds on unmerged drafts #86–#93. No merge or deployment.
+- Strict reviews recognize work-linked short credits and focused research essays, exclude compilations and keep the first likely copy in selection order. All source cards remain available.
+- On 316 archived positions, 9 more positives qualified. Two uncertain compilations and one likely duplicate left the final list. One newly nonempty batch has no archived model answer.
+- Six fresh titles, 72 positions. Selected provisional positives rose from 8 to 12, all gains on two translated works. No negative or uncertain selections. Two titles still had no candidates. Assistant labels, three negatives, no page reads.
+- Native 779/779 across 11 files, API/Web builds and experiment type check passed. Prior root-suite issues remain. See [P10 results and limitations](../experiments/book-review-quality-v9/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Translated review credits and empty shortlists
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P9` builds on unmerged drafts #86–#92. No merge or deployment.
 - Strict reviews compare complete dotted names and recognize focused discussion. Empty shortlists skip selection while retaining the original sources, reading tokens and supplemental passages.
