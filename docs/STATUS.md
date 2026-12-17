@@ -1,6 +1,12 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Literary review matching and static article extraction
+## Current — 2026-12-17 — Literary reviews, translated titles and reprints
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P14` follows unmerged drafts #86–#97. No merge or deployment.
+- The new-book screen failed. Over 96 positions for eight titles, provisional positive candidates rose from 28 to 32. Positive selections stayed at 17 across seven titles, up from six titles. Two additions offset two losses for Brothers, where the new model reply included two ineligible IDs. Both added pages failed the in-app read. Four negatives, no independent human labels.
+- Historical replay added 19 positive candidates and one positive selection. All 46 development checks passed. Native 1,157/1,157 tests in 19 files, builds, experiment type check and 16 Chromium component scenarios passed. Prior root-suite failures remain. See [P14 results](../experiments/book-review-quality-v13/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Literary review matching and static article extraction
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P13` follows unmerged drafts #86–#96. No merge or deployment.
 - Six new titles, 72 positions. Provisional positive selections rose from 10 to 14 and coverage from four titles to six. The three sampled additions contained matching criticism. One addition remains unchecked. Only three negatives, all for one book. No independent human validation.
