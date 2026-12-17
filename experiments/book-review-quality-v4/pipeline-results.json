@@ -1,0 +1,3947 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P5",
+  "annotation_status": "assistant-provisional / human-review-pending",
+  "comparison": "same captured sources and model IDs; pure guard replay; not an independent baseline provider run",
+  "runtime_sha256": "d05377556a7a578e67f990f4e414ff27eedca0a359afe64ff2495f32dec54652",
+  "summaries": {
+    "known_p4_development": {
+      "count": 36,
+      "labelled": 36,
+      "baseline_guard": {
+        "total": 36,
+        "judged": 27,
+        "excluded": 9,
+        "tp": 0,
+        "fp": 2,
+        "tn": 3,
+        "fn": 22,
+        "precision": 0,
+        "recall": 0,
+        "falsePositiveRate": 0.4
+      },
+      "candidate_guard": {
+        "total": 36,
+        "judged": 27,
+        "excluded": 9,
+        "tp": 5,
+        "fp": 2,
+        "tn": 3,
+        "fn": 17,
+        "precision": 0.7142857142857143,
+        "recall": 0.22727272727272727,
+        "falsePositiveRate": 0.4
+      },
+      "baseline_final": {
+        "total": 36,
+        "judged": 27,
+        "excluded": 9,
+        "tp": 0,
+        "fp": 0,
+        "tn": 5,
+        "fn": 22,
+        "precision": null,
+        "recall": 0,
+        "falsePositiveRate": 0
+      },
+      "candidate_final": {
+        "total": 36,
+        "judged": 27,
+        "excluded": 9,
+        "tp": 4,
+        "fp": 0,
+        "tn": 5,
+        "fn": 18,
+        "precision": 1,
+        "recall": 0.18181818181818182,
+        "falsePositiveRate": 0
+      }
+    },
+    "fresh_blinded_provider": {
+      "count": 31,
+      "labelled": 31,
+      "baseline_guard": {
+        "total": 31,
+        "judged": 25,
+        "excluded": 6,
+        "tp": 2,
+        "fp": 0,
+        "tn": 12,
+        "fn": 11,
+        "precision": 1,
+        "recall": 0.15384615384615385,
+        "falsePositiveRate": 0
+      },
+      "candidate_guard": {
+        "total": 31,
+        "judged": 25,
+        "excluded": 6,
+        "tp": 2,
+        "fp": 1,
+        "tn": 11,
+        "fn": 11,
+        "precision": 0.6666666666666666,
+        "recall": 0.15384615384615385,
+        "falsePositiveRate": 0.08333333333333333
+      },
+      "baseline_final": {
+        "total": 31,
+        "judged": 25,
+        "excluded": 6,
+        "tp": 2,
+        "fp": 0,
+        "tn": 12,
+        "fn": 11,
+        "precision": 1,
+        "recall": 0.15384615384615385,
+        "falsePositiveRate": 0
+      },
+      "candidate_final": {
+        "total": 31,
+        "judged": 25,
+        "excluded": 6,
+        "tp": 2,
+        "fp": 0,
+        "tn": 12,
+        "fn": 11,
+        "precision": 1,
+        "recall": 0.15384615384615385,
+        "falsePositiveRate": 0
+      }
+    }
+  },
+  "tasks": [
+    {
+      "task": "P4-B1",
+      "group": "known_p4_development",
+      "capture_sha256": "d8ba849be90a9e29510c77ab242b7af6da2c49a4b3492ee73f159e72fa03ada7",
+      "capture_commit": "d690f86650d2a488e9ec0932e85ec393a7db70e2",
+      "catalog": {
+        "id": "14322052_000016990400",
+        "title": "枢纽  3000年的中国",
+        "author": "施展著",
+        "publisher": "桂林：广西师范大学出版社",
+        "year": 2018,
+        "pages": 697,
+        "isbn": "9787549586080"
+      },
+      "status": "INSUFFICIENT_SOURCES",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 1,
+        "page_fetch_calls": 1,
+        "search_latency_ms": 16268,
+        "selection_latency_ms": 1051
+      },
+      "client_sources": 81,
+      "search_calls": 10,
+      "selected_ids": [
+        "W4",
+        "W10",
+        "W9",
+        "W6"
+      ],
+      "actual_retained_ids": [],
+      "baseline_retained_ids": [],
+      "candidate_retained_ids": [],
+      "exact_replay_matches": true,
+      "read_summary": {
+        "requested_limit": 1,
+        "attempted": 1,
+        "succeeded": 1,
+        "failed": 0
+      },
+      "rows": [
+        {
+          "task": "P4-B1",
+          "id": "W1",
+          "url": "https://history.ifeng.com/c/7eoBira6ibb",
+          "title": "2018开年之书:《枢纽——3000年的中国》从过去看见未来,从世界发现中国",
+          "input_sha256": "76fcca16ab9430e455ce05bae4b6a19afeaa3660b521218c9db3a918c10181c3",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "书名与施展对应；摘要主要介绍论旨并转引名人推荐，尚不足区分独立书评和新书宣传。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W2",
+          "url": "https://www.jxrd.gov.cn/system/2020/05/11/018883584.shtml",
+          "title": "《枢纽:3000年的中国》:新视角看历史 新视野品中国",
+          "input_sha256": "911ca0cfc0d59011f733f2122114b046e9fcbf74aad51a4e6db95b2ba3904b67",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "明确书名、作者，并围绕书中观点作评价和解释，支持作品评论候选；未核对全文或具体版本。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W3",
+          "url": "https://www.ctaxnews.net.cn/paper/pc/con/201904/24/content_149754.html",
+          "title": "“枢纽”角色的启示",
+          "input_sha256": "f900c7719b88c76eb21cf2449f6ebb0a7e2d1260538c5317bc56b91167c7986c",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "明确书名、作者，文章以个人读后评价联系税收工作，具有具体评论与应用反思。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": true,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W4",
+          "url": "https://www.cqrb.cn/content/2020-07/03/content_258434.htm",
+          "title": "在历史时空的交汇点读懂中国",
+          "input_sha256": "f9bc423e99fafdca9a473b3933b1add47aee860e24ede98c37bede996fd455b1",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "书名与作者明确，并讨论全书篇章比例是否失衡及其组织逻辑，具有具体评论内容。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W5",
+          "url": "https://www.peopleapp.com/rmharticle/30034960468",
+          "title": "｢好书推荐｣《枢纽:3000年的中国》:从历史中回答“何谓中国”",
+          "input_sha256": "3d1b00d3d3cec75c40fa04bf23147b3e60ff1705bb333875138715685a9b1321",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "书名与作者明确，围绕解释框架、学科跨度及作品定位作解读与评价；独立性仍未由全文核实。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W6",
+          "url": "https://hajh.jsjc.gov.cn/zt/dszl/201901/t20190129_767895.shtml",
+          "title": "从历史中回答“何谓中国”",
+          "input_sha256": "4f7fca0595a7e9ecdd71e062dc198caaa43a5b97541dfb6fd8cbe147fe36deaf",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "直接讨论施展这部作品，将其解释为未来学并评述历史叙事方法，具有作品评论线索。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W7",
+          "url": "https://zuizhongguo.blogchina.com/658409522.html",
+          "title": "2018开年之书:《枢纽——3000年的中国》从过去看见未来,从世界发现中国",
+          "input_sha256": "5a736e8325d098fa46ba53ea8bf3e0dbd11a48c62e8bf99388939ebecc460f5d",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "书名与作者明确，但摘要集中转述作者目标和第三方推荐；尚不能区分评论文章与宣传介绍。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W8",
+          "url": "https://www.icswb.com/h/100884/20180113/519333.html",
+          "title": "《枢纽:3000年的中国》从过去看见未来 从世界发现中国",
+          "input_sha256": "8d83204115be186dff581207fd8edfbf2064baf3a1fbc740fb7134c14f7ca42d",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "书名与作者明确，所见主要为作者观点和推荐语，缺少足够证据判断是否独立评述文章。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W9",
+          "url": "https://m.thepaper.cn/baijiahao_5188918",
+          "title": "《枢纽:3000年的中国》:从历史中回答“何谓中国”",
+          "input_sha256": "448e37ae928138441b5784c2bd6ac9291d5e6fbd57574582988361b58226642e",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "书名与作者明确，围绕作品的解释体系和学科跨度作解读、评价，支持作品评论候选。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W10",
+          "url": "https://book.youth.cn/xstj/202008/t20200803_12435146.htm",
+          "title": "《枢纽:3000年的中国》:探究历史的如其所是",
+          "input_sha256": "7c3c5fbb747687f77c0588c3fb4636b2ebe6c7834bc9772c043204f0a9a32dee",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "书名与作者明确，文章分析作品的历史哲学逻辑并评价其论述；出现出版年不等于确认版次。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W11",
+          "url": "http://www.dashujia.com/book-content-2533.html",
+          "title": "枢纽:3000年的中国",
+          "input_sha256": "5be6d42d6462cd7738885367f6a8475a1b124e5a28c2a72fb5827b8dcd3b8b51",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "包含目标ISBN，但主体结构为书籍元数据、下载入口和聚合用户短评，不是单篇独立评论文章。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": true,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "matched"
+              },
+              "eligible": true
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "matched"
+              },
+              "eligible": true
+            }
+          }
+        },
+        {
+          "task": "P4-B1",
+          "id": "W12",
+          "url": "https://duozhuayu.com/books/823013197408770993",
+          "title": "枢纽:3000年的中国",
+          "input_sha256": "4a3a15bdd6310d5c32206a4a5ece80dfd321b5ea83dc59b7f0fcf95860726e0f",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "可见图书元数据、评分和内容简介，未见独立评述；标注2023年且未见ISBN，不能对应目录2018版。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": true,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "P4-B3-CATALOG",
+      "group": "known_p4_development",
+      "capture_sha256": "6f40324fd75f79f12741230bf6a1f4020a2385b7a8646a91b7044f242ed489d6",
+      "capture_commit": "d690f86650d2a488e9ec0932e85ec393a7db70e2",
+      "catalog": {
+        "id": "40752262_164020014290",
+        "title": "THE GREAT DIVERGENCE  CHINA",
+        "author": "EUROPE,AND THE MAKING OF THE MODERN WORLD ECONOMY,KENNETH POMERANZ,PRINCETON UNIVERSITY PRESS,2000,",
+        "publisher": "",
+        "year": null,
+        "pages": 382,
+        "isbn": "0691090106"
+      },
+      "status": "INSUFFICIENT_SOURCES",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 1,
+        "page_fetch_calls": 1,
+        "search_latency_ms": 26717,
+        "selection_latency_ms": 1292
+      },
+      "client_sources": 69,
+      "search_calls": 10,
+      "selected_ids": [
+        "W4",
+        "W6",
+        "W9",
+        "W12"
+      ],
+      "actual_retained_ids": [],
+      "baseline_retained_ids": [],
+      "candidate_retained_ids": [
+        "W4",
+        "W6"
+      ],
+      "exact_replay_matches": true,
+      "read_summary": {
+        "requested_limit": 1,
+        "attempted": 1,
+        "succeeded": 0,
+        "failed": 1
+      },
+      "rows": [
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W1",
+          "url": "https://medium.com/@tamburrini.giulio12/book-review-the-great-divergence-by-kenneth-pomeranz-fc8c551f2e54",
+          "title": "Review: Kenneth Pomeranz’s ‘The Great Divergence’",
+          "input_sha256": "e26c7d3b20a550e94e107bf6f25d58e96ba91fe9904732410cf394f082e51a18",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题直接标示评论、书名与作者，摘要评价其论证和贡献，支持作品评论候选。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": true,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W2",
+          "url": "http://www.reviewfocus.com/cat592/prod280558/review1.html",
+          "title": "The Great Divergence: China, Europe, and the Making of the Modern World Economy.",
+          "input_sha256": "722ca35889489c769f3776111c987c76a5468276c3dd3a8456a6d61e32ba7fce",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "完整书名和Pomeranz支持作品身份；片段主要解释书中经济机制，尚不足区分独立评论与摘要。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W3",
+          "url": "https://theworthyhouse.com/?p=1259/",
+          "title": "The Great Divergence (Kenneth Pomeranz)",
+          "input_sha256": "68adc57210f4a51bdc5bea7851db941dd579d210c085517c0564e9140eb6e61f",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "标题含书名和作者；所见正文仍在铺陈大分流问题，未提供足够的文章文体证据。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": true,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W4",
+          "url": "https://www.independent.org/tir/2003-04-winter/the-great-divergence/",
+          "title": "The Great Divergence",
+          "input_sha256": "6bdd96b103fd5725dc3fd9ac5dc54cbc05f814396044ca54a17acedd65398d1e",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "摘要明确列出书评、书名、作者、评论者，并直接评价该书是否回答核心问题。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": true,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W5",
+          "url": "https://ocw.iti.hr/courses/history/21h-383-technology-and-the-global-economy-1000-2000-fall-2016/assignments/pomeranz",
+          "title": "Student Book Review",
+          "input_sha256": "462ac20a15d3f7f40fab3bca854e8e9e288b384f00a057f7dd675e120a5ba4c8",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题标示学生书评，摘要明确作品与作者，并评述论点强弱和方法贡献。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W6",
+          "url": "http://rrojas.powweb.com/agfrank/pomeranz.html",
+          "title": "Review of The Great Divergence",
+          "input_sha256": "d3f1844ebb9fb925100e0570e0e0ed3579694ef13ef90186db17fd4ec28f186f",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "明确书评及所评作品和作者，包含具体学术贡献评价，支持作品评论候选。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": true,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W7",
+          "url": "https://sobrief.com/books/the-great-divergence",
+          "title": "The Great Divergence",
+          "input_sha256": "7a2c438432dee8a7b6be137a909db9bc01efb1b7218f287b1eee23af6cfb3564",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "片段确有对证据和方法的批评，但仅见通用书名而未见作者或其他身份锚点，作品对应尚不足。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W8",
+          "url": "https://ocw.tau.edu.ng/courses/history/21h-383-technology-and-the-global-economy-1000-2000-fall-2016/assignments/pomeranz/",
+          "title": "The Great Divergence: China, Europe, and the Making of the Modern World Economy",
+          "input_sha256": "720f4c907676c27aa58871eb2e43a41d336280077996c89adb21c5d047745e9e",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "完整书名和作者明确，摘要讨论论证强弱与方法贡献，具有具体评论内容。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W9",
+          "url": "https://www.xyc.tsinghua.edu.cn/info/1113/1466.htm",
+          "title": "王静姝:评彭慕兰《大分流》",
+          "input_sha256": "36165d520cedfdedb23b952066d45b6a2aa85566c658db213e8ecdc30c6479a2",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "片段自带中英文书名及作者对应，并明确评述该书；注明引文来自中文译本，未见ISBN，不能确认目录版本。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W10",
+          "url": "https://amazon4trader.com/product/kenneth-pomeranz-great-divergence",
+          "title": "Kenneth Pomeranz – The Great Divergence",
+          "input_sha256": "8fc799a86d3034f05be435ecd7c6677cc379c82fc170663577cd848897746cfe",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "书名与作者明确；所见为Description和内容概述，不能仅凭URL或站点认定为商品页或独立书评。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": true,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W11",
+          "url": "https://www.abebooks.fr/servlet/BookDetailsPL?bi=30275698262",
+          "title": "Great Divergence : China, Europe, and the Making of the Modern World Economy",
+          "input_sha256": "fb53ef6d9fd3c11b569cefe2638cb79f0d50d74a25bfecb9b8f4293fc4841506",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "ISBN-10及等价ISBN-13与目标相符，但文本明确为二手书销售、品相和卖家信息，不是独立书评。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": true,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B3-CATALOG",
+          "id": "W12",
+          "url": "https://ocw.mit.edu/courses/21h-383-technology-and-the-global-economy-1000-2000-fall-2016/pages/assignments/pomeranz",
+          "title": "Student Book Review",
+          "input_sha256": "6c4a71b4b6e60b613f8882ee93d5fb17a03911b55f8f0bbfaa3d5549182a6121",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题及摘要明确学生书评，作品与作者对应，包含论证强弱与方法评价。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "P4-B5-CATALOG",
+      "group": "known_p4_development",
+      "capture_sha256": "c627c2d56b403521f0cb10418c3f6374e568f8d1f448ea2919e825eea67e3731",
+      "capture_commit": "d690f86650d2a488e9ec0932e85ec393a7db70e2",
+      "catalog": {
+        "id": "40752266_164020014141",
+        "title": "WHY NATIONS FAIL  THE ORIGINS OF POWER",
+        "author": "PROSPERITY,AND POVERTY,DARON ACEMOGLU AND JAMES A.ROBINSON,CROWN BUSINESS,2012,",
+        "publisher": "",
+        "year": null,
+        "pages": 529,
+        "isbn": "0307719219"
+      },
+      "status": "INSUFFICIENT_SOURCES",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 1,
+        "page_fetch_calls": 1,
+        "search_latency_ms": 26584,
+        "selection_latency_ms": 966
+      },
+      "client_sources": 92,
+      "search_calls": 10,
+      "selected_ids": [
+        "W5",
+        "W3",
+        "W10",
+        "W11"
+      ],
+      "actual_retained_ids": [],
+      "baseline_retained_ids": [],
+      "candidate_retained_ids": [
+        "W5",
+        "W10"
+      ],
+      "exact_replay_matches": true,
+      "read_summary": {
+        "requested_limit": 1,
+        "attempted": 1,
+        "succeeded": 0,
+        "failed": 1
+      },
+      "rows": [
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W1",
+          "url": "https://www.thenile.co.nz/books/daron-acemoglu/why-nations-fail-the-origins-of-power-prosperity-and-pove/9780307719225",
+          "title": "Why Nations Fail",
+          "input_sha256": "585e55bd96178249a12203db32f6d2f690fb9f6e1bfba29affacb3db8b3bad29",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "作品及两位作者明确，但结构为商品元数据和聚合推荐语；所列平装ISBN与目录ISBN不同。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W2",
+          "url": "https://readersspacenepal.com/?p=5024",
+          "title": "Why Nations Fail Book Review : Unveiling the Real Keys to National Success",
+          "input_sha256": "9a6c926dc46241e675d2d69ae6b10dfd6c01d132a10bff3bbc5638077719f535",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题明确书评，书名及两位作者对应，摘要评价本书研究和解释框架。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": true,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W3",
+          "url": "https://yris.yira.org/reviews/book-review-why-nations-fail/",
+          "title": "Review: Why Nations Fail",
+          "input_sha256": "a408f86d42c8adba2b53d15bff09daad391ceeed98530506cfd2daff24cce6ec",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题明确评论，摘要给出两位作者并评述作品论题和叙述方式，支持作品评论候选。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W4",
+          "url": "https://winchellhouse.com/2026/10/30/book-review-why-nations-fail-by-daron-acemoglu-and-james-a-robinson/",
+          "title": "Book Review: Why Nations Fail by Daron Acemoglu and James A. Robinson",
+          "input_sha256": "209f484265cb2663558e4f7516ae71abf0151156d92068255b0d319b0483d969",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题明确为两位作者该书的书评；摘要主要为作者介绍，具体评论质量仍需正文核对。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W5",
+          "url": "https://docslib.org/doc/2662525/why-nations-fail-the-origins-of-power-prosperity-and-poverty-by-daron-acemoglu-and-james-a",
+          "title": "Why Nations Fail - the Origins of Power, Prosperity and Poverty by Daron Acemoglu and James A",
+          "input_sha256": "88f94160c3c80dce5ff85dd3451b9af62677ff6c10b3b6b7c027380abaa95051",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "片段明确期刊书评、评论者、作品及两位作者，并指出论证不足；ISBN-13与目标ISBN-10等价。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": true,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": true
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W6",
+          "url": "https://northshire.com/book/9780307719225",
+          "title": "Why Nations Fail: The Origins of Power, Prosperity, and Poverty",
+          "input_sha256": "fe66025ec35f42077168d304c4aa99d00b823f337b84ee7ed35896f1ee1ca734",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "可见实质的店员个人读后评论，但嵌在商品元数据之后，尚不清楚是否为独立文章；所列ISBN不同。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W7",
+          "url": "https://www.words-and-dirt.com/?p=8057",
+          "title": "Review: Daron Acemoglu and James Robinson’s “Why Nations Fail”",
+          "input_sha256": "6e30f84be7c37aec38d7b146648fae627a813d72737309654ca7d45450716e62",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题明确评论及两位作者，摘要围绕书中汲取性增长论点展开，支持作品评论候选。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": true,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W8",
+          "url": "https://www.univ.ox.ac.uk/book/why-nations-fail/",
+          "title": "Why Nations Fail",
+          "input_sha256": "eb34ba6114078e80eac169ce9e3fa0ac4fdf8ce75b7f9303c9364fb0d0425c6d",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "书名、两位作者及评论者明确，带有个人阅读动机和论旨解释，支持作品评论候选。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W9",
+          "url": "https://mashpee.clamsnet.org/Record/280148",
+          "title": "Why nations fail : the origins of power, prosperity and poverty(Book)",
+          "input_sha256": "cfe921b207991f0c8ece2cf2e2bd14f055d01761120910a6e7a98c2d84fbb205",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "ISBN两种格式与目录相符，但可见馆藏、索书号、可借状态和书目简介，属于目录记录。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W10",
+          "url": "https://www.rand.org/blog/2012/04/book-review-why-nations-fail-by-daron-acemoglu-and.html",
+          "title": "Book Review: 'Why Nations Fail' by Daron Acemoglu and James A. Robinson",
+          "input_sha256": "876278ada0a7ddc0ce3eb61e409e3aaf6739ef1340f41a01fc9eb86908883ef8",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题明确该书书评和两位作者，片段具体讨论作者关于外援与制度的建议。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": true,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W11",
+          "url": "https://www.martenscentre.eu/blog/why-nations-fail-a-book-review?noamp=mobile",
+          "title": "Why nations fail: A book review",
+          "input_sha256": "03790f3f1a5c3c4561a88efbf4c799a2b8f753cace90343f335a306acb6a46b6",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题明确书评并出现两位作者，摘要讨论全书如何安排和反驳相关理论。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": true,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P4-B5-CATALOG",
+          "id": "W12",
+          "url": "https://us-wikipedia.com/wiki/Inclusive_institutions",
+          "title": "Why Nations Fail",
+          "input_sha256": "31a1ee70d5af76fe2c12239e4b0df7fb1a72ff01d10575bcaa314e471af16c06",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "书名及两位作者对应，但片段主要转述Sachs的批评，尚不足判定来源自身是否为独立评论文章。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "P5-B1",
+      "group": "fresh_blinded_provider",
+      "capture_sha256": "b0e22e073e9dc5e368839561cdac0cc2295a579912e8a3879472c13bcf2367fa",
+      "capture_commit": "defcf845558dcd03b96855272be3f6841431691d",
+      "catalog": {
+        "id": "12418448_000006825958",
+        "title": "浮生取义  对华北某县自杀现象的文化解读",
+        "author": "吴飞编著",
+        "publisher": "北京市：中国人民大学出版社",
+        "year": null,
+        "pages": 317,
+        "isbn": "9787300113388"
+      },
+      "status": "STRUCTURAL_PASS_REVIEW_PENDING",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 2,
+        "page_fetch_calls": 2,
+        "search_latency_ms": 21222,
+        "selection_latency_ms": 1302
+      },
+      "client_sources": 57,
+      "search_calls": 10,
+      "selected_ids": [
+        "W10",
+        "W7",
+        "W5",
+        "W9"
+      ],
+      "actual_retained_ids": [
+        "W10",
+        "W7"
+      ],
+      "baseline_retained_ids": [
+        "W10",
+        "W7"
+      ],
+      "candidate_retained_ids": [
+        "W10",
+        "W7"
+      ],
+      "exact_replay_matches": true,
+      "read_summary": {
+        "requested_limit": 2,
+        "attempted": 2,
+        "succeeded": 2,
+        "failed": 0
+      },
+      "rows": [
+        {
+          "task": "P5-B1",
+          "id": "W1",
+          "url": "https://www.hkcd.com/content/2020-01/22/content_1175689.html",
+          "title": "從這15本書里,讀出一個更真切的中國",
+          "input_sha256": "7a48a6df75c1cb32b3d20280d6938fcd54187d92fefc51fb6f2edc3c534b2f59",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "书单文章中有专门针对本书田野方法、理论贡献和研究局限背景的连续评析，并明确书名与作者；不只是列出推荐书名。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W2",
+          "url": "https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?courseId=89077381&knowledgeId=89100969",
+          "title": "浮生取义",
+          "input_sha256": "b1aff8b7f5266c4e29bad3554f04aac22d1d4c767de3de8c3f92f8227d84aea5",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "书名、吴飞及研究主题相符，但页面明确分为内容简介、作者简介、推荐理由和他人推荐语，属于课程荐书资料，不能把引用的精彩书评当作该页独立评论。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W3",
+          "url": "https://www.goodreads.com/book/show/75239150",
+          "title": "浮生取义:对华北某县自杀现象的文化解读",
+          "input_sha256": "40c837d72efd42899d1d43e108bb07e567549e129d64eae1f2670e04665695e5",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "条目包含署名读者对本书方法和阅读体验的长评，但同时是评分及评论聚合页；仅凭片段不能确认候选本身是一篇独立评论文章。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W4",
+          "url": "https://comment.dangdang.com/comment/detail/0/20736964/8860228",
+          "title": "浮生取义——对华北某县自杀现象的文化解读(新史学&多元对话系列)",
+          "input_sha256": "c0664d196a8c369c60b96a345827bcf0fc21468deaf219257aa088ec1ee5526c",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "片段呈现连贯的第一人称读后评析，以本书具体页码、家庭观念及婚姻案例解释两点启发；可见实质评论，缺少署名不抵消这些证据。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W5",
+          "url": "https://news.sina.com.cn/c/sd/2010-12-02/174121573255.shtml",
+          "title": "自杀问题的讨论必须要讲实证",
+          "input_sha256": "f5f163b5d529f0fc7846519e80a93d251c0a15ef9ff661cfad54b50a2ca1a193",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "明确比较本书与另一著作，并提出实证、理论与多元视角的评价标准，具体评判吴飞的论证；属于直接评论目标作品的文章。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W6",
+          "url": "https://www.dedao.cn/ebook/reviews?id=nroX7MYDaKMjy7eNqrmOX6pnAQ5Vg04qzlEWJzxbE9LZl1o8RkGd2BPYv4x6d9me",
+          "title": "浮生取义:对华北某县自杀现象的文化解读(新史学&多元对话系列)",
+          "input_sha256": "cf290144941e5df14371d23cb77e45ec822b648a88f140828341b030abbc231a",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "电子书条目混有多位用户的评分、摘录和实质读后感；评论内容确实可见，但不能据此确定整个候选是独立评论文章。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": true,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W7",
+          "url": "https://www.sinoss.net/c/2011-06-02/563092.shtml",
+          "title": "中国式自杀:悖谬与出路——读《浮生取义——对华北某县自杀现象的文化解读》",
+          "input_sha256": "0c4f95522eeba84bd078dda4b76ea1fc1f646393b6053231ea0410787bfdb394",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题明确为读本书的文章，正文持续分析末章、家庭与国家逻辑及干预项目，并有针对本书的页码注释，评论证据充分。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": true,
+            "retained": true,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": true,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W8",
+          "url": "http://old.library.sh.cn/dzyd/spxc/list.asp?spid=4643",
+          "title": "解读\"中国式自杀\"",
+          "input_sha256": "6c6ab003d3db99d51fa1081c6c1183f43a07f1cfd7b00bd8a5898186e3bf7488",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "列出本书及作者后，连续讨论书中案例、正义诉求和家庭政治，提出解释性问题；虽由图书馆页面承载，片段本身呈现评论文章。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W9",
+          "url": "https://www.gmw.cn/01ds/2010-01/20/content_1042438.htm",
+          "title": "痛苦的美好――解读“中国式自杀”",
+          "input_sha256": "1583eb4889376d9cd4ed1153fd336fe50e0132a41bd19261c1d6e221c09092ea",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "明确以吴飞本书为对象，围绕案例与家庭政治展开连续分析和追问，有直接评论证据。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W10",
+          "url": "https://yzwmyjy.nenu.edu.cn/info/1059/1503.htm",
+          "title": "《浮生取义——对华北某县自杀现象的文化解读》评介",
+          "input_sha256": "6b5983b0938ae5d1a1921220481cea804825c29f93c107c79148cadd219df5c8",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题及摘要明确宣称评介本书，正文进一步评析研究方法、理论脉络和家庭概念，超出一般内容简介。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": true,
+            "retained": true,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          },
+          "candidate": {
+            "eligible": true,
+            "retained": true,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": true
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W11",
+          "url": "http://finance.crup.cn/XXGL/XD/2009/11/16/14182286097.html",
+          "title": "浮生取义——对华北某县自杀现象的文化解读",
+          "input_sha256": "96b93ef7d71587765ec8aa1c3febdc0c875585a81577b853e1559ef3ef19f2db",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "新书快递明确列卖点、出版元数据、内容简介及作者前言；可见文字属于出版宣传和作品摘录，并非独立评论文章。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "matched"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "matched"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B1",
+          "id": "W12",
+          "url": "https://baike.so.com/doc/9893901.html",
+          "title": "浮生取义 免费编辑 添加义项名",
+          "input_sha256": "4dcd5ae73699e2fbd3a014d1b236ee29b4dd2d0a930f64dbb7d4263c0b242142",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "页面明确是可编辑的图书百科条目，组织为基本信息、内容简介和作者简介，属于资料介绍而非独立评论。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "matched"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": true,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "matched"
+              },
+              "eligible": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "P5-B2",
+      "group": "fresh_blinded_provider",
+      "capture_sha256": "899d96b2226824850feabb412c2c06237242dcc01c116dc67fad77849e8c3964",
+      "capture_commit": "defcf845558dcd03b96855272be3f6841431691d",
+      "catalog": {
+        "id": "40400627_164008344175",
+        "title": "The Making of The English Working Class",
+        "author": ",Alfred A.Knope,Inc.,1963,",
+        "publisher": "",
+        "year": null,
+        "pages": 864,
+        "isbn": ""
+      },
+      "status": "INSUFFICIENT_SOURCES",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 2,
+        "page_fetch_calls": 2,
+        "search_latency_ms": 21557,
+        "selection_latency_ms": 1182
+      },
+      "client_sources": 46,
+      "search_calls": 6,
+      "selected_ids": [
+        "W4",
+        "W8",
+        "W9",
+        "W1"
+      ],
+      "actual_retained_ids": [],
+      "baseline_retained_ids": [],
+      "candidate_retained_ids": [],
+      "exact_replay_matches": true,
+      "read_summary": {
+        "requested_limit": 2,
+        "attempted": 2,
+        "succeeded": 2,
+        "failed": 0
+      },
+      "rows": [
+        {
+          "task": "P5-B2",
+          "id": "W1",
+          "url": "https://www.cambridge.org/core/product/identifier/CBO9780511621567A012/type/BOOK_PART",
+          "title": "7 - E. P. Thompson: Understanding the Process of History",
+          "input_sha256": "48925d3b96204750557056c9af508473054a1b4f6e5675e8b3081c97d7bd0870",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "片段明确讨论目标书及其隐含理论，但章节主题覆盖作者的历史方法和其他著作；尚不足以确定它是直接评论该书的独立候选文章。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B2",
+          "id": "W2",
+          "url": "https://www.bestbest.reviews/review/the-making-of-the-english-working-class-by-e.p.-thompson",
+          "title": "The Making Of The English Working Class By E.p. Thompson",
+          "input_sha256": "f014eb5004a8d90aca2ef9314df415324e8face70fe02201106bc53d5140754b",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "完整书名匹配，页面以书评结构列出优点、缺点及具体评价；虽较概括且未见署名，仍有直接评论可见证据。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B2",
+          "id": "W3",
+          "url": "https://ro.vvikipedla.com/wiki/The_Making_of_the_English_Working_Class",
+          "title": "The Making of the English Working Class",
+          "input_sha256": "d42094d8012c0d7bb582e466e2b5ea9f5cfaf0a90974380dafb7088b44f87e01",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "明确为百科式概述，含文献标记和汇集他人意见的 Reception 栏；这些引用不构成候选自身的独立书评。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B2",
+          "id": "W4",
+          "url": "https://theguardian.com/books/2016/jun/06/100-best-non-fiction-books-no-19-making-of-the-english-working-class-ep-thompson-1963-robert-mccrum",
+          "title": "The 100 best nonfiction books: No 19 – The Making of the English Working Class by EP Thompson (1963)",
+          "input_sha256": "8bca0bf858e7d0343299934a1f6821befe8812803dd49f47a79806695737ff08",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "文章直接评价本书的历史叙事、遗漏及思想影响，并结合原文解释判断；末尾购书提示不改变已出现的实质评论。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B2",
+          "id": "W5",
+          "url": "https://www.goodreads.com/book/show/19075486-the-making-of-the-english-working-class",
+          "title": "The Making of the English Working Class",
+          "input_sha256": "13d88047395456b39062b3b68d945965b6fbc58edd7ee5cc0378c7a02c081a80",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "书目与评分聚合页面中出现署名读者的长篇评析，但候选边界仍是整本书的社区评论汇集，独立文章身份不足。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B2",
+          "id": "W6",
+          "url": "https://marxists.info/history/etol/newspape/sw-gb/1968/n0095/crawford.htm",
+          "title": "Inspiring, heroic — the rise of the English workers",
+          "input_sha256": "5e3adec2326eb1813aecc823d83c7e9974ce0d52be485dd5ec7d829bbb5c3599",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "以本书为对象持续评价材料运用、阶级叙事、具体章节及结论的不确定性，具备独立评论的实质内容。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B2",
+          "id": "W7",
+          "url": "http://faculti.net/seminal-works/the-making-of-the-english-working-class-1963",
+          "title": "The Making of the English Working Class",
+          "input_sha256": "430760d873a72b68fda84b510979ba1e0ce7c2a7bec09a64d09fa925c92a03ce",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "片段围绕本书展开摘要、理论解释、发现和影响介绍，但独立评议与资料汇编的边界不清，不能仅凭这些栏目认定为评论文章。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B2",
+          "id": "W8",
+          "url": "https://www.timeshighereducation.com/cn/node/81732",
+          "title": "The Canon: The Making of the English Working Class. By E.P. Thompson",
+          "input_sha256": "529a65007a679321407f96ee2937f5aa44b651151659be305fe82fb7d8a2b94d",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "连续的第一人称文章解释为何选择本书，具体评价其档案研究、文风及对自身研究的作用，并用原文支持判断。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B2",
+          "id": "W9",
+          "url": "http://www.markedbyteachers.com/gcse/sociology/book-review-e-p-thompson-s-the-making-of-the-english-working-class.html",
+          "title": "Book Review E. P. Thompson's \"The Making of the English Working Class\"",
+          "input_sha256": "aea9d0d88ba89b7ce30dea2f9c0567d90ad0ecd480ce7aa0d912b90ad3059db0",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "标题明确为书评，正文针对本书叙事形式、理论立场与偏向提出评价并引用文本，直接评论证据充分。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": true,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B2",
+          "id": "W10",
+          "url": "https://ouleft.org/?p=4673/",
+          "title": "E.P. Thompson: Historian For The Working Class",
+          "input_sha256": "eec418018c09c1045c93417d1ca88e53760c762161476087857012d053efb554",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "uncertain",
+          "annotation_present": true,
+          "annotation_reason": "导语明确提到并赞颂目标作品，但仅剩极短的作者纪念介绍；截断片段尚不能显示对该书的实质评论范围。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": false
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "unavailable"
+              },
+              "eligible": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "P5-B3",
+      "group": "fresh_blinded_provider",
+      "capture_sha256": "236ef15b1763b29d28370e603b0387bedb70598c312daae2fa6af1a34881040d",
+      "capture_commit": "defcf845558dcd03b96855272be3f6841431691d",
+      "catalog": {
+        "id": "40753332_164020013700",
+        "title": "THE GREAT TRANSFORMATION  THE POLITICAL AND ECONOMIC ORIGINS OF OUR TIME",
+        "author": "KARL POLANYI",
+        "publisher": "BEACON PRESS",
+        "year": 2001,
+        "pages": 317,
+        "isbn": "080705643X"
+      },
+      "status": "INSUFFICIENT_SOURCES",
+      "counts": {
+        "public_catalog": 1,
+        "search_requests": 1,
+        "selection_requests": 1,
+        "page_read_attempts": 2,
+        "page_fetch_calls": 2,
+        "search_latency_ms": 15754,
+        "selection_latency_ms": 3829
+      },
+      "client_sources": 70,
+      "search_calls": 10,
+      "selected_ids": [
+        "W4"
+      ],
+      "actual_retained_ids": [],
+      "baseline_retained_ids": [],
+      "candidate_retained_ids": [],
+      "exact_replay_matches": true,
+      "read_summary": {
+        "requested_limit": 2,
+        "attempted": 2,
+        "succeeded": 0,
+        "failed": 2
+      },
+      "rows": [
+        {
+          "task": "P5-B3",
+          "id": "W1",
+          "url": "https://kaufman.library.link/portal/J3WK7NlAqN0",
+          "title": "The great transformation, the political and economic origins of our time, Karl Polanyi ; foreword by Joseph E. Stiglitz ; introduction by Fred Block - alk. paper",
+          "input_sha256": "81895312c1ca6aecbd0944f5d2f21ce66b534f57a35bfc50ff4e1227297b0fd2",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "图书馆记录列目录、馆藏及出版元数据，Review 栏明确标为 Jacket 文案；栏目名称不能将封套介绍变成独立书评。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B3",
+          "id": "W2",
+          "url": "https://bookshop.org/p/books/the-great-transformation-the-political-and-economic-origins-of-our-time-karl-polanyi/1fb9ff305b1cbbd9",
+          "title": "The Great Transformation",
+          "input_sha256": "5f31108f525fedbdbf89c833c598c886f3cb0f2be3e5c54ff23596647270e73f",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "商品页由简介、产品详情、作者介绍和两条媒体推荐语构成；可见评分描述店铺客服，不能充当目标作品的独立评论。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": true
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": true
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B3",
+          "id": "W3",
+          "url": "https://penguinrandomhousehighereducation.com/book?isbn=9780807056431",
+          "title": "The Great Transformation",
+          "input_sha256": "64420a25b8626c814188d2131b742283252f47c601837dd243a285e1f18e7530",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "页面呈现书影下载、分类、销售元数据、宣传简介与重复推荐语，属于出版产品介绍，不是这些推荐语所摘自的评论原文。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B3",
+          "id": "W4",
+          "url": "https://globaldialogue.isa-sociology.org/articles/75-years-of-the-great-transformation",
+          "title": "75 Years of The Great Transformation",
+          "input_sha256": "5a8c2d6bd3cee063ad3e81ed505b86f039050f002bdf8b7768b7d74b72c446c5",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "yes",
+          "annotation_present": true,
+          "annotation_reason": "围绕目标作品持续解释并评价自我调节市场、虚构商品和双向运动，结合具体引文讨论其当代意义，直接评议充分。",
+          "model_selected": true,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": true,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B3",
+          "id": "W5",
+          "url": "https://catalog.library.marian.edu/bib/2126445",
+          "title": "The great transformation : the political and economic origins of our time / Karl Polanyi ; foreword by Joseph E. Stiglitz ; introduction by Fred Block.",
+          "input_sha256": "e4551f8d5ab303e88affb9429057f948ff1625e3075a68f59e0878b0f455732f",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "片段由著录责任者、载体、主题词、分类号及目录构成，明确是馆藏书目记录而非独立评论文章。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B3",
+          "id": "W6",
+          "url": "https://www.biblio.com/9780807056431",
+          "title": "The Great Transformation: The Political and Economic Origins of Our Time Paperback - 2001 - 2nd Edition",
+          "input_sha256": "e35aa2056bb0c8afe35b5e8698ad39e107e83b338c23b6dd8ae215f5b62f9bc4",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "销售页明确说尚无本书读者评论；卖家评分、投稿表单、出版社简介及媒体摘句不能替代独立书评。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": true
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": true
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B3",
+          "id": "W7",
+          "url": "https://www.mcnallyrobinson.com/9780807056431/karl-polanyi/about",
+          "title": "The Great Transformation",
+          "input_sha256": "a353fb8aa60a693916c2b770258c6eb5a4946b89fbb698b8ee0850bdac235a2d",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "书店页面展示商品详情、作者介绍及两条带出处的短推荐语，未呈现这些评论的独立文章内容。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "not_seen",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "main_title",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B3",
+          "id": "W8",
+          "url": "https://unisa.library.link/portal/K4csDITJpTg",
+          "title": "The great transformation, the political and economic origins of our time, Karl Polanyi ; foreword by Joseph E. Stiglitz ; introduction by Fred Block - alk. paper",
+          "input_sha256": "09737eb8a6a212264293409029383669965f48c13a93fea9261bb37131d81b5d",
+          "cut": {
+            "title": false,
+            "excerpt": false
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "图书馆元数据及馆址列表占据页面，Review 内容注明来自 Jacket；这是馆藏介绍和封套文案，不是独立评论。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": false
+              },
+              "edition": {
+                "isbnText": "other_only"
+              },
+              "eligible": false
+            }
+          }
+        },
+        {
+          "task": "P5-B3",
+          "id": "W9",
+          "url": "https://www.biblio.com/book/great-transformation-political-economic-origins-our/d/1247882925",
+          "title": "The Great Transformation: The Political and Economic Origins of Our Time Paperback - 2001 - 2nd Edition",
+          "input_sha256": "c61abc391991cbc9acb13419c106b7006c4aac44b189a73e9ad61af4abd51235",
+          "cut": {
+            "title": false,
+            "excerpt": true
+          },
+          "label": "no",
+          "annotation_present": true,
+          "annotation_reason": "可见销售页、卖家评分与书评提交表单，且明言尚无该书评论；已有内容属于出版社简介，足以识别为商品页而非独立评论。",
+          "model_selected": false,
+          "baseline": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": true
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          },
+          "candidate": {
+            "eligible": false,
+            "retained": false,
+            "evidence": {
+              "work": {
+                "titleForm": "full",
+                "titleAmbiguous": false,
+                "authorTextSeen": true
+              },
+              "genre": {
+                "reviewTextSeen": false,
+                "nonReviewTextSeen": true
+              },
+              "edition": {
+                "isbnText": "not_seen"
+              },
+              "eligible": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
