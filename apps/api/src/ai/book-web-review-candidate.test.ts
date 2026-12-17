@@ -341,3 +341,66 @@ describe("work discovery credits", () => {
       expect(assess({ title: "《世界的边缘》书评", excerpt }, translated).eligible).toBe(false);
     });
 });
+
+describe("complete translated names in review evidence", () => {
+  const target = { title: "河流史", author: "（英）莉亚·史密斯著；林川译", isbn: "" };
+  const title = "《河流史》书评";
+  it.each([
+    "文化人类学家莉亚•史密斯在书中分析水路。", "莉亚・史密斯是这本书的作者。",
+    "小说家莉亚 · 史密斯写道。", "莉亚 • 史密斯受历史学会的委托完成此书。",
+    "莉亚･史密斯提出另一种解释。", "译者：林川。社会学家莉亚·史密斯所写的书。",
+  ])("compares the complete credit in %s", excerpt => {
+    expect(assess({ title, excerpt }, target).eligible).toBe(true);
+  });
+  it.each([
+    "史密斯。", "莉雅•史密斯。", "莉亚 史密斯。", "莉亚.史密斯的书。",
+    "安 ・ 莉亚•史密斯。", "莉亚・史密斯 • 林。", "莉亚•史密斯森。", "亚莉亚•史密斯。",
+    "a莉亚•史密斯。", "莉亚•史密斯2。", "书评作者：莉亚•史密斯。",
+    "译者 莉亚・史密斯。", "莉亚•史密斯 翻译。", "评论者：莉亚·史密斯。",
+    "莉亚•史密斯译。", "撰文：莉亚•史密斯。", "林川。", "莉亚••史密斯。",
+  ])("keeps incomplete, longer and non-author credits out: %s", excerpt => {
+    expect(assess({ title, excerpt }, target).work.authorTextSeen).toBe(false);
+  });
+  it("rejects an artificial boundary at a cut but accepts a later unambiguous mention", () => {
+    expect(assess({ title, excerpt: "莉亚•史密斯" }, target, { excerpt:true }).eligible).toBe(false);
+    expect(assess({ title, excerpt: "安·莉亚·史密斯。作者莉亚•史密斯的作品。" }, target).eligible).toBe(true);
+  });
+  it("compares all components without changing lookup terms or weakening untagged names", () => {
+    const book = { ...target, author:"莉亚•凯·史密斯著" };
+    expect(reviewSearchAuthor(book.author)).toBe("莉亚•凯·史密斯");
+    expect(assess({ title, excerpt:"莉亚·史密斯的作品。" }, book).eligible).toBe(false);
+    expect(assess({ title, excerpt:"译者：莉亚•凯·史密斯。" }, book).eligible).toBe(false);
+    expect(assess({ title:"重读莉亚·凯・史密斯《河流史》", excerpt:"沿途的港口。" }, book).eligible).toBe(true);
+    expect(assess({ title:"荐读莉亚·凯・史密斯《河流史》", excerpt:"沿途的港口。" }, book).eligible).toBe(false);
+    expect(assess({ title, excerpt:"莉亚·凯・史密斯的书。" }, { ...book,author:"（英）莉亚•凯·史密斯著" }).eligible).toBe(true);
+  });
+});
+
+describe("focused reflections and literary analysis", () => {
+  const book = { title:"海上交通史", author:"王海著", isbn:"" };
+  const title = "《海上交通史》有感";
+  const argument = "在我看来，本书的史料分析忽略了沿海的城市。";
+  it.each([
+    [title, "王海著。" + argument],
+    ["从港口到内陆——《海上交通史》导读", "王海著。《海上交通史》的叙事结构体现在两条线索的反复交织。"],
+    ["《海上交通史》赏析", "王海的作品。作者的论证值得商榷，未纳入沿线的商税记录。"],
+  ])("accepts a completed, specific observation in %s", (title, excerpt) => {
+    expect(assess({ title, excerpt }, book).eligible).toBe(true);
+  });
+  it.each([
+    [title, "王海著。内容简介：" + argument], [title, "王海著。推荐语：" + argument],
+    [title, "王海著。读者说：“" + argument + "”"], [title, "王海著。" + argument.slice(0,-1)],
+    [title, "王海著。另一篇文章用了大量的史料。在我看来，本书很精彩。"],
+    [title, "王海著。《另一部书》中作者的论证值得商榷。"],
+    [title, "王海著。作者研究了海上交通史。"], [title, "另一位作者。" + argument],
+    ["《海上交通史》有感范文", "王海著。" + argument], ["《海上交通史》导读", "王海著。目录和图表。"],
+    ["《海上交通史》《城市史》有感", "王海著。" + argument], ["《海上交通史》有感", "王海著。加入购物车。" + argument],
+  ])("keeps weak or conflicting evidence out: %s %s", (title, excerpt) => {
+    expect(assess({ title, excerpt }, book).eligible).toBe(false);
+  });
+  it("requires an uncut, complete title", () => {
+    const source = { title, excerpt:"王海著。" + argument };
+    expect(assess(source, book, { title:true }).eligible).toBe(false);
+    expect(assess(source, { ...book, title:"海上交通史：港口与商路" }).eligible).toBe(false);
+  });
+});

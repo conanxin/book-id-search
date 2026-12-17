@@ -284,7 +284,10 @@ export function createBookWebResearchService(deps: {
         return { ...base, source: "unselected_sources", draft: unselectedDraft(),
           citedSourceIds: [], generatedAt: completedAt() };
       };
-      if (!sources.length) return insufficient();
+      // A strict selector cannot cite anything outside this set. Return the
+      // same insufficient result with all source cards, passages and tokens.
+      checkCancelled(signal);
+      if (!sources.length || (strict && !reviewCandidates.size)) return insufficient();
       const messages: ChatMessage[] = [{ role: "system", content: SELECTION_PROMPT
         + (input.scope === "direct_book_review" ? "\n" + DIRECT_REVIEW_SELECTION_NOTICE : "") },
         { role: "user", content: JSON.stringify({ book, question: input.question,

@@ -696,20 +696,50 @@ describe("strict supplementary passages never act as recommendations", () => {
     expect(passage(heading, critique, true)).toBeUndefined();
     expect(passage(heading, "长".repeat(240) + critique)).toBeUndefined();
   });
-  it.each(["general", "direct_book_review", "unavailable"] as const)("keeps the selection contract for %s", async mode => {
+  it.each(["general", "direct_book_review"] as const)("keeps the source and passage contract for %s", async mode => {
     const s = setup();
     s.getCatalogDocument.mockResolvedValueOnce(book);
     const results = [heading + "读书笔记", heading + "出版百年"].map((title, i) => ({
       title, excerpt: i ? critique : note, url: "https://article.example.test/" + i, pageAge: null,
     }));
     s.search.mockResolvedValueOnce({ ...searchResult(), results });
-    if (mode === "unavailable") s.provider.mockRejectedValueOnce(new Error("failed"));
     const result = await s.service.research(A, { question, ...(mode === "general" ? {} : {scope:"direct_book_review"}) });
     expect(result.sources.map(source => source.reviewPassage?.kind)).toEqual(mode === "general" ? [undefined,undefined] : ["reflection","analysis"]);
     expect(result.citedSourceIds).toEqual(mode === "general" ? ["W1","W2"] : []);
-    expect(result.source).toBe(mode === "general" ? "web_research" : mode === "unavailable" ? "unselected_sources" : "insufficient_sources");
+    expect(result.source).toBe(mode === "general" ? "web_research" : "insufficient_sources");
     expect(JSON.stringify(s.provider.mock.calls)).not.toContain("reviewPassage");
     expect(s.search).toHaveBeenCalledOnce();
+    expect(s.provider).toHaveBeenCalledTimes(mode === "general" ? 1 : 0);
+  });
+  it("keeps all read tokens and supplemental passages on an empty strict shortlist", async () => {
+    const s = setup();
+    s.getCatalogDocument.mockResolvedValueOnce(book);
+    const results = [{ title: heading + "读书笔记", excerpt: note, url: "https://example.org/note", pageAge: null }];
+    s.search.mockResolvedValueOnce({ ...searchResult(), results });
+    const service = createBookWebResearchService({ ...s, isEnabled: () => true, issueSourceReadToken: () => "read-once" });
+    const response = await service.research(A, { question, scope: "direct_book_review" });
+    expect(response).toMatchObject({ source:"insufficient_sources", citedSourceIds:[], search:{ calls:1 },
+      sources:[{ id:"W1", readToken:"read-once", excerpt:note, reviewPassage:{ kind:"reflection" } }] });
+    expect(s.provider).not.toHaveBeenCalled();
+  });
+  it("does not swallow cancellation during token issuance", async () => {
+    const s = setup(), controller = new AbortController();
+    const service = createBookWebResearchService({ ...s, isEnabled: () => true,
+      issueSourceReadToken: () => { controller.abort(); return undefined; } });
+    await expect(service.research(A, { question, scope:"direct_book_review" }, { signal:controller.signal }))
+      .rejects.toMatchObject({ name:"AbortError" });
+    expect(s.provider).not.toHaveBeenCalled();
+  });
+  it("keeps passages on real selection failure when a different source is eligible", async () => {
+    const s = setup();
+    s.getCatalogDocument.mockResolvedValueOnce(book);
+    const results = [heading + "读书笔记", heading + "书评"].map((title,i) =>
+      ({ title, excerpt: note, url: "https://example.org/" + i, pageAge:null }));
+    s.search.mockResolvedValueOnce({ ...searchResult(), results });
+    s.provider.mockRejectedValueOnce(new Error("offline"));
+    const response = await s.service.research(A, { question, scope:"direct_book_review" });
+    expect(response.source).toBe("unselected_sources");
+    expect(response.sources[0].reviewPassage?.kind).toBe("reflection");
     expect(s.provider).toHaveBeenCalledOnce();
   });
 });
