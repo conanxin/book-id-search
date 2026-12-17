@@ -1,0 +1,43 @@
+import { describe, expect, it } from "vitest";
+import { distinctReviewIds } from "./book-web-review-duplicates.js";
+
+describe("reordered review titles", () => {
+  const body = Array.from({ length:640 }, (_,i) => String.fromCodePoint(0x4e00+i)).join("");
+  const one = { id:"W1", title:"读《河谷》：流动的时间与静止的山川", url:"https://a.test/a", excerpt:"甲站" + body };
+  const two = { id:"W2", title:"流动的时间与静止的山川——读《河谷》有感", url:"https://b.test/b", excerpt:body + "乙站" };
+  it("keeps first in selector order and leaves both sources intact", () => {
+    const inputs = [one,two], copy = structuredClone(inputs);
+    expect(distinctReviewIds(["W2","W1"], inputs)).toEqual(["W2"]);
+    expect(inputs).toEqual(copy);
+  });
+  it.each([
+    {title:two.title.replace("河谷","河流")}, {title:two.title.replace("山川","山水")},
+    {excerpt:body.slice(0,470)}, {excerpt:body + "另文".repeat(210)},
+  ])("keeps distinct context %#", change => {
+    expect(distinctReviewIds(["W1","W2"],[one, {...two,...change}])).toEqual(["W1","W2"]);
+  });
+  it("ignores low-diversity boilerplate", () => {
+    const excerpt = "请输入您的评论".repeat(120);
+    expect(distinctReviewIds(["W1","W2"],[{...one,excerpt},{...two,excerpt}])).toHaveLength(2);
+  });
+});
+
+describe("syndicated commentary across publishers", () => {
+  const body = Array.from({length:650},(_,i)=>String.fromCodePoint(0x5000+i)).join("");
+  const x = { id:"W1", title:"王海《雪原》：沉默、回响与河流", url:"https://one.test/a", excerpt:"甲报。" + body };
+  const y = { ...x, id:"W2", url:"https://two.test/b", excerpt:"乙报。" + body + "。原文刊载" };
+  it.each(["文学评论 | ","【文艺讲坛】","张帆：",""])("recognizes a shared headline after %s",prefix=>{
+    const src = [x,{...y,title:prefix+y.title.replace("：","")}];
+    expect(distinctReviewIds(["W2","W1"],src)).toEqual(["W2"]);
+    expect(distinctReviewIds(["W1","W2"],src)).toEqual(["W1"]);
+  });
+  it.each([{title:y.title.replace("河流","山川")},{title:y.title.replace("雪原","河谷")},
+    {excerpt:y.excerpt+"不同的文章".repeat(60)},{excerpt:y.excerpt.slice(0,440)}])("keeps unrelated material %#",part=>{
+    expect(distinctReviewIds(["W1","W2"],[x,{...y,...part}])).toHaveLength(2);
+  });
+  it("does not collapse independent essays sharing a long quotation or generic title",()=>{
+    for (const [title,passage] of [[x.title,"“"+body+"”"],["《雪原》读后感",body]]) {
+      expect(distinctReviewIds(["W1","W2"],[{...x,title,excerpt:passage+"甲评"},{...y,title,excerpt:passage+"乙评"}])).toHaveLength(2);
+    }
+  });
+});

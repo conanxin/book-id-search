@@ -32,6 +32,29 @@ function prefix(value: string, max: number): string {
   if (end > 0 && end < value.length && /[\ud800-\udbff]/.test(value[end - 1])) end--;
   return value.slice(0, end);
 }
+// Some publishers wrap a static article in a form. Accept only an explicit
+// article region in an inert wrapper. Never collect the form's surrounding
+// text, labels, field values, editable subtrees or submission controls.
+function staticArticle(form: Element): Element | undefined {
+  if (form.attrs.some(a => /^(?:action|method|onsubmit|contenteditable)$/u.test(a.name))) return;
+  const stack = [...children(form)].reverse();
+  let article: Element | undefined;
+  while (stack.length) {
+    const node = stack.pop()!;
+    if (!element(node)) continue;
+    if (/^(?:form|input|textarea|select|button|fieldset|label|output|option|object)$/u.test(node.tagName)
+      || node.attrs.some(a => a.name === "contenteditable" || (a.name === "role" && /^(?:textbox|searchbox)$/iu.test(a.value)))) return;
+    if (hidden(node) || skipped.has(node.tagName)) continue;
+    if (!article && (node.tagName === "article" || node.attrs.some(a =>
+      (a.name === "itemprop" && a.value === "articleBody") ||
+      (a.name === "id" && a.value === "vsb_content") ||
+      (a.name === "class" && /(?:^|\s)(?:v_news_content|article-content|article-body)(?:\s|$)/u.test(a.value))))) article = node;
+    const nested = children(node);
+    for (let i = nested.length - 1; i >= 0; i--) stack.push(nested[i]);
+  }
+  return article;
+}
+
 function collectText(root: Node): string {
   // Iterative traversal also handles deeply nested, untrusted HTML without
   // JavaScript execution, subresource requests or recursion-stack growth.
@@ -40,6 +63,11 @@ function collectText(root: Node): string {
     const node = stack.pop()!;
     if (typeof node === "string") { output.push(node); continue; }
     if (node.nodeName === "#text" && "value" in node) { output.push(node.value); continue; }
+    if (element(node) && node.tagName === "form" && !hidden(node)) {
+      const region = staticArticle(node);
+      if (region) stack.push("\n", region, "\n");
+      continue;
+    }
     if (element(node) && (skipped.has(node.tagName) || hidden(node))) continue;
     if (element(node) && node.tagName === "br") { output.push("\n"); continue; }
     const block = element(node) && blocks.has(node.tagName);
@@ -78,7 +106,8 @@ function extract(page: BookWebSourcePage): { title: string; text: string } {
       if (node.tagName === "main" && !main) main = node;
       if (node.tagName === "article" && !article) article = node;
       if (node.tagName === "body" && !body) body = node;
-      if (["script", "style", "noscript", "template", "iframe", "svg", "math"].includes(node.tagName)) continue;
+      // Do not promote an article nested in a skipped region to document root.
+      if (node.tagName !== "head" && skipped.has(node.tagName)) continue;
     }
     const nested = children(node);
     for (let i = nested.length - 1; i >= 0; i--) stack.push(nested[i]);
