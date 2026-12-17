@@ -1015,3 +1015,93 @@ describe("short credits with surrounding prose and competing subjects", () => {
     expect(read((first+second).replaceAll("爱德蒙",word),h,play)).toBe(false);
   });
 });
+
+describe("P23 reported speech and writing credits", () => {
+  const novel = { title: "贵族之家", author: "鲁迅著", isbn: "" };
+  const heading = "有一种美让人动容——读屠格涅夫的《贵族之家》有感";
+  const speech = "鲁迅说,悲剧就是把美好的东西打碎了给人看。";
+  const read = (excerpt: string, title = "《贵族之家》书评", author = novel.author) =>
+    assess({ title, excerpt }, { ...novel, author });
+  it("keeps the literal name and review cue but rejects the quoted speaker", () => {
+    const excerpt = "书评。屠格涅夫的这种点到即止式的结局,有点叫人心酸,心动。" + speech;
+    expect(read(excerpt, heading)).toMatchObject({
+      work: { titleForm: "full", authorTextSeen: true }, genre: { reviewTextSeen: true }, eligible: false,
+    });
+    expect(read(excerpt, heading, "屠格涅夫著").eligible).toBe(true);
+  });
+  it.each(["鲁迅说，", "鲁迅曾经说过：", "正如鲁迅先生所说，", "魯迅說道：「", "作家鲁迅说："])
+    ("does not use a sole speaker as a writer %s", intro => {
+      expect(read(intro + "悲剧令人心酸。").eligible).toBe(false);
+    });
+  it("checks each occurrence in both fields and other catalog names", () => {
+    expect(read("巴金曾说过，结局耐人寻味。", "巴金说：“值得再读。”——《贵族之家》书评", "巴金著").eligible).toBe(false);
+    expect(read(speech, "读鲁迅的《贵族之家》有感").eligible).toBe(true);
+    expect(read(speech + "鲁迅所著《贵族之家》另有深意。").eligible).toBe(true);
+    expect(read("《贵族之家》的作者鲁迅说，结局值得再读。").eligible).toBe(true);
+    expect(read("鲁迅说明了结局的用意。").eligible).toBe(true);
+  });
+  it("keeps the separate attribution requirement for ambiguous judgments", () => {
+    const opinion = "鲁迅认为：“结局值得再读。”";
+    expect(read(opinion).eligible).toBe(true);
+    expect(read("《贵族之家》是屠格涅夫的小说。" + opinion).eligible).toBe(false);
+  });
+});
+describe("P23 explicit literary arguments for translated works",()=>{
+  const waves={title:"海浪",author:"（英）弗吉尼亚·吴尔夫著；吴钧燮译",isbn:""};
+  const h="弗吉尼亚·伍尔夫《海浪》：相逢与消失";
+  const s="海岸边的浪潮既呼应着生命的节奏，也是生命的仇敌。";
+  const read=(title:string,excerpt:string,book=waves)=>assess({title,excerpt},book).eligible;
+  it.each(["弗吉尼亚·伍尔夫","维吉尼亚·吴尔芙","弗吉尼亚·伍尔芙","弗吉尼亚吴尔夫"])(
+    "accepts a full linked name and effect %s",name=>{
+      expect(read(h.replace("弗吉尼亚·伍尔夫",name),s)).toBe(true);
+    });
+  it.each(["彼得·伍尔夫","伦纳德·伍尔夫","译者弗吉尼亚·伍尔夫","评论家弗吉尼亚·伍尔夫","伍尔夫","弗吉尼亚·伍尔夫译"])(
+    "does not assign a name by approximate match or third party role %s",name=>{
+      expect(read(h.replace("弗吉尼亚·伍尔夫",name),s)).toBe(false);
+    });
+  it.each(["本书作者是欧文。","内容简介。","点击购买商品。","这是一段访谈。","文章摘自教案。","欧文所著《海浪》。","《海浪》由欧文创作。"])(
+    "refuses conflicting subject or document %s",other=>expect(read(h,other+s)).toBe(false));
+  it("keeps both title and country, requires a complete claim",()=>{
+    expect(read(h,"本文介绍作者生平。")).toBe(false);
+    expect(read(h,s.slice(0,-1))).toBe(false);
+    expect(read(h,"《另一部》中"+s)).toBe(false);
+    expect(read(h.replace("海浪","海浪：风暴"),s)).toBe(false);
+    expect(read(h,s,{...waves,author:"（美）弗吉尼亚·吴尔夫著"})).toBe(false);
+    expect(assess({title:h,excerpt:s},waves,{title:true}).eligible).toBe(false);
+    expect(read(h,"《海浪》不仅是对读者的挑战，也是对小说这一文类的挑战。")).toBe(true);
+  });
+  const carrie={title:"嘉莉妹妹",author:"（美）西奥多·德莱塞著",isbn:""};
+  const pair="《嘉莉妹妹》与《珍妮姑娘》：两种美国梦的沉浮";
+  const end="西奥多·德莱塞在《嘉莉妹妹》的结尾写出了主人公的失落感，以此来表达他对金钱至上的否定。";
+  it("binds the interpretation of the ending to the requested book",()=>{
+    expect(read(pair,end,carrie)).toBe(true);
+    expect(read(pair,end.replace("嘉莉妹妹","珍妮姑娘"),carrie)).toBe(false);
+    expect(read(pair,end.replace("西奥多","阿尔弗雷德"),carrie)).toBe(false);
+    expect(read(pair,"两部作品均由西奥多·德莱塞创作。",carrie)).toBe(false);
+    expect(read(pair+"和《美国悲剧》",end,carrie)).toBe(false);
+    expect(read(pair,"课程讲义。"+end,carrie)).toBe(false);
+  });
+  it("checks the school and nationality plus a completed evaluation",()=>{
+    const t="回顾，德莱塞《嘉莉妹妹》究竟怎样？";
+    const x="《嘉莉妹妹》是美国自然主义作家德莱塞的第一部小说。";
+    const y="作者通过人物命运揭示了那个时代的社会矛盾。";
+    expect(read(t,x+y,carrie)).toBe(true);
+    expect(read(t,x.replace("美国","法国")+y,carrie)).toBe(false);
+    expect(read(t,x,carrie)).toBe(false);
+  });
+  it("requires the newspaper subtitle and a second explicit attribution",()=>{
+    const t="在街道中寻找归属",a=t+" 报纸。——读扎迪・史密斯《白牙》 ";
+    const b="这是英国作家扎迪・史密斯在成名作《白牙》中最动人的表达。";
+    const book={title:"白牙",author:"（英）查蒂·史密斯著",isbn:""};
+    expect(read(t,a+b,book)).toBe(true);
+    expect(read(t,a,book)).toBe(false);
+    expect(read(t,b,book)).toBe(false);
+    expect(read(t,a+b,{...book,author:"（美）杰克·伦敦著"})).toBe(false);
+    expect(read(t,a+b,{...book,author:"（英）约翰·史密斯著"})).toBe(false);
+  });
+  it("accepts a complete undotted name with a literary byline",()=>{
+    const b={title:"劝导",author:"（英）简·奥斯汀著",isbn:""};
+    expect(read("《劝导》读后感","简奥斯丁的晚期作品《劝导》是个曲折的爱情故事。",b)).toBe(true);
+    expect(read("《劝导》读后感","罗伯特奥斯丁的晚期作品《劝导》是个曲折的爱情故事。",b)).toBe(false);
+  });
+});

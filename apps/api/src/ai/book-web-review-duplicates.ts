@@ -124,6 +124,13 @@ function likelySameArticle(a: Source, b: Source): boolean {
   if (title.length < 10) return false;
   const x = body(a), y = body(b);
   if (x === y && x.length >= 320 && new Set(x).size >= 48) return true;
+  // Matching comparative headlines can carry staggered excerpts. Require
+  // substantial shared prose outside block quotes, even across domains.
+  if (/^《[^《》]+》(?:与|和)《[^《》]+》[:—][^《》]{8,}$/u.test(title)) {
+    const prose = (v:string) => v.replace(/[“「『"][^”」』"]{60,}[”」』"]/gu, "");
+    const width = Math.max(480, Math.ceil(0.66*Math.min(x.length,y.length)), Math.ceil(0.54*Math.max(x.length,y.length)));
+    if (sharesPassage(prose(x),prose(y),width,100)) return true;
+  }
   const keys = articleKeys(a.url);
   if (![...articleKeys(b.url)].some(key => keys.has(key))) return false;
   return sharesPassage(x, y);

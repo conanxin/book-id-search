@@ -1,3 +1,5 @@
+import { quotedCommentator } from "./book-web-review-quotation.js";
+import { creditedReading } from "./book-web-review-context.js";
 import { alignedWorkTitle, comparisonText } from "./book-web-review-forms.js";
 import { workForms, pairedCredit, narrativeCredit, declaredWriter, attributedSurname, framedYear } from "./book-web-review-identity.js";
 import { criticalReading, interpretedWork, literaryReading } from "./book-web-review-argument.js";
@@ -18,24 +20,6 @@ export interface BookReviewCandidateEvidence {
   eligible: boolean;
 }
 
-// A quoted opinion is not a writing credit. Require a separate attribution
-// to this work and account for every occurrence across both visible fields.
-// Called only for one validated 2–4 Han character catalog name.
-function quotedCommentator(text: string, name: string): boolean {
-  if (!text.includes(name)) return false;
-  const speaker = new RegExp('(^|[\\s。!?,;:、”」』"])(?:作家|评论家|评论者)?' + name
-    + '\\s*(?:曾经|曾)?(?:感叹|感嘆|评价|评论|说|认为)(?:道)?\\s*[:,]?\\s*["“「『]', "gu");
-  const rest = text.replace(speaker, "$1");
-  if (rest.includes(name)) return false;
-  // 《》 denotes only the target title. Avoid inferring a writer from an
-  // unrelated person in the review, or an arbitrary "is ...'s" phrase.
-  const origin = /《》(?:是|由)([\p{Script=Han}]{2,4}?)(?:(?:先生|女士)在|(?:创作|所著|撰写)|的(?:长篇小说|小说|作品|散文集|著作))/gu;
-  for (const [,writer] of text.matchAll(origin)) {
-    if (!writer.endsWith(name) && !/作者|作家|自己|本人|他人|别人|读者|我们|他们|大家|一部|一篇|优秀|经典|独特/u.test(writer)) return true;
-  }
-  return false;
-}
-
 // Disallow a competing explicit attribution for the same Chinese title.
 // The catalog author may only have appeared as a reviewer or in a comparison.
 function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]): boolean {
@@ -51,7 +35,6 @@ function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]
   // Reject a borrowed name only when *all* occurrences visibly credit other
   // works and a competing name is linked to this one. Keep literal clues.
   const text = heading + "\n" + excerpt;
-  if (quotedCommentator(text, credit.text)) return true;
   // Every occurrence must be accounted for. A separate authorship
   // credit survives even if the writer also criticized another argument.
   const criticism = "(?:批判|批评|驳斥|质疑|反驳)";
@@ -65,7 +48,8 @@ function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]
   const allusion = new RegExp("(?:(?:引用|借用|援引|套用)(?:了)?\\s*" + credit.text +
     "(?=(?:先生|女士)?(?:在|的(?:小说|作品)?)?\\s*《[^《》]{1,80}》)|(?:近似|类似|仿佛|如同|酷似|犹如|就像)(?:于)?\\s*" +
     credit.text + "(?=笔下(?:的)?))", "gu");
-  if (text.includes(credit.text) && !text.replace(critic, " ").replace(allusion, " ").includes(credit.text)) return true;
+  const remaining = text.replace(critic, " ").replace(allusion, " ");
+  if (text.includes(credit.text) && (!remaining.includes(credit.text) || quotedCommentator(remaining, credit.text))) return true;
   const otherWork = new RegExp(credit.text + "(?=(?:的(?:长篇小说|小说|作品)?|所著|著)\\s*《[^《》]{1,80}》)", "gu");
   if (text.includes(credit.text) && !text.replace(otherWork, " ").includes(credit.text)) {
     const linked = /(?:^|[\s:。!?,;、—》-])(?:而|但|与|如|像|反观|再看|作家|作者)?([\p{Script=Han}]{2,4}?)(?:的(?:长篇小说|小说|作品)?|所著|著)\s*《》/gu;
@@ -555,6 +539,9 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   if (targetTitle !== catalog.trim() && title.titleForm === "main_title" && !framedSpacedTitle(source.title, targetTitle)) {
     title = { titleForm: "not_seen", titleAmbiguous: true };
   }
+  const credited = !cuts.title && targetTitle === originalTitle
+    && creditedReading(source.title, source.excerpt, targetTitle, credits);
+  if (credited) title = { titleForm: "full", titleAmbiguous: false };
   const authorSource = { title: initialSpacing(source.title), excerpt: initialSpacing(source.excerpt) };
   const heading = withoutTargetTitle(source.title, targetTitle);
   const excerpt = withoutTargetTitle(source.excerpt, targetTitle);
@@ -570,7 +557,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
     : undefined;
   const variant = !cuts.title && !title.titleAmbiguous && title.titleForm === "full"
     && variantCredit(source, targetTitle, credits);
-  const authorTextSeen = !!alternate || pair(originalTitle) || !!short || variant || credits.some(author => {
+  const authorTextSeen = credited || !!alternate || pair(originalTitle) || !!short || variant || credits.some(author => {
     // Never interpolate arbitrary metadata into the literal-name matcher.
     if (!author.fromMetadata && /^[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3}$/u.test(author.text)) {
       return visiblePersonalName(source, author.text, cuts);
@@ -588,7 +575,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const namedReading = !cuts.title && authorTextSeen && !title.titleAmbiguous && title.titleForm !== "not_seen"
     && namedReviewHeading(heading, credits, short);
   const discussion = !cuts.title && authorTextSeen && title.titleForm === "full" && !title.titleAmbiguous
-    && (narrative?.critical || focusedDiscussion(heading, excerpt) || researchEssay(heading, excerpt) || literaryArgument(heading, excerpt)
+    && (credited || narrative?.critical || focusedDiscussion(heading, excerpt) || researchEssay(heading, excerpt) || literaryArgument(heading, excerpt)
       || criticalReading(heading, excerpt)
       || literaryReading(heading, excerpt, credits.map(c => c.text))
       || interpretedWork(heading, excerpt, credits.map(c => c.text), short));

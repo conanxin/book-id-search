@@ -68,3 +68,20 @@ describe("parallel script versions of the same reader essay",()=>{
       expect(distinctReviewIds(["W4","W9"],[a,{...b,...variant}])).toEqual(["W4","W9"]);
     });
 });
+
+describe("comparative essays with identical headlines",()=>{
+  const title="《青河》与《秋山》：不同时间中的两种文学视角";
+  const body=Array.from({length:630},(_,i)=>String.fromCodePoint(0x4e00+i)).join("");
+  const pair=(x:string,y:string,h=title)=>distinctReviewIds(["W2","W1"],[
+    {title,url:"https://one.test/a",id:"W1",excerpt:x},
+    {title:h,url:"https://two.test/b",id:"W2",excerpt:y}]);
+  it("keeps the first proposal for overlapping, offset excerpts",()=>{
+    expect(pair("甲".repeat(220)+body,body+"乙".repeat(110))).toEqual(["W2"]);
+  });
+  it("retains quoted passages, different subtitles and short intersections",()=>{
+    expect(pair("甲“"+body+"”","乙“"+body+"”")).toHaveLength(2);
+    expect(pair(body,body,title+"续")).toHaveLength(2);
+    expect(pair(body,body.slice(0,420)+"另".repeat(210))).toHaveLength(2);
+    expect(pair(body+"甲".repeat(720),body)).toHaveLength(2);
+  });
+});
