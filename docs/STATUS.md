@@ -1,6 +1,14 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Supplemental review passages
+## Current — 2026-12-17 — Work-level review discovery and shortlist guidance
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P8` continues unmerged drafts #86–#91. No merge or deployment.
+- Strict book reviews search by work and writer. The selector receives candidate IDs alongside the original sources and catalog. The server still filters every proposed ID. Other research scopes and the Web UI are unchanged.
+- Three fresh titles yielded 1 → 5 provisionally positive final sources. Switching discovery alone yielded 4. Of 29 provisional positives in the new results, 21 did not qualify and 3 qualified but were not picked. The translated work had no candidates. The separate calligraphy case went from 0 to 4.
+- 8 searches and 16 selections completed. Historical replay on 160 sources preserved all ordered selections. Small assistant-labeled sample, no independent review or release inference. See [P8 methods and evidence](../experiments/book-review-quality-v7/README.md).
+- Native 683/683 across 11 files and API build passed. Previous root-suite issues remain. See the phase PR for exact CI.
+
+## Historical development — 2026-12-17 — Supplemental review passages
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P7` continues unmerged drafts #86–#90. No merge or deployment.
 - Strict search surfaces bounded review passages with separate navigation and copy. Overlapping leads keep every source ID. P6 selected IDs, drafts and source snapshots are unchanged on all 160 replayed sources.
