@@ -8,7 +8,7 @@ const works = [
   { titles: ["一九八四", "1984", "nineteen eighty-four"], writers: ["乔治·奥威尔", "george orwell"] },
 ];
 
-type Credit = { text: string; fromMetadata: boolean; countryTagRemoved?: boolean };
+type Credit = { text: string; fromMetadata: boolean; countryTagRemoved?: boolean; country?: string };
 const normalize = (s: string) => s.normalize("NFKC").trim().toLowerCase().replace(/\s+/gu, " ");
 
 export function workForms(title: string, credits: Credit[]) {
@@ -134,6 +134,7 @@ function contestedCredit(text: string, name: string): boolean {
   const attribution = /《》(?:的?(?:原著)?作者(?:是|为|:)\s*([\p{Script=Han}·]{2,18})(?=[。!,;\s]|$)|是([\p{Script=Han}·]{2,18}?)的(?:长篇|短篇|中篇)?(?:小说|作品))/gu;
   for (const m of text.matchAll(attribution)) {
     if (m[2] && /^(?:这位作家|该作者|这位作者|这位小说家)$/u.test(m[2])) continue;
+    if (m[2] && new RegExp("^" + name + "(?:最|颇|极|非常|较|早期|晚期)", "u").test(m[2])) continue;
     if (!new RegExp("^(?:" + name + ")$", "u").test(m[1] ?? m[2])) return true;
   }
   return /《》(?:并非|不是|并不是)[^。!?]{0,18}(?:所著|所写|创作)/u.test(text);
@@ -187,18 +188,85 @@ function reviewByline(heading: string, body: string, name: string): boolean {
     });
 }
 
+// A country label is usable only when the catalog actually has that
+// responsibility. Do not equate unrelated countries by their first letter.
+function countryKey(label: string) {
+  return /^(?:美|英|法|德|俄)国$/u.test(label) ? label[0] : label === "俄罗斯" ? "俄" : label;
+}
+
+// Evaluate one title at a time. The literal full name has already been folded
+// and the caller has excluded conflicting given names and contributor roles.
+function contextualCredit(heading: string, body: string, name: string, country: string) {
+  const text = heading + "。" + body;
+  if (differentSubject.test(text) || /导演|剧照|舞台|原文摘录|图书简介|讨论题|思考题|对话实录|译序|采访|影评|读书笔记合集|书评汇总/u.test(text)) return;
+  const label = /^(?:\[([^\]]{1,6})\]|【([^】]{1,6})】|〔([^〕]{1,6})〕)/u.exec(heading);
+  const prose = body.split(/《[^《》]+》/u,1)[0].replace(/[“「『"][^”」』"]*[”」』"]/gu, "…");
+  // An explicit attribution takes precedence over weaker reading cues.
+  const signed = /(?:^|[\s。!?,;:])(?:小说家|作家)?([\p{Script=Han}·]{2,14}?)(?:所著|所写|写下了?|创作了?)《》/gu;
+  for (const [,person] of body.matchAll(signed)) {
+    if (!new RegExp("^" + name + "$","u").test(person)) return;
+  }
+  const nationality = new RegExp("(俄国|俄罗斯|英国|美国|法国|德国|日本|意大利|苏联|西班牙|奥地利)" +
+    "(?:著名|伟大|现代|当代|杰出|批判现实主义|现实主义|浪漫主义|现代主义)?(?:小说家|作家|剧作家)" + name, "gu");
+  for (const [,tag] of text.matchAll(nationality)) {
+    if (!country || countryKey(tag) !== countryKey(country)) return;
+  }
+  if (label) {
+    const tag = label[1] || label[2] || label[3];
+    if (!country || countryKey(tag) !== countryKey(country)) return;
+    const credit = new RegExp("^\\s*" + name + "的?《》$", "u");
+    if (!credit.test(heading.slice(label[0].length))) return;
+    const conflicting = /(?:^|[\s。!?,;])([\p{Script=Han}·]{2,14})(?:的|所著)《》/gu;
+    for (const [,person] of prose.matchAll(conflicting)) {
+      if (!new RegExp("^(?:作家|小说家)?" + name + "$","u").test(person)) return;
+    }
+    // Do not use a byline alone to turn a listing into an article.
+    if (!/《[^《》]+》/u.test(body) && /(?:^|[。!?,;])\s*(?:第[一二三四五六七八九十百\d]{1,4}章|作家|作者|小说|全书)[^《》。!?“”]{0,30}(?:对话|情节|叙事|语言|结构|笔触|意象)[^《》。!?“”]{0,24}(?:刻画|塑造|揭示|折射|表现|凸显|烘托)[^《》。!?“”]{4,60}。/u.test(prose)) return {critical:true};
+    return {critical:false};
+  }
+  const start = "(?:^|[\\s。!?,;—–-])";
+  const craft = new RegExp(start + "(?:而|但)?" + name +
+    "(?:以|用|借|把|通过|将|在书中|在小说中|笔下的|的(?:语言|叙事|笔触|笔法|文笔))[^《》。!?“”]{0,60}" +
+    "(?:描写|描绘|勾勒|呈现|写出|刻画|塑造|揭示|反映|记录|展开|表现|讽刺|批判|展现|折射)[^《》。!?]{4,145}。","u");
+  const action = craft.test(prose);
+  // A subtitle can introduce the reviewer. Require separate prose evidence.
+  const review = new RegExp("(?:^|[:—–])\\s*" + name + "的?《》(?:书评|读后感|评论)(?:$|\\s|[|_-])","u");
+  const predicate = new RegExp("《》(?:是|为)" + name + "(?:最|颇|极|非常|较|早期|晚期)[\\p{Script=Han}]{0,14}的(?:长篇|中篇|短篇)?(?:小说|作品)[,。!]","u");
+  if (action && (review.test(heading) || predicate.test(prose))) return {critical:false};
+  const opening = new RegExp(start + "(?:(?:轻轻|重新|再次|每次|年少时?|当我|第一次|最近|又一次|刚刚|终于|我)?(?:摊开|打开|翻开|合上|读完|读罢|初读|细读|读到|读))" +
+    name + "(?:的(?:长篇小说|小说|作品)?|所著)《》(?=[,。!;]|时[,。])","u");
+  if (action && opening.test(prose)) return {critical:false};
+  const writer = new RegExp(start + "(?:(?:[一二三四五六七八九十\\d]{1,4}世纪)?(?:俄国|俄罗斯|英国|美国|法国|德国|日本|意大利|苏联|西班牙|奥地利)?" +
+    "(?:著名|伟大|现代|当代|杰出|批判现实主义|现实主义|浪漫主义|现代主义)?(?:小说家|作家|剧作家))" +
+    name + "的(?:长篇|短篇|中篇)?(?:小说|作品|名著|剧本)《》(?=[,。!;]|是|在|写|描|讲|以|反映|揭示|被|流传|讲述|塑造)","u");
+  if (writer.test(prose)) return {critical:false};
+
+  // Require two author-bound observations about the same character before
+  // another named work. A passing reference to one character is not enough.
+  if (!prose.includes("《》") || /演出|二度创作|表演者|排演|改编|(?:另|其他)(?:一部|作品)/u.test(prose)) return;
+  const portrayal = new RegExp(start + "(?:而|但)?" + name +
+    "(?:着力|重点|精心|细致)?(?:塑造|刻画|描绘)的(\\p{Script=Han}{2,7}?)(?:却|则|本|正)?是[^。!?《》]{3,72}。","gu");
+  for (const m of prose.matchAll(portrayal)) {
+    if (!prose.slice(0,m.index).includes("《》") || /^(?:他们|她们|它们|我们|你们|自己|对方|他人|别人|众人|主人公|主角|配角|角色|人物|形象|这个人|这个角色|这个人物)$/u.test(m[1])) continue;
+    const claim = new RegExp(start + m[1] + "(?:正|也|就)?是" + name +
+      "对[^。!?《》]{3,32}的(?:描绘|刻画|塑造|讽刺|批判|反思|象征|写照)[^。!?《》]{0,110}。","u");
+    if (claim.test(prose.slice(m.index+m[0].length, m.index+650))) return {critical:true};
+  }
+}
+
+
 // The title is already exact, complete and bracketed in the heading. For
 // short works, require a syntactic link, not proximity to a bare surname.
-function directWorkCredit(heading: string, body: string, name: string, shortTitle: boolean, cut: boolean) {
+function directWorkCredit(heading: string, body: string, name: string, shortTitle: boolean, cut: boolean, country: string) {
   const text = heading + "。" + body;
   if (/对谈|访谈|改编者|改编自|编译|译者|编者|读者来信|推荐语|编辑推荐|荐书|书单|内容简介|参考答案|原文摘录|练习题|教案|教学目标|剧情简介/u.test(text)) return;
   if (/(?:并非|不是|并不是|没有|并未|未曾)(?:由|作家)?[^。!?;]{0,18}《》/u.test(text)) return;
   // A credited third party anywhere in the text overrides the inference.
-  const declared = /(?:^|[\s。!?,;]|《》的?)(?:(?:本书|该书|原著|这本书|这部小说)的?(?:作者|著者)|原著|作者|著者)\s*(?:是|为|:)\s*([\p{Script=Han}·]{2,18})(?=$|[\s。!?,;])/gu;
+  const declared = /(?:^|[\s。!?,;]|《》的?)(?:(?:本书|该书|原著|这本书|这部小说)的?(?:作者|著者)|原著|原作者|作者|著者)\s*(?:是|为|系|:)\s*([\p{Script=Han}·]{2,18})(?=$|[\s。!?,;])/gu;
   for (const m of text.matchAll(declared)) {
     if (!new RegExp("^" + name + "$", "u").test(m[1])) return;
   }
-  const writtenBy = /《》(?:是|为|由)([\p{Script=Han}·]{2,18}?)(?:所著|创作|写作|所写|撰写|著于)/gu;
+  const writtenBy = /《》(?:是|为|由|出自)([\p{Script=Han}·]{2,18}?)(?:所著|创作|写作|所写|写的|撰写|著于|之手)/gu;
   for (const m of text.matchAll(writtenBy)) {
     if (!new RegExp("^" + name + "$", "u").test(m[1])) return;
   }
@@ -209,6 +277,8 @@ function directWorkCredit(heading: string, body: string, name: string, shortTitl
   const essay = new RegExp(start + "(?:试析|浅析|试论|浅谈|谈|论|细读|解读|重读|再读)" + name +
     "的?《》(?:中|的|里|[。!?,;: ]|$)", "u");
   if (essay.test(heading) && !/《》的?(?:译本|改编|演出|书评|电影|读后感|舞台剧)/u.test(heading)) return {critical:false};
+  const contextual = contextualCredit(heading, body, name, country);
+  if (contextual) return contextual;
   if (!shortTitle) return;
   for (const [field, truncated] of [[heading, false], [body, cut]] as const) {
     if (predicate.test(field + (truncated ? "…" : ""))) return {critical:false};
@@ -255,14 +325,16 @@ export function narrativeCredit(heading: string, excerpt: string, credits: Credi
   const fold = (s: string) => s.replace(/ ?[·•・] ?/gu, "·").replace(full, family);
   const body = fold(excerpt.split(/原标题\s*:|参考文献|参考书目|特别声明/u, 1)[0]);
   const text = fold(heading) + "。" + body;
-  if (/译者|翻译|主编|改写者|编者|书评人|评论家|评论者|书评作者|撰文|并非作者|作者另有|作者不是|不是.{0,10}所著/u.test(text)) return;
+  // A collective judgment is not a reviewer byline. Keep all individual roles.
+  const roles = text.replace(/评论家[们們](?=一致|普遍|认为|称赞|赞赏)/gu,"");
+  if (/译者|翻译|主编|改写者|编者|书评人|评论家|评论者|书评作者|撰文|并非作者|作者另有|作者不是|不是.{0,10}所著/u.test(roles)) return;
   if (new RegExp("[·.]" + name, "u").test(text)) return;
   if (new RegExp("(?:作者|著者|作家|即|全名)\\s*[:是为]?\\s*\\p{Script=Han}{1,8}" + name,"u").test(text)) return;
   const boundary = "(?:^|[\\s。!?,;:、”」]|作家|小说家)";
   const contested = contestedCredit(text, name);
   if (!contested && comparativeArgument(body, name)) return { family, critical: true };
   if (!contested && /^\p{Script=Han}{2,}$/u.test(work)) {
-    const direct = directWorkCredit(fold(heading), body, name, work.length === 2, cut);
+    const direct = directWorkCredit(fold(heading), body, name, work.length === 2, cut, writer.country ?? "");
     if (direct) return {family, ...direct};
   }
   if (!knownIdiot && work.length < 3) return;

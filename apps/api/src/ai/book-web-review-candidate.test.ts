@@ -929,3 +929,89 @@ describe("direct surname evidence and original-work criticism", () => {
     expect(read("《寒夜》是巴金的作品，讲述了一家人在战乱中的命运和离别。",h,b)).toBe(false);
   });
 });
+
+describe("short credits with surrounding prose and competing subjects", () => {
+  const novel={title:"前夜",author:"（俄）伊凡·屠格涅夫著",isbn:""};
+  const heading="读《前夜》有感";
+  const read=(excerpt:string,title=heading,book=novel)=>assess({title,excerpt},book).eligible;
+  const work="屠格涅夫的《前夜》";
+  const craft="屠格涅夫以细腻的笔触描绘了主人公内心的犹疑。";
+  it.each(["轻轻摊开","重新翻开","打开","年少读","初读","合上","读罢","每次读"])(
+    "distinguishes a reading verb from a given name %s", prefix=>{
+      expect(read(prefix+work+"，我久久不能平静。"+craft)).toBe(true);
+    });
+  it.each(["俄国批判现实主义作家","俄罗斯著名作家","十九世纪俄国小说家","俄國現實主義作家"])(
+    "recognizes the writer after a modifier %s",intro=>{
+      expect(read(intro+"屠格涅夫的长篇小说《前夜》流传很广。文学评论家们一致赞赏它的艺术成就。")).toBe(true);
+    });
+  it("accepts an explicit predicate with a separate evaluation",()=>{
+    expect(read("《前夜》是屠格涅夫最具时代锋芒的长篇小说。"+craft,"黎明：屠格涅夫《前夜》书评")).toBe(true);
+    expect(read("《前夜》是屠格涅夫最具时代锋芒的长篇小说。","黎明：屠格涅夫《前夜》书评")).toBe(false);
+  });
+  it.each(["撰文：屠格涅夫","评论家屠格涅夫","俄国评论家屠格涅夫","记者屠格涅夫","本文作者屠格涅夫"])(
+    "does not use a contributor slot %s",prefix=>{
+      expect(read(prefix+"谈论小说。","黎明：屠格涅夫《前夜》书评")).toBe(false);
+    });
+  it.each(["轻轻摊开屠格涅夫翻译的《前夜》。","轻轻摊开屠格涅夫的《前夜》译本。",
+    "轻轻摊开安东·屠格涅夫的《前夜》。","轻轻摊开彼得屠格涅夫的《前夜》。",
+    "并非俄国作家屠格涅夫的《前夜》。","传言俄国作家屠格涅夫的《前夜》。",
+    "年少读屠格涅夫的《前夜》书评。","翻开屠格涅夫的《前夜》电影剧本。","初读屠格涅夫的《前夜：回忆》。",
+    "摊开屠格涅夫的《前夜》。本书作者是契诃夫。","翻开屠格涅夫的《前夜》。其实《前夜》由巴金创作。",
+    "翻开屠格涅夫的《前夜》。正文说的是《雪山》，","摊开屠格涅夫的《前夜》。导演这样解释角色。",
+    "摘自教案。翻开屠格涅夫的《前夜》。","翻开屠格涅夫的《前夜》。评分及书评 4.7 78个评分"])(
+    "refuses a competing attribution, scope or role %#",s=>expect(read(s+craft)).toBe(false));
+  it("keeps the country and the book-bound writer together",()=>{
+    const book={title:"城堡",author:"（英）阿·约·克罗宁著",isbn:""};
+    const h="[英国]克罗宁《城堡》";
+    const s="第十章运用大量对话，生动有力地刻画出人物的性格和内在矛盾。";
+    expect(read(s,h,book)).toBe(true);
+    expect(read(s,"【英】克罗宁《城堡》",book)).toBe(true);
+    expect(read(s,"[英国]克罗宁《城堡》",{...book,author:"（奥）弗兰茨·卡夫卡著"})).toBe(false);
+    expect(read(s,"[美国]克罗宁《城堡》",book)).toBe(false);
+    expect(read(s,"[英国]克罗宁《城堡》",{...book,author:"（美）阿·克罗宁著"})).toBe(false);
+    expect(read("《城堡》的作者是卡夫卡。"+s,h,book)).toBe(false);
+    expect(read("卡夫卡的《城堡》讲了一个故事。"+s,h,book)).toBe(false);
+    expect(read("《另一本书》中有相同的冲突。"+s,h,book)).toBe(false);
+    expect(read("第十章主人公听见一段对话，随后离开。",h,book)).toBe(false);
+    expect(read("他说：“"+s+"”",h,book)).toBe(false);
+    expect(read("思考题。"+s,h,book)).toBe(false);
+  });
+  it("distinguishes an evaluative reading of language from a classroom prompt",()=>{
+    const b={title:"变色龙",author:"（俄）安·契诃夫著",isbn:""},h="析契诃夫的《变色龙》";
+    const line="他的《变色龙》不在人物外貌的描绘上见长，而主要是以人物对话的生动取胜的。";
+    expect(read(line,h,b)).toBe(true);
+    expect(read(line+"──节自浙江师院宁波分院《语文教学》1978年第3期",h,b)).toBe(true);
+    for (const s of ["本文拟分析"+line,"学生回答："+line,"评论家说："+line,"教学练习。"+line+"──节自《语文教学》1978年第3期",line.replace("变色龙","另一部"),"课后练习题。"+line,"思考题。"+line,"“"+line+"”",line.slice(0,-1)])
+      expect(read(s,h,b)).toBe(false);
+  });
+  const play={title:"李尔王",author:"（英）威廉·莎士比亚著",isbn:""};
+  const h="《李尔王》与伦理困境";
+  const first="《李尔王》剧中有两组对照。而莎士比亚着力刻画的爱德蒙却是个反面角色。";
+  const second="可以说，爱德蒙是莎士比亚对个人主义思潮最为形象的描绘和刻画。";
+  it("uses the same character in the writer's choice and the interpretation",()=>{
+    expect(read(first+second,h,play)).toBe(true);
+    expect(read(first+second.replace("爱德蒙","考狄利娅"),h,play)).toBe(false);
+    expect(read(first+second.replace("莎士比亚","马洛"),h,play)).toBe(false);
+  });
+  it.each(["演员的表演颠覆了原著，导演另有想法。","另一部作品《哈姆雷特》里。","舞台上导演的二度创作。","这是电影。","记者采访。","原著作者：马洛。","评分及书评 4.8 16个评分"])(
+    "does not cross a new subject or panel %s",stop=>expect(read(first+stop+second,h,play)).toBe(false));
+  it("requires a claim and a creative cue even with a valid surname",()=>{
+    expect(read("小说里有许多人物。莎士比亚在英国出生。"+second,h,play)).toBe(false);
+    expect(read(first,h,play)).toBe(false);
+  });
+  it.each(["评分及书评 4.7 16个评分","用户评论 18条短评","评价 4.8 共 36 个评分 默认 最新","讀者評價 48條短評 最熱 最新"])(
+    "blocks an aggregated rating page containing a genuine paragraph %s",panel=>{
+      expect(read("俄国作家屠格涅夫的小说《前夜》是杰作。"+craft+panel)).toBe(false);
+    });
+  it.each(["《城堡》是卡夫卡写的。","原作者为卡夫卡。","作者系卡夫卡。","《城堡》出自卡夫卡之手。",
+    "作家卡夫卡创作了《城堡》。","卡夫卡所著《城堡》。","俄国作家克罗宁的小说《城堡》写得很好。"])(
+    "checks the explicit author or country before inferring a byline %s",credit=>{
+      const b={title:"城堡",author:"（英）阿·约·克罗宁著",isbn:""};
+      expect(read(credit+"第十章运用大量对话，生动有力地刻画出人物的性格和内在矛盾。","[英国]克罗宁《城堡》",b)).toBe(false);
+      expect(read(credit+"克罗宁通过独特的视角刻画出当时的社会环境。","新读：克罗宁《城堡》书评",b)).toBe(false);
+      expect(read(credit,"《城堡》书评",b)).toBe(false);
+    });
+  it.each(["他们","自己","角色","人物"])("does not bind a generic term %s",word=>{
+    expect(read((first+second).replaceAll("爱德蒙",word),h,play)).toBe(false);
+  });
+});

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "subtitle",
+    "task": "P21-B1",
+    "reply": [
+      "W7"
+    ],
+    "before": [],
+    "expected": [
+      "W7"
+    ],
+    "capture_sha256": "1fd076204226718a439e4e17931dfd1008d509c3033354977824616cc06aff6f",
+    "P21": {
+      "candidates": [],
+      "final": []
+    },
+    "P22": {
+      "candidates": [
+        "W7",
+        "W9",
+        "W10",
+        "W11"
+      ],
+      "final": [
+        "W7"
+      ]
+    }
+  },
+  {
+    "id": "reading-verb",
+    "task": "P21-B1",
+    "reply": [
+      "W9"
+    ],
+    "before": [],
+    "expected": [
+      "W9"
+    ],
+    "capture_sha256": "1fd076204226718a439e4e17931dfd1008d509c3033354977824616cc06aff6f",
+    "P21": {
+      "candidates": [],
+      "final": []
+    },
+    "P22": {
+      "candidates": [
+        "W7",
+        "W9",
+        "W10",
+        "W11"
+      ],
+      "final": [
+        "W9"
+      ]
+    }
+  },
+  {
+    "id": "literary-school",
+    "task": "P21-B1",
+    "reply": [
+      "W10"
+    ],
+    "before": [],
+    "expected": [
+      "W10"
+    ],
+    "capture_sha256": "1fd076204226718a439e4e17931dfd1008d509c3033354977824616cc06aff6f",
+    "P21": {
+      "candidates": [],
+      "final": []
+    },
+    "P22": {
+      "candidates": [
+        "W7",
+        "W9",
+        "W10",
+        "W11"
+      ],
+      "final": [
+        "W10"
+      ]
+    }
+  },
+  {
+    "id": "nationality",
+    "task": "P21-B2",
+    "reply": [
+      "W6"
+    ],
+    "before": [],
+    "expected": [
+      "W6"
+    ],
+    "capture_sha256": "3ec3516c612e4c50b4fe192ad2fd196b211dc3e51a0a377eb15992cc2fc71f1a",
+    "P21": {
+      "candidates": [],
+      "final": []
+    },
+    "P22": {
+      "candidates": [
+        "W6"
+      ],
+      "final": [
+        "W6"
+      ]
+    }
+  },
+  {
+    "id": "dialogue",
+    "task": "P21-B3",
+    "reply": [
+      "W8"
+    ],
+    "before": [],
+    "expected": [
+      "W8"
+    ],
+    "capture_sha256": "4b86695708deafc417971c4b08449d9fccc8c299545e8c1683a84746205f976e",
+    "P21": {
+      "candidates": [
+        "W11"
+      ],
+      "final": []
+    },
+    "P22": {
+      "candidates": [
+        "W8",
+        "W11"
+      ],
+      "final": [
+        "W8"
+      ]
+    }
+  },
+  {
+    "id": "character",
+    "task": "P21-B6",
+    "reply": [
+      "W8"
+    ],
+    "before": [],
+    "expected": [
+      "W8"
+    ],
+    "capture_sha256": "e5c559055e4b068557ce1a574a1383a1c19a92529464d53f5b9e0e81b8da2a6a",
+    "P21": {
+      "candidates": [],
+      "final": []
+    },
+    "P22": {
+      "candidates": [
+        "W8"
+      ],
+      "final": [
+        "W8"
+      ]
+    }
+  },
+  {
+    "id": "stage-ratings",
+    "task": "P21-B6",
+    "reply": [
+      "W3"
+    ],
+    "before": [],
+    "expected": [],
+    "capture_sha256": "e5c559055e4b068557ce1a574a1383a1c19a92529464d53f5b9e0e81b8da2a6a",
+    "P21": {
+      "candidates": [],
+      "final": []
+    },
+    "P22": {
+      "candidates": [
+        "W8"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "collection-ratings",
+    "task": "P21-B7",
+    "reply": [
+      "W10"
+    ],
+    "before": [],
+    "expected": [],
+    "capture_sha256": "6cefab30bd71175db06e23fd42f7aba7f898e9efafa974fd9a0f58ac30745ad5",
+    "P21": {
+      "candidates": [
+        "W2",
+        "W5",
+        "W8",
+        "W9"
+      ],
+      "final": []
+    },
+    "P22": {
+      "candidates": [
+        "W2",
+        "W5",
+        "W8",
+        "W9"
+      ],
+      "final": []
+    }
+  }
+]

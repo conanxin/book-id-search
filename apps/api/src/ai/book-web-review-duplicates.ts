@@ -1,3 +1,5 @@
+import { comparisonText } from "./book-web-review-forms.js";
+
 type Source = { id: string; title: string; excerpt: string; url: string };
 
 function compact(value: string): string {
@@ -66,7 +68,48 @@ function syndicated(a: string, b: string): boolean {
   return common >= 400 && common >= 0.84 * Math.max(left.size, right.size);
 }
 
+// Variant scripts can break every long exact substring. Use only the
+// reader-essay frame, and require different scripts throughout a long body.
+// This extra folding is deliberately private to deduplication.
+const scriptPairs = "們们創创貴贵銳锐紀纪趨趋開开嶄崭頁页亞亚敗败傑杰運运漲涨連连熱热犧牺幾几稱称來来業业積积備备奮奋終终欽钦顧顾給给參参細细膩腻獨独誰谁親亲蓮莲掙挣脫脱舊旧縛缚尋寻堅坚氣气覺觉婦妇麼么驗验綺绮麗丽從从養养";
+const scriptMap = new Map(scriptPairs.match(/../gu)!.map(pair => [pair[0],pair[1]]));
+function parallelEssay(a: Source, b: Source): boolean {
+  const work = (title: string) => {
+    const t = comparisonText(title);
+    const frames = [...t.matchAll(/《([^《》]+)》/gu)];
+    if (frames.length === 1 && /读后感/u.test(t)) return frames[0][1];
+  };
+  const key = work(a.title);
+  if (!key || key !== work(b.title)) return false;
+  const clean = (s: Source) => compact(s.excerpt).replaceAll(compact(s.title),"")
+    .replace(/[“「『"][^”」』"]{64,}[”」』"]/gu,"").replace(/[^\p{L}\p{N}]/gu,"");
+  const x = clean(a), y = clean(b), size = Math.min(x.length,y.length);
+  if (size < 480 || size < 0.95*Math.max(x.length,y.length)
+    || new Set(x).size < 100 || new Set(y).size < 100) return false;
+  // Site labels at the start can differ. Align the ends and retain every
+  // interior position so a different ending cannot hide under a shared intro.
+  const left = x.slice(-size), right = y.slice(-size);
+  const fold = (s:string) => comparisonText(s).replace(/\p{Script=Han}/gu, ch=>scriptMap.get(ch)??ch);
+  const first = fold(left), second = fold(right);
+  let shared=0, variants=0;
+  for (let part=0;part<3;part++) {
+    const start=Math.floor(size*part/3), end=Math.floor(size*(part+1)/3);
+    let equal=0, changes=0;
+    for (let i=start;i<end;i++) {
+      if (first[i] !== second[i]) continue;
+      equal++;
+      if (left[i] !== right[i]) changes++;
+    }
+    if (equal < 0.90*(end-start) || changes < 5) return false;
+    shared+=equal;
+    variants+=changes;
+  }
+  return variants>=40 && shared>=0.94*size;
+}
+
+
 function likelySameArticle(a: Source, b: Source): boolean {
+  if (parallelEssay(a,b)) return true;
   const title = compact(a.title);
   const other = compact(b.title);
   const body = (s: Source) => compact(s.excerpt).replace(compact(s.title), "");

@@ -51,3 +51,20 @@ describe("syndicated commentary across publishers", () => {
     }
   });
 });
+
+describe("parallel script versions of the same reader essay",()=>{
+  const prose=Array.from({length:640},(_,i)=>String.fromCodePoint(0x5300+i)+(i%4?"":"學")).join("");
+  const a={id:"W4",title:"寒假读后感：《河谷》",excerpt:"甲站。"+prose.replaceAll("學","学"),url:"https://example.org/a"};
+  const b={id:"W9",title:"《河谷》讀後感",excerpt:"乙站导语。"+prose,url:"https://example.com/b"};
+  it("deduplicates in model order without overwriting either raw card",()=>{
+    const sources=[a,b], before=structuredClone(sources);
+    expect(distinctReviewIds(["W9","W4"],sources)).toEqual(["W9"]);
+    expect(distinctReviewIds(["W4","W9"],sources)).toEqual(["W4"]);
+    expect(sources).toEqual(before);
+  });
+  it.each([{title:"《河流》讀後感"},{excerpt:prose.slice(0,350)},{excerpt:prose.slice(0,-48)+"新的结尾".repeat(12)},
+    {excerpt:"“"+prose+"”"},{excerpt:prose.replaceAll("學","学")},{title:"《河谷》《河流》讀後感"}])(
+    "retains distinct essays, partial text and long quotations %#",variant=>{
+      expect(distinctReviewIds(["W4","W9"],[a,{...b,...variant}])).toEqual(["W4","W9"]);
+    });
+});

@@ -32,6 +32,8 @@ export function criticalReading(heading: string, excerpt: string): boolean {
 // comparative essay mentions other works. The clause needs a subject,
 // a literary device or theme, and a claim about its function.
 export function interpretedWork(heading: string, excerpt: string, writers: string[], short?: string): boolean {
+  // A trailing periodical citation may contain a subject such as 教学.
+  excerpt = excerpt.replace(/(?:节|摘|选|转)自[^。!?《》]{0,30}《[^《》]{1,22}》\d{4}年第\d+期[。.)） ]*$/u, "");
   if (!heading.includes("《》") || /[。!?].{2,}/u.test(heading)
     || /思考题|教学|练习题|参考答案|教案|范文|课件|考试|招生|考点|试题|讲座|征文|获奖名单|读者来信|好书推荐|推荐理由|编辑推荐|内容简介|作者简介|原文摘录|书摘|读书会预告|开题报告|关键词列表|全文概述|自动摘要|导购|馆藏|书目|图书简介|作者访谈|剧情简介|剧情解析|购书|试读|参考书目推荐/u.test(heading + " " + excerpt)) return false;
   const body = excerpt.split(/参考文献|参考书目|文献目录/u, 1)[0];
@@ -48,6 +50,9 @@ export function interpretedWork(heading: string, excerpt: string, writers: strin
     }
     if (s.length < 22 || s.length > 320 || /[“”「」『』"…]|\.{3}|《[^《》]+》|能否|是否|读者说|读者认为|作者自述|推荐语|引用|拟从|本文旨在|试图研究|本文将|有待|拟对|拟通过|将从|计划|关键词|这篇书评|这篇论文|译者按/u.test(s)) continue;
     const exact = s.includes("《》");
+    if (exact && /^\s*(?:他的|她的)?《》(?:的长处)?不在[^,。]{2,38}(?:见长|取胜|突出|为主)?,而(?:主要)?是(?:以|靠|凭)[^。]{4,42}(?:取胜|见长|打动读者)(?:的)?。/u.test(s)
+      && /对话|描绘|文体|语言|节奏|叙述|情节|笔法|笔触|结构/u.test(s)
+      && !/电影|镜头|演员|表演|演出|导演|改编/u.test(s)) return true;
     // A named writer making an explicit choice in the novel can anchor a
     // passage before another title is introduced later in the excerpt.
     if (!exact && other && (!s.includes("在小说中") || /《[^《》]+》/u.test(body.slice(0, match.index)))) continue;

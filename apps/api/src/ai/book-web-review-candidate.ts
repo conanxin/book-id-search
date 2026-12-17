@@ -161,7 +161,7 @@ function framedSpacedTitle(source: string, target: string): boolean {
     .replace(/\s*[:：|—–-]\s*(?:book review|review|书评|書評|读后感|讀後感)\s*$/iu, ""));
   return framed === main || framed.startsWith(main + " by ");
 }
-type AuthorHint = { text: string; fromMetadata: boolean; countryTagRemoved?: boolean };
+type AuthorHint = { text: string; fromMetadata: boolean; countryTagRemoved?: boolean; country?: string };
 function explicitMetadataAuthors(value: string): string[] | null {
   // Some imported English records spill subtitle, author, publisher and year
   // into author. Accept only a bounded publisher/year suffix, never arbitrary
@@ -198,7 +198,7 @@ function catalogCredit(part: string, comparison: boolean): AuthorHint {
     // query and the displayed catalog credit, including the parentheses.
     || (comparison && /^\((?:[苏蘇][联聯]|俄国|俄罗斯|法国|德国|日本|奥地利|意大利|西班牙|荷[兰蘭]|瑞士|加拿大|澳大利[亚亞])\)\s*([\p{Script=Han}]{2,4}|[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3})\s*著$/u.exec(responsibility))
     || /^\((?:美|英|法|德|日|俄|意|加|澳|西|荷|瑞|苏|蘇|奥|奧|印度|美国|英國|英国|美國)\)\s*([\p{Script=Han}]{2,4}|[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3})\s*著$/u.exec(responsibility);
-  if (named && !/[编編译譯校注述]/u.test(named[1])) return { text: named[1], fromMetadata: false, countryTagRemoved: true };
+  if (named && !/[编編译譯校注述]/u.test(named[1])) return { text: named[1], fromMetadata: false, countryTagRemoved: true, country: responsibility.slice(1,responsibility.indexOf(")")) };
   return { text: credit.replace(/\s*(?:编著|編著|著)\s*$/u, "").trim(), fromMetadata: false };
 }
 function authors(value: string, comparison = false): AuthorHint[] {
@@ -289,9 +289,9 @@ function attributedMetadataAuthor(source: Source, target: string, author: string
   }
   return false;
 }
-function withoutTargetTitle(value: string, target: string): string {
+function withoutTargetTitle(value: string, target: string, exact = false): string {
   let text = normalized(value).replace(/《([^《》\r\n]+)》/gu, (whole: string, inner: string) =>
-    titleForm(inner, target) === "not_seen" ? whole : "《》");
+    (exact ? titleForm(inner, target) !== "full" : titleForm(inner, target) === "not_seen") ? whole : "《》");
   // Mask book-name words before genre checks: Interview with the Vampire is
   // a title, and the words "interview" or "review" in it are not page genres.
   for (const form of [normalized(target), normalized(mainTitle(target))]) {
@@ -327,7 +327,9 @@ function collectionLayout(text: string): boolean {
   const userPanel = /评分及书评|評分及書評|给这本书评了|給這本書評了|用户评论|用戶評論|读者短评|讀者短評|\b(?:ratings and reviews|community reviews)\b/u.test(text);
   const download = /下载地址|下載地址|电子书下载|電子書下載|\bdownload (?:epub|mobi|pdf)\b/u.test(text);
   const listing = /(?:定价|定價|装帧|裝幀|页数|頁數|出版年)|\b(?:paperback|hardcover|list price)\b/u.test(text);
-  return (synopsis && biography && recommendations)
+  const ratings = /(?:读者评[价價]|评[价價]|评分)\s*:?\s*(?:\d(?:\.\d)?\s*(?:共)?)?\s*\d+\s*(?:个|条|條)(?:评分|短评|书评)/u;
+  return (ratings.test(text) && /(?:默认|最热|最熱|热门)\s*最新/u.test(text))
+    || (synopsis && biography && recommendations)
     || (score && reviewCount && (synopsis || listing || /默认\s*(?:最新|最热)|按(?:时间|热度|评分)排序|热门\s*最新/u.test(text)))
     || (userPanel && (score || reviewCount))
     || (download && (synopsis || biography) && listing);
@@ -385,7 +387,7 @@ function shortCredit(source: Source, target: string, credits: AuthorHint[]): str
   const work = normalized(target);
   if (work.length < 3 || /[《》]/u.test(work)) return;
   const before = new RegExp(
-    "(?:(?:^|[\\s:|—–,。;!?-])(?:翻开|翻開|合上|重读|重讀|再读|再讀|读|讀|评|評|论|論)" +
+    "(?:(?:^|[\\s:|—–,。;!?-])(?:翻开|翻開|合上|重读|重讀|再读|再讀|读|讀|评|評|论|論|析)" +
     "|(?:小说家|小說家|作家|学者|學者|作者|著者)\\s*:?|^)" +
     "\\s*" + name + "(?:的(?:长篇小说|長篇小說|中篇小说|中篇小說|小说|小說|著作)?|所著)?\\s*$", "u");
   const linked = new RegExp("(?:^|[\\s:|—–,。;!?-]|英国|法国|俄国|美国|德国|日本)" +
@@ -556,8 +558,10 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const authorSource = { title: initialSpacing(source.title), excerpt: initialSpacing(source.excerpt) };
   const heading = withoutTargetTitle(source.title, targetTitle);
   const excerpt = withoutTargetTitle(source.excerpt, targetTitle);
+  // A shared main title cannot bind a surname to a different subtitle.
+  const evidenceText = /《[^《》]*[:：]/u.test(source.excerpt) ? withoutTargetTitle(source.excerpt, targetTitle, true) : excerpt;
   const narrative = !cuts.title && !title.titleAmbiguous && title.titleForm === "full"
-    ? narrativeCredit(heading, excerpt, credits, targetTitle, cuts.excerpt) : undefined;
+    ? narrativeCredit(heading, evidenceText, credits, targetTitle, cuts.excerpt) : undefined;
   const short = !cuts.title && !title.titleAmbiguous && title.titleForm === "full"
     ? shortCredit(source, targetTitle, credits)
       ?? declaredWriter(heading, excerpt, credits, targetTitle)
