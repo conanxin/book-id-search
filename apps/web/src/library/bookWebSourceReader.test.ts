@@ -163,3 +163,13 @@ describe("excerpt correspondence", () => {
     expect(excerptCheck(source,{...page,text:"字".repeat(30000)+excerpt})).toBe("partial");
   });
 });
+
+describe("page chrome", () => {
+  const source = { title:"文章", excerpt:"叙事手法" };
+  it.each(["艺苑撷英\n当前位置: 首页 >> 艺苑撷英 >> 正文\nTOP", "首頁 > 文學 > 正文", "Home » News » Next", "首页\n上一页\n下一页"])("detects %s", text => {
+    expect(excerptCheck(source, {text,truncated:false})).toBe("navigation");
+  });
+  it.each(["我在首页读到了正文。", "首页", "本文介绍如何回到顶部", "首页 > 正文\n这部作品对人物的刻画很有说服力。"])("keeps short prose %s", text => {
+    expect(excerptCheck(source, {text,truncated:false})).toBe("short");
+  });
+});

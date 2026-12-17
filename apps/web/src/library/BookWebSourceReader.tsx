@@ -131,7 +131,8 @@ function SourceReader({ checkExcerpt, bookId, generation, source, researchQuesti
     {response && <section aria-label={`网页可读文字 ${source.id}`}>
       <div className="book-ai-source-heading">
         <p ref={resultHeading} tabIndex={-1} className="book-web-excerpt-label">网页可读文字（自动提取）</p>
-        <span className="library-tag">已提取网页文字</span>
+        <span className="library-tag">{correspondence === "navigation" || correspondence === "placeholder"
+          ? "未确认正文" : "已提取网页文字"}</span>
       </div>
       {correspondence && <p className="library-meta" aria-label={"节选核对 " + source.id}>
         <strong>节选核对</strong>　{excerptMessages[correspondence]}

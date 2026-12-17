@@ -71,7 +71,7 @@ describe("read-only webpage text in the research sidebar", () => {
     vi.mocked(generateBookWebResearch).mockImplementationOnce(async (id, input) => ({
       ...answer(id, input.question), scope:"direct_book_review",
     }));
-    vi.mocked(readBookWebSource).mockImplementation(async (id, s) => ({...extracted(id, s), text:"正在加载资源，请稍候"}));
+    vi.mocked(readBookWebSource).mockImplementation(async (id, s) => ({...extracted(id, s), text:s.id === "W1" ? "正在加载资源，请稍候" : "当前位置：首页 >> 正文 TOP"}));
     render(view());
     await click("联网研究"); await click("本书书评"); await click("联网查资料");
     expect(readBookWebSource).not.toHaveBeenCalled();
@@ -79,7 +79,8 @@ describe("read-only webpage text in the research sidebar", () => {
     for (const id of ["W1","W2"]) {
       expect(screen.queryByLabelText("节选核对 " + id)).toBeNull();
       await click("读取网页正文 " + id);
-      expect(within(reader(id)).getByLabelText("节选核对 " + id).textContent).toContain("加载或跳转提示");
+      expect(within(reader(id)).getByLabelText("节选核对 " + id).textContent).toContain(id === "W1" ? "加载或跳转提示" : "导航或栏目名称");
+      expect(within(reader(id)).getByText("未确认正文")).toBeTruthy();
     }
     expect(readBookWebSource).toHaveBeenCalledTimes(2);
     expect(generateBookWebResearch).toHaveBeenCalledOnce();

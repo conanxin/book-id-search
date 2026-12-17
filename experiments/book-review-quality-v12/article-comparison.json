@@ -1,0 +1,23 @@
+{
+  "task": "P12-B1",
+  "id": "W5",
+  "url": "https://news.sdust.edu.cn/info/1009/77541.htm",
+  "html_sha256": "ed3b85ad17743885d2874835da56c5cf9ebfe0c674836a81210e39c11b6d6e5d",
+  "snippet_units": 903,
+  "P12": {
+    "chars": 33,
+    "sha256": "13b2335209c629d3c82da7167261389d6e25843a006735f06ebc1740b82c2734",
+    "correspondence_with_new_ui": "navigation",
+    "longest_run": 1,
+    "covered_units": 0,
+    "truncated": false
+  },
+  "P13": {
+    "chars": 1696,
+    "sha256": "95e277f20ed5745e613c60177c3cd349e6fd23c8043d8dee6cd626c1edef0f36",
+    "correspondence_with_new_ui": "match",
+    "longest_run": 894,
+    "covered_units": 894,
+    "truncated": false
+  }
+}

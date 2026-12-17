@@ -59,16 +59,38 @@ export function pairedCredit(text: string, title: string, writers: string[], cut
 // An additional path for a sole catalog writer. Require an attribution in
 // context, not an isolated surname or two incidental mentions of a person.
 export function attributedSurname(heading: string, excerpt: string, credits: Credit[]): string | undefined {
-  if (credits.length !== 1 || !credits[0].countryTagRemoved || !heading.includes("《》")
-    || /《[^》]+》|译者|譯者|书评人|書評人|评论者|書評作者|书评作者|撰文|编者|并非作者/u.test(heading + " " + excerpt)) return;
+  const headingWork = heading.includes("《》");
+  if (credits.length !== 1 || !credits[0].countryTagRemoved
+    || (!headingWork && !(/书评|读后感/u.test(heading) && excerpt.includes("《》")))
+    || /译者|譯者|书评人|書評人|评论者|書評作者|书评作者|撰文|编者|并非作者/u.test(heading + " " + excerpt)) return;
   const parts = credits[0].text.split("·");
   const name = parts.at(-1)!;
-  if (parts.length < 2 || !/^[\p{Script=Han}]{2,6}$/u.test(name)) return;
+  if (parts.length < 2 || !/^[\p{Script=Han}]{2,9}$/u.test(name)) return;
   const boundary = "(?:^|[\\s:。!?,;—–-]|作家|作者|小说家|哲学家)";
   const linked = new RegExp(boundary + name + "(?:在《》中|的(?:著作|小说|作品)《》|在本书中|在书中|在这部小说中)", "u");
   const subject = new RegExp(boundary + name + "(笔下|写道|描写|塑造|指出|提出|主张|认为|的论证|的观点|的叙事|通过|将|把)", "gu");
-  const body = excerpt.split(/参考文献|参考书目/u, 1)[0];
+  // The next named work ends the scope for a surname. If one occurs,
+  // insist on the explicit target before it.
+  const beforeReferences = excerpt.split(/参考文献|参考书目/u, 1)[0];
+  const body = beforeReferences.split(/《[^《》]+》/u, 1)[0];
+  if (body !== beforeReferences && !body.includes("《》")) return;
+  if (new RegExp("[·•・]" + name + "(?![·•・])", "u").test(body.replaceAll(credits[0].text, ""))) return;
+  // Bind a last name to a complete authorship statement or to repeated
+  // discussion of this novel. Do not turn a location or a critic into a writer.
+  if (/(?:改编者|改写者|翻译|主编|编辑|不是作者|作者另有|并非|不是.{0,8}所著)/u.test(body)) return;
+  if (/(?:读者|评论家|书评家|读书人|读者代表|学者)[:\s]*[\p{Script=Han}]{2,9}在(?:这部)?小说中/u.test(body)) return;
   if (linked.test(body)) return name;
+  const stated = new RegExp(boundary + name +
+    "(?:在(?:这部|这本)?(?:长篇)?小说中|在这部(?:长篇)?(?:巨著|作品)(?:中|里)|在《》里|笔下的(?:人物|主人公|主角)|塑造了(?:一|这)|塑造的(?:人物|主人公))", "u");
+  const occurrences = [...body.matchAll(new RegExp(boundary + name +
+    "(?=在|笔下|让|写|的|将|把|通过|塑造|没有|描|用|以|从|特别|借|接受|还|认为|指出|提出|试图|所|，|,|。)", "gu"))];
+  if (stated.test(body) && /(?:小说中|巨著里|作品中|巨著中|作品里)[^。!?]{0,28}(?:描写|刻画|塑造|勾勒|揭示|描绘)|笔下的(?:人物|主人公)|塑造了|塑造的(?:人物|主人公)/u.test(body)) return name;
+  if (occurrences.length >= 2 && body.includes("《》")
+    && /人物形象|主人公|人物性格|笔触|叙事|故事情节|人物描写|小说中|文学价值|艺术力量|作者的|作者.{0,5}写|人物塑造|这部作品|这部小说|长篇小说|小说的|人道主义|情节|塑造|刻画/u.test(body)) {
+    const creative = new RegExp(boundary + name +
+      "(?:写出|在小说中.{0,28}(?:描写|刻画|塑造)|笔下|塑造|描绘|通过|把.{1,24}(?:写|塑造|描写|放在)|没有把.{1,16}写成|的(?:小说|作品|创作|著作|笔触|文笔)|(?:用|以).{1,32}(?:刻画|描写|塑造))", "u");
+    if (creative.test(body)) return name;
+  }
   const actions = new Set([...body.matchAll(subject)].map(m => m[1]));
   if (actions.size >= 2 && /《》|本书|这部小说|这本书|书中/u.test(body)) return name;
 }

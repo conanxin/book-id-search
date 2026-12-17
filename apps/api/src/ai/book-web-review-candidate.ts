@@ -1,5 +1,6 @@
+import { comparisonText } from "./book-web-review-forms.js";
 import { workForms, pairedCredit, attributedSurname, framedYear } from "./book-web-review-identity.js";
-import { criticalReading } from "./book-web-review-argument.js";
+import { criticalReading, interpretedWork } from "./book-web-review-argument.js";
 import { deriveBookWebSourceClues, type BookWebSourceClues } from "./book-web-source-clues.js";
 
 type Book = { title: string; author: string; isbn: string };
@@ -142,6 +143,9 @@ function authors(value: string, comparison = false): AuthorHint[] {
   const parts = value.split(/[;；]/u).map(part => part.trim()).filter(Boolean);
   const hasWriter = parts.some(part => /(?:[^译譯]著|[撰作])$/u.test(part) || /^(?:作者|著者)\s*[:：]/u.test(part));
   return parts
+    // An explicit adaptation credit is not a second writer of the original.
+    // Keep the discovery query unchanged and never discard a coauthor.
+    .filter(part => !comparison || !hasWriter || !/^[\p{Script=Han}]{2,8}改写$/u.test(part))
     // In a mixed credit prefer explicit writers. Never strip a final 书
     // from an unmarked name such as 钱钟书 or from a coauthor marked 著.
     .filter(part => !hasWriter || !/[\p{Script=Han}]{2,}\s*[书書]$/u.test(part) || /^(?:作者|著者)\s*[:：]/u.test(part))
@@ -305,13 +309,15 @@ function shortCredit(source: Source, target: string, credits: AuthorHint[]): str
   if (credits.length !== 1 || !credits[0].countryTagRemoved) return;
   const parts = credits[0].text.split("·");
   const name = parts.at(-1)!;
-  if (parts.length < 2 || !/^[\p{Script=Han}]{2,6}$/u.test(name)) return;
+  if (parts.length < 2 || !/^[\p{Script=Han}]{2,9}$/u.test(name)) return;
   const work = normalized(target);
   if (work.length < 3 || /[《》]/u.test(work)) return;
   const before = new RegExp(
     "(?:(?:^|[\\s:|—–,。;!?-])(?:翻开|翻開|合上|重读|重讀|再读|再讀|读|讀|评|評|论|論)" +
     "|(?:小说家|小說家|作家|学者|學者|作者|著者)\\s*:?|^)" +
     "\\s*" + name + "(?:的(?:长篇小说|長篇小說|中篇小说|中篇小說|小说|小說|著作)?|所著)?\\s*$", "u");
+  const linked = new RegExp("(?:^|[\\s:|—–,。;!?-]|英国|法国|俄国|美国|德国|日本)" +
+    name + "(?:的(?:长篇|经典|短篇)?(?:小说|作品|名著)?|所著|著)$", "u");
   const after = new RegExp("^\\s*的?(?:作者|著者)\\s*:?\\s*" + name + "(?:[\\s,。:;!?]|所著|在书中|在書中)", "u");
   for (const field of [source.title, source.excerpt]) {
     const text = normalized(field);
@@ -321,7 +327,11 @@ function shortCredit(source: Source, target: string, credits: AuthorHint[]): str
       const right = text.slice(match.index + match[0].length);
       if (/(?:译者|譯者|书评人|書評人|书评作者|書評作者|撰文|评论者|評論者|翻译|翻譯)\s*:?\s*[^。！？!?,;]{0,14}$/u.test(left)) continue;
       if (/^\s*(?:译本|譯本|译者|譯者|翻译|翻譯)/u.test(right)) continue;
-      if (before.test(left) || after.test(right)) return name;
+      // The surname must own this exact title. A byline, translator or
+      // different dotted name can never supply the missing given name.
+      if (/(?:并非|不是|译者|编者|改写|主编|撰文|书评人|评论者|书评作者|翻译)[^。!?;]{0,22}$/u.test(left)
+        || /^(?:改写|改编|译|的译本)/u.test(right)) continue;
+      if (before.test(left) || after.test(right) || linked.test(left)) return name;
     }
   }
 }
@@ -428,8 +438,13 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   // When only the aggregate flag survives, be conservative. snapshotSources
   // supplies the precise cut flags, so an old pageAge cut cannot hide a review.
   const cuts = cut ?? { title: !!source.truncated, excerpt: !!source.truncated };
-  const originalTitle = catalogTitle(book.title);
-  const credits = authors(nameDots(book.author), true);
+  // Compare local copies only. The source API, selection payload and search
+  // hints retain the text exactly as supplied by the catalog and the page.
+  const isbnText = deriveBookWebSourceClues(book, source, cuts).isbn;
+  const catalog = comparisonText(book.title);
+  source = { ...source, title:comparisonText(source.title), excerpt:comparisonText(source.excerpt) };
+  const originalTitle = catalogTitle(catalog);
+  const credits = authors(nameDots(comparisonText(book.author)), true);
   const forms = workForms(originalTitle, credits);
   const pair = (work: string) => !!forms && (pairedCredit(source.title, work, forms.writers, !!cuts.title)
     || pairedCredit(source.excerpt, work, forms.writers, !!cuts.excerpt));
@@ -441,7 +456,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   let title = cuts.title ? { titleForm: "not_seen" as const, titleAmbiguous: false }
     : headlineTitle(source.title, targetTitle);
   if (forms && !framedYear(targetTitle, source.title)) title = { titleForm: "not_seen", titleAmbiguous: true };
-  if (targetTitle !== book.title.trim() && title.titleForm === "main_title" && !framedSpacedTitle(source.title, targetTitle)) {
+  if (targetTitle !== catalog.trim() && title.titleForm === "main_title" && !framedSpacedTitle(source.title, targetTitle)) {
     title = { titleForm: "not_seen", titleAmbiguous: true };
   }
   const authorSource = { title: initialSpacing(source.title), excerpt: initialSpacing(source.excerpt) };
@@ -462,7 +477,6 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
       && (!author.countryTagRemoved || visiblePersonalName(source, author.text, cuts))
       && (!author.fromMetadata || attributedMetadataAuthor(source, targetTitle, author.text, cuts));
   });
-  const isbnText = deriveBookWebSourceClues(book, source, cuts).isbn;
   const reviewHeading = reviewCue(/书评|書評|读后感|讀後感|评介|評介|评述|評述|(?:读|讀|评|評)《|\breview\b/iu, heading, !!cuts.title);
   const reviewExcerpt = reviewCue(/书评|書評|读后感|讀後感|\bbook review\b|\breview(?:ed)? (?:by|of)\b/iu, excerpt, !!cuts.excerpt);
   const nonReviewHeading = /采访|採訪|访谈|訪談|专访|專訪|出版汇总|出版彙總|书目|書目|馆藏|館藏|目录|目錄|商品|购买|購買|\binterview\b|\bcatalog(?:ue)?\b|\bproduct\b|\broundup\b/iu.test(heading);
@@ -473,12 +487,13 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
     && namedReviewHeading(heading, credits, short);
   const discussion = !cuts.title && authorTextSeen && title.titleForm === "full" && !title.titleAmbiguous
     && (focusedDiscussion(heading, excerpt) || researchEssay(heading, excerpt) || literaryArgument(heading, excerpt)
-      || criticalReading(heading, excerpt));
+      || criticalReading(heading, excerpt)
+      || interpretedWork(heading, excerpt, credits.map(c => c.text), short));
   const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading || discussion,
     nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || collectionLayout(excerpt)
       || compiledReviews(heading, excerpt)
-      || /电影版|电影评论|电影影评|影视改编|影评|电视剧|观影|舞台剧|\b(?:film|movie|tv series|screen adaptation)\b/u.test(heading)
-      || /馆藏地点|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };
+      || /课程讲义|音乐剧|改编版|电影版|电影评论|电影影评|影视改编|影评|电视剧|观影|舞台剧|\b(?:film|movie|tv series|screen adaptation)\b/u.test(heading)
+      || /馆藏地点|课程讲义|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };
   // Main-title compatibility always needs an author cue. Even an exact ISBN
   // cannot bypass a missing/wrong headline, or certify a mixed-ISBN page.
   const identityCue = title.titleForm !== "not_seen" && !title.titleAmbiguous
