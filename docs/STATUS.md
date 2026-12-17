@@ -1,6 +1,13 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Cross-language review evidence and excerpt checks
+## Current — 2026-12-17 — Literary review matching and static article extraction
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P13` follows unmerged drafts #86–#96. No merge or deployment.
+- Six new titles, 72 positions. Provisional positive selections rose from 10 to 14 and coverage from four titles to six. The three sampled additions contained matching criticism. One addition remains unchecked. Only three negatives, all for one book. No independent human validation.
+- The same archived Great Expectations page yielded 1,696 characters after extracting a marked article in an inert form, up from 33 characters of navigation. Fourteen of 17 separate page attempts matched excerpts, including two ratings pages. Historical replay added 14 positive candidates and two positive selections.
+- Native 1,074/1,074 tests across 14 files, API/Web builds, experiment type check and eight Chromium component checks passed. Prior root-suite issues remain. See [P13 results and limitations](../experiments/book-review-quality-v12/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Cross-language review evidence and excerpt checks
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P12` follows unmerged drafts #86–#95. No merge or deployment.
 - Six fresh titles, 72 positions. Provisional positive selections rose from 10 to 11 and coverage from four to five titles. The one addition returned navigation text only in the app. A separate copy supports the excerpt. Three negatives and no human verification.
