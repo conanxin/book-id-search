@@ -1,6 +1,14 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Work-level review discovery and shortlist guidance
+## Current — 2026-12-17 — Translated review credits and empty shortlists
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P9` builds on unmerged drafts #86–#92. No merge or deployment.
+- Strict reviews compare complete dotted names and recognize focused discussion. Empty shortlists skip selection while retaining the original sources, reading tokens and supplemental passages.
+- Fixed-response replay on 256 positions added 7 eligible positives and 3 selected positives, losing none. Seven of 22 batches skipped selection.
+- Five new titles yielded 4 → 7 selected provisional positives, plus two uncertain in both arms. Two new URLs likely point to one article. One of five P9 selector calls was avoided. Small assistant-labeled sample only.
+- Native 727/727 across 11 files, API build and experiment type check passed. Existing root-suite failures remain. See the phase PR for CI and [P9 results and limitations](../experiments/book-review-quality-v8/README.md).
+
+## Historical development — 2026-12-17 — Work-level review discovery and shortlist guidance
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P8` continues unmerged drafts #86–#91. No merge or deployment.
 - Strict book reviews search by work and writer. The selector receives candidate IDs alongside the original sources and catalog. The server still filters every proposed ID. Other research scopes and the Web UI are unchanged.
