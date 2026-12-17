@@ -1,6 +1,12 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Strict review attribution and article coverage
+## Current — 2026-12-17 — Country names and attributed review quotes
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P17` follows unmerged drafts #86–#100. No merge or deployment.
+- The eight-book paired screen passed. Recommendations rose from 9 to 18 and distinct matched provisional positives from 7 to 14 across six books, up from three. Two new negative candidates were not selected. Five titles were chosen for country names, only five negative excerpts and no independent human labels.
+- Native 1,232 tests, builds, type checks, 4,096 candidate subsets and 18 Chromium scenarios passed. Prior root-suite failures remain. See [P17 results](../experiments/book-review-quality-v16/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Strict review attribution and article coverage
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P16` follows unmerged drafts #86–#99. No merge or deployment.
 - Five known cases pass for compilations, author attribution and reprints. The fresh-title screen failed. One search returned HTTP 400 before selection. The other seven books tied at 24 candidates, 16 recommendations and 12 distinct matching provisional positives across six titles. Only one negative, no independent human labels.
