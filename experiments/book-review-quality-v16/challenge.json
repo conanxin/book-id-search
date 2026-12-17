@@ -1,0 +1,132 @@
+[
+  {
+    "id": "long-country",
+    "task": "P16-B2",
+    "reply": [
+      "W3"
+    ],
+    "before": [],
+    "expected": [
+      "W3"
+    ],
+    "capture_sha256": "7aed4d371128f84f3a7788e577d2403382b9ad3640d0a8ba4654ed018c938c3f",
+    "P16": {
+      "candidates": [],
+      "final": []
+    },
+    "P17": {
+      "candidates": [
+        "W3",
+        "W7",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "final": [
+        "W3"
+      ]
+    }
+  },
+  {
+    "id": "short-country",
+    "task": "P16-B2",
+    "reply": [
+      "W3"
+    ],
+    "before": [
+      "W3"
+    ],
+    "expected": [
+      "W3"
+    ],
+    "capture_sha256": "7aed4d371128f84f3a7788e577d2403382b9ad3640d0a8ba4654ed018c938c3f",
+    "P16": {
+      "candidates": [
+        "W3",
+        "W7",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "final": [
+        "W3"
+      ]
+    },
+    "P17": {
+      "candidates": [
+        "W3",
+        "W7",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "final": [
+        "W3"
+      ]
+    }
+  },
+  {
+    "id": "quoted-speaker",
+    "task": "P16-B8",
+    "reply": [
+      "W11"
+    ],
+    "before": [
+      "W11"
+    ],
+    "expected": [],
+    "capture_sha256": "7e6cfd4f8bb60bf28b2f803b56bf9e470d34b98145c7a95e0c514a93e514f520",
+    "P16": {
+      "candidates": [
+        "W11"
+      ],
+      "final": [
+        "W11"
+      ]
+    },
+    "P17": {
+      "candidates": [],
+      "final": []
+    }
+  },
+  {
+    "id": "author",
+    "task": "P16-B8",
+    "reply": [
+      "W11"
+    ],
+    "before": [
+      "W11"
+    ],
+    "expected": [
+      "W11"
+    ],
+    "capture_sha256": "7e6cfd4f8bb60bf28b2f803b56bf9e470d34b98145c7a95e0c514a93e514f520",
+    "P16": {
+      "candidates": [
+        "W1",
+        "W3",
+        "W5",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "final": [
+        "W11"
+      ]
+    },
+    "P17": {
+      "candidates": [
+        "W1",
+        "W3",
+        "W5",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "final": [
+        "W11"
+      ]
+    }
+  }
+]

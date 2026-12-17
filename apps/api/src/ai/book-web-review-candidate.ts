@@ -18,6 +18,24 @@ export interface BookReviewCandidateEvidence {
   eligible: boolean;
 }
 
+// A quoted opinion is not a writing credit. Require a separate attribution
+// to this work and account for every occurrence across both visible fields.
+// Called only for one validated 2–4 Han character catalog name.
+function quotedCommentator(text: string, name: string): boolean {
+  if (!text.includes(name)) return false;
+  const speaker = new RegExp('(^|[\\s。!?,;:、”」』"])(?:作家|评论家|评论者)?' + name
+    + '\\s*(?:曾经|曾)?(?:感叹|感嘆|评价|评论|说|认为)(?:道)?\\s*[:,]?\\s*["“「『]', "gu");
+  const rest = text.replace(speaker, "$1");
+  if (rest.includes(name)) return false;
+  // 《》 denotes only the target title. Avoid inferring a writer from an
+  // unrelated person in the review, or an arbitrary "is ...'s" phrase.
+  const origin = /《》(?:是|由)([\p{Script=Han}]{2,4}?)(?:(?:先生|女士)在|(?:创作|所著|撰写)|的(?:长篇小说|小说|作品|散文集|著作))/gu;
+  for (const [,writer] of text.matchAll(origin)) {
+    if (!writer.endsWith(name) && !/作者|作家|自己|本人|他人|别人|读者|我们|他们|大家|一部|一篇|优秀|经典|独特/u.test(writer)) return true;
+  }
+  return false;
+}
+
 // Disallow a competing explicit attribution for the same Chinese title.
 // The catalog author may only have appeared as a reviewer or in a comparison.
 function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]): boolean {
@@ -33,6 +51,7 @@ function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]
   // Reject a borrowed name only when *all* occurrences visibly credit other
   // works and a competing name is linked to this one. Keep literal clues.
   const text = heading + "\n" + excerpt;
+  if (quotedCommentator(text, credit.text)) return true;
   const otherWork = new RegExp(credit.text + "(?=(?:的(?:长篇小说|小说|作品)?|所著|著)\\s*《[^《》]{1,80}》)", "gu");
   if (text.includes(credit.text) && !text.replace(otherWork, " ").includes(credit.text)) {
     const linked = /(?:^|[\s:。!?,;、—》-])(?:而|但|与|如|像|反观|再看|作家|作者)?([\p{Script=Han}]{2,4}?)(?:的(?:长篇小说|小说|作品)?|所著|著)\s*《》/gu;
@@ -161,6 +180,9 @@ function catalogCredit(part: string, comparison: boolean): AuthorHint {
   // Do not unwrap arbitrary parentheses, role descriptions, or initials.
   const responsibility = comparison ? credit.replace(/原著$/u, "著") : credit;
   const named = (comparison && /^\((?:哥伦|哥倫|哥伦比亚|哥倫比亞|阿根廷|巴西|智利|墨西哥|葡萄牙|爱尔兰|愛爾蘭)\)\s*([\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3})\s*著$/u.exec(responsibility))
+    // Long country tags are comparison-only. Keep the original discovery
+    // query and the displayed catalog credit, including the parentheses.
+    || (comparison && /^\((?:[苏蘇][联聯]|俄国|俄罗斯|法国|德国|日本|奥地利|意大利|西班牙|荷[兰蘭]|瑞士|加拿大|澳大利[亚亞])\)\s*([\p{Script=Han}]{2,4}|[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3})\s*著$/u.exec(responsibility))
     || /^\((?:美|英|法|德|日|俄|意|加|澳|西|荷|瑞|苏|蘇|奥|奧|印度|美国|英國|英国|美國)\)\s*([\p{Script=Han}]{2,4}|[\p{Script=Han}]{1,8}(?:·[\p{Script=Han}]{1,8}){1,3})\s*著$/u.exec(responsibility);
   if (named && !/[编編译譯校注述]/u.test(named[1])) return { text: named[1], fromMetadata: false, countryTagRemoved: true };
   return { text: credit.replace(/\s*(?:编著|編著|著)\s*$/u, "").trim(), fromMetadata: false };
