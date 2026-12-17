@@ -1,6 +1,12 @@
 # BOOK-ID-SEARCH status
 
-## Current — 2026-12-17 — Strict review selector context
+## Current — 2026-12-17 — Strict review attribution and article coverage
+
+- `task_id=BOOK_REVIEW_EVIDENCE_P16` follows unmerged drafts #86–#99. No merge or deployment.
+- Five known cases pass for compilations, author attribution and reprints. The fresh-title screen failed. One search returned HTTP 400 before selection. The other seven books tied at 24 candidates, 16 recommendations and 12 distinct matching provisional positives across six titles. Only one negative, no independent human labels.
+- Native 1,188 tests, builds, type checks, 4,096 candidate subsets and 14 Chromium scenarios passed. Prior root-suite failures remain. See [P16 results](../experiments/book-review-quality-v15/README.md) and the phase PR for CI.
+
+## Historical development — 2026-12-17 — Strict review selector context
 
 - `task_id=BOOK_REVIEW_EVIDENCE_P15` follows unmerged drafts #86–#98. No merge or deployment.
 - The strict selector receives eligible sources with original IDs. All reader cards remain available. Across eight new books, off-list proposals fell from four to zero and provisional positive selections rose from 18 to 19. All eight books had recommendations. Only five in each arm had a corresponding readable page. One of three additions matched. An archived retest selected a mixed collection.
