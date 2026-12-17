@@ -1,0 +1,52 @@
+[
+  {
+    "task": "P10-B3",
+    "search_capture_sha256": "44d3dec2c94b3c2d1d5480a47421c45d4b19dea0dd06d56ae3581963a321a9aa",
+    "selector_input_sha256": "955ce2e05f52edec1682ada57f9b8975ebec5a2a6f951892bae1de1ca31785f5",
+    "response_sha256": "6bcb4b806a8bcf43de94b8785a2436c9e22f5aebb115266840de4bb52f0febb6",
+    "candidates": [
+      "W4",
+      "W6",
+      "W8"
+    ],
+    "selected": [
+      {
+        "id": "W4",
+        "label": "yes"
+      },
+      {
+        "id": "W8",
+        "label": "yes"
+      },
+      {
+        "id": "W6",
+        "label": "yes"
+      }
+    ]
+  },
+  {
+    "task": "P10-B6",
+    "search_capture_sha256": "b2efe414a164952c2780853a105dd234c4932e30051b78fac14cca175d3f193a",
+    "selector_input_sha256": "e83c24a9ead8ae1ee777760ceaf448ffecfaa4a7433a37f09396a3858d0598d4",
+    "response_sha256": "3b86c8a363915d1d8b730b3a4984a4889a33b2382b35549661d92f2be1a36f5b",
+    "candidates": [
+      "W4",
+      "W7",
+      "W12"
+    ],
+    "selected": [
+      {
+        "id": "W4",
+        "label": "yes"
+      },
+      {
+        "id": "W7",
+        "label": "yes"
+      },
+      {
+        "id": "W12",
+        "label": "yes"
+      }
+    ]
+  }
+]
