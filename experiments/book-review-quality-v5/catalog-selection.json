@@ -1,0 +1,119 @@
+{
+  "plan": {
+    "task_id": "BOOK_REVIEW_EVIDENCE_P6",
+    "frozen_at": "2026-12-17T00:41:17.734532+00:00",
+    "groups": [
+      [
+        "万历十五年",
+        "中国历代政治得失",
+        "中国大历史"
+      ],
+      [
+        "江村经济",
+        "金翼",
+        "生育制度"
+      ],
+      [
+        "The Invention of Tradition",
+        "The Structure of Scientific Revolutions",
+        "The Origins of Totalitarianism"
+      ]
+    ],
+    "rule": "One work per group, first query with a supported exact main title (ignore case and double-space subtitles) and nonblank author. Select first such row in API order. No result-dependent replacements after provider calls. No duplicate book IDs.",
+    "max_discovery_gets": 9
+  },
+  "attempts": [
+    {
+      "query": "万历十五年",
+      "items_seen": 20,
+      "eligible_order": [
+        "13291585_000007936772",
+        "13339403_000015038756",
+        "13565911_000015084918",
+        "13993950_000000508741",
+        "11465321_000005099244",
+        "11929145_170300003253",
+        "12105018_000006643554",
+        "10175668_000000568064",
+        "10343806_000000506622",
+        "13680303_000015233928",
+        "13721925_000015348958",
+        "11705546_000004781888",
+        "11833879_000006187894",
+        "14158536_000030243527"
+      ]
+    },
+    {
+      "query": "江村经济",
+      "items_seen": 20,
+      "eligible_order": [
+        "13734473_000006973357",
+        "11579260_000006031112",
+        "11860460_000015059871",
+        "14485163_000017432556",
+        "14581114_000017969542",
+        "14609674_000017399599",
+        "13335169_000007952162",
+        "13403541_000012818029",
+        "13485836_000012828150",
+        "12159005_000005121594",
+        "12802972_000008010362",
+        "12938058_000007786650",
+        "14629033_000017526609",
+        "10393407_000001025604",
+        "10913756_000000151959"
+      ]
+    },
+    {
+      "query": "The Invention of Tradition",
+      "items_seen": 20,
+      "eligible_order": [
+        "40922708_164023376651"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P6-B1",
+      "query": "万历十五年",
+      "book_id": "13291585_000007936772",
+      "expected_catalog": {
+        "id": "13291585_000007936772",
+        "title": "万历十五年",
+        "author": "（美）黄仁宇著",
+        "publisher": "北京：九州出版社",
+        "year": 2011,
+        "pages": 318,
+        "isbn": "9787510812262"
+      }
+    },
+    {
+      "task": "P6-B2",
+      "query": "江村经济",
+      "book_id": "13734473_000006973357",
+      "expected_catalog": {
+        "id": "13734473_000006973357",
+        "title": "江村经济",
+        "author": "费孝通著",
+        "publisher": "呼和浩特：内蒙古人民出版社",
+        "year": 2010,
+        "pages": 377,
+        "isbn": "9787204103928"
+      }
+    },
+    {
+      "task": "P6-B3",
+      "query": "The Invention of Tradition",
+      "book_id": "40922708_164023376651",
+      "expected_catalog": {
+        "id": "40922708_164023376651",
+        "title": "THE INVENTION OF TRADITION",
+        "author": "ERIC HOBSBAWM AND TERENCE RANGER",
+        "publisher": "CAMBRIDGE UNIVERSITY PRESS",
+        "year": 2003,
+        "pages": 320,
+        "isbn": "0521437733"
+      }
+    }
+  ]
+}
