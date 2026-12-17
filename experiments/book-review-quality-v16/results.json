@@ -1,0 +1,1950 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P17",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 72,
+      "no": 5,
+      "uncertain": 19
+    },
+    "P16": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 17,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 3,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P17": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 18,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 30,
+        "no": 2,
+        "uncertain": 0
+      },
+      "requests": 7,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 13,
+      "no": 2,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 9,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P17-B1",
+      "capture_sha256": "33543e82619747efe4827fda381e38666ea51ca9a8efd0bc15b59689e0ce29b2",
+      "P16": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P17": {
+        "candidates": [
+          "W3",
+          "W5",
+          "W10",
+          "W11"
+        ],
+        "model": [
+          "W5",
+          "W10",
+          "W11"
+        ],
+        "final": [
+          "W5",
+          "W10",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "c5447fa9295b4ba04f3db449d66a4613bc736f40e9d1b7e37d22360e5b6bea03",
+          "title": "看《在人间》,悟出人生命运之道",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=f0f8db41a8d3a9fe25d3d539",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "554a5544b361544626fae2c8009240d9037ab56e50aa482174751ec8e47a7e63",
+          "title": "《在人间》的读书心得",
+          "url": "https://www.yuwenmi.com/fanwen/xinde/917666.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "a27e45d1f8fe21ede83571cb7ee55c4e4481611036cb14d8178d8f4092f73721",
+          "title": "《在人间》跟着主人公去经历底层社会的种种",
+          "url": "https://dxs.moe.gov.cn/zx/a/ds_xcjs/230703/1845573.shtml",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "db9e131a6a906875a15be670a7fddeea0114f6a40908aba163a5c08b47e82dd7",
+          "title": "在人间",
+          "url": "https://baike.baidu.com/item/%E5%9C%A8%E4%BA%BA%E9%97%B4/61423038",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "f0571bb3001a889cd38d28adf90ad344e8798d8a8eef43ea1ef60e694c420807",
+          "title": "重读《在人间》:苦难中的星火",
+          "url": "https://tag.chinawriter.com.cn/member/chenduoshuo/viewarchives_824611.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "73be9e5d9a9787157261ec609d074c71d5ea6681905b87a04ac6b2dc7f9c8f25",
+          "title": "在人间读书心得",
+          "url": "https://m.ruiwen.com/xindetihui/1276860.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "3ea4167d4066e3d1af657474e188f8e232f97a2f72914bed892845a0a248be27",
+          "title": "高尔基的一本好书 之《在人间》",
+          "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=452894&business_type=100",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "49ec448276e16d36d0b81b9d265b6f76473b20c09ebd009e41f4cb080227c0c2",
+          "title": "《在人间》读书心得",
+          "url": "https://www.yuwenmi.com/fanwen/xinde/1500996.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "5ca6121a721f56a1550a8f430011e7cbdb6d71128642a6f471800a554edb1731",
+          "title": "高尔基《在人间》作品简介",
+          "url": "https://m.ruiwen.com/lizhi/shuji/583403.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "6cbeb6a8e147f43623db5687c2893895a195ebe6a83abcebb96de6f7cc2926d5",
+          "title": "高尔基的《在人间》蕴藏着什么样的哲理?",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=70e3fa16fab9d50e14800ba6",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "80d29de74a73780e2f1583478b17388197709f81f9c1f917f42f8861e2758a79",
+          "title": "读《在人间》有感",
+          "url": "https://www.diyifanwen.com/zuowen/gaoerduhougan/1958769.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "6f6e94a212392485b6faa8377da7aa98801bc3ac40183ff8111fb56faafb1d08",
+          "title": "读《在人间》有感",
+          "url": "https://www.yuwenmi.com/duhougan/918995.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P16": "no_candidates",
+        "P17": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "高尔基《在人间》书评 研究 评论",
+        "《在人间》高尔基 读后感 赏析",
+        "高尔基《在人间》 文学评论 论文 自传体三部曲 研究",
+        "Gorky \"In the World\" \"Lower Depths\" autobiographical trilogy critique study review"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P17-B2",
+      "capture_sha256": "67ceee06d5e1bef437784a8fcfe612f7d302decf90ccd124f128d471a47a2b47",
+      "P16": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P17": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "671178c856a5c0f825631cb95a9a034a1499e88e34c04fedbab8efd8a6cd3282",
+          "title": "《钢铁是怎样炼成的》的读后感",
+          "url": "https://www.ruiwen.com/wenxue/gangtieshizenyanglianchengde/753801.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "9e6c0e28b53d80af6021753ca085280dfe70c50df3d2712600dafd47faa0dee3",
+          "title": "钢铁是怎样炼成的读后感",
+          "url": "https://wapiknow.baidu.com/question/490960407913398652.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "061ad2df4579d8e35d1b5fed48af813aaf412f1b39a9c955ca9466dbb97eff3a",
+          "title": "《钢铁是怎样炼成的》读后感",
+          "url": "https://www.bjlgbj.gov.cn/lgbfc/lgbxhwy/xhwyhdq/201804/t20180411_33293.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "ece4614c87954e210bda2ab31cb9bf2a8d90f340b67c43e0fb8d198d33f07a66",
+          "title": "钢铁是怎样炼成的读后感",
+          "url": "https://zhidao.baidu.com/question/490960407913398652.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "05eacbd2dac28d0c317ac9a5e1acb2c473b5ce1610b532c61b018b612a54f358",
+          "title": "读《钢铁是怎样炼成的》读后感1000字",
+          "url": "https://www.yjbys.com/wenxue/gangtieshizenyanglianchengde/761065.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "f61731971d5a2f45e3facc39bdf277304ee9de09db236d51545c176f358a3821",
+          "title": "读〈钢铁是怎样炼成的〉有感",
+          "url": "http://ixindu.com/dictionary/d4064417.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "f4648f2bf5ca8c64a2d1774b3be9c8d9e706f4350539b27c067ad49559a3117d",
+          "title": "《钢铁是怎样炼成的》读后感",
+          "url": "http://www.ljxsy.wj.czedu.cn/html/article6334067.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "315c0d94636418536d376ad002296f4d5477875a37d4f5c1bc35fc0e025b1291",
+          "title": "《钢铁是怎样炼成的》读后感 文/黄金钟",
+          "url": "https://www.toutiao.com/w/1856070819816519/",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "ff2d08ec71f56ced97ef622c443532d5a556351a8ba7c3b2cd48036a9c27bb05",
+          "title": "《钢铁是怎样炼成的》读后感",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1615969824&r=space%2Fperson%2Fblog%2Fview&sid=F259F9A7CEEE7692E04010AC73D40970",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "e3215d59f5d6c06fede893668d26a8ae62ec6db335e300b5fb6d74153bdae85e",
+          "title": "钢铁是怎样炼成的读后感",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=2d0167768b29a7b9e9267ee7",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "7a969c0bf16304e24a0cbe4f09964389d97c55fde7b5319cb9184b4f2c120073",
+          "title": "【书香政法】在推动振兴发展伟大事业中展现更大担当作为——读《钢铁是怎样炼成的》有感",
+          "url": "http://www.sycaw.com/dwjs/202306/t20230606_4475933.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "d3d44f56605fc22463801b08d7a058a125dcf529180c84e738136b6964ba113f",
+          "title": "今天為什麼要讀《鋼鐵是怎樣煉成的》(經典流芳)",
+          "url": "https://jx.people.com.cn/BIG5/n2/2021/0321/c186330-34632594.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P16": "no_candidates",
+        "P17": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "钢铁是怎样炼成的 武雪娜 改写 读后感",
+        "《钢铁是怎样炼成的》书评 研究 导读",
+        "武雪娜 改写 《钢铁是怎样炼成的》 缩写本 语文 读后感 简版",
+        "钢铁是怎样炼成的 名著导读 研究 论文 奥斯特洛夫斯基 主题 人物形象 分析",
+        "\"武雪娜\" 钢铁是怎样炼成的 改写本 出版社 青少年版",
+        "《钢铁是怎样炼成的》 缩写本 改写本 与原著 差异 评论 教学 使用"
+      ],
+      "search_calls": 6
+    },
+    {
+      "task": "P17-B3",
+      "capture_sha256": "612370abc007d879b1de05ebe454b98108e34c6ca0c3c9959c3842b962f70f78",
+      "P16": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P17": {
+        "candidates": [
+          "W4",
+          "W9",
+          "W12"
+        ],
+        "model": [
+          "W9"
+        ],
+        "final": [
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "7a1fd428e0c8463048fd777939cbbc0108fe4f5509af8d37d91a9e8b834d8bd9",
+          "title": "复活 - 草婴译",
+          "url": "https://doosho.com/yi/224",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "a8cef721fe8343ab67963f4c593bb558a150c6a4734bae54c44a66710af56a75",
+          "title": "检察日报 《复活》:寻觅破碎的道德拼图",
+          "url": "https://www.chaoyangst.jcy.gov.cn/jcfc/202204/t20220409_6377451.shtml",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "4eed997441cee9cf4c0bc70d4d558a38c427f08f1ff1e25fd34063ab8a7fc13b",
+          "title": "成长文库:复活",
+          "url": "https://baike.baidu.com/item/%E6%88%90%E9%95%BF%E6%96%87%E5%BA%93%EF%BC%9A%E5%A4%8D%E6%B4%BB/6004373",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "cab11793b812336a397955cd81db8e2e7a1b11b441c26078aa0b9a3894124f7b",
+          "title": "复活/经典阅读解读点评",
+          "url": "https://baike.baidu.com/item/%E5%A4%8D%E6%B4%BB/%E7%BB%8F%E5%85%B8%E9%98%85%E8%AF%BB%E8%A7%A3%E8%AF%BB%E7%82%B9%E8%AF%84/16386048",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "ba5dd095706ac70b3b04fde636f8de01c10db19b9bb706aebac1f29ccb0c4523",
+          "title": "讀名著托爾斯泰《復活》小記",
+          "url": "https://matters.town/a/urwtr9vy7igg",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "8a83a640d9b8393e99d6a5e331a5da2718ff8d6eeb1af6e1ad75a1864a8c77f3",
+          "title": "列夫·托尔斯泰《复活》书评",
+          "url": "https://www.toutiao.com/article/7016677101487063590/",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "d95ebf6060c39f0e03901fe72fc56ec49cb9fa4f5e6dbf47ef1b1e67d3cee00a",
+          "title": "托尔斯泰:复活 书评",
+          "url": "https://www.toutiao.com/article/7152132958478926376",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "571bec109bec0f9c6ff561dbfd9dc23b7b5f7de4add8f0f975b2e75c7b1c6161",
+          "title": "躬身割草的托尔斯泰",
+          "url": "http://zhuhaidaily.hizh.cn/html/2019-04/14/content_175088_1035132.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "f9dc99c252200498e62be6c7c1146f0a7e5f69db6cd49929f097d45e5eb89054",
+          "title": "良知的觉醒可能迟到,但永远不会缺席——《复活》书评",
+          "url": "https://www.toutiao.com/article/7675146121055863340",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "b73e3bc23213b0c7553210243241d2dcd60a7688c47c5934010fe625f60366ea",
+          "title": "脱壳芝麻 @《复活》",
+          "url": "https://www.shlgbj.gov.cn/zt/blog/view.html?id=1474520",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "4244a6dc82f4b403e802fe37ce89f795360e7a856d06a90a0c7645002b8edbe9",
+          "title": "复活 (俄)列夫･托尔斯泰原著 孙如意改写",
+          "url": "https://www.sxlib.org.cn/zy/wxtj/xstj/xskd2008/200810/t20081020_458215.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "752b3f2a7ff19bc9d974715df5203d21c516899c58e88a289fb1e31b8713154b",
+          "title": "包邮成长文库世界少年文学精选:复活(青少版)",
+          "url": "https://m.bookschina.com/7856998.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P16": "no_candidates",
+        "P17": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "复活 托尔斯泰 孙如意 改写 书评",
+        "《复活》孙如意 改写 读后感 点评",
+        "成长文库 复活 曹文轩 序言 导读 评价 青少版 改编",
+        "孙如意 改写 复活 青少年 缩写本 评价 评论 导读",
+        "豆瓣 成长文库 世界少年文学精选 复活 托尔斯泰 孙如意 评分 短评",
+        "\"复活\" 青少年 版 缩写 改写 评析 孙如意 争议 删减 讨论"
+      ],
+      "search_calls": 6
+    },
+    {
+      "task": "P17-B4",
+      "capture_sha256": "526bc9b5505f980bf81b4c933f1aa3107e6d50c30858e48a6f644f4b1c06fddb",
+      "P16": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P17": {
+        "candidates": [
+          "W1",
+          "W4",
+          "W7"
+        ],
+        "model": [
+          "W1"
+        ],
+        "final": [
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "21ea85ddf3ba8fbbba17f3ca5deda30f1d166ad42e0ce366b4a30d3f4a2c49c8",
+          "title": "《羊脂球》: 你的善良必须带点锋芒",
+          "url": "http://read.china.com.cn/2026-03/30/content_43385506.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "4b1f462badaa2cd06b2342042f2acdf359cadca49586c1793b3f83955912c079",
+          "title": "读完莫泊桑的《羊脂球》,我领悟了这些生活道理",
+          "url": "https://www.peopleapp.com/rmharticle/30025770221",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "216e0913fb4b83966b3a9d0ac5072dc22f46e93bbd4ace2ef6fa84dc27732670",
+          "title": "《羊脂球》: 你的善良必須帶點鋒芒",
+          "url": "https://big5.china.com.cn/gate/big5/read.china.com.cn/2026-03/30/content_43385506.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "8ab123b1edf9de07136498d9c61002883420d9c70ee6afce2f79b67046db8dc3",
+          "title": "拜读莫泊桑的大作 ——读《羊脂球》有感",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1612304899&r=space%2Fperson%2Fblog%2Fview&sid=F259F9A58FC37692E04010AC73D40970",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "48d6cf2c64cf43eae69dbeebeb21d15ae23385c170ca721d0658e02465472934",
+          "title": "你的善良必须带点锋芒",
+          "url": "https://reader.gmw.cn/2026-03/27/content_38674035.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "7531d1effe120c204061221ec4bcca4d57131dac87ec893e6ae1e0ed0b086105",
+          "title": "《羊脂球》",
+          "url": "https://lib.huse.edu.cn/engine2/general/34490199/detail?engineInstanceId=7282807&pageId=1235625&typeId=14803252",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "a27e90e991fabac17b7d78682169bb42dbe34af4d4365df5d7c11a3a1560a841",
+          "title": "读《羊脂球》有感",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1612340275&r=space%2Fperson%2Fblog%2Fview&sid=F259F9A525007692E04010AC73D40970",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "2741f14c2141d8fb1e80c09bff2e89c53b4eee9d58ca25e7f2f9041d06803d64",
+          "title": "《羊脂球》:人性最大的恶,是内耗别人",
+          "url": "https://article.xuexi.cn/articles/index.html?art_id=12556294130540927123",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "27dff037405cafe1b7106fb13eb304270a97fe72d9b46b585f8ee1ccd19adac0",
+          "title": "《羊脂球》:一幅上流社会的虚伪群像",
+          "url": "https://wenyi.gmw.cn/2019-09/25/content_33186694.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "6f145c0a4712c14a2fd508489a49ecee2f6483f5b4967db3e656818ab020a399",
+          "title": "《羊脂球》:灾难面前人性的美善与丑恶",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=4c205afcbdad0434abb511db",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "2e77ea7d6ea98d6db5a8cc07b641dfd69ab546eb3801e8e9082b90fae21e6d97",
+          "title": "《羊脂球》中的对立人性分析",
+          "url": "https://d.wanfangdata.com.cn/periodical/mz201704034",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "c103a8b9bb34ccee282174dd4b3cb9fcd994aba8cb7b4237d3ffe27b9a56d289",
+          "title": "莫泊桑《羊脂球》的身份批评解读 ...",
+          "url": "https://pssxiv.cn/abs/202604.00143",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P16": "no_candidates",
+        "P17": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "莫泊桑 羊脂球 书评 赏析",
+        "\"羊脂球\" 莫泊桑 论文 评析 研究"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P17-B5",
+      "capture_sha256": "a02a8727283ecfadf12d247411b293c3cefdb6e2114f9ca25a019216d03cc989",
+      "P16": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P17": {
+        "candidates": [
+          "W2",
+          "W6",
+          "W9",
+          "W10",
+          "W12"
+        ],
+        "model": [
+          "W9",
+          "W2",
+          "W6",
+          "W12"
+        ],
+        "final": [
+          "W9",
+          "W2",
+          "W6",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "f8116230ccece2d8cf10297d99b736eaa2fb6d96d9fe1336d43056bc84ab20d2",
+          "title": "《雪国》 中的“虚无”与“物哀”之美",
+          "url": "https://vip.chinawriter.com.cn/member/jd5601133/viewarchives_370323.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "f3c55abc87479b46601c6c7f6a41063e65d96563780904b93f29b522be80e9c9",
+          "title": "空雪覆浮生 哀美渡人间——《雪国》评析及读后感",
+          "url": "https://wap.zhengguannews.cn/html/zgh/408652.html?suid=4624DBCAC975C0DA",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "767f62dec17330456b7f0aaa4760818efc9692a604c62ade4ced54451a072f90",
+          "title": "真与美的巅峰对决——重读川端康成的长篇小说《雪国》",
+          "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=695620&business_type=100",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "abd2a757cea3a1551ffc7c2f9df083a7f90dec5fb63305d98ffad498034ac11f",
+          "title": "《雪国》的物哀与唯美",
+          "url": "https://wap.xinmin.cn/content/29849147.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "bfcf50ec1759ac99bc432e610765481b5bcc6fad1a76aefa79bcb340c1ae6afd",
+          "title": "星空下雪国的虚空之美",
+          "url": "https://thepaper.cn/newsDetail_forward_4417794",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "6dbe9bc1a7bcaaeef3748488964b70c14b7cca9db6fc6e135779e956e1126680",
+          "title": "[土木]【经典悦读】武博文:终极的虚无之美——读川端康成《雪国》有感",
+          "url": "https://youth.swjtu.edu.cn/info/1211/105151.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "f07ca9c303a0d49dbcc6786986f07ed793f40efa8207b00f7bad934a2c4fa299",
+          "title": "书评丨雪国:一块我不喜欢的美玉",
+          "url": "https://www.culr.edu.cn/pub/whcbxy/xsgz/xsmj/wxxskw/16f98133039d499da95b35103ade4b77.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "ec727c6f31d3f6575e3ae9e89f77291f86d918fbcfcf557cbe85488facca9371",
+          "title": "在虚无的世界里寻找艺术之美――读日本作家川端康成《雪国》有感",
+          "url": "https://www.shenzhenlh.jcy.gov.cn/xxyd/jcwy/content/post_1595545.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "4dbe9cf25e95f1b3c53ae564d18246047dc9d8acd806b1dfd1b0ab731ba33151",
+          "title": "好读丨亦真亦幻 细腻唯美 ——读川端康成《雪国》",
+          "url": "https://tzapp.taizhou.com.cn/webDetails/news?id=3359931&tenantId=64",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "7f3b2fa7c811e61b919d760debab40d9405be96d6bcfdfd0eae27fd5673a1a84",
+          "title": "书评《雪国》:谁在虚无之境点燃刹那焰火?",
+          "url": "http://xhgz.org.cn/Home/NaviInfo/ee779f5e-d22e-4fbd-8f25-a420280f49ca",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "5af65dd1cc41e9f52404ebd101fc58f80b7dbe3e5c729cfdb884ba3dd4a1e03f",
+          "title": "银河入心,如梦如幻如雪",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2024-04/03/nw.D110000zhdsb_20240403_1-17.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "17f4a645119c8c3c67228d168b53b4829c1bca2392393c535f20bacef09bed70",
+          "title": "孤岛——《雪国》读后感",
+          "url": "https://ycct.swjtu.edu.cn/info/1015/1050.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "outcomes": {
+        "P16": "no_candidates",
+        "P17": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "川端康成 雪国 书评",
+        "雪国 川端康成 读后感 赏析 评论",
+        "《雪国》 论文 研究 川端康成 新感觉派 学术论文",
+        "雪国 川端康成 豆瓣 读书 短评 书评"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P17-B6",
+      "capture_sha256": "450c3e490ef2765e875c1a442203d2eb79c09b28eee9618c19fe60da9cfd83d8",
+      "P16": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W9"
+        ],
+        "model": [
+          "W2",
+          "W5"
+        ],
+        "final": [
+          "W2",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P17": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W9"
+        ],
+        "model": [
+          "W2",
+          "W5"
+        ],
+        "final": [
+          "W2",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "10276fbb5bc00a3057414a94958fee5c1010703b98b53eab6d6de59fdee7a898",
+          "title": "巴金《春》读书笔记",
+          "url": "https://www.5068.com/zuowendaquan/a421021.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "09990ca9c366b53d8bd79320654b08b39fd06e5f41f1b220a9a20c3f0ad16090",
+          "title": "急求!!!巴金的《春》讀後感800字｡",
+          "url": "https://knowledge.chinesewords.org/271387-1.html",
+          "P16": {
+            "eligible": true,
+            "selected": true
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "44f51eb3d16db4378ada58a8b254aa5d80a21b15d4631ede378e68366acf8408",
+          "title": "巴金春的读后感",
+          "url": "https://www.hujiang.com/c/lyyydh/p1075388/",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "73b3fa9f23f0dfd6b78068c07b994817afc830d8ca3bbc67fa501f551f81a525",
+          "title": "《春》读书心得体会",
+          "url": "https://m.diyifanwen.com/xindetihui/11015677.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "a986314d6533a08d510e8301c22d745d653e324468497010959d678eb53ce358",
+          "title": "巴金《春》的读后感与体会分享",
+          "url": "https://www.vrrw.net/hstj/7611.html",
+          "P16": {
+            "eligible": true,
+            "selected": true
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "837f67935c8224a1df492ec00460b9cafdd5f96f58ce37f77d41bcfd837efdbf",
+          "title": "巴金《春》读书笔记3篇",
+          "url": "https://m.diyifanwen.com/zuowen/dushubiji/2207220.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "71691d2dbc9eda0716e076f88461953547b200fce913d04353f726f440c1cfc1",
+          "title": "巴金散文春读后感",
+          "url": "https://m.diyifanwen.com/zuowen/yingyongwen/dhg/2339479.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "fd1913ba818b07e73a34b6f663be164e23585a222063faf89b29279202f785b5",
+          "title": "巴金《春》读书笔记3篇",
+          "url": "https://www.diyifanwen.com/zuowen/dushubiji/2207220.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "3a0b335f89c9e298594ac5156a1d5ddeaece85e9e08af8fbd272367fdbdc524b",
+          "title": "初一暑假读后感:《春》",
+          "url": "https://m.zhongkao.com/e/20110728/4e31362d97766.shtml",
+          "P16": {
+            "eligible": true,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "c492f0ac083f9bdd7d2b1e50e3d89612668683098212e3ffbe4a4a1a282c8679",
+          "title": "巴金寫的小說巴金的春的讀書筆記",
+          "url": "https://www.hxxez.com/big5/quanwen_67216",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "5dac50bb00ea167ab067af75280b6da6996c7be3b974c5c2284fa8dd5a86968d",
+          "title": "十分钟读懂《春》,春回大地:巴金笔下的女性觉醒与生命抗争",
+          "url": "https://www.toutiao.com/article/7609850992338698778/",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "ca41857a2e0729f02b34d9697ec7b59cdd397c5cca908184912adce815e2a407",
+          "title": "好书推荐之“激流三部曲”——《家》《春》《秋》",
+          "url": "https://tsg.gdsspt.edu.cn/info/1036/2053.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P16": "selected",
+        "P17": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "巴金 《春》 书评 读后感",
+        "巴金 激流三部曲 春  评论 赏析",
+        "巴金 《春》 论文 期刊 妇女 命运 研究 巴金研究",
+        "巴金《春》 赏析 文学评论 春天是我们的 主题 分析",
+        "\"巴金\" \"春\" 论文 CNKI 激流三部曲 第二部 研究 淑英 蕙"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P17-B7",
+      "capture_sha256": "0757944a1504d0ee483b171725344070d01467b2c8e3ff5255e2b84e97d65a5d",
+      "P16": {
+        "candidates": [
+          "W1",
+          "W4",
+          "W5",
+          "W6",
+          "W7",
+          "W11"
+        ],
+        "model": [
+          "W4",
+          "W1",
+          "W11",
+          "W5"
+        ],
+        "final": [
+          "W4",
+          "W1",
+          "W11",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P17": {
+        "candidates": [
+          "W1",
+          "W4",
+          "W5",
+          "W6",
+          "W7",
+          "W11"
+        ],
+        "model": [
+          "W4",
+          "W1",
+          "W11",
+          "W5"
+        ],
+        "final": [
+          "W4",
+          "W1",
+          "W11",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "753f6a47080bfed758a6af573f11ca20d0fa418c92f0c6932ebd4e25127b9f06",
+          "title": "试论鲁迅小说《药》的悲剧的多重性特征",
+          "url": "https://wanweixueshu.com/blog/detail/60049",
+          "P16": {
+            "eligible": true,
+            "selected": true
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "c9ee766171b8bc3bc11a966de9cdf6d893fc595e38c2beb5a47a426061ad9c55",
+          "title": "药",
+          "url": "https://baike.baidu.com/item/%E8%8D%AF/2361462",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "45da6a340a26b441c3853dae4ee1a71a3261a3c51bbfb5b321bd6e2294c6f19d",
+          "title": "鲜血与麻木:鲁迅《药》深度解析",
+          "url": "https://m.toutiao.com/article/7694810536185283133",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "79cf468477903c9d0e13b1c73d1813e7ce57809301c25b3e1240b94242141ae9",
+          "title": "论《药》——鲁迅小说研究之一",
+          "url": "https://luxunlib.com/documents/21310",
+          "P16": {
+            "eligible": true,
+            "selected": true
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "3151c243c11be05165a7dfa926303713e8de9ce8facedb9333821bb60da107b9",
+          "title": "论鲁迅小说《药》中夏瑜悲剧形象及其意蕴",
+          "url": "http://xueshu.qikan.com.cn/preview/1/37/382768",
+          "P16": {
+            "eligible": true,
+            "selected": true
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "25e40a0974f10f98a7669dfb29c284edea8c2ebfd10252923ec4f4f427a3253f",
+          "title": "鲁迅的《药》赏析",
+          "url": "https://www.cooboys.com/zhzs/202211/584933.html",
+          "P16": {
+            "eligible": true,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "de7f8a629c12839cad6f9a41bd8c12a6f3c3b94c96efb67a7ae5280171d5d02d",
+          "title": "再读鲁迅的《药》:无声的呐喊､精神困境与觉醒之路",
+          "url": "https://www.163.com/dy/article/KCSTS5RU0543HTZK.html",
+          "P16": {
+            "eligible": true,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "2e3d5c51f521c60b7b8012fedabb1db745d5a0b8c33cf86d436c7e2f795af117",
+          "title": "鲜血与麻木:鲁迅《药》深度解析",
+          "url": "https://www.toutiao.com/article/7694810536185283133/?wid=1797169583143",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "79c052a56196ec7a4b017984a2bf6c8f0806635c6d35a6b895336112d694804b",
+          "title": "【書評組得獎作品】金獎:〈俗染《藥》之評論〉",
+          "url": "https://www.literaturehk.com/404696967742/2019/12/11",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "daa400dfe3b8c78bc195aeae5f1a7824dbd82b81dff69dd550684e27279b291c",
+          "title": "绝望之中的希望之光——鲁迅小说《药》的解读",
+          "url": "https://www.chinawriter.com.cn/n1/2025/0725/c404030-40529080.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "b62d129ead77b224fb437a0205ddddf541bdc06ca6760b20b10257721993488d",
+          "title": "鲁迅《药》赏析和读后感",
+          "url": "https://www.kekeshici.com/shicizhoubian/mingrenzuopin/luxun/35317.html",
+          "P16": {
+            "eligible": true,
+            "selected": true
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "26eb353608ec6a003a6d172b46f75ea141e58bacc36e4138ccdce385b972ad02",
+          "title": "(名篇探赏)“药”的双重含义:以鲁迅作品《药》为例",
+          "url": "https://www.nygz.xhedu.sh.cn/site/site117/detail/11702_019b4334-150e-477c-9827-f49fafd9dd3c.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P16": "selected",
+        "P17": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《药》 鲁迅 书评 研究评论",
+        "鲁迅《药》赏析 读后感 主题分析",
+        "《药》 鲁迅 教材 教学 论文 双线结构 象征 研究论文",
+        "鲁迅《药》 张凡夫 插图 版本 评介"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P17-B8",
+      "capture_sha256": "fc6dc149d9611658db65b7eb68e0269e58cd8e11135c9800e5773f91ac91aef4",
+      "P16": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W6",
+          "W7",
+          "W8",
+          "W9",
+          "W10",
+          "W12"
+        ],
+        "model": [
+          "W5",
+          "W2",
+          "W7"
+        ],
+        "final": [
+          "W5",
+          "W2",
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P17": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W6",
+          "W7",
+          "W8",
+          "W9",
+          "W10",
+          "W12"
+        ],
+        "model": [
+          "W5",
+          "W2",
+          "W7"
+        ],
+        "final": [
+          "W5",
+          "W2",
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "34147c3ff316baaf54174be9e757a3cff11df7948be6dec39f8143e8dfcd17b2",
+          "title": "从刘震云的《《一句顶一万句》看中国式孤独与生命追寻",
+          "url": "https://tag.chinawriter.com.cn/member/YZ18990282333/viewarchives_767992.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "a901922f616ef816c0b3065e3efb9a4057a43326f970a9036f0ebebe8a268f9a",
+          "title": "一部关于“话”和孤独的恢宏长篇刘震云《一句顶一万句》西语版书评",
+          "url": "https://www.chzlib.org.cn/inews/show/12609.html",
+          "P16": {
+            "eligible": true,
+            "selected": true
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "20c946ebca4f47be7e63c6df7834ef62ab7d464b58c63d9b09409de642565bca",
+          "title": "【黄梅县图书馆员荐书】No.66:刘震云《一句顶一万句》",
+          "url": "https://news.hubeidaily.net/pc/c_5873575.html",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "387a9bd25ab989a364a93514eb8d4716424c9d63bfbc566f41051394a572a5e7",
+          "title": "《一句顶一万句》的叙事迷津与语言韵致",
+          "url": "https://book.youth.cn/zx/202511/t20251116_16352414.htm",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "f47057c29fbf5ddc771bc3c6a7bd28d3693baa42e9d2de8e62a4d6cca25eb067",
+          "title": "一次出走,或一万次精神自赎 ——《一句顶一万句》读札 2021年07月16日 来源:文艺报 贺嘉钰",
+          "url": "https://wyb.chinawriter.com.cn/Pad/content/202107/16/content60694.html",
+          "P16": {
+            "eligible": true,
+            "selected": true
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "eebb1cb34cfd0d3b38b29988373a7d580769e3b383f6e3515b566bc420a5f125",
+          "title": "一句真心 抵过万语千言--读《一句顶一万句》有感",
+          "url": "https://cinic.org.cn/zgzz/qy/1648691.html",
+          "P16": {
+            "eligible": true,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "8e5f26849bdd6fa18ce7450e76f715c00272026da2524436305538029c831c74",
+          "title": "世间一场大梦——读刘震云《一句顶一万句》",
+          "url": "https://zhongwen.hytc.edu.cn/info/1048/21475.htm",
+          "P16": {
+            "eligible": true,
+            "selected": true
+          },
+          "P17": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "f98c0b03e4e5d100042c67680e0fa7459c2e7b17734d7bd3a58c926f9164c669",
+          "title": "人间千万语,不如一句懂你——读刘震云《一句顶一万句》",
+          "url": "https://www.xgll.com.cn/cityMini/site/content/2563720260911151253.html",
+          "P16": {
+            "eligible": true,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "4939276dc786201a246e1e1a8445c3f319239b8d8dd6e7207dfc376314c635cf",
+          "title": "于烟火人间,寻灵魂的回响——读《一句顶一万句》有感",
+          "url": "http://zsxfy.sxfywcourt.gov.cn/article/detail/2025/12/id/9132478.shtml",
+          "P16": {
+            "eligible": true,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "719963f7d5a817a1797fe034b524f80e0fdf2b308ca8100287ab6d9594420154",
+          "title": "于烟火人间,懂孤独与救赎——《一句顶一万句》读后分享",
+          "url": "http://nsrd.gov.cn/1321.html",
+          "P16": {
+            "eligible": true,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "f0a27bbf2ff824eeed136d8f1085190c0eb81d6069443611541d674b59eca159",
+          "title": "“读甘肃､阅陇原”读书活动读书心得读刘震云《一句顶一万句》的感悟:那部不完美的戏,就是我们“顶一万句”的话",
+          "url": "https://wlt.gansu.gov.cn/wlt/c111250/202609/174403248.shtml",
+          "P16": {
+            "eligible": false,
+            "selected": false
+          },
+          "P17": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "7b2a1b09d98733b94a7b49ceae958583018c8f00f14326c030baebf2fb3d53e9",
+          "title": "于孤独中寻真心,于平凡中守温暖——读《一句顶一万句》有感",
+          "url": "https://www.cinic.org.cn/zgzz/qy/1640538.html",
+          "P16": {
+            "eligible": true,
+            "selected": false
+          },
+          "P17": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P16": "selected",
+        "P17": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《一句顶一万句》刘震云 书评",
+        "一句顶一万句 刘震云 读后感 评论",
+        "《一句顶一万句》 论文 研究 叙事 结构 学术评论",
+        "《一句顶一万句》 摩西奖 严家炎 评奖 评语 刘震云"
+      ],
+      "search_calls": 4
+    }
+  ]
+}
