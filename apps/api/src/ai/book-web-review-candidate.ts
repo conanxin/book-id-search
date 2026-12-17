@@ -60,7 +60,12 @@ function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]
   const passive = "(?:遭到|受到|遭受)(?:了|过)?" + credit.text + "的" + modifier + criticism;
   const active = credit.text + "(?:曾经|曾)?" + modifier + criticism + "了?(?:这一?|这种|该)(?:主张|观点|说法|论调)";
   const critic = new RegExp("(?:" + passive + "|" + active + ")" + end, "gu");
-  if (text.includes(credit.text) && !text.replace(critic, " ").includes(credit.text)) return true;
+  // The empty brackets denote the current work. Quoting a different work
+  // or drawing an analogy with a character is not an attribution here.
+  const allusion = new RegExp("(?:(?:引用|借用|援引|套用)(?:了)?\\s*" + credit.text +
+    "(?=(?:先生|女士)?(?:在|的(?:小说|作品)?)?\\s*《[^《》]{1,80}》)|(?:近似|类似|仿佛|如同|酷似|犹如|就像)(?:于)?\\s*" +
+    credit.text + "(?=笔下(?:的)?))", "gu");
+  if (text.includes(credit.text) && !text.replace(critic, " ").replace(allusion, " ").includes(credit.text)) return true;
   const otherWork = new RegExp(credit.text + "(?=(?:的(?:长篇小说|小说|作品)?|所著|著)\\s*《[^《》]{1,80}》)", "gu");
   if (text.includes(credit.text) && !text.replace(otherWork, " ").includes(credit.text)) {
     const linked = /(?:^|[\s:。!?,;、—》-])(?:而|但|与|如|像|反观|再看|作家|作者)?([\p{Script=Han}]{2,4}?)(?:的(?:长篇小说|小说|作品)?|所著|著)\s*《》/gu;

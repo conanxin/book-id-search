@@ -753,3 +753,96 @@ describe("P19 writer, critic and return to a work", () => {
       expect(read(credit, "鲁迅的《白痴》是一个假设的测试书名。" + sentence).eligible).toBe(true);
     });
 });
+
+describe("P20 work and author in context", () => {
+  const mother = { title: "母亲", author: "（俄）高尔基著；张三译", isbn: "" };
+  const demons = { title: "群魔", author: "（俄）费·陀思妥耶夫斯基著", isbn: "" };
+  const arms = { title: "永别了，武器", author: "（美）欧内斯特·海明威著；某某注译", isbn: "" };
+  const three = { title: "三个火枪手", author: "（法）亚历山大·大仲马著", isbn: "" };
+  const read = (b: typeof mother, excerpt: string, title = "读《" + b.title + "》有感") =>
+    assess({title, excerpt}, b).eligible;
+  const lead = "《母亲》从家庭出发，探究人物的命运。";
+  const character = "高尔基塑造的母亲尼洛夫娜，改变了传统的家庭角色。";
+  const citation = "借用鲁迅《中国人失掉自信力了吗》的话来分析这篇小说。";
+  const likeness = "他近似鲁迅笔下的看客，有典型的时代印记。";
+  const wrong = {...mother, author: "鲁迅著"};
+  it("accepts an author shaping a character alongside a separate critic", () => {
+    expect(read(mother, lead + character + citation + likeness)).toBe(true);
+    expect(read(wrong, lead + character + citation + likeness)).toBe(false);
+  });
+  it.each([citation, likeness, citation + likeness, "引用鲁迅的《故乡》。类似鲁迅笔下的人物。", "援引鲁迅《药》，也受到鲁迅的批评。"])(
+    "does not infer authorship from allusions %#", e => {
+      expect(read(wrong, lead + e)).toBe(false);
+      expect(read(wrong, "鲁迅的《母亲》写到了社会变迁。" + e)).toBe(true);
+    });
+  it("does not mask a direct reference to the target itself", () => {
+    const actual = {...wrong, title: "故乡"};
+    expect(read(actual, "引用鲁迅《故乡》的话来解释叙事的张力。")).toBe(true);
+  });
+  it.each(["《童年》。", "书评作者：", "译者：", "人物评论家", "翻译者", "米哈伊尔·", "其实并非", "参考文献："])(
+    "rejects borrowed or ambiguous character evidence %s", prefix => {
+      expect(read(mother, lead + prefix + character)).toBe(false);
+    });
+  const comparison = "在陀思妥耶夫斯基的众多作品中，《群魔》是一个特殊的存在。它延续了《罪与罚》的主题，也是《卡拉马佐夫兄弟》的先声。";
+  it("permits a short title when explicitly placed between other works", () => {
+    expect(read(demons, comparison, "《群魔》承上启下")).toBe(true);
+  });
+  it.each([
+    comparison.replace("陀思妥耶夫斯基", "别的作家"), comparison.replace("《群魔》", "《白痴》"),
+    comparison.replace("它延续", "《白痴》延续"), comparison.replace("在陀", "在米哈伊尔·陀"),
+    comparison.slice(0,-1), comparison.slice(0,-1) + "？",
+    "在陀思妥耶夫斯基的众多作品中，《群魔》值得一读。还有《白痴》和《赌徒》。",
+  ])("requires a linked comparison, not a reading list %#", e => {
+    expect(read(demons, e, "《群魔》承上启下")).toBe(false);
+  });
+  const choice = "在《永别了，武器》中，海明威展现战争的残酷。值得注意的是，海明威在小说中，并没有去区分交战双方，而是直接谴责战争本身。";
+  const war = "从《永别了，武器》看战争";
+  it("links a contrast in the writer's choices back to this novel", () => {
+    expect(read(arms, choice, war)).toBe(true);
+  });
+  it.each([
+    choice.replace("值得", "转到《老人与海》。值得"), choice.replace("在小说中", "在回忆中"),
+    choice.replace("海明威展现", "评论者海明威展现"), choice.replace("海明威展现", "读者展现"),
+    choice.slice(0,-1), choice.slice(0,-1) + "？", "在《永别了，武器》中，海明威说战争残酷。历史学家也这样认为。",
+  ])("keeps other works, quotations and incomplete arguments separate %#", e => {
+    expect(read(arms, e, war)).toBe(false);
+  });
+  const meta = "《三个火枪手》书评·读后感_大仲马_读书网";
+  const style = "《三个火枪手》的叙事层次丰富。大仲马不愧是大手笔，他把多个小故事编织在一起。";
+  it("uses a delimited author slot with independent evidence in the review", () => {
+    expect(read(three, style, meta)).toBe(true);
+  });
+  it.each([
+    [meta, meta], [meta, "大仲马是很受欢迎的作家。"],
+    [meta.replace("大仲马", "小仲马"), style], [meta.replace("大仲马", "译者大仲马"), style],
+    [meta.replace("大仲马_读书网", "读书网_大仲马"), style],
+    [meta, style.replace("大仲马", "小仲马")], [meta, "译者：" + style],
+    [meta, style.replace("。大仲马","。《另一部》中，大仲马")],
+  ])("does not rely on a site name or repeated title %#", (title,e) => {
+    expect(read(three, e, title)).toBe(false);
+  });
+  it.each(["借用鲁迅在《药》中的话。", "引用了鲁迅的《药》。", "援引鲁迅先生《药》的话。", "他就像鲁迅笔下的看客。"])(
+    "does not borrow a writer through a reference %#", e => {
+      expect(read(wrong, lead + e)).toBe(false);
+      expect(read(wrong, "鲁迅的《母亲》有独立署名。" + e)).toBe(true);
+    });
+  it.each(["《母亲》并非高尔基所著。高尔基塑造了另一本书的人物形象。",
+    "《母亲》是巴金的小说。高尔基塑造了另一部小说的人物形象。",
+    "《母亲》小说原著精彩。电影中，高尔基塑造了主人公的形象。",
+    "《母亲》这部小说，导演 高尔基塑造了一个人物。",
+    "《母亲》是巴金的小说。" + character, lead + "高尔基塑造了另一部作品中的人物。",
+    "《母亲》是一本书。高尔基塑造的母亲摆脱了束缚。" + "未".repeat(350) + "小说。"])(
+    "requires local prose and an uncontested credit %#", e => expect(read(mother, e)).toBe(false));
+  it.each(["另一部小说", "这部影片", "它的改编电影"])("rejects a change of subject %s", subject => {
+    expect(read(demons, comparison.replace("它延续", subject + "延续"), "《群魔》承上启下")).toBe(false);
+  });
+  it.each(["并非" + choice, "教材写道：“" + choice + "”", choice.replace("值得", "转而讨论另一部作品。值得")])(
+    "rejects detached or negative comparisons %#", e => expect(read(arms,e,war)).toBe(false));
+  it.each(["大仲马通过这篇书评揭示了小说的叙事结构。", "大仲马通过电影塑造了独立的英雄群像。",
+    "大仲马用图片组织了同学们的阅读竞赛。", "《三个火枪手》的作者是小仲马。大仲马把多个故事编织在一起。"])(
+    "checks the action and competing credit in a byline %#", e => expect(read(three, "《三个火枪手》的叙事层次丰富。" + e, meta)).toBe(false));
+  it("keeps the action across an extended list of narrative details", () => {
+    const long = style.replace("一起。", "一起，" + "人物的遭遇、".repeat(13) + "共同推动故事发展。");
+    expect(read(three, long, meta)).toBe(true);
+  });
+});

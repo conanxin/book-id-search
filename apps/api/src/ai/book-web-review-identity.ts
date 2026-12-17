@@ -128,18 +128,82 @@ export function declaredWriter(heading: string, excerpt: string, credits: Credit
   return surname;
 }
 
+const differentSubject = /另(?:一|几)?(?:本|部|篇)|别的作品|电影|影片|改编剧|导演|影视|演员|电视剧|舞台剧/u;
+
+function contestedCredit(text: string, name: string): boolean {
+  const attribution = /《》(?:的?(?:原著)?作者(?:是|为|:)\s*([\p{Script=Han}·]{2,18})(?=[。!,;\s]|$)|是([\p{Script=Han}·]{2,18}?)的(?:长篇|短篇|中篇)?(?:小说|作品))/gu;
+  for (const m of text.matchAll(attribution)) {
+    if (!new RegExp("^(?:" + name + ")$", "u").test(m[1] ?? m[2])) return true;
+  }
+  return /《》(?:并非|不是|并不是)[^。!?]{0,18}(?:所著|所写|创作)/u.test(text);
+}
+
+// A character description can support a country-tagged, undivided name.
+// Keep it in the passage of this work, before another title or a role label.
+function characterCredit(body: string, name: string): boolean {
+  const action = new RegExp("(?:^|[\\s。!?,;]|作家|小说家)" + name +
+    "(?:塑造|刻画|描绘)(?:了|的|这|出)[^。!?《》]{0,50}(?:人物|形象|角色|主人公|性格|命运|母亲|父亲|少年|女性|青年|精神)[^。!?《》]{0,70}[。!]", "u");
+  for (const part of body.split("《》").slice(1)) {
+    const scene = part.slice(0, 300).split(/《|参考文献|参考书目|原标题|译者|书评人|评论者|编者|撰文/u, 1)[0].split(differentSubject, 1)[0];
+    if (action.test(scene) && /(?:人物|形象|主人公|命运|角色|性格|典型|小说)/u.test(scene)) return true;
+  }
+  return false;
+}
+
+// The same author may be mentioned many times in an essay about a period.
+// Require an explicit link to this work and evidence of the writer's choices.
+function comparativeArgument(body: string, name: string): boolean {
+  const relation = new RegExp("(?:^|[\\s。!?,;])在" + name +
+    "的(?:众多|诸多|全部|所有)?(?:文学)?(?:作品|小说|著作)(?:当)?中,?\\s*《》" +
+    "(?:(?:是|有|占|处)[^《》。!?]{1,42}。\\s*(?:它|这部作品|该作|本书|这部小说)[^《》。!?]{0,24})?" +
+    "(?:延续|继承|承接|承继|沿袭)(?:了|着)?《[^《》]{1,40}》" +
+    "的(?:主题|风格|母题|写法|叙事)[^。!?《》]{0,30}《[^《》]{1,40}》的(?:先声|前奏|铺垫|雏形)[。!]", "u");
+  const linked = relation.exec(body);
+  if (linked && !differentSubject.test(linked[0]) && !/并非|并未|没有|未曾|不是/u.test(linked[0])) return true;
+  const direct = new RegExp("(?:^|[\\s。!?,;])在《》(?:中|里),?\\s*" + name + "(?:在|以|用|把|将|借|通过|让|对|[^。!?《》]{0,12}地(?:将|把|写|展现|表现)|展现|表现|描写|刻画)", "u");
+  const contrast = new RegExp("(?:^|[\\s。!?,;])" + name +
+    "在(?:这部)?小说中,?\\s*(?:并)?(?:没有|未|不曾)[^。!?《》“”]{3,45},而是[^。!?《》“”]{5,80}[。!]", "u");
+  const link = direct.exec(body);
+  if (!link) return false;
+  const passage = body.slice(link.index + link[0].length, link.index + 640).split(/《|参考文献|原标题/u, 1)[0].split(differentSubject, 1)[0];
+  return contrast.test(passage);
+}
+
+// In a title like "《…》书评_作者_站名", the middle slot alone could
+// be the reviewer. Require separate narrative evidence in the article.
+function reviewByline(heading: string, body: string, name: string): boolean {
+  const slot = new RegExp("^《》\\s*(?:书评|读后感|评论)(?:[·•/](?:书评|读后感))?\\s*([_|])\\s*" + name +
+    "\\s*\\1\\s*[^_|《》]{2,24}$", "u");
+  if (!slot.test(heading)) return false;
+  const craft = new RegExp("(?:^|[\\s。!?,;])" + name +
+    "(?:不愧[^。!?《》]{1,16},[他她]?)?(?:将|把|通过|用|以)[^。!?《》]{1,38}" +
+    "(?:编织|串联|描绘|刻画|塑造|展现|揭示|组织)[^。!?《》]{0,120}[。!]", "u");
+  return body.replaceAll(heading, " ").split("《》").slice(1)
+    .some(s => {
+      const action = craft.exec(s.slice(0, 400).split(/《/u, 1)[0])?.[0];
+      return !!action && !differentSubject.test(action) && !/书评|评论|译本|读后感/u.test(action)
+        && /故事|人物|角色|情节|叙事|悬念|小说|对白|对话|形象|主人公/u.test(action);
+    });
+}
+
 // Only recognize a surname as an agent of writing, never as a free keyword.
 // A new work in a comparison ends the scope of every prior attribution.
 export function narrativeCredit(heading: string, excerpt: string, credits: Credit[], title: string) {
   const writer = credits[0];
   if (credits.length !== 1 || writer.fromMetadata || !writer.countryTagRemoved || !heading.includes("《》")) return;
-  if (!/^(?:\p{Script=Han}{1,8}·){1,3}\p{Script=Han}{3,9}$/u.test(writer.text)) return;
   const work = normalize(title);
+  if (/教案|练习题|練習題|试卷|試卷|考试题|考試題/u.test(heading)) return;
+  if (/^\p{Script=Han}{2,4}$/u.test(writer.text)) {
+    const prose = excerpt.split(/参考文献|参考书目|原标题|特别声明/u, 1)[0];
+    if (work.length >= 2 && !/译者|翻译|撰文|评论者|书评人|书评作者|改编者|并非作者|作者另有/u.test(heading + " " + prose)
+      && !contestedCredit(heading + "。" + prose, writer.text) && characterCredit(prose, writer.text)) return { family: writer.text, critical: false };
+    return;
+  }
+  if (!/^(?:\p{Script=Han}{1,8}·){1,3}\p{Script=Han}{3,9}$/u.test(writer.text)) return;
   const family = writer.text.split("·").at(-1)!;
   const knownIdiot = work === "白痴" && dostoevskyForms.includes(writer.text);
-  if (!knownIdiot && work.length < 3) return;
+  if (work.length < 2) return;
   if (work === "钢铁是怎样炼成的" && family === "奥斯特洛夫斯基" && !ostrovskyForms.includes(writer.text)) return;
-  if (/教案|练习题|練習題|试卷|試卷|考试题|考試題/u.test(heading)) return;
   const names = knownIdiot ? ["陀思妥耶夫斯基", "陀斯妥耶夫斯基"] : [family];
   const name = "(?:" + names.join("|") + ")";
   // Fold only verified full names. Preserve any other given name so a
@@ -153,6 +217,10 @@ export function narrativeCredit(heading: string, excerpt: string, credits: Credi
   if (new RegExp("[·.]" + name, "u").test(text)) return;
   if (new RegExp("(?:作者|著者|作家|即|全名)\\s*[:是为]?\\s*\\p{Script=Han}{1,8}" + name,"u").test(text)) return;
   const boundary = "(?:^|[\\s。!?,;:、”」]|作家|小说家)";
+  const contested = contestedCredit(text, name);
+  if (!contested && comparativeArgument(body, name)) return { family, critical: true };
+  if (!knownIdiot && work.length < 3) return;
+  if (!contested && reviewByline(heading, body, name)) return { family, critical: false };
   const credit = new RegExp(boundary + name + "(?:在创作|写出|写下|创作|撰写)(?:了)?《》", "u");
   const direct = new RegExp("《》(?:。?这)?(?:是|为)(?:前苏联|苏联|俄国|法国|英国|美国)?(?:著名)?(?:作家|小说家)?" +
     name + "的(?:一部)?(?:长篇|中篇|短篇)?(?:小说|作品)", "u");
