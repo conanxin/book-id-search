@@ -1,3 +1,4 @@
+import { recoverReviewIds } from "./book-web-review-recovery.js";
 import { distinctReviewIds } from "./book-web-review-duplicates.js";
 import { findReviewPassage, type ReviewPassage } from "./book-web-review-passage.js";
 import { createMeiliCatalogBookReader, type GetDocument } from "../s32/catalog/meili-catalog-book-reader.js";
@@ -129,6 +130,7 @@ function safeUrl(value: unknown): string | null {
 
 function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnapshot, "title" | "author" | "isbn">, scope?: BookWebResearchScope) {
   const sources: BookWebResearchSource[] = [], seen = new Set<string>(), reviewCandidates = new Set<string>();
+  const reserve: BookWebResearchSource[] = [];
   let remaining = BOOK_WEB_RESEARCH_LIMITS.TOTAL_SOURCE_CHARS as number;
   for (const result of results) {
     if (sources.length >= BOOK_WEB_RESEARCH_LIMITS.SOURCES || remaining <= 0) break;
@@ -151,11 +153,17 @@ function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnap
       const cut = { title: title.length < rawTitle.length, excerpt: excerpt.length < text.length };
       const evidence = assessBookReviewCandidate(source, book, cut);
       if (evidence.eligible) reviewCandidates.add(source.id);
+      else if (!cut.title && !evidence.genre.nonReviewTextSeen && evidence.edition.isbnText !== "mixed") reserve.push(source);
       const passage = findReviewPassage(source, book, evidence, cut.title);
       if (passage) source.reviewPassage = passage;
     }
     remaining -= excerpt.length;
     seen.add(url);
+  }
+  // Only after the complete visible batch has been assessed. A late
+  // strict hit takes precedence over every earlier fallback possibility.
+  if (!reviewCandidates.size && reserve.length) {
+    for (const id of recoverReviewIds(reserve, book)) reviewCandidates.add(id);
   }
   return { sources, reviewCandidates };
 }

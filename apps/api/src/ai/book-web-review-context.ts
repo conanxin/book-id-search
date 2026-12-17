@@ -7,6 +7,10 @@ const spellings = [
   ["查蒂·史密斯","扎迪·史密斯"],
 ];
 
+export function writerSpellings(w: Writer) {
+  return (/^(英|英国)$/u.test(w.country??"") && spellings.find(row=>row.includes(w.text))) || [w.text];
+}
+
 function clean(s:string) {
   return s.normalize("NFKC").replace(/\s*[·•・‧]\s*/gu,"·").replace(/亞/gu,"亚")
     .replace(/萊/gu,"莱").replace(/納/gu,"纳").replace(/創/gu,"创").replace(/術/gu,"术")
@@ -19,7 +23,7 @@ export function creditedReading(heading:string, excerpt:string, title:string, wr
   if (writers.length!==1 || !/^\p{Script=Han}{2,18}$/u.test(title)) return false;
   const w=writers[0];
   if (w.fromMetadata || !w.countryTagRemoved || !/^\p{Script=Han}{1,9}·\p{Script=Han}{3,9}$/u.test(w.text)) return false;
-  const names=(/^(英|英国)$/u.test(w.country??"") && spellings.find(row=>row.includes(w.text))) || [w.text];
+  const names=writerSpellings(w);
   const work="《"+title+"》";
   const h=clean(heading), b=clean(excerpt).split(/参考文献|参考书目|文献目录|特别声明/u,1)[0];
   const all=h+"。"+b;

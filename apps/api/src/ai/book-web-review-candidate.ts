@@ -511,6 +511,16 @@ function performanceReview(heading: string, excerpt: string): boolean {
     && /二度创作|舞台调度|导演|原著.{0,12}改编|改编.{0,12}原著/u.test(body);
 }
 
+// Keep catalog responsibility parsing and the competing-author veto common
+// to both passes. Neither a translator nor a second writer can seed a rescue.
+export function singleReviewWriter(book: Book, source: Source) {
+  const credits = authors(nameDots(comparisonText(book.author.normalize("NFKC"))), true);
+  if (credits.length !== 1 || credits[0].fromMetadata) return;
+  const mask = (s: string) => withoutTargetTitle(comparisonText(s), comparisonText(book.title));
+  if (competingCredit(mask(source.title), mask(source.excerpt), credits)) return;
+  return credits[0];
+}
+
 export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut): BookReviewCandidateEvidence {
   // When only the aggregate flag survives, be conservative. snapshotSources
   // supplies the precise cut flags, so an old pageAge cut cannot hide a review.
