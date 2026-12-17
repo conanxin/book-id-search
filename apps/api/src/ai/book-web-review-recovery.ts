@@ -66,7 +66,7 @@ function analyze(card: Card, book: Book): string | undefined {
   const linked = new RegExp(prefix+name+"(?:的|所著|所写|创作的|笔下的|经典|新作|代表作|(?:的)?(?:长篇|短篇|中篇)?小说|(?:于)?\\d{4}年发表的)?《》", "u");
   const attribution = new RegExp("《》(?:是|为|由|作者:?|的作者是)(?:英国|美国|法国|俄国|德国|日本|作家|小说家|剧作家){0,2}"+name+"(?:的|所著|创作|最早|发表于|经典|著|写于|写的|早期|晚期|代表作|笔下)", "u");
   const action = new RegExp(prefix+name+"(?:先生|更是|着力|有意|精心|特意|反复|并不|擅长|之所以|巧妙地|刻意)?(?:在《》中|在这[里部本]|(?:对|对于|在)[^。!?《》]{1,18}(?:描写|表现|安排|设计|塑造|着墨|刻画|笔触)|通过|笔下|塑造|把|将|创作了|写成|刻画|写出|描绘|以|运用|借助|赋予|描写|安排|采用|设计|创造|选择|构建|营造|表现|揭示|让|用|写的|写作|写了|的(?:笔触|叙事|描写|构思|创作|小说|写作|笔法|艺术))", "u");
-  const conflict = /(?:原作者|原著作者|本书作者|作者)(?:是|为|:)\s*([\p{Script=Han}·]{2,22})(?=[，,。!?\s;]|$)|《》(?:是|由|为)([\p{Script=Han}·]{2,20}?)(?:所著|创作的|写的|的(?:长篇|短篇|中篇)?小说)/gu;
+  const conflict = /(?:原作者|原著作者|本书作者|作者)\s*(?:[是为]\s*:?|:)\s*([\p{Script=Han}·]{2,22})(?=[，,。!?\s;]|$)|《》(?:是|由|为)([\p{Script=Han}·]{2,20}?)(?:所著|创作的|写的|的(?:长篇|短篇|中篇)?小说)/gu;
   for (const m of span.matchAll(conflict)) {
     const who = (m[1]??m[2]).replace(/^(?:英国|美国|法国|俄国|德国|日本)?(?:作家|小说家|剧作家)?/u,"")
       .replace(/(?:最早出版|早期|晚期)$/u,"");
@@ -119,4 +119,11 @@ export function recoverReviewIds(cards: Card[], book: Book): string[] {
     if (ids.length===4) break;
   }
   return ids;
+}
+
+// Numbered reader contributions can contain convincing individual passages.
+// A compilation is not one more independently attributable article.
+export function singleReviewArticle(card: Card): boolean {
+  const text = fold(card.title + "。" + card.excerpt);
+  return !/(?:书评|读后感|阅读感想|读书心得|读书笔记|读者感言|读者感悟)\s*[(（]?(?:[二三四五六七八九十]|[2-9]|1\d)[)）]?\s*[:、.。]|(?:书评|读后感|读书心得)(?:汇编|集锦|选登|合集|汇总|精选|[两二三四五六七八九十\d]+篇)/u.test(text);
 }

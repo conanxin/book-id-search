@@ -1,5 +1,5 @@
-import { recoverReviewIds } from "./book-web-review-recovery.js";
-import { distinctReviewIds } from "./book-web-review-duplicates.js";
+import { recoverReviewIds, singleReviewArticle } from "./book-web-review-recovery.js";
+import { distinctReviewIds, independentReviewPair } from "./book-web-review-duplicates.js";
 import { findReviewPassage, type ReviewPassage } from "./book-web-review-passage.js";
 import { createMeiliCatalogBookReader, type GetDocument } from "../s32/catalog/meili-catalog-book-reader.js";
 import type { CatalogBookSnapshot } from "../s32/domain/catalog-promotion.js";
@@ -162,10 +162,11 @@ function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnap
   }
   // Only after the complete visible batch has been assessed. A late
   // strict hit takes precedence over every earlier fallback possibility.
+  const singleStrict = reviewCandidates.size === 1;
   if (!reviewCandidates.size && reserve.length) {
     for (const id of recoverReviewIds(reserve, book)) reviewCandidates.add(id);
   }
-  return { sources, reviewCandidates };
+  return { sources, reviewCandidates, singleStrict, reserve };
 }
 
 function searchPrompt(strict: boolean) {
@@ -283,7 +284,7 @@ export function createBookWebResearchService(deps: {
       checkCancelled(signal);
       if (!searched?.ok) throw upstreamFailure("SEARCH", searched?.status);
       const search = searchEvidence(searched);
-      const { sources, reviewCandidates } = snapshotSources(searched.results, clueBook, input.scope);
+      const { sources, reviewCandidates, singleStrict, reserve } = snapshotSources(searched.results, clueBook, input.scope);
       if (deps.issueSourceReadToken) for (const source of sources) {
         const token = deps.issueSourceReadToken(input.bookId, source);
         if (token) source.readToken = token;
@@ -304,11 +305,14 @@ export function createBookWebResearchService(deps: {
       if (!sources.length || (strict && !reviewCandidates.size)) return insufficient();
       // Limit model context only. The reader and response keep every original source ID.
       const selectionSources = strict ? sources.filter(source => reviewCandidates.has(source.id)) : sources;
-      const messages: ChatMessage[] = [{ role: "system", content: strict ? DIRECT_REVIEW_SELECTION_PROMPT : SELECTION_PROMPT },
+      const selectionMessages = (cards: BookWebResearchSource[]): ChatMessage[] => [
+        { role: "system", content: strict ? DIRECT_REVIEW_SELECTION_PROMPT : SELECTION_PROMPT },
         { role: "user", content: JSON.stringify({ book, question: input.question,
-          ...(strict ? { candidateIds: [...reviewCandidates] } : {}),
-          sources: selectionSources.map(({ id: sourceId, title, url, excerpt, pageAge, truncated, bookClues }) =>
+          ...(strict ? { candidateIds: cards.map(s => s.id) } : {}),
+          sources: cards.map(({ id: sourceId, title, url, excerpt, pageAge, truncated, bookClues }) =>
             ({ id: sourceId, title, site: new URL(url).hostname, excerpt, pageAge, truncated, bookClues })) }) }];
+      const messages = selectionMessages(selectionSources);
+      const deadline = Date.now() + 60_000;
       let generated;
       try { generated = await (deps.provider ?? chatCompletion)(messages,
         { signal, temperature: 0.2, maxTokens: 1024, timeoutMs: 60_000, requireCompleted: true }); }
@@ -327,6 +331,29 @@ export function createBookWebResearchService(deps: {
       if (selected && input.scope === "direct_book_review") {
         selected = distinctReviewIds(selected.filter(id => reviewCandidates.has(id)), sources);
         if (!selected.length) return insufficient();
+
+        // A supplement must never compete with, displace or revive the first choice.
+        // A singleton produced by the empty-batch fallback is not a strict hit.
+        if (singleStrict && selected.length === 1 && reserve.length) {
+          const primary = selectionSources[0];
+          const alternatives = reserve.filter(s => singleReviewArticle(s) && independentReviewPair(primary, s));
+          const [id] = recoverReviewIds(alternatives, clueBook);
+          const extra = alternatives.find(s => s.id === id);
+          const remaining = deadline - Date.now();
+          if (extra && remaining > 0) {
+            checkCancelled(signal);
+            try {
+              const reply = await (deps.provider ?? chatCompletion)(selectionMessages([extra]), {
+                signal, temperature: 0.2, maxTokens: 1024, timeoutMs: remaining, requireCompleted: true,
+              });
+              // Validate against this call's single ID, even if the model also names the primary.
+              if (reply?.ok && parseSelection(reply.content, [extra])) selected.push(extra.id);
+            } catch {
+              // Provider failures and malformed supplements leave the original result intact.
+            }
+            checkCancelled(signal);
+          }
+        }
       }
       return selected ? { ...base, draft: selectedDraft(selected), citedSourceIds: selected,
         source: "web_research", generatedAt: completedAt() } : insufficient();

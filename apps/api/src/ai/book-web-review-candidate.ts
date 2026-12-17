@@ -23,6 +23,12 @@ export interface BookReviewCandidateEvidence {
 // Disallow a competing explicit attribution for the same Chinese title.
 // The catalog author may only have appeared as a reviewer or in a comparison.
 function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]): boolean {
+  // An unseen co-credit cannot turn a quoted critic into the author.
+  // Don't infer roles from name endings (e.g. 图), or discard a visible coauthor.
+  if (credits.length > 1 && credits.every(c => !c.fromMetadata && /^[\p{Script=Han}]{2,5}$/u.test(c.text))) {
+    const visible = credits.filter(c => heading.includes(c.text) || excerpt.includes(c.text));
+    if (visible.length === 1) return competingCredit(heading, excerpt, visible);
+  }
   const credit = credits[0];
   if (credits.length !== 1 || credit.fromMetadata || !/^[\p{Script=Han}]{2,4}$/u.test(credit.text)) return false;
   const explicit = /(?:^|[\s:。!?;,—-])(?:作者|作家|诗人|原著作者|小说家)\s*:?\s*([\p{Script=Han}]{2,4}?)(?:的|著|所著|创作的|的小说)?《》|《》(?:的作者是|原著作者:|作者:)\s*([\p{Script=Han}]{2,4})(?=$|[\s:。!?;,—-])/gu;

@@ -147,3 +147,18 @@ export function distinctReviewIds(ids: string[], sources: Source[]): string[] {
   }
   return kept.map(s => s.id);
 }
+
+/** Require stronger separation for an optional second article than for
+ * two ordinary model choices. Different sites alone cannot rule out syndication. */
+export function independentReviewPair(primary: Source, extra: Source): boolean {
+  const site = (s: Source) => new URL(s.url).hostname.replace(/^(?:(?:www|m|mobile|wap)\.)+/iu, "").replace(/\.$/u, "");
+  if (site(primary) === site(extra) || likelySameArticle(primary, extra)) return false;
+  const key = (s: string) => comparisonText(s.normalize("NFKC")).toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  if (key(primary.title) === key(extra.title)) return false;
+  // A quoted passage of the novel can legitimately appear in both reviews.
+  const prose = (s: Source) => key(s.excerpt.replace(/[“「『"][^”」』"]{64,}[”」』"]/gu, " "))
+    .replace(key(s.title), "");
+  const a = prose(primary), b = prose(extra);
+  if (!a || !b || (Math.min(a.length,b.length) >= 48 && (a.includes(b) || b.includes(a)))) return false;
+  return !sharesPassage(a, b, 96, 32);
+}
