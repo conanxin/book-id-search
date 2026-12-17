@@ -224,3 +224,69 @@ describe("catalog field boundaries remain comparison hints", () => {
       { ...target, title: "Urban Change  Society in Motion" }).eligible).toBe(false);
   });
 });
+
+describe("page structure and explicit critical reasoning", () => {
+  const target = { title: "海上交通史", author: "王海著", isbn: "" };
+  const heading = "《海上交通史》书评";
+  it.each([
+    "王海。内容简介：航路与港口。作者简介。推荐理由。精彩书评。",
+    "王海。內容簡介。作者簡介。編輯推薦。精彩書評。",
+    "王海。精装 豆瓣评分 7.6 书评 3 图书简介 海洋交通。",
+    "王海。电子书 评分:4.5 评分及书评 4.5 13个评分 给这本书评了 5.0。",
+    "王海。作者简介。出版年 2005 装帧 平装。下载地址。读者留言。",
+    "王海。Book description. About the author. Editorial reviews.",
+    "王海。Paperback. 4.6 out of 5 stars. 205 ratings. Community reviews.",
+  ])("blocks aggregated endorsements, downloads or ratings: %s", excerpt => {
+    const result = assess({ title: heading, excerpt }, target);
+    expect(result.genre).toEqual({ reviewTextSeen: true, nonReviewTextSeen: true });
+    expect(result.eligible).toBe(false);
+  });
+  it.each([
+    "王海的作者简介并未交代研究缘起。本文讨论他的论证。",
+    "王海的书在我看来被低估了，评分 7.6 并不说明问题。",
+    "王海在书中引用的推荐语本身也值得分析。",
+    "王海。内容简介不完整，作者简介也有误。下文再评第三章史料。",
+    "王海。书评 3 篇都没有回答我的疑问。",
+  ])("does not veto an isolated mention in a review: %s", excerpt => {
+    expect(assess({ title: heading, excerpt }, target).eligible).toBe(true);
+  });
+  const focused = { title: "重读海洋史与《海上交通史》", excerpt: "王海指出贸易的重要性。本书最大的局限在于对地方史料的使用未能解释沿岸港口的差异。" };
+  it("accepts a completed critical argument tied to the full headline work and author", () => {
+    expect(assess(focused, target)).toMatchObject({ eligible: true, genre: { reviewTextSeen: true } });
+  });
+  it.each([
+    ["《海上交通史》", "王海。这本书的价值在于提出了很多新问题。"],
+    ["《海上交通史》", "王海。本文介绍书中使用的史料和分析框架。"],
+    ["《海上交通史》", "王海。本书最大的局限在于对档案史料的解释完全忽略了"],
+    ["《海上交通史》", "王海。《另一部作品》的局限在于论证中忽略了港口的区域差异。"],
+    ["《海上交通史》", "李山。本书的贡献在于运用史料解释了港口交通变迁。"],
+    ["《海上交通史》", "王海。名人推荐语：“本书的贡献在于运用史料解释了港口交通变迁。”"],
+    ["《海上交通史》", "王海。思考题：本书的贡献是什么，分析框架与其他著作有何差异？"],
+    ["《海上交通史》访谈", focused.excerpt],
+    ["《海上交通史》《航海日志》", focused.excerpt],
+    ["从海上读中国", focused.excerpt],
+  ])("does not promote incomplete or ambiguous assessment: %s %s", (title, excerpt) => {
+    expect(assess({ title, excerpt }, target).eligible).toBe(false);
+  });
+  it("keeps the explicit critique path closed for main-title-only identity", () => {
+    expect(assess(focused, { ...target, title: "海上交通史  港口与帆船" }).eligible).toBe(false);
+  });
+  it("does not let a copied publisher and year stand in for a missing author", () => {
+    const author = ",Acme Publishing,Inc.,1970,";
+    const result = assess({ title: "Review: An Island Story", excerpt: "An Island Story " + author },
+      { title: "An Island Story", author, isbn: "" });
+    expect(result.work.authorTextSeen).toBe(false);
+    expect(result.eligible).toBe(false);
+  });
+  it.each(["（美）王海著", "(英) 王海 著", "作者：〔法〕王海著"])("compares an explicit country-tagged credit: %s", author => {
+    expect(assess({ title: heading, excerpt: "王海围绕港口展开论述。" }, { ...target, author }).eligible).toBe(true);
+  });
+  it.each(["王海洋在文中提出另一种见解。", "译者：王海。", "王海译。", "书评人王海的看法。"])(
+    "does not reduce another name or byline to a country-tagged author: %s", excerpt => {
+      expect(assess({ title: heading, excerpt }, { ...target, author: "（英）王海著" }).eligible).toBe(false);
+    });
+  it.each(["（序）王海著", "（美）王海译", "（英）王海主编", "（编者）王海著", "（美）王海", "（美）王海、陈山著"])(
+    "does not infer author responsibility from other labels or an incomplete joint credit: %s", author => {
+      expect(assess({ title: heading, excerpt: "王海围绕港口展开论述。" }, { ...target, author }).eligible).toBe(false);
+    });
+});

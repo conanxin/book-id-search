@@ -97,7 +97,7 @@ function framedSpacedTitle(source: string, target: string): boolean {
     .replace(/\s*[:：|—–-]\s*(?:book review|review|书评|書評|读后感|讀後感)\s*$/iu, ""));
   return framed === main || framed.startsWith(main + " by ");
 }
-type AuthorHint = { text: string; fromMetadata: boolean };
+type AuthorHint = { text: string; fromMetadata: boolean; countryTagRemoved?: boolean };
 function explicitMetadataAuthors(value: string): string[] | null {
   // Some imported English records spill subtitle, author, publisher and year
   // into author. Accept only a bounded publisher/year suffix, never arbitrary
@@ -120,6 +120,18 @@ function explicitMetadataAuthors(value: string): string[] | null {
   // in the page. A single coauthor or surname is not a replacement anchor.
   return names.length > 0 && names.length <= 4 && names.every(nameShape) ? [initialSpacing(credit)] : [];
 }
+// A leading empty responsibility field followed only by publishing details
+// is not an author, even if a copied catalog line repeats the entire string.
+function catalogCredit(part: string): AuthorHint {
+  const credit = part.normalize("NFKC").replace(/^(?:作者|著者)\s*:\s*/u, "").trim()
+    .replace(/^〔([^〔〕]+)〕/u, "($1)");
+  if (/^,.*,\s*(?:1[5-9]\d{2}|20\d{2})\s*,*$/u.test(credit)) return { text: "", fromMetadata: false };
+  // A country tag may precede a Chinese name in an explicit author credit.
+  // Do not unwrap arbitrary parentheses, role descriptions, or initials.
+  const named = /^\((?:美|英|法|德|日|俄|意|加|澳|西|荷|瑞|苏|蘇|奥|奧|印度|美国|英國|英国|美國)\)\s*([\p{Script=Han}]{2,4})\s*著$/u.exec(credit);
+  if (named && !/[编編译譯校注述]/u.test(named[1])) return { text: named[1], fromMetadata: false, countryTagRemoved: true };
+  return { text: credit.replace(/\s*(?:编著|編著|著)\s*$/u, "").trim(), fromMetadata: false };
+}
 function authors(value: string): AuthorHint[] {
   // Explicit responsibility segments only. Editors/translators do not become
   // authors just because their name appears on a catalog record.
@@ -129,10 +141,25 @@ function authors(value: string): AuthorHint[] {
       && !/^(?:edited|translated)\s+by\b/iu.test(part))
     .flatMap(part => {
       const metadata = explicitMetadataAuthors(part);
-      return metadata === null ? [{ text: part.replace(/^(?:作者|著者)\s*[:：]\s*/u, "")
-        .replace(/\s*(?:编著|編著|著)\s*$/u, "").trim(), fromMetadata: false }]
+      return metadata === null ? [catalogCredit(part)]
         : metadata.map(text => ({ text, fromMetadata: true }));
     }).filter(hint => !!hint.text);
+}
+function visibleTaggedName(source: Source, name: string, cuts: Cut): boolean {
+  // The derived name contains Han characters only. Avoid shortening a longer
+  // personal name, or counting an attributed translator or reviewer as author.
+  const occurrence = new RegExp(name, "gu");
+  for (const key of ["title", "excerpt"] as const) {
+    const text = normalized(source[key]);
+    for (const match of text.matchAll(occurrence)) {
+      const left = text.slice(0, match.index), right = text.slice(match.index + name.length);
+      if ((cuts[key] && !right) || /(?:书评人|書評人|译者|譯者|撰文|主编|主編|评者|評者)\s*[:：]?\s*$/u.test(left)
+        || /^(?:译|譯|编译|編譯|主编|主編|评介|評介)/u.test(right)) continue;
+      if (/\p{Script=Han}$/u.test(left) && !/(?:作者|作家|学者|學者|史家|教授|先生|所著|历史学家|歷史學家|读|讀|评|評|对|對|由|在|与|與|从|從|关于|關於)$/u.test(left)) continue;
+      if (!/^\p{Script=Han}/u.test(right) || /^(?:的|著|所著|撰写|撰寫|在|以|用|将|將|把|笔下|筆下|先生|教授|认为|認為|通过|通過|围绕|圍繞|这本|這本)/u.test(right)) return true;
+    }
+  }
+  return false;
 }
 function attributedMetadataAuthor(source: Source, target: string, author: string, cuts: Cut): boolean {
   const escape = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -176,6 +203,39 @@ function reviewCue(pattern: RegExp, text: string, cut: boolean): boolean {
     .some(match => !cut || match.index + match[0].length < text.length);
 }
 
+/** Section combinations describe a page's function more reliably than one
+ * word such as "推荐" or "评分". Keep single mentions in signed essays usable.
+ * The input is already NFKC-normalized, with the work title masked. */
+function collectionLayout(text: string): boolean {
+  const synopsis = /(?:内容|內容|图书|圖書|作品|本书|本書)简[介述]|(?:內容|圖書|作品|本書)簡[介述]|\b(?:book description|about the book|synopsis)\b/u.test(text);
+  const biography = /(?:作者|著者)(?:简介|簡介|介绍|介紹)|\babout the author\b/u.test(text);
+  const recommendations = /推荐理由|推薦理由|推荐语|推薦語|名家推荐|名家推薦|编辑推荐|編輯推薦|课程荐书|課程薦書|精彩书评|精彩書評|\b(?:editorial reviews|endorsements|advance praise|praise for the book)\b/u.test(text);
+  const score = /(?:评分|評分|星级|星級)\s*:?\s*\d(?:\.\d+)?|\b\d(?:\.\d+)? (?:out of 5|stars)\b/u.test(text);
+  const reviewCount = /(?:书评|書評|短评|短評)\s*[:(]?\s*\d+(?:\s*[)条條篇个個]|\s|$)|\d+\s*(?:条|條|篇|个|個)(?:书评|書評|短评|短評|评分|評分)|\b\d[\d,]* (?:ratings|reviews)\b/u.test(text);
+  const userPanel = /评分及书评|評分及書評|给这本书评了|給這本書評了|用户评论|用戶評論|读者短评|讀者短評|\b(?:ratings and reviews|community reviews)\b/u.test(text);
+  const download = /下载地址|下載地址|电子书下载|電子書下載|\bdownload (?:epub|mobi|pdf)\b/u.test(text);
+  const listing = /(?:定价|定價|装帧|裝幀|页数|頁數|出版年)|\b(?:paperback|hardcover|list price)\b/u.test(text);
+  return (synopsis && biography && recommendations)
+    || (score && reviewCount && (synopsis || listing))
+    || (userPanel && (score || reviewCount))
+    || (download && (synopsis || biography) && listing);
+}
+
+/** Allow a focused critique even if the headline has no literal "书评".
+ * Require an explicit assessment of this book and an analytical reason in
+ * the same completed passage. A synopsis or unfinished phrase is insufficient. */
+function explicitCritique(text: string): boolean {
+  const judgment = /(?:本书|本書|这本书|這本書|该书|該書|这部著作|這部著作|全书|全書|《》)(?:最|的|更|主要|真正|最大|突出|明显|明顯|一大|一个|一個|之|尤为|尤為){0,4}(?:贡献|貢獻|局限|缺陷|不足|弱点|弱點|价值|價值|问题|問題|长处|長處|可贵之处|可貴之處|说服力|說服力)(?:之处|之處)?(?:是|在于|在於|体现|體現|来自|來自)/u;
+  const reasoning = /论证|論證|论点|論點|史料|证据|證據|方法(?:论|論)?|推论|推論|因果|材料的|分析框架|解释力|解釋力|忽略了|忽视了|忽視了|未能(?:解释|解釋|说明|說明)|低估了|高估了/u;
+  for (const sentence of text.matchAll(/[^。！？!?\n]{1,300}[。！？!?]/gu)) {
+    const assessment = judgment.exec(sentence[0]);
+    if (!assessment || /[“”「」『』"？?]|(?:推荐语|推薦語|广告语|廣告語|读者来信|讀者來信|思考题|思考題|讨论题|討論題|作者自述|这篇书评|這篇書評)/u.test(sentence[0])) continue;
+    const reason = sentence[0].slice(assessment.index + assessment[0].length);
+    if (reason.length >= 10 && !/^(?:什么|什麼|否|不是|如何)/u.test(reason) && reasoning.test(reason) && !/[《》]/u.test(reason)) return true;
+  }
+  return false;
+}
+
 export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut): BookReviewCandidateEvidence {
   // When only the aggregate flag survives, be conservative. snapshotSources
   // supplies the precise cut flags, so an old pageAge cut cannot hide a review.
@@ -189,6 +249,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const authorSource = { title: initialSpacing(source.title), excerpt: initialSpacing(source.excerpt) };
   const authorTextSeen = authors(book.author).some(author =>
     deriveBookWebSourceClues({ title: "", author: initialSpacing(author.text), isbn: "" }, authorSource, cuts).text.includes("author")
+    && (!author.countryTagRemoved || visibleTaggedName(source, author.text, cuts))
     && (!author.fromMetadata || attributedMetadataAuthor(source, targetTitle, author.text, cuts)));
   const isbnText = deriveBookWebSourceClues(book, source, cuts).isbn;
   const heading = withoutTargetTitle(source.title, targetTitle);
@@ -197,7 +258,10 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const reviewExcerpt = reviewCue(/书评|書評|读后感|讀後感|\bbook review\b|\breview(?:ed)? (?:by|of)\b/iu, excerpt, !!cuts.excerpt);
   const nonReviewHeading = /采访|採訪|访谈|訪談|专访|專訪|出版汇总|出版彙總|书目|書目|馆藏|館藏|目录|目錄|商品|购买|購買|\binterview\b|\bcatalog(?:ue)?\b|\bproduct\b|\broundup\b/iu.test(heading);
   const nonReviewExcerpt = /库存信息|庫存資訊|好评率|好評率|本书口碑|本書口碑|接受采访|接受採訪|采访实录|訪談實錄|访谈实录|出版汇总|出版彙總|商品详情|商品詳情|加入购物车|加入購物車|购买入口|購買入口|购买本书|購買本書|馆藏记录|館藏記錄|不是(?:第三方)?书评|不提供评论正文|\b(?:author interview|interview with|interviewed by|add to cart|buy now|customer reviews|reader reviews|product details)\b/iu.test(excerpt);
-  const genre = { reviewTextSeen: reviewHeading || reviewExcerpt, nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt };
+  const critique = title.titleForm === "full" && authorTextSeen && source.title.includes("《")
+    && !title.titleAmbiguous && !/《[^《》]+》/u.test(excerpt) && explicitCritique(excerpt);
+  const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique,
+    nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || collectionLayout(excerpt) };
   // Main-title compatibility always needs an author cue. Even an exact ISBN
   // cannot bypass a missing/wrong headline, or certify a mixed-ISBN page.
   const identityCue = title.titleForm !== "not_seen" && !title.titleAmbiguous

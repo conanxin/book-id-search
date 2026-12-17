@@ -624,3 +624,26 @@ describe("catalog boundary repair stays inside strict candidate comparison", () 
     expect(s.provider).toHaveBeenCalledOnce();
   });
 });
+
+describe("strict review selection keeps the original public source list", () => {
+  it("filters an endorsement collection without inventing a new selected ID or editing catalog fields", async () => {
+    const s = setup();
+    const book = { ...catalog, title: "海上交通史", author: "（美）王海著", isbn: "" };
+    const results = [
+      { title: "《海上交通史》", excerpt: "王海。内容简介 作者简介 推荐理由 精彩书评。", url: "https://example.test/course", pageAge: null },
+      { title: "《海上交通史》与海洋视野", excerpt: "王海。本书的局限在于对海关史料的分析忽略了各港的制度差异。", url: "https://example.test/essay", pageAge: null },
+      { title: "《海上交通史》书评", excerpt: "王海。", url: "https://example.test/other", pageAge: null },
+    ];
+    s.getCatalogDocument.mockResolvedValueOnce(book);
+    s.search.mockResolvedValueOnce({ ...searchResult(), results });
+    s.provider.mockResolvedValueOnce({ ok: true, model: "fixture",
+      content: JSON.stringify({ sourceIds: ["W1", "W2"], insufficientEvidence: false }) });
+    const response = await s.service.research(A, { question, scope: "direct_book_review" });
+    expect(response.citedSourceIds).toEqual(["W2"]);
+    expect(response.sources.map(item => item.excerpt)).toEqual(results.map(item => item.excerpt));
+    expect(response.sources[1].bookClues.text).not.toContain("author");
+    expect(JSON.parse(s.provider.mock.calls[0][0][1].content).book.author).toBe(book.author);
+    expect(s.search).toHaveBeenCalledOnce();
+    expect(s.provider).toHaveBeenCalledOnce();
+  });
+});
