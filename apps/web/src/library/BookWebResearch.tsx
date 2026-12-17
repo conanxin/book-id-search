@@ -47,7 +47,7 @@ function SourceTextContexts({ source }: { source: BookWebResearchSource }) {
   </section>;
 }
 
-function SelectedSourceExcerpt({ source, bookId, generation, researchQuestion, reviewQuestions }: { source: BookWebResearchSource; bookId: string; generation: number; researchQuestion: string; reviewQuestions: BookWebReviewQuestions | null }) {
+function SelectedSourceExcerpt({ checkExcerpt, source, bookId, generation, researchQuestion, reviewQuestions }: { checkExcerpt: boolean; source: BookWebResearchSource; bookId: string; generation: number; researchQuestion: string; reviewQuestions: BookWebReviewQuestions | null }) {
   const [expanded, setExpanded] = useState(false);
   const excerptId = useId();
   return <li className="book-ai-source book-web-selected-source" data-web-excerpt-source-id={source.id}
@@ -66,7 +66,7 @@ function SelectedSourceExcerpt({ source, bookId, generation, researchQuestion, r
       onClick={() => setExpanded(value => !value)}>{expanded ? "收起搜索节选" : "展开完整搜索节选"}</button>
     {source.truncated && <p className="library-meta">本条搜索节选已截短，可打开网页进一步核对。</p>}
     <SourceTextContexts source={source} />
-    <BookWebSourceReader bookId={bookId} generation={generation} source={source} researchQuestion={researchQuestion} reviewQuestions={reviewQuestions} />
+    <BookWebSourceReader checkExcerpt={checkExcerpt} bookId={bookId} generation={generation} source={source} researchQuestion={researchQuestion} reviewQuestions={reviewQuestions} />
   </li>;
 }
 
@@ -201,7 +201,7 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
       <blockquote>{source.excerpt}</blockquote>
       {source.truncated && <p className="library-meta">本条搜索节选已截短，可打开网页进一步核对。</p>}
       <SourceTextContexts source={source} />
-      {!response.citedSourceIds.includes(source.id) && <BookWebSourceReader bookId={bookId} generation={generation} source={source} researchQuestion={response.question} reviewQuestions={reviewQuestions} />}
+      {!response.citedSourceIds.includes(source.id) && <BookWebSourceReader checkExcerpt={response.scope === "direct_book_review"} bookId={bookId} generation={generation} source={source} researchQuestion={response.question} reviewQuestions={reviewQuestions} />}
     </li>)}
   </ol> : null;
 
@@ -258,7 +258,7 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
         <div role="region" aria-label="联网研究结果">
           <p className="book-web-selection-notice">{BOOK_WEB_RESEARCH_EXCERPTS_NOTICE}</p>
           <ol className="book-ai-source-list">
-            {response.citedSourceIds.map(id => <SelectedSourceExcerpt key={id} bookId={bookId} generation={generation} researchQuestion={response.question} reviewQuestions={reviewQuestions} source={response.sources.find(source => source.id === id)!} />)}
+            {response.citedSourceIds.map(id => <SelectedSourceExcerpt checkExcerpt={response.scope === "direct_book_review"} key={id} bookId={bookId} generation={generation} researchQuestion={response.question} reviewQuestions={reviewQuestions} source={response.sources.find(source => source.id === id)!} />)}
           </ol>
         </div>
         <div className="book-ai-citations" aria-label="AI 选中的网页资料">

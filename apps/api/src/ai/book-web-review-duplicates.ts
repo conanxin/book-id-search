@@ -16,21 +16,36 @@ function articleKeys(raw: string): Set<string> {
   return new Set(values.filter(v => /^[a-z\d_-]{8,64}$/iu.test(v) && /[a-z]/iu.test(v) && /\d/u.test(v)));
 }
 
-function sharesPassage(a: string, b: string): boolean {
+function sharesPassage(a: string, b: string, width = 120, variety = 24): boolean {
   // A long contiguous match can occur in different parts of the two
   // excerpts. Require matching text beyond the common headline.
-  const width = 120;
   for (let i = 0; i + width <= a.length; i++) {
     const passage = a.slice(i, i + width);
-    if (b.includes(passage) && new Set(passage).size >= 24) return true;
+    if (b.includes(passage) && new Set(passage).size >= variety) return true;
   }
   return false;
 }
 
+// Syndicated essays may move the reading frame before or after the subtitle.
+// The complete quoted work and the distinctive remaining headline must agree.
+function readingTitle(title: string): string | undefined {
+  const frames = [...title.matchAll(/(?:重读|再读|读)?《([^《》]+)》(?:有感|读后感)?/gu)];
+  if (frames.length !== 1) return;
+  const rest = title.replace(frames[0][0], "").replace(/[^\p{L}\p{N}]/gu, "");
+  if (rest.length >= 8) return frames[0][1] + "|" + rest;
+}
+
 function likelySameArticle(a: Source, b: Source): boolean {
   const title = compact(a.title);
-  if (title.length < 10 || title !== compact(b.title)) return false;
-  const body = (s: Source) => compact(s.excerpt).replace(title, "");
+  const other = compact(b.title);
+  const body = (s: Source) => compact(s.excerpt).replace(compact(s.title), "");
+  if (title !== other) {
+    const key = readingTitle(title);
+    if (!key || key !== readingTitle(other)) return false;
+    const x = body(a), y = body(b);
+    return sharesPassage(x, y, Math.max(480, Math.ceil(0.75 * Math.max(x.length, y.length))), 70);
+  }
+  if (title.length < 10) return false;
   const x = body(a), y = body(b);
   if (x === y && x.length >= 320 && new Set(x).size >= 48) return true;
   const keys = articleKeys(a.url);

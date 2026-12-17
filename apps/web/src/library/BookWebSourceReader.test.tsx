@@ -67,6 +67,24 @@ afterEach(() => {
 });
 
 describe("read-only webpage text in the research sidebar", () => {
+  it("checks selected and unselected excerpts locally only after reading in review mode", async () => {
+    vi.mocked(generateBookWebResearch).mockImplementationOnce(async (id, input) => ({
+      ...answer(id, input.question), scope:"direct_book_review",
+    }));
+    vi.mocked(readBookWebSource).mockImplementation(async (id, s) => ({...extracted(id, s), text:"正在加载资源，请稍候"}));
+    render(view());
+    await click("联网研究"); await click("本书书评"); await click("联网查资料");
+    expect(readBookWebSource).not.toHaveBeenCalled();
+    await click("查看网页依据 W1");
+    for (const id of ["W1","W2"]) {
+      expect(screen.queryByLabelText("节选核对 " + id)).toBeNull();
+      await click("读取网页正文 " + id);
+      expect(within(reader(id)).getByLabelText("节选核对 " + id).textContent).toContain("加载或跳转提示");
+    }
+    expect(readBookWebSource).toHaveBeenCalledTimes(2);
+    expect(generateBookWebResearch).toHaveBeenCalledOnce();
+  });
+
   it("reads only on explicit action and offers one reader per selected or unselected source", async () => {
     await mount();
     expect(readBookWebSource).not.toHaveBeenCalled();
@@ -77,6 +95,7 @@ describe("read-only webpage text in the research sidebar", () => {
     await click("读取网页正文 W2");
     expect(readBookWebSource).toHaveBeenCalledWith(A, answer().sources[1], expect.any(AbortSignal));
     expect(reader("W2").textContent).toContain("已提取网页文字");
+    expect(screen.queryByLabelText("节选核对 W2")).toBeNull();
     expect(screen.queryByRole("region", { name: "网页可读文字 W1" })).toBeNull();
   });
 

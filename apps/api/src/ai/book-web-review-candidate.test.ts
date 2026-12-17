@@ -526,3 +526,69 @@ describe("literary and thesis evidence with competing page types", () => {
     expect(assess({title:"《河谷》书评",excerpt:"王海著。"+marker+"。"+claim},book).eligible).toBe(false);
   });
 });
+
+describe("paired titles and bounded critical reading", () => {
+  const jane = { ...book, title: "傲慢与偏见", author: "（英）简·奥斯丁著" };
+  const orwell = { ...book, title: "一九八四", author: "（英）乔治·奥威尔著" };
+  const essay = "这部小说通过变换叙事视角，揭示了每个叙述者心中难以承认的偏见。";
+  it.each(["简·奥斯汀的《傲慢与偏见》", "简奥斯汀的名著《傲慢与偏见》", "《傲慢与偏见》是简·奥斯汀的作品"])("links full alternate credits %s", excerpt => {
+    expect(assess({ title: "《傲慢与偏见》读后感", excerpt }, jane).eligible).toBe(true);
+  });
+  it("requires a full credit on an alternate title and keeps query spelling", () => {
+    const title = "Pride and Prejudice by Jane Austen";
+    const excerpt = "I found the novel particularly effective in its use of irony to expose social prejudice.";
+    const result = assess({ title, excerpt }, jane);
+    expect(result.work.titleForm).toBe("alias");
+    expect(result.eligible).toBe(true);
+    expect(reviewSearchAuthor(jane.author)).toBe("简·奥斯丁");
+    expect(assess({ title: "《1984》书评", excerpt: "乔治·奥威尔的《1984》。" }, orwell).eligible).toBe(true);
+    expect(assess({ title: "Book review: 1984 by George Orwell", excerpt }, orwell).eligible).toBe(true);
+    expect(assess({ title: "1984 by George Orwell", excerpt }, orwell).eligible).toBe(true);
+    expect(assess({ title: "书评《傲慢与偏见》", excerpt: "Pride and Prejudice by Jane Austen" },
+      { ...jane, title:"Pride and Prejudice", author:"Jane Austen" }).eligible).toBe(false);
+    expect(assess({ title: "书评《傲慢与偏见》", excerpt: "简·奥斯汀的《傲慢与偏见》。" },
+      { ...jane, title:"Pride and Prejudice", author:"Jane Austen" }).eligible).toBe(true);
+    expect(assess({ title, excerpt }, jane, { title:true }).eligible).toBe(false);
+  });
+  it.each([
+    ["Pride and Prejudice by Janet Austen", "Book review by Jane Austen."],
+    ["Pride and Prejudice", "Review by Jane Austen. ISBN 9787208171336"],
+    ["Pride and Prejudice by Jane Austen Smith", "Book review."],
+    ["Pride and Prejudice by Jane Austen — film review", "Book review."],
+    ["《傲慢与偏见》书评", "译者：简·奥斯汀的《傲慢与偏见》。"],
+    ["《傲慢与偏见》书评", "书评人简·奥斯汀的《傲慢与偏见》。"],
+    ["《傲慢与偏见》读后感", "简·奥斯汀的《傲慢与偏见》。 篇1 文字 篇2 文字"],
+    ["《傲慢与偏见》和《别书》书评", "简·奥斯汀的《傲慢与偏见》。"],
+  ])("rejects unrelated or mixed credits %s %s", (title, excerpt) => {
+    expect(assess({title, excerpt}, jane).eligible).toBe(false);
+  });
+  it.each(["（英）简·奥斯丁译", "（英）简·奥斯丁著；白雪著", "（英）简·奥斯丁编著", "（英）简·奥斯汀主编"])("rejects role %s", author => {
+    expect(assess({ title:"Pride and Prejudice by Jane Austen", excerpt:"Book review." }, { ...jane, author }).eligible).toBe(false);
+  });
+  it("requires both languages and a writing credit for a parenthetical alias", () => {
+    const title = "《1984》的讽喻";
+    const excerpt = "奥威尔(George Orwell)所描写的政治寓言《1984》，今天读来依然令人深思。";
+    expect(assess({ title, excerpt }, orwell).eligible).toBe(true);
+    for (const changed of [excerpt.replace("描写", "翻译"), excerpt.replace("George", "James"), "译者：" + excerpt]) {
+      expect(assess({title, excerpt: changed}, orwell).eligible).toBe(false);
+    }
+    expect(assess({title:"Review from 1984",excerpt:"George Orwell."},{...orwell,title:"1984"}).eligible).toBe(false);
+  });
+  it.each(["《傲慢与偏见》读后感1500字 篇1 ", "文章".repeat(50) + "《傲慢与偏见》的读后感 篇7 "])("blocks mixed templates %#", prefix => {
+    expect(assess({ title:"《傲慢与偏见》读后感", excerpt:prefix + "简·奥斯汀的《傲慢与偏见》。" },jane).eligible).toBe(false);
+  });
+  it("does not infer work identity from a year", () => {
+    expect(assess({ title:"Book review from 1984 by George Orwell", excerpt:"1984 by George Orwell." }, orwell).eligible).toBe(false);
+  });
+  const novel = { ...book, title:"河谷纪事", author:"（英）莉亚·史密斯原著" };
+  const heading = "《河谷纪事》中的距离";
+  it.each(["史密斯在《河谷纪事》中描写了河谷。", "史密斯笔下的河谷。史密斯通过人物讲述往事。"])("requires writer context %s", credit => {
+    expect(assess({title:heading, excerpt: credit + essay}, novel).eligible).toBe(true);
+  });
+  it.each(["小史密斯在书中写道。", "史密斯认为。史密斯认为。", "译者：史密斯在本书中写道。", "史密斯在《别的书》中写道。", "史密斯曾到访这里。"])("ignores %s", credit => {
+    expect(assess({title:heading, excerpt: credit + essay}, novel).eligible).toBe(false);
+  });
+  it.each(["这部小说写了三个人物，故事从春天一直讲到冬天。", "作者的叙事方式揭示了一个事实", "教学目标。" + essay, "编辑推荐。" + essay, "“" + essay + "”", "这部小说的叙事很特别。揭示了人性的复杂。", "《别的书》。" + essay])("insists on one grounded claim %s", text => {
+    expect(assess({title:heading, excerpt:"作者：莉亚·史密斯。" + text}, novel).eligible).toBe(false);
+  });
+});
