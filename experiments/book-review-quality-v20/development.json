@@ -1,0 +1,214 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P21",
+  "calls": 4,
+  "pages": 11,
+  "rows": [
+    {
+      "task": "P20-B1",
+      "original": "4a2a689566e1d00acce1554925b9c9eacbc34a68ae1766c23bee3ecb91defce5",
+      "previous": [],
+      "candidates": [
+        "W6",
+        "W8",
+        "W10"
+      ],
+      "model": [
+        "W10",
+        "W8"
+      ],
+      "status": "selected",
+      "selected": [
+        "W10",
+        "W8"
+      ],
+      "audit": [
+        {
+          "id": "W10",
+          "url": "https://www.ksnews.com.tw/e/166434",
+          "selected": true,
+          "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+          "error": "BOOK_SOURCE_TIMEOUT"
+        },
+        {
+          "id": "W8",
+          "url": "https://m.inf.qq.com/read/1059330595/6",
+          "selected": true,
+          "receipt_sha256": "cbfb04ae57dc0fa7eeab8250f85d2bae900fbd159254dfbea2e5b765abf94995",
+          "correspondence": "match",
+          "chars": 13737,
+          "truncated": false,
+          "text_sha256": "2218f2f5688ffe952f0a3c5171db2538550e8ce7cc98d269dc93198c6690dd01"
+        }
+      ]
+    },
+    {
+      "task": "P20-B4",
+      "original": "60d1a23f3dfe09099a47a5df0315e6252a476900d842f49b9429ed555704c4b9",
+      "previous": [
+        "W4",
+        "W8"
+      ],
+      "candidates": [
+        "W4",
+        "W8",
+        "W10"
+      ],
+      "model": [
+        "W10",
+        "W4"
+      ],
+      "status": "selected",
+      "selected": [
+        "W10",
+        "W4"
+      ],
+      "audit": [
+        {
+          "id": "W10",
+          "url": "http://xueshu.qikan.com.cn/preview/1/238/2578102",
+          "selected": true,
+          "receipt_sha256": "88c099bc9799908096c283253c19d591e89050f6b1350328f4a9ab8164e2724c",
+          "correspondence": "match",
+          "chars": 5446,
+          "truncated": false,
+          "text_sha256": "36780b597856bb544f817b8c07fb9365a3430369c2098f8eb4fb6a2ab81b9f78"
+        },
+        {
+          "id": "W4",
+          "url": "https://www.dushu263.com/?p=497/",
+          "selected": true,
+          "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+          "error": "BOOK_SOURCE_UNAVAILABLE"
+        }
+      ]
+    },
+    {
+      "task": "P20-B7",
+      "original": "eeb04246d2e35cbe2692b00233efb06c9266a17e6912b5e9a49d2ae7dddcc83b",
+      "previous": [
+        "W2",
+        "W4",
+        "W9"
+      ],
+      "candidates": [
+        "W2",
+        "W4",
+        "W5",
+        "W9"
+      ],
+      "model": [
+        "W5",
+        "W4",
+        "W2",
+        "W9"
+      ],
+      "status": "selected",
+      "selected": [
+        "W5",
+        "W4",
+        "W2",
+        "W9"
+      ],
+      "audit": [
+        {
+          "id": "W5",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0604/c404030-31118926.html",
+          "selected": true,
+          "receipt_sha256": "d246dec57e4eb3083457b5a7c945a658d23675b0d3d3d2752f858d6b897f8f61",
+          "correspondence": "match",
+          "chars": 19005,
+          "truncated": false,
+          "text_sha256": "63842ca1985b04d4ff47f7bd2b89fb327d6bd785d178be7e79d8c0e67e8af549"
+        },
+        {
+          "id": "W4",
+          "url": "https://www.chinawriter.com.cn/n1/2020/1105/c419384-31919420.html",
+          "selected": true,
+          "receipt_sha256": "f101aac3ca9f4c0c17cd7f03b03134b0360a71428dba1b3f55296884edf51735",
+          "correspondence": "match",
+          "chars": 13825,
+          "truncated": false,
+          "text_sha256": "f7dd3c70a0ccb7d79acd016d9fd6355ff167e32ee018e8f5abce5a35ab057d83"
+        },
+        {
+          "id": "W2",
+          "url": "https://www.chinawriter.com.cn/GB/n1/2022/0322/c419384-32380683.html",
+          "selected": true,
+          "receipt_sha256": "9cf8858891589671f70d978d6ce93dc63ff0e4e56a5eb220c5d0c24752cf7f9d",
+          "correspondence": "match",
+          "chars": 20410,
+          "truncated": false,
+          "text_sha256": "d1f1a4567cb1d4cae091f698d6ad470410060e7dd014e0fbe1c05df01711890e"
+        },
+        {
+          "id": "W9",
+          "url": "https://ep.ycwb.com/epaper/ycwb/h5/html5/2026-01/11/content_2979_738134.htm",
+          "selected": true,
+          "receipt_sha256": "e45a7f7912ac30a70f1df4eb04cc0456f7de2cf108568ef63d31ae8a7aaa0e33",
+          "correspondence": "match",
+          "chars": 1412,
+          "truncated": false,
+          "text_sha256": "8e196449e8bdf4524a264dfe21c6edbd19196bed04749e321f57ba6ed8f26cca"
+        }
+      ]
+    },
+    {
+      "task": "P20-B8",
+      "original": "57a10a1846ce65c1075500bdda90f1ef22bfe76e6f2a8dd0491cd6fca544eaca",
+      "previous": [
+        "W4",
+        "W8"
+      ],
+      "candidates": [
+        "W4",
+        "W6",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "model": [
+        "W4",
+        "W8",
+        "W6"
+      ],
+      "status": "selected",
+      "selected": [
+        "W4",
+        "W8",
+        "W6"
+      ],
+      "audit": [
+        {
+          "id": "W4",
+          "url": "https://sdsdwkxb.cnu.edu.cn/gkll/2020n/2021d4q_d42c5c55bed94493a9d317bd5bc85b0b/85a4de4d852a47fab4a883d96fe1a25d.htm",
+          "selected": true,
+          "receipt_sha256": "d81c81d86dcb6b1a634935bf20564e0d9d83908f3029df7b3722998ececd3a8e",
+          "correspondence": "match",
+          "chars": 15568,
+          "truncated": false,
+          "text_sha256": "d9de3206be243cbaa55db67861ab4850f5c7efcda2b7d625bc6d98876709d290"
+        },
+        {
+          "id": "W8",
+          "url": "https://sd.tobacco.gov.cn/p91/2374886.html",
+          "selected": true,
+          "receipt_sha256": "4f5b7aa5b5b8a614c8f6dca2baac73dd1ee65cc53c15382d0592ade6d74b26df",
+          "correspondence": "match",
+          "chars": 3540,
+          "truncated": false,
+          "text_sha256": "778eb7abf1cd0a564b33bc9bd1ff7b128dbdb3c6c13414d60f69f9ac987ca92c"
+        },
+        {
+          "id": "W6",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=229718be4b2ebd3efe26ae5e",
+          "selected": true,
+          "receipt_sha256": "b9c82bddb6ce042421e4ae7518b1afd8e5bd388f585967b0fefb5ee3b561ba85",
+          "correspondence": "match",
+          "chars": 3007,
+          "truncated": false,
+          "text_sha256": "59a9e4f10942357a328b2bc4f9d34c2588d1481a399ceab801c0f57c74ee7552"
+        }
+      ]
+    }
+  ]
+}

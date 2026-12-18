@@ -2,6 +2,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
+import { excerptCheck } from "./bookWebSourceOverlap";
 import { BookAiAssistant } from "./BookAiAssistant";
 import { __resetWebAuthStoreForTests, __setWebAuthSnapshotForTests } from "../auth/session";
 import { createBookNote, getBookWorkspace, saveBookWorkspace } from "./api";
@@ -67,6 +68,25 @@ afterEach(() => {
 });
 
 describe("read-only webpage text in the research sidebar", () => {
+  it("checks selected and unselected excerpts locally only after reading in review mode", async () => {
+    vi.mocked(generateBookWebResearch).mockImplementationOnce(async (id, input) => ({
+      ...answer(id, input.question), scope:"direct_book_review",
+    }));
+    vi.mocked(readBookWebSource).mockImplementation(async (id, s) => ({...extracted(id, s), text:s.id === "W1" ? "正在加载资源，请稍候" : "当前位置：首页 >> 正文 TOP"}));
+    render(view());
+    await click("联网研究"); await click("本书书评"); await click("联网查资料");
+    expect(readBookWebSource).not.toHaveBeenCalled();
+    await click("查看网页依据 W1");
+    for (const id of ["W1","W2"]) {
+      expect(screen.queryByLabelText("节选核对 " + id)).toBeNull();
+      await click("读取网页正文 " + id);
+      expect(within(reader(id)).getByLabelText("节选核对 " + id).textContent).toContain(id === "W1" ? "加载或跳转提示" : "导航或栏目名称");
+      expect(within(reader(id)).getByText("未确认正文")).toBeTruthy();
+    }
+    expect(readBookWebSource).toHaveBeenCalledTimes(2);
+    expect(generateBookWebResearch).toHaveBeenCalledOnce();
+  });
+
   it("reads only on explicit action and offers one reader per selected or unselected source", async () => {
     await mount();
     expect(readBookWebSource).not.toHaveBeenCalled();
@@ -77,6 +97,7 @@ describe("read-only webpage text in the research sidebar", () => {
     await click("读取网页正文 W2");
     expect(readBookWebSource).toHaveBeenCalledWith(A, answer().sources[1], expect.any(AbortSignal));
     expect(reader("W2").textContent).toContain("已提取网页文字");
+    expect(screen.queryByLabelText("节选核对 W2")).toBeNull();
     expect(screen.queryByRole("region", { name: "网页可读文字 W1" })).toBeNull();
   });
 
@@ -203,5 +224,96 @@ describe("read-only webpage text in the research sidebar", () => {
     else await click("联网查资料");
     await act(async () => pending.reject(new DOMException("Denied", "NotAllowedError")));
     expect(screen.queryByLabelText("可复制的网页文字 W1")).toBeNull();
+  });
+});
+
+describe("intro-only pages",()=>{
+  const intro="【导语】：\n《春》是巴金写的一篇很经典的小说，不同的人读完之后有不同的感受，小编来给大家介绍《春》的读后感分享，来了解一下吧。";
+  const source={title:"读《春》",excerpt:intro};
+  it("does not turn repeated teaser text into a confirmed match",()=>{
+    expect(excerptCheck(source,{text:intro,truncated:false})).toBe("intro");
+    expect(excerptCheck(source,{text:"导语：内容节选，点击阅读全文。",truncated:false})).toBe("intro");
+    expect(excerptCheck(source,{text:"导语：点击阅读全文。",truncated:true})).toBe("partial");
+  });
+  it.each([intro+"\n\n这里是正文。", "我读到的导语："+intro, "导语：这段文字介绍了一个普通人的生活。", "小编带大家来了解一下吧。"])("preserves other short text %#",text=>{
+    expect(excerptCheck(source,{text,truncated:false})).not.toBe("intro");
+  });
+  it("shows a separate message on explicit read without refetching",async()=>{
+    vi.mocked(generateBookWebResearch).mockImplementationOnce(async(id,input)=>({...answer(id,input.question),scope:"direct_book_review"}));
+    vi.mocked(readBookWebSource).mockImplementationOnce(async(id,s)=>({...extracted(id,s),text:intro,truncated:false}));
+    render(view());
+    await click("联网研究"); await click("本书书评"); await click("联网查资料");
+    await click("查看网页依据 W1");
+    expect(readBookWebSource).not.toHaveBeenCalled();
+    await click("读取网页正文 W1");
+    expect(within(reader("W1")).getByLabelText("节选核对 W1").textContent).toContain("可能只读到导语");
+    expect(within(reader("W1")).getByText("未确认正文")).toBeTruthy();
+    expect(readBookWebSource).toHaveBeenCalledOnce();
+  });
+});
+
+describe("article feeds and unrelated cards",()=>{
+  const body="人物在离开家乡多年之后重新回到童年生活的地方，看到熟悉又陌生的街道，才明白作者如何通过叙事视角的转换来写出时间流逝带来的失落。";
+  const source={title:"重读《海底两万里》",excerpt:body};
+  const feed=["新闻甲","推荐","2026-10-11 14:35","新闻乙","推荐","2026-10-11 15:35","点击加载更多","友情链接"].join("\n\n");
+  const card="另一个新闻标题\n媒体名称\n2568跟贴\nAPP专享";
+  it.each([feed,card,card.replace("跟贴","跟帖")])("flags only unmatched page furniture %#", text=>{
+    expect(excerptCheck(source,{text,truncated:false})).toBe("feed");
+    expect(excerptCheck(source,{text,truncated:true})).toBe("partial");
+    expect(excerptCheck({...source,excerpt:"短节选"},{text,truncated:false})).toBe("short");
+  });
+  it.each([feed.replace("友情链接",""),feed.replace("点击加载更多",""),card.replace("跟贴","评论"),
+    "海底两万里\n"+card, "APP专享", "正文\n推荐\n2026-10-11 14:35\n点击加载更多\n友情链接"])("keeps inconclusive pages unresolved %#",text=>{
+    expect(excerptCheck(source,{text,truncated:false})).toBe("absent");
+  });
+  it("prefers positive correspondence before considering a feed",()=>{
+    expect(excerptCheck(source,{text:body+"\n"+feed,truncated:false})).toBe("match");
+  });
+  it("displays the page warning only after a reader requests the text",async()=>{
+    vi.mocked(generateBookWebResearch).mockImplementationOnce(async (id,input)=>{
+      const result=answer(id,input.question);
+      Object.assign(result.sources[0],source);
+      return {...result,scope:"direct_book_review"};
+    });
+    vi.mocked(readBookWebSource).mockImplementationOnce(async(id,s)=>({...extracted(id,s),text:card,truncated:false}));
+    render(view());
+    await click("联网研究"); await click("本书书评"); await click("联网查资料");
+    await click("查看网页依据 W1");
+    expect(readBookWebSource).not.toHaveBeenCalled();
+    await click("读取网页正文 W1");
+    expect(within(reader("W1")).getByLabelText("节选核对 W1").textContent).toContain("推荐列表");
+    expect(within(reader("W1")).getByText("未确认正文")).toBeTruthy();
+    expect(readBookWebSource).toHaveBeenCalledOnce();
+  });
+});
+
+describe("locked spaces",()=>{
+  const notice="首页\n登录\n本空间已被管理员（或客服）锁定。\n本空间现无法正常访问，也无法进行任何操作。\n如需解锁，请联系当地管理员处理。";
+  const source={title:"阅读笔记",excerpt:notice};
+  const status=(text:string,truncated=false)=>excerptCheck(source,{text,truncated});
+  it("rejects even a matching access notice",()=>{
+    expect(status(notice)).toBe("locked");
+    expect(status(notice.replaceAll("本空间","当前机构空间").replace("当前机构空间现","目前机构空间").replace("锁定","封锁"))).toBe("locked");
+  });
+  it.each(["登录","本空间已被管理员锁定。","《冬岸》讲述了下列事件。"+notice,notice+"这是小说里的一个情节。",
+    notice.replace("管理员","作者"),notice.replace("任何操作","评论"),notice.replace("如需解锁","其他信息")])
+    ("does not infer an inaccessible page %#",text=>expect(status(text)).not.toBe("locked"));
+  it("does not guess from a truncated page",()=>expect(status(notice,true)).not.toBe("locked"));
+  it("does not use a locked page as evidence, and restores the reader after an explicit retry",async()=>{
+    vi.mocked(generateBookWebResearch).mockImplementationOnce(async(id,input)=>({...answer(id,input.question),scope:"direct_book_review"}));
+    vi.mocked(readBookWebSource).mockImplementationOnce(async(id,s)=>({...extracted(id,s),text:notice,snapshotToken:"A".repeat(32),truncated:false}));
+    render(view());
+    await click("联网研究");await click("本书书评");await click("联网查资料");
+    await click("查看网页依据 W1");await click("读取网页正文 W1");
+    expect(within(reader()).getByText("空间已锁定")).toBeTruthy();
+    expect(within(reader()).getByLabelText("节选核对 W1").textContent).toContain("未取得文章正文");
+    expect(within(reader()).queryByLabelText("查找原文依据 W1")).toBeNull();
+    expect(within(reader()).getByLabelText("查看已读取网页 W1")).toBeTruthy();
+    expect(readBookWebSource).toHaveBeenCalledOnce();
+    vi.mocked(readBookWebSource).mockImplementationOnce(async(id,s)=>({...extracted(id,s),snapshotToken:"B".repeat(32)}));
+    await click("重新读取网页正文 W1");
+    expect(within(reader()).queryByText("空间已锁定")).toBeNull();
+    expect(within(reader()).getByLabelText("查找原文依据 W1")).toBeTruthy();
+    expect(readBookWebSource).toHaveBeenCalledTimes(2);
   });
 });

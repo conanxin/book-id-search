@@ -1,0 +1,205 @@
+[
+  {
+    "id": "reading",
+    "task": "P23-B4",
+    "source": "W2",
+    "expected": true,
+    "alone": [
+      "W1"
+    ],
+    "capture_sha256": "50b0584c4ad5536036f9eff87a21ff941fbfc8da0e57657f9b826b1a51974232",
+    "P23": {
+      "candidates": [],
+      "final": []
+    },
+    "P24": {
+      "candidates": [
+        "W1",
+        "W2",
+        "W10"
+      ],
+      "final": [
+        "W2"
+      ]
+    }
+  },
+  {
+    "id": "role",
+    "task": "P23-B4",
+    "source": "W10",
+    "expected": true,
+    "alone": [
+      "W1"
+    ],
+    "capture_sha256": "50b0584c4ad5536036f9eff87a21ff941fbfc8da0e57657f9b826b1a51974232",
+    "P23": {
+      "candidates": [],
+      "final": []
+    },
+    "P24": {
+      "candidates": [
+        "W1",
+        "W2",
+        "W10"
+      ],
+      "final": [
+        "W10"
+      ]
+    }
+  },
+  {
+    "id": "section",
+    "task": "P23-B1",
+    "source": "W3",
+    "expected": true,
+    "alone": [
+      "W1"
+    ],
+    "capture_sha256": "d273bc3b0e84b0960e971d99275e2421b1a007979955be952e109e8ec6342606",
+    "P23": {
+      "candidates": [],
+      "final": []
+    },
+    "P24": {
+      "candidates": [
+        "W3"
+      ],
+      "final": [
+        "W3"
+      ]
+    }
+  },
+  {
+    "id": "alias-name",
+    "task": "P23-B2",
+    "source": "W4",
+    "expected": true,
+    "alone": [
+      "W1"
+    ],
+    "capture_sha256": "0c9ded2504adc0be67b563098bb53ab8980486365ad5103a3c0c7e2623ed27a6",
+    "P23": {
+      "candidates": [
+        "W6",
+        "W8"
+      ],
+      "final": []
+    },
+    "P24": {
+      "candidates": [
+        "W6",
+        "W8"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "alias-work",
+    "task": "P23-B3",
+    "source": "W4",
+    "expected": true,
+    "alone": [
+      "W1"
+    ],
+    "capture_sha256": "4d1ca88d45f44fc1a5f7126151525495fd68251a803a93c0abc8df4d722873f2",
+    "P23": {
+      "candidates": [],
+      "final": []
+    },
+    "P24": {
+      "candidates": [
+        "W4",
+        "W8"
+      ],
+      "final": [
+        "W4"
+      ]
+    }
+  },
+  {
+    "id": "abstract",
+    "task": "P23-B8",
+    "source": "W11",
+    "expected": true,
+    "alone": [
+      "W1"
+    ],
+    "capture_sha256": "ea36d49ed2a58a0200d7b0ecc93af5cb0395149d98fa031117964d342b2aa8f1",
+    "P23": {
+      "candidates": [
+        "W1",
+        "W3",
+        "W12"
+      ],
+      "final": []
+    },
+    "P24": {
+      "candidates": [
+        "W1",
+        "W3",
+        "W12"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "listing",
+    "task": "P23-B1",
+    "source": "W6",
+    "expected": false,
+    "alone": [],
+    "capture_sha256": "d273bc3b0e84b0960e971d99275e2421b1a007979955be952e109e8ec6342606",
+    "P23": {
+      "candidates": [],
+      "final": []
+    },
+    "P24": {
+      "candidates": [
+        "W3"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "ratings",
+    "task": "P23-B4",
+    "source": "W7",
+    "expected": false,
+    "alone": [],
+    "capture_sha256": "50b0584c4ad5536036f9eff87a21ff941fbfc8da0e57657f9b826b1a51974232",
+    "P23": {
+      "candidates": [],
+      "final": []
+    },
+    "P24": {
+      "candidates": [
+        "W1",
+        "W2",
+        "W10"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "adaptation",
+    "task": "P23-B2",
+    "source": "W9",
+    "expected": false,
+    "alone": [],
+    "capture_sha256": "0c9ded2504adc0be67b563098bb53ab8980486365ad5103a3c0c7e2623ed27a6",
+    "P23": {
+      "candidates": [
+        "W6",
+        "W8"
+      ],
+      "final": []
+    },
+    "P24": {
+      "candidates": [
+        "W6",
+        "W8"
+      ],
+      "final": []
+    }
+  }
+]

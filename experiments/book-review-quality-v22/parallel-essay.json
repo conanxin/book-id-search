@@ -1,0 +1,22 @@
+[
+  {
+    "digest": "ff8f0e5f3b0318065d10df86832b6029b34d71acce67d1bf6f477d498659d85e",
+    "reply": [
+      "W4",
+      "W8"
+    ],
+    "final": [
+      "W4"
+    ]
+  },
+  {
+    "digest": "ff8f0e5f3b0318065d10df86832b6029b34d71acce67d1bf6f477d498659d85e",
+    "reply": [
+      "W8",
+      "W4"
+    ],
+    "final": [
+      "W8"
+    ]
+  }
+]

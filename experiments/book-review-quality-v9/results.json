@@ -1,0 +1,1427 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P10",
+  "unique_inputs": 72,
+  "summary": {
+    "batches": 6,
+    "sources": 72,
+    "returned": {
+      "yes": 62,
+      "no": 3,
+      "uncertain": 7
+    },
+    "P9": {
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 2,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P10": {
+      "selected": {
+        "yes": 12,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 13,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 4,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 4,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 4,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "tasks": [
+    {
+      "task": "P10-B1",
+      "capture_sha256": "80b2541d232a62e4145cb4e31f6b14496a2c5fb2f51b8f53d14d4aad8e50e4bd",
+      "P9": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P10": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "59817a9793943dc960b62e76ad84e91954150b742e2ce5c7098f4566bb8353b9",
+          "title": "【書評】海明威《老人與海》:將｢冰山手法｣發揮得淋漓盡致,其象徵意義最是令人激賞",
+          "url": "http://www.thenewslens.com/article/160174?utm_campaign=cross-site-tag&utm_medium=referral",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "e4047dc5a93b4d3f6f7a77de610a63ce291871c93345bbd1c5f515968dcfb4b8",
+          "title": "《老人与海》:一座值得被挖掘的冰山",
+          "url": "https://www.ccdi.gov.cn/shudan/hdjl_sd/201801/t20180130_162870.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "cee4beca662af2f28cd950ed631151a765e939b3b486c487576e61ed220965b7",
+          "title": "书香机关•跟着习近平总书记读好书丨本期推荐:《老人与海》",
+          "url": "https://wztyjr.wenzhou.gov.cn/art/2021/1/26/art_1657411_58863055.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "b0c37786bd5b90e0448255e8da80b2a0e48f6da0de77380888e2770082880244",
+          "title": "重读《老人与海》:一次失败的凯旋",
+          "url": "https://xinwen.bjd.com.cn/content/s6a6d41bce4b03fa51a825475.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "6292022c2b37167efbdb99da16397eac86b37c170840bee68eb1c7641ff1a209",
+          "title": "破解《老人与海》“电报式”的写作风格",
+          "url": "https://cssn.cn/wx/xslh/202212/t20221231_5576912.shtml",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "5503afa88e168520209e1210c97bd8edae92ecf379e7d899826941091cc27e94",
+          "title": "第56期:《老人与海》",
+          "url": "https://lib.haut.edu.cn/info/1309/3769.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "4898fc13a138cd6629e8138dc0db724b68fdce4e26c19d5cb1602ea99f653a2c",
+          "title": "人尽可以被毁灭,但却不能被打败——读《老人与海》有感",
+          "url": "https://zjyz.jsjc.gov.cn/wenhua/202208/t20220809_1020802.shtml",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "978cf2fa9f82032e2be996fdaaf2fffbfee1e7bc05968d90c85f995c0d751c6c",
+          "title": "【文艺评论】人人读书-“阅·见彼此” 《老人与海》 ——献给有尊严的灵魂",
+          "url": "https://ysrw.hifa.edu.cn/info/1086/6689.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "1c72f00380f51bf73fa4d8dac7cbc7c28ab0cc73b0b6308d2c2443c76ec075c6",
+          "title": "我读海明威 史宁",
+          "url": "https://www.peopleapp.com/rmharticle/30016742570",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "7b975aa64cd3dfb4539ab9e20755b9ad1f0830f3ed0c1d496d37e80735596e05",
+          "title": "The Old Man And The Sea Is Taut, Tense And Beautifully Conceived",
+          "url": "https://culturedvultures.com/?p=71059",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "68a0a3072ac480aed95dd76576e2858e73be19748b35821f6aacec74e5c2d962",
+          "title": "The Old Man and the Sea",
+          "url": "https://goodreads.com/book/show/17789151",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "ee37ed9133e2110de3cadcee1883876f12a4fdcbeb204d790d48c37e79e04d01",
+          "title": "The Old Man and the Sea Study Guide",
+          "url": "https://gradesaver.com/the-old-man-and-the-sea",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "老人与海 海明威 书评 评论",
+        "The Old Man and the Sea Hemingway book review criticism"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P10-B2",
+      "capture_sha256": "d8891c9589db32695ae86557161127d35a6b7406c6e002741e1b9d01ec100c9f",
+      "P9": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P10": {
+        "candidates": [
+          "W3",
+          "W7",
+          "W8"
+        ],
+        "model": [
+          "W3",
+          "W7",
+          "W8"
+        ],
+        "final": [
+          "W3",
+          "W7",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "f23375692f68ccd7db7148880fa3a41caacce857e654fbc0913cf547c2417471",
+          "title": "加西亚·马尔克斯和《百年孤独》(施声)",
+          "url": "https://www.chinawriter.com.cn/2014/2014-04-25/201495.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "33d03c97df10882f1caa9f360dff1ca6fa24b564cd7315a56be4d100a9e9c8b2",
+          "title": "魔幻與孤獨的史詩——讀加西亞·馬爾克斯《百年孤獨》",
+          "url": "https://big5.china.com.cn/gate/big5/bjtime.china.com.cn/2025-08/18/content_43204707.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "34650cee78603b26fae73116e923c9c54287f6befe60b92141cf6f95881d72e7",
+          "title": "书评《百年孤独》:孤独是诅咒,还是对抗虚无的铠甲?",
+          "url": "http://www.xhgz.org.cn/Home/NaviInfo/f232aabc-46d5-457d-912d-8c40744b552e",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "52023ea8ca94d9593ab75c5487e03a672266b5e542c13681292a5d22edfe0917",
+          "title": "【我正在读的一本书】宣化区纪委监委张书宇:《百年孤独》——知者无畏 勇敢生活",
+          "url": "https://www.zjkjw.gov.cn/www_zjkjw/contents/1007/26106.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "8c80da889a5c5ba025b800bf60351c67d2f5686b364e8c6e6b43c4d595fca504",
+          "title": "【永读经典·检阅人生】在孤独的洪流中看见永恒—— 《百年孤独》",
+          "url": "http://www.yongchang.jcy.gov.cn/info/1003/3650.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "7eeabc58dc8d413dbdf141b89c4f3e09f02ed277f3a966cb83f5ce3de0d21902",
+          "title": "魔幻与现实交织的永恒史诗 —— 解析《百年孤独》的文学密码",
+          "url": "http://bjtime.china.com.cn/2025-08/06/content_43195533.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "b7a6f89effeefcdbf8707e9cceaf7eff48e364b6742eea2938b04b2ef533a50c",
+          "title": "“杏林书香”名师导读之好书推荐第二十八期——《百年孤独》",
+          "url": "https://yxy.hpu.edu.cn/info/10499/87085.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "964a4827ee4c3831f26e9b84ab17335d06c88918fc8b71b5ab0ad3d9b1639b9c",
+          "title": "魔幻与孤独的史诗——读加西亚·马尔克斯《百年孤独》",
+          "url": "http://bjtime.china.com.cn/2025-08/18/content_43204707.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "816e687dbc0f54ac5b83c309fff9d8bad1cd068d394956c8bdea75d97de5580c",
+          "title": "从布恩地亚家族七代人的命运读懂《百年孤独》",
+          "url": "https://paper.people.com.cn/rmlt/html/2023-08/20/content_26018489.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "c1d7badb168b7b1f5e1c1f3242ade66449b88da61191f5b5a8a140cb49f455fd",
+          "title": "读《百年孤独》三重思辨",
+          "url": "https://www.nmkeerqinzuoyizhong.jcy.gov.cn/jcfc/202512/t20251215_7389384.shtml",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "523eda626d71b297bd164bafb5d0589fe4fbdbb0a7f58ac4261ef539485b02f4",
+          "title": "Review: One Hundred Years of Solitude",
+          "url": "https://bluemarblereview.com/review-one-hundred-years-of-solitude/",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "c07adabe1c11cb00149b51210dc782e6b87929093b2f402c28ce55ea83c6468f",
+          "title": "One Hundred Years of Solitude",
+          "url": "https://kindredowl.com/reviews/book_one-hundred-years-of-solitude_1967",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "百年孤独 书评 加西亚·马尔克斯 评述",
+        "One Hundred Years of Solitude García Márquez book review criticism"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P10-B3",
+      "capture_sha256": "44d3dec2c94b3c2d1d5480a47421c45d4b19dea0dd06d56ae3581963a321a9aa",
+      "P9": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P10": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "ad6e33f3a3ca07d6a1f502c2650d908b2844dc1860cdde049274e9b1f436e021",
+          "title": "《乌合之众》读后感",
+          "url": "https://www.htu.edu.cn/zgxy/2017/0626/c9482a99064/page.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "29310006fc5aa911d74da733a3901ad19e35533fbc7ab2bc94671bc865e267d1",
+          "title": "悦享书萃(二十四)湘潭司法行政青年袁琴与你一起分享《乌合之众》",
+          "url": "https://xtsf.xiangtan.gov.cn/15771/19169/content_1289124.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "8376352ce23493a423fc7d243e59fdf91b3a50c5d80081fefd3184655952a02d",
+          "title": "《乌合之众》",
+          "url": "https://lib.huse.edu.cn/engine2/d/34490510/7282807/0/6301129?t=14803252&p=1235625",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "ea2c1e5551dcd99c7aafe79e88a6fd4ba3e0f429706c9177066287faab4a2184",
+          "title": "读《乌合之众》有感",
+          "url": "https://vip.chinawriter.com.cn/member/weifeng168/viewarchives_798982.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "e0c3624062e9490f4f99019a26da3fb7e46e52988b27d9564202e041b244b4b8",
+          "title": "【每周一书】荐读《乌合之众:大众心理研究》及感悟",
+          "url": "https://fy.pejg.gov.cn/article/detail/2026/06/id/9338537.shtml",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "290ba39d4c724d6abf94737198965becc2a63dda77635d043ccf6a04dcf50225",
+          "title": "《乌合之众》读后散记",
+          "url": "http://www.zjrmfy.suzhou.gov.cn/fypage/toContentPage/gzbg/2724",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "e823b7d2b9807d328c642a2f28bfe30e656e9e2eb3f1eaaedfe940c66f172f63",
+          "title": "小法书单丨《乌合之众》:用理性,看待群体心理",
+          "url": "https://dxs.moe.gov.cn/zx/a/xyh_xyh_xbzfdx/211008/1731803.shtml",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "cde488eb80161f5b9f1951b354b0343a4a2da601619e24768fe89442ea2e6cc3",
+          "title": "读《乌合之众》有感",
+          "url": "https://www.xfc.gov.cn/content/2020/09/29/11002721.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "9389a12e1cf1e08b155fe5a66582bb2aa42de903c9c9d7b7fb3527c53be4f399",
+          "title": "什么是“最好”的制度——读《乌合之众》有感",
+          "url": "https://jggw.changzhou.gov.cn/html/jggw/2015/CHLDPLLN_1228/9226.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "bc99c1fe429fcb7ac5395d5e6e2ae4c45e3c81d650cd6208c6e06fe9eb1eecc2",
+          "title": "贵州省图书馆好书推荐《乌合之众》——勒庞",
+          "url": "https://gzstv.cn/a/19d8c4b2a1544872a4b9cd050fff8552",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "89bd354d2155b76c4f01eeab423fe8aeecd7fc4d6329c843bca27da207f304f1",
+          "title": "《乌合之众》读后感:学会独处,保持独立思考",
+          "url": "https://www.5068.com/zw/dhg/558549.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "4211795e8b4f1683694581c289888b18e1f77174a93227d8c8f508a1ee1d4e49",
+          "title": "《乌合之众》读后感100字",
+          "url": "http://www.lzmy123.com/jingdianwenzhang/116301.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "乌合之众 勒庞 书评",
+        "《乌合之众》书评 导读 读后感",
+        "《乌合之众》 豆瓣 评分 评论 短评",
+        "勒庞 乌合之众 学术评论 质疑 精英主义 种族 研究综述"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P10-B4",
+      "capture_sha256": "75a5ab86de8d59168a7bcb05e003d09b6c3d3a556c0c1d62f600561cf0f8999d",
+      "P9": {
+        "candidates": [
+          "W3",
+          "W4",
+          "W5",
+          "W8"
+        ],
+        "model": [
+          "W5",
+          "W3",
+          "W4",
+          "W8"
+        ],
+        "final": [
+          "W5",
+          "W3",
+          "W4",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P10": {
+        "candidates": [
+          "W3",
+          "W4",
+          "W5",
+          "W8"
+        ],
+        "model": [
+          "W5",
+          "W3",
+          "W4",
+          "W8"
+        ],
+        "final": [
+          "W5",
+          "W3",
+          "W4",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "7f2788f1f257ab5873f5a6a0e56eace605132fc69e637579c7144b5a0bea03a4",
+          "title": "《骆驼祥子》与老舍的“实验主义”写作",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0528/c404064-32116053.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "5f3aff77e96c727bd6070dfb603b51deb3bcdff231d2b3830ac57c88764926cd",
+          "title": "《骆驼祥子》:乡土中国的最后回眸",
+          "url": "https://www.chinanews.com/news/2004year/2004-08-03/26/467653.shtml",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "cb6b41815b2dcdd0b6a62edfe0f075eb06db2d0de81d76d241b920306cda45ef",
+          "title": "名著导读《骆驼祥子》:不是所有的人生都能逆袭成功_腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20230214A06T3Q00",
+          "P9": {
+            "eligible": true,
+            "selected": true
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "fe5bcdb43e36bca905013e4c954b651fccdeb24eeb90590703ca12301dbac547",
+          "title": "生命与理想的抉择——读《骆驼祥子》有感",
+          "url": "https://www.shlgbj.gov.cn/zt/blog/view.html?id=1473091",
+          "P9": {
+            "eligible": true,
+            "selected": true
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "f3c6f35703a15aff29d39bb4baa8936ae3efe00862349ca2fb28df8a4d7c1444",
+          "title": "孟庆澍:重读《骆驼祥子》",
+          "url": "https://www.chinawriter.com.cn/n1/2017/1220/c404063-29718934.html",
+          "P9": {
+            "eligible": true,
+            "selected": true
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "cf12f6d979288878b9389ce6c2e29f3085ef703b129f1f941dc085c309211c89",
+          "title": "《骆驼祥子》:在精神史与社会病之间",
+          "url": "https://sdsdwkxb.cnu.edu.cn/gkll/2020n/2021d6q_d42c5c55bed94493a9d317bd5bc85b0b/878149d7af714a32bc6eb71ed2c3b2ce.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "c09bb7282be0b346201ae4c92c61e1d0088f0e40776d0789edcffc99f01a1b06",
+          "title": "论《骆驼祥子》的现实主义——纪念老舍先生80诞辰",
+          "url": "http://www.laoshexue.com/NewsDetail.aspx?ID=765",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "507f41bd9ee37ba977cb9ce4d5c2291d8b324f2b027e62621e17ca4dc124b9d5",
+          "title": "男权下的阴影——读《骆驼祥子》有感",
+          "url": "https://www.nmkeerqinzuoyihou.jcy.gov.cn/jcwy/201710/t20171020_2083145.shtml",
+          "P9": {
+            "eligible": true,
+            "selected": true
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "47445b798e4367d18dffd314f23d7cd77dd6bb21179d44f2571ec2830b4c2aa9",
+          "title": "“志愿”的末路——论《骆驼祥子》",
+          "url": "http://www.laoshexue.com/NewsDetail.aspx?ID=620",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "8d355bb20678123f5c9386cd74306b87fe690f0b5f822c4bebdbf8fe7d311566",
+          "title": "论“启蒙经典”的文学经典性――以《子夜》､《家》和《骆驼祥子》为例",
+          "url": "https://njucml.nju.edu.cn/5b/4d/c22623a351053/page.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "c5f32aa57fd3f0a601d05cad9e72fb9897e76be9d652e42e3c0ae5e7620358f4",
+          "title": "《骆驼祥子》整本书阅读与批判性思维培养:探讨作品对现代社会的启示意义",
+          "url": "https://xueshu.qikan.com.cn/preview/1/325/5853091",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "fc50da6b85617acf82f995c39f5adcad2e853b672fe9f1018e4f21289b699777",
+          "title": "由成长走向毁灭:成长小说视野下的《骆驼祥子》",
+          "url": "https://search.napstic.cn/literature/degree/0620121100173794",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "骆驼祥子 老舍 书评 研究",
+        "《骆驼祥子》评论 论文 学术研究",
+        "骆驼祥子 读后感 书评 虎妞 小福子 女性 解读",
+        "老舍 骆驼祥子 书评 豆瓣 时代文学 经典 评价"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P10-B5",
+      "capture_sha256": "6ae08656ce1104b3eb37571aa08b2c4dcc69be5bec883078abe8195fa6b54599",
+      "P9": {
+        "candidates": [
+          "W2",
+          "W3",
+          "W4",
+          "W10",
+          "W11"
+        ],
+        "model": [
+          "W2",
+          "W3",
+          "W4",
+          "W10"
+        ],
+        "final": [
+          "W2",
+          "W3",
+          "W4",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P10": {
+        "candidates": [
+          "W2",
+          "W3",
+          "W4",
+          "W10",
+          "W11"
+        ],
+        "model": [
+          "W2",
+          "W3",
+          "W4",
+          "W10"
+        ],
+        "final": [
+          "W2",
+          "W3",
+          "W4",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "f96e5ef0be36b318cff3b4ce38a6bf84a0b30db2554494ede71fd4f757e080a6",
+          "title": "活着和活着 ——浅评余华小说《活着》",
+          "url": "https://vip.chinawriter.com.cn/member/83211283geq/viewarchives_706240.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "accb2583307879e485d20644019c036453497d85cecc37357fd83e49ac518e63",
+          "title": "在融合和创新中迈向经典——重读《活着》并论余华的文学史意义",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0325/c404030-31648361.html",
+          "P9": {
+            "eligible": true,
+            "selected": true
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "3890a5773498f5ae26ec60491c727757dfb20af9457bb49efe199bea2d4745bb",
+          "title": "书评《活着》:是命运在炙烤人性 还是人性在淬炼命运的青铜?",
+          "url": "http://xhgz.org.cn/Home/NaviInfo/0c8eb4bc-c95a-46b8-8d4c-9118e062df8c?cavepi=ydn71",
+          "P9": {
+            "eligible": true,
+            "selected": true
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "ab74783e55afc171879f5309945a1b72bd0477d405d1f2f8c1717248d1b50fb2",
+          "title": "读《活着》有感",
+          "url": "https://www.shlgbj.gov.cn/zt/blog/view.html?id=1453827",
+          "P9": {
+            "eligible": true,
+            "selected": true
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "1b1c1515b86fa4a6a5fab98bebfd48db32fff057bd5db3d9f970914ac6120faa",
+          "title": "《活着》,活着(作者:戴智勤)",
+          "url": "https://big5.cctv.com/gate/big5/www.cctv.cn/science/special/C15769/20060822/103508.shtml",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "ab3c1ca028485157f0c32718dd4f71bc627277392dd6e535a0023fbe06f26c68",
+          "title": "以书润心·以行践诺 刘曙楠:于苦难中守望生命—余华《活着》读书分享",
+          "url": "http://www.minle.jcy.gov.cn/info/1008/1419.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "fd9c91213fffc4c70c0eaded94edaef9886d2906ffa8db83379056355559aaa3",
+          "title": "《活着》中的生存哲学",
+          "url": "https://article.xuexi.cn/articles/index.html?art_id=12535869623665757442",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "283db34cded28f147ba1fb88ab5e9ccafefbe8290e99a9bdd7f8fd54ba20b8b9",
+          "title": "第61期:《活着》",
+          "url": "https://lib.haut.edu.cn/info/1309/3776.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "e71c0fa92da3c868fbe7843154f7731246c5456cfe7629f90f42bfb06369de71",
+          "title": "于死的背景中,凝眸生的蕴意 -----余华小说《活着》的创作手法和艺术价值探析",
+          "url": "https://vip.chinawriter.com.cn/member/YYHWQ/viewarchives_364176.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "e0a1cb39ab3d72541ccbfd236f4829b56592487b4538caef999e623e8fcaa115",
+          "title": "点燃生命的烈火——读余华《活着》有感",
+          "url": "http://www.taizhou.com.cn/jiaoju/2024-12/09/content_6961663.htm",
+          "P9": {
+            "eligible": true,
+            "selected": true
+          },
+          "P10": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "dad885e8b96f964f299b7fe72567214fcb694bc739d530184d12978d54d7c644",
+          "title": "《活着》余华-读后感,经典语录,读书笔记-豆瓣评分9.4",
+          "url": "http://www.aodingsy.com/?p=3305",
+          "P9": {
+            "eligible": true,
+            "selected": false
+          },
+          "P10": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "572efe93060c7c97932fa11628b80d1f5b7321daa3f775cdc20fce5bdc496220",
+          "title": "余华9平出租屋内写《活着》,豆瓣9.4分,福贵的苦难你挺过几关?",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=b7f93dd6af26f8d7aa3eafbd",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "余华《活着》书评 评析",
+        "余华 活着 评论 读后感 豆瓣",
+        "余华《活着》研究 论文 叙事 苦难 期刊",
+        "《活着》余华 书评 汪曾祺 王德威 评余华小说集 活着"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P10-B6",
+      "capture_sha256": "b2efe414a164952c2780853a105dd234c4932e30051b78fac14cca175d3f193a",
+      "P9": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P10": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "df860529d4040f2c615606f61c8e8f3bed5721c92bb9fd31c3a189196b1b61a1",
+          "title": "专家谈《红楼梦》:其作者就是曹雪芹",
+          "url": "https://www.cet.com.cn/cms/show-10292563.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "28175ed6b485127a1fe5ec91c0415ebc843ce2c6e1a5fa94efeda9b1397de846",
+          "title": "《紅樓》冷讀,從紅學怪論到虛妄神化:病態情節､藝術瑕疵､續書爭議､詩文評析……從曹雪芹神話到紅學迷霧,重新審視《紅樓夢》的價值､缺陷與被過度神化的經典地位",
+          "url": "https://catalog.sonbook.net/blog/archives/23562",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "70d43d127025b3290b57740eaea541ffb2685b8d093c8956d1fabfb070cea8e6",
+          "title": "【读书品茗】“满纸荒唐言”难道不是“忏悔录”?——《红楼梦》赏析",
+          "url": "https://newsdata.uestc.edu.cn/?Id=72829&n=UestcNews.Front.DocumentV2.ArticlePage",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "e875dc07b601de5aa71d76d556d07de92b24d708359067a714d8de4dd4c56f3f",
+          "title": "文学争鸣也谈《红楼梦》的作者",
+          "url": "https://s.cyol.com/articles/2022-10/25/content_r5Q9NNuM.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "b80f83c1a90fe8ebf28adb05aa0eb0e3202cb016c9c70b10e9d3c6ff14b4ddf8",
+          "title": "寻找红楼人物的诗意空间",
+          "url": "https://epaper.gmw.cn/gmrb/html/2019-01/09/nw.D110000gmrb_20190109_1-16.htm",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "b90830139dcc12b7eddce6114010edafcace69d612eb871d11bbeb081349591c",
+          "title": "寻找红楼人物的诗意空间",
+          "url": "https://m.gmw.cn/baijia/2019-01/09/32321190.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "1e51001dbb90768a8125451df0dfaf1fa19c29e1fb11c3fa5964435fa9291dba",
+          "title": "在师法经典中深刻认知文学价值——以《红楼梦》为例",
+          "url": "https://www.sinoss.net/c/2024-10-16/643269.shtml",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "7b5949f01cd1bf753904172316351b98144bebd60e249f112b4c0804802f5e63",
+          "title": "《红楼梦》悼明?醒醒吧,已经2026年了!",
+          "url": "https://mw.nmg.gov.cn/zt/dzh/202601/t20260126_2853770.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "f455cd3fd04e8f272693199a3a2eba2bcae38925b5701c7b11dae7e4fdfbba25",
+          "title": "曹雪芹研究概述 - 曹雪芹",
+          "url": "https://m.sanzang5.net/redmansion/hongloumenga/72/6076-542.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "6b24fe70f263f0d2700d9e5cb00711c34d9936177e1f42f6b73fba8b26c8d4c8",
+          "title": "隻立千古——《红楼梦》文化展",
+          "url": "https://www.chnmuseum.cn/portals/0/web/zt/20191220hlm/exhibition.html",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "9b10386023f5abf6586dd7f630a8125b0dce423c09f65551b77cf37f8435af50",
+          "title": "《红楼梦》评点研究",
+          "url": "http://read.nlc.cn/allSearch/searchDetail?fid=002971315&indexName=data_408&searchType=&showType=1",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "2dc771e100a06b065eee0316da5e453f81a6fbe9c86b72823c848bd35cbbed72",
+          "title": "《红楼梦》文本正反面的冲突",
+          "url": "https://openir.whu.edu.cn/AchievementDetail/degree_d5fd51bc-fb23-4076-8ba5-def6ae0e2cc1",
+          "P9": {
+            "eligible": false,
+            "selected": false
+          },
+          "P10": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "红楼梦 曹雪芹 书评 研究",
+        "红楼梦 评点 学术论文 导读",
+        "王国维 红楼梦评论 悲剧 哲学 解说",
+        "红楼梦 读后感 书评 豆瓣 文学 评论"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

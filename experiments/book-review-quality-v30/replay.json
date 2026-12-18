@@ -1,0 +1,1418 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P31",
+  "summary": {
+    "batches": 185,
+    "sources": 2203,
+    "returned": {
+      "yes": 1564,
+      "no": 354,
+      "uncertain": 285
+    },
+    "P30": {
+      "proposed_outside": 28,
+      "supplemental_calls": 9,
+      "selected": {
+        "yes": 256,
+        "no": 0,
+        "uncertain": 8
+      },
+      "eligible": {
+        "yes": 548,
+        "no": 0,
+        "uncertain": 18
+      },
+      "requests": 168,
+      "invalid": 0,
+      "unavailable_replay": 49,
+      "duplicate_positions": 4
+    },
+    "P31": {
+      "proposed_outside": 28,
+      "supplemental_calls": 8,
+      "selected": {
+        "yes": 248,
+        "no": 0,
+        "uncertain": 8
+      },
+      "eligible": {
+        "yes": 559,
+        "no": 0,
+        "uncertain": 18
+      },
+      "requests": 171,
+      "invalid": 0,
+      "unavailable_replay": 56,
+      "duplicate_positions": 4
+    },
+    "newly_eligible": {
+      "yes": 11,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 8,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "changed": [
+    {
+      "task": "P30-B1",
+      "capture_sha256": "33c3a0cddff57f8616541ab0731bf9cc3f1a6a9b4bdd8df41a11670147219e42",
+      "P30": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W12"
+        ],
+        "model": [
+          "W6",
+          "W12"
+        ],
+        "final": [
+          "W6",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": []
+      },
+      "P31": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W9",
+          "W12"
+        ],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": null,
+        "outside": []
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "e56d8a162f7911962990bdcb32b64b50eddece8d843f710b9467c0e70d9a50a8",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "2477920ed53295ac587e7c27d1dfe2d6f608ec2dd4e6315f05e395f1ed468e9f",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "0adc54a3a3251d4aa1b329b0156daec0e354405212917a3fb4380f9d70ce4695",
+          "P30": {
+            "eligible": true,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "b837d085c10ea981010bf2490b5c985732bb650dce9e460b718c2393ee102a91",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c9c1f626ae7121fa034e029db07dfdb54839e7abc6946158be8e219407d04453",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "7be72a0e59ad699690ff6c7731d4d6d20069a355ee7d9e4c0fda47ed72f767b2",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "5f2db656b9ebb5c403ecfb1d4db365da93c4704989aa2d36aba5d764a937c8af",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "a9a0fe699ecc08a81368a5c675977d08995b2f5b8e8f4259de7e80e112add2fd",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "e09887b85b5fd7b533be5c77c9c91bd874c86611a861d7bac112ab11687b320c",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "646b53fe85925469dff2886844bd45a59ee67c77bd438cf14a07e5f0888bf3a3",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "360eee13ba23dbb2982ef1ebe3ab5b6f381c9f3ae400a6d8d7d81e5795e4e555",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "df0c2fe20f9907bd6723509156100a47f1eaa343b3c3b3f3c54a9a9849140b94",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ]
+    },
+    {
+      "task": "P30-B2",
+      "capture_sha256": "6053d2ffc21b15b9c65cc414faf9dba066a6cdb43ea0570680c81b2e53feb632",
+      "P30": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": []
+      },
+      "P31": {
+        "candidates": [
+          "W5",
+          "W6",
+          "W10"
+        ],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": null,
+        "outside": []
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "71ff5d43094198a5fcd3fac88678076381b14f2151c3a09acc7e6ba7087b30e4",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "1175b582afbddf90c40be72578abf51b39d277fd30281160a6064aeb3ed8018e",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "04909bb892f82e6d9afd14b383f887dd8615039945bd685e63090a5c1434e47c",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "030e3518b38cc42a95c9b839256bc598747a109498aca7d5c87bc34a56bf7ea6",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "9ae60261c62119263acaccb3d58d6e511ceef5a7a5e0f96bbabfaff7db0ea573",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "917dc1a7d24425fdab9386597151e6f77d173c412a608b4a9857d7f7d98ddcfe",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "8a752e8158c4347a4149309572580d92f18c0c3c3c86c0c12cf98961272c8af0",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "dbdecd129203879dd5df96c85a6c5e5d56bed87e2cb9668d4ebb7a067a4a7d5b",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "69b27bdea06697f78a8cc164c8b209dffc83e24c7bea2244cf68a935210eee21",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "bb46756e09faba733ac1b2e23ec1d19299e72e443879f0d82e6e388e6600624b",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "6208b56c52e08d53a1e53f1a50fa909d094ec274ec46bd0c666314e46107fa9c",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "a61c96ee2ac87d9154b46ca5a66fd8ab5f55457e5a0dcfda67a7c9c426ea9546",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ]
+    },
+    {
+      "task": "P30-B3",
+      "capture_sha256": "5f79591e602d83920c8af79dbe799083e2bac603679ce4361531ce61ffc989ac",
+      "P30": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": []
+      },
+      "P31": {
+        "candidates": [
+          "W3",
+          "W9"
+        ],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": null,
+        "outside": []
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "3531d51c5bfee59704893af7c8afdabcf44ebd8789e63509549914ac56ac26ee",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "1ca522fcc03d2d4e85a7debd45624f8e1fda3338dd3717662a4d4197e338a489",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "5b078549316a8a6b04aaf00bc864d385ff6baff95a9e06ef6a79cf7e9bc968b3",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "2120dc9fd44e5f3d50403c69eca1d6ba6cf9882917a2822241215a9b42f5adec",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "4cb33b6b7f049766ffa6428dd9828238272741e238ce5de2453b14ede1dd4315",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "1a27cf9d65f103f097a15dff8fc1cebb56a24c0289d0b5a0b6a33b064ecaf34b",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "4ae3e2ff2097e3ca5962996612fea831afc04d7ef2484b444530f84bce4b20fb",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "af8719a61463e91e9555b4ac985227f6527063abf5eef2a76ee3805da206665c",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "c12e6334f83371ae68548f14f17acb17a9fccf9ca05cde3a3afab1cfea769ace",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "a42ba2b52ad27a21821968566b7e9503aad461f4a9ac59720cb690ae8db21921",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "e8a5371cfff29ca79d682dd6ac537c7dfad35759dd4a2f239ec030d9aaf0ce06",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "069f1337ed9f89d9a3778ce6fa857056e9935b671ff638ffa2dc3a17bf0d8a0b",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ]
+    },
+    {
+      "task": "P30-B4",
+      "capture_sha256": "31b40f48cf03358025d6e9bf50cd92755a901c665e76281dff66e6bc2e174173",
+      "P30": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": []
+      },
+      "P31": {
+        "candidates": [
+          "W5",
+          "W8"
+        ],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": null,
+        "outside": []
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "fb911d30c8b40219bc90323ec811e7006c52377c0bae76b929b99481432762e5",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "a7aca0568f558ca56b3738e83b7b41734609f888363976c79e5fa62f5c2e4b27",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "396612ce0b74597dc014624b973e3f2c2b8a3a42e13b46fccb6ce4ce21356d27",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "75dd8f8d1e2edfec28503af70b016852e0437fc620e53bb07ca3af9cb4c468a6",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "d74e607d38eba17c0b2c1cbf0d3e6cd5dc39c92b7c9369eac03bc2dec6bd73ca",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "9547df2ff7a12bc47b12d8f0e1d16881beabb2b45c609ead4213e11d3e9886d0",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "a172a0f4d998f40146a6882c71a723af7efe58ab485d6b5fd3c7c4a16a722bdb",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "e213dc75aabc3a7118686fc96ff3587e1361fa58b527880293bc281d2289a11d",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "49d6df2d778150016491376241122a8acca1d9046f39bbbe0349c43335191211",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "932b79a58860e1e04fe273d20ca479ca5b3c633b96c7523bac34ae5b7256d409",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "7461e35a86b57bc8e053dd588489235dd1a55f71f6ce0156498354d76d5bcc60",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "4a50f6c02de0521e45ae4a13729fc38aba36b470b4c5d24cd715128fcb1e0ed5",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ]
+    },
+    {
+      "task": "P30-B6",
+      "capture_sha256": "4014f66499da792245df7e376ec4f29b355d20f228085e1317198edceed7b415",
+      "P30": {
+        "candidates": [
+          "W5",
+          "W10"
+        ],
+        "model": [
+          "W10",
+          "W5"
+        ],
+        "final": [
+          "W10",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "7d83ff4434d40d3421dd93edd20e6855c064132e7b3a91474f7f04c1bd21fe34",
+          "candidates": [
+            "W10"
+          ],
+          "model": [
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": {
+          "digest": "6a46806919135e89ce49a587322fb5c60e06fa7449774ac35b12b9171abcba31",
+          "candidates": [
+            "W5"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        }
+      },
+      "P31": {
+        "candidates": [
+          "W5",
+          "W7",
+          "W10"
+        ],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": null,
+        "outside": []
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "097fbd97bffef7e7e4456e68a5369941ba62073677100d22e8e8d4dec6672ab8",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "9bd07849ebc78dcb6d4e9004f7eabda1ebe6c1443e90a659c222757940fe2c56",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "28409a784fe78a1111ae56f851e40238dd80053bebdcdf71878f826c18a09162",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "1273d4ac311d395b912a2b96873f6a9eae2ccdc97c0e189efca9201da3e18963",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c946cfec0a38dc4db841d4fc9e2039f2ab3bcf322daff44a8a83ca625e64a500",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "e4cb5892ab27fffad7d6d914a9532629cd0eb25976b0e1664a50e1d4715c6669",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "17bbe7833b6e75d90b07794d76b788756e9f43414804bb13ae8ca238d1d9a8d2",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "78b139f9b7e6a6724ccd9c1e8722515232a3fa269414de6c42d3a248d1fb9644",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "eb6350264a8afb307f85637dbeda5e3f88ca0c8ea469c96bac9a1dd9d25a497f",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "f272966b8b9189ef9895ca1c286a67688c84825bafaac17237fd24ced39c0987",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "d9b9f9d60308b191a3bc8ce6d54947348529ddd253f8ba0c7eb5ac26d83ef73c",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "b568e27a3ff14848534d02e596409f0c9c9e00d95e3878438432e4f168e7ae3d",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ]
+    },
+    {
+      "task": "P30-B7",
+      "capture_sha256": "9f0d9849929020f4c074a7962bb3b92a18aad21b5b286dd4d97bbfa71ea772a0",
+      "P30": {
+        "candidates": [
+          "W6",
+          "W7",
+          "W9"
+        ],
+        "model": [
+          "W7",
+          "W6"
+        ],
+        "final": [
+          "W7",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": []
+      },
+      "P31": {
+        "candidates": [
+          "W6",
+          "W7",
+          "W8",
+          "W9"
+        ],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": null,
+        "outside": []
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "31d09b2c23542192ac41b9491a4142d5de58ec0ee2a3cca65707aa252ce57646",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "4685a7a4f648c112952acaac71f081219732279cdb191ef42f503e1e13832fc7",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "8616e31ac8709ede4615a78ff3e8088c53b4026513dafde8d4fc640daa56dda4",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "e84213026b1407f3fceb6b56d8a8abf6651447fc004d1d6578bf48bcc5fc653c",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "dc99bb214f25d62d0c41c80f1a0f82e607ad7f72adf2c8d00d0c475a02827c54",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "4da0de29e1e4da6781f345cb4d088fb5483455e79b241a58edb624489877c23d",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "aa26e5d7181afe44fb86a64dcf92f25da3bdce17b32ac8ced83551ce5f0fef2f",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "d08d0a93d7769f30d5a2d9cf3308cb3647c77dcd4792b1df1f006b9afcc6047e",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "8a44e9328f4aa60f4586d75a0c4c4f8fa29108aa47385a3454e532103b251b6d",
+          "P30": {
+            "eligible": true,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "34de2e8032454fa72ea8b8edd5eba7bb4a2f1030378ae3c37651fa3a4b384fa1",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "128c42103fd301a388bfdedeecb78e12bb6e52a7bf3656f9127161be368923d2",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "1c07182d298270946783abf83f2b9f76e72e5abd7ffc1f7acfaef35fd46d2449",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ]
+    },
+    {
+      "task": "P30-B8",
+      "capture_sha256": "7115ebdc812f8a6c081ea8812c64aac2df040e89a92e7670d0d0ac616c88f53b",
+      "P30": {
+        "candidates": [
+          "W5",
+          "W6"
+        ],
+        "model": [
+          "W5",
+          "W6"
+        ],
+        "final": [
+          "W5",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": []
+      },
+      "P31": {
+        "candidates": [
+          "W5",
+          "W6",
+          "W7"
+        ],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": null,
+        "outside": []
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "e491c9cb2908872caa5eed33f3d6417abca663fef368696e9159f5d3fd4aad78",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "b271137b67353fa33fdcdc0b23a877d8364c53e7b76d6db9bd33d568bc0edead",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "7ff8c76cdffdee7db9b8373441f40735c8f50d029d263041a1e4ac00b6f326ba",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "e9a43d2708b409c70a41ff1d0e450dbf2bcec69dd4a47327adf693a88e5c07f9",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "011d52695229efd2e43800da3aade7d7ddcc34821db76e16a9f6a86056eb6fbc",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "24abe4b33845c2759df2545b66107585dfef0a10fda73adf56c5c9219abfe3f0",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "12fc6f22489cf8676455e3bf9c6d2892dbbd253f9cdca398ec23fe9e68d4361f",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "47658a63a826de15208c752c640f4cbd72d131729af2068c9fdeabcc266f0752",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "cbfb8549b7202832ab7a60477441968649e70809537e51fecc40aa7769c159bb",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "6aa86d565b94903b13d383384979b565487fa65b4b69c39fedc9a104e1c5b71f",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "05b20f37268e6df182c89e9ca1cfcef22baf6da02787c1ab35a8e53c9ca552d5",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "5a243ecf14988b7ea3840c740026597acada8523c17acdfea6a882585d128073",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ]
+    }
+  ]
+}

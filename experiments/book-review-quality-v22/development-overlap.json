@@ -1,0 +1,65 @@
+[
+  {
+    "task": "P22-B3",
+    "matched": [
+      "W4",
+      "W3"
+    ],
+    "ids": [
+      "W4",
+      "W3"
+    ],
+    "pairs": [
+      {
+        "a": "W4",
+        "b": "W3",
+        "left": 4849,
+        "right": 5052,
+        "common": 4333
+      }
+    ],
+    "distinct": 1
+  },
+  {
+    "task": "P22-B5",
+    "matched": [
+      "W8"
+    ],
+    "ids": [
+      "W8"
+    ],
+    "pairs": [],
+    "distinct": 1
+  },
+  {
+    "task": "P22-B2",
+    "matched": [
+      "W2",
+      "W8"
+    ],
+    "ids": [
+      "W8"
+    ],
+    "pairs": [
+      {
+        "a": "W2",
+        "b": "W8",
+        "left": 2569,
+        "right": 536,
+        "common": 0
+      }
+    ],
+    "distinct": 1
+  },
+  {
+    "task": "P22-B4",
+    "matched": [
+      "W4"
+    ],
+    "ids": [
+      "W4"
+    ],
+    "pairs": [],
+    "distinct": 1
+  }
+]
