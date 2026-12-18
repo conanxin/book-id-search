@@ -1,0 +1,2140 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P36",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 59,
+      "no": 23,
+      "uncertain": 14
+    },
+    "P35": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 15,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 6,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P36": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 15,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 6,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P36-B1",
+      "capture_sha256": "b0693e9c18d7ef3f3bba94c303eab7de1653548241e47942df9680e3f03ae477",
+      "P35": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "634f0e35b3339774ae472ba10f48eb4a14206bd615051230b3c462b69b97f574",
+          "candidates": [
+            "W5"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P36": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "634f0e35b3339774ae472ba10f48eb4a14206bd615051230b3c462b69b97f574",
+          "candidates": [
+            "W5"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "5ff2b5ab9a2edce430a7bceeb326be64f3ee02d73a346e7aa6410303de5027c5",
+          "title": "Adventures of Huckleberry Finn",
+          "url": "https://www.britannica.com/topic/Adventures-of-Huckleberry-Finn-novel-by-Twain",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "bdae639a1bc3830968ee66711fbd9399f9490e91e362b6a8c728f3a053d9e3f3",
+          "title": "Mark Twain publishes “The Adventures of Huckleberry Finn”",
+          "url": "https://www.history.com/this-day-in-history/february-18/twain-publishes-the-adventures-of-huckleberry-finn",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "e0cbd24f288ef56349af7ad91b7bf07378066e156c3b6f25af5f7b83c996e5f8",
+          "title": "學達書庫 名人傳記 馬克·吐溫 上頁 下頁",
+          "url": "http://www.xuoda.com/zj/wgmr/mktw/20.htm",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "976e374bd2d7078ce0a531ff9a812e4ed287ac4a167475a71730e2c32781a180",
+          "title": "A Review of Bewilderness by Karen Tucker",
+          "url": "https://waxwingmag.org/items/issue25/58_Campbell-A-Review-of-Bewilderness.php",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "193c2a703c8bd44162234b6d50d294628e698247a3e4983c866fe8d4e5009d4d",
+          "title": "“教养决定一切” ——《傻瓜威尔逊》中的种族观研究",
+          "url": "http://foreignliterature.cass.cn/wxgh/wxgh_7/202002/t20200205_5793533.html",
+          "P35": {
+            "eligible": true,
+            "selected": true
+          },
+          "P36": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "3929c87120660f25a8b4c3f595452edc7e1310e5d4c15c677f215b43fdd311bf",
+          "title": "La tragedia di Pudd’nhead Wilson",
+          "url": "https://read.libraryofalexandria.com/it/read/top3500-01389/1?with=zh-CN",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "8de0b220ae6223d56bdd24d2a248d51610dbe59dcb7bb60cf6a301cd8afc37d5",
+          "title": "傻子旅行记 - 马克·吐温",
+          "url": "https://www.dushubiji-yutori.com/2026/08/wugu-zhe-zai-guowai-make-tuwen.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "9f4db29dd91f86f6029bdf25b60f1a55d4e075cf2683727a7f8e958d83a60079",
+          "title": "讽刺奴/隶制的长篇小说",
+          "url": "https://baike.baidu.com/planet/issue?issueId=9965109",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "87ceacac66fe456e8b8ac879fc123acac373840dc55c4d7f28eea948bb55c7f5",
+          "title": "傻瓜威尔逊:掉包婴儿的惊天骗局",
+          "url": "https://wapbaike.baidu.com/view/2060265.htm",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "863e6a5beabdbc45b3f3b9418874b091b9e72f8687f35894b44978e91f7874f8",
+          "title": "《傻瓜威尔逊》摘要",
+          "url": "https://libraryofalexandria.com/apps/loa/zh-CN/summary/%E5%82%BB%E7%93%9C%E5%A8%81%E5%B0%94%E9%80%8A",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "b6b0da3735a008f53cd814f850cf0856371b21b26636448fd043bfad1f8504b6",
+          "title": "The Man That Corrupted Hadleyburg (1899)",
+          "url": "https://pkcantexplain.blogspot.com/2017/01/the-man-that-corrupted-hadleyburg-1899.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "9a91191232629e42d852c240d2b87ad3e8148892279afd800e8df93e3ad77068",
+          "title": "The Celebrated Jumping Frog of Calaveras County and Other Stories by Mark Twain",
+          "url": "https://fiddlrts.blogspot.com/2017/03/the-celebrated-jumping-frog-of.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P35": "selected",
+        "P36": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "傻瓜威尔逊 马克·吐温 书评",
+        "Wilson Hilbig Twain book review \"The Man That Corrupted Hadleyburg\"",
+        "\"Pudd'nhead Wilson\" 读书笔记 评价 换婴 种族 马克吐温 中文书评",
+        "\"The Tragedy of Pudd'nhead Wilson\" review scholarship race miscegenation criticism",
+        "傻瓜威尔逊 吐温 中文书评 读后感 豆瓣 短评"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P36-B2",
+      "capture_sha256": "4f092e7437218aa51ef92ea91259e70091c446188737a09c1e9e3740fe8b51fa",
+      "P35": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "d9de786f55a7c8289e613e4bb3e0e7aed0dc48767f963f9b8cbacf52a00e6058",
+          "candidates": [
+            "W5"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P36": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "d9de786f55a7c8289e613e4bb3e0e7aed0dc48767f963f9b8cbacf52a00e6058",
+          "candidates": [
+            "W5"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "33ed7f9f87913dc423643cc409f3ce788faf1dcd0d0172df70cc9f471f947c30",
+          "title": "《狐》【价格 目录 书评 正版】_中图网(原中国图书网)",
+          "url": "https://m.bookschina.com/582536.htm",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "e8ea745b91814e4eadad02956423f2018d72de83f8b0854ccd7c091e3073fe73",
+          "title": "狐",
+          "url": "https://yd.qq.com/web/bookDetail/2b232090811e1b34dg015373",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "c28bb0351c5c69c889f9c2feab6f0e1896645358145365ca060c4464357a04d2",
+          "title": "英格兰,我的英格兰",
+          "url": "https://www.book345.com/detail/9787542634726-%E8%8B%B1%E6%A0%BC%E5%85%B0-%E6%88%91%E7%9A%84%E8%8B%B1%E6%A0%BC%E5%85%B0",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "4aec27164bcbc6be004691ea0b6199aa2d229d032a9c599d2fcef4495ef01690",
+          "title": "狐狸 The Fox",
+          "url": "https://iyc.unipus.cn/book/detail/261",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "d075a9a2511e93f4fd95b79b0d39aafb1cb22913fa57039106c6ad0e1afd739b",
+          "title": "从生态女性主义视角解读《狐》",
+          "url": "https://www.fx361.com/page/2009/0429/29348485.shtml",
+          "P35": {
+            "eligible": true,
+            "selected": true
+          },
+          "P36": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "7f291fcaab47057c751ad729fa3fb1fb21db25e6502510485e62bf6391ed3d70",
+          "title": "狐",
+          "url": "https://www.book345.com/detail/9787533914950-%E7%8B%90",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "a4651189c55a2341d695f12222faea53232287d82977f7eb235213b19097e06a",
+          "title": "女性主义视角",
+          "url": "https://www.360wenmi.com/f/cnkey2c0cfz8.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "566ddbf6058de19ae71acbbacbd910ba3655279a6e4e3a54a5cf49f9b574c485",
+          "title": "文学､战争与大流感",
+          "url": "https://wyb.chinawriter.com.cn/Pad/content/202202/14/content63623.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "cf24b86ecb8c362491021dd900622d49ad4eecac0af0ed914c2ceb159eac5595",
+          "title": "狐",
+          "url": "https://share.readmoo.com/book/271722",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "918f3637a9c29e55f7982d17db6a91b34339b5caba4dd7f67fd6e1a0a90128a9",
+          "title": "【作家专栏】车向斌 评论:野性的呼唤与文明的困境:劳伦斯中篇小说《狐》中的欲望､权力与性别重构",
+          "url": "https://www.sunease.net/news/show_4250541.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "7cd9b5817249e0fecf1dd5aac3576c93bcdaf05f3c32ff68cea2880cb44243ab",
+          "title": "Tracking Lawrence's Fox: an Account of its Composition, Evolution, and Publicati",
+          "url": "https://xtf.lib.virginia.edu/xtf/view?docId=StudiesInBiblio/uvaBook/tei/sibv033.xml;chunk.id=vol033.12;toc.id=;brand=default",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "c8c2b7f105604b544adb44fecefcca5cbb7658bfb7249d3d692a43404cc97ad2",
+          "title": "Critiquing Post-War Social Anxieties and “apotheosis” in D. H. Lawrence’s “The F",
+          "url": "https://novelinsights.in/critiquing-post-war-social-anxieties-and--apotheosis--in-d.-h.-lawrence-s--the-fox-.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P35": "selected",
+        "P36": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "戴维·赫伯特·劳伦斯 狐 书评",
+        "D.H. Lawrence \"The Fox\" novel review criticism",
+        "《狐》 劳伦斯 中篇小说 解读 论文 玛奇 班福德",
+        "D.H. Lawrence The Fox novella analysis essay feminist criticism Banford March"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P36-B3",
+      "capture_sha256": "941500f3a06d98f781dc275bec7747700a322ddb1e3513c68d26e2d17be47fa0",
+      "P35": {
+        "candidates": [
+          "W1",
+          "W10",
+          "W12"
+        ],
+        "model": [
+          "W1"
+        ],
+        "final": [
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "c710db994d948a86383d6b117bc7ea7244e401cba5575a33541139dc80306123",
+          "candidates": [
+            "W1",
+            "W10",
+            "W12"
+          ],
+          "model": [
+            "W1"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P36": {
+        "candidates": [
+          "W1",
+          "W10",
+          "W12"
+        ],
+        "model": [
+          "W1"
+        ],
+        "final": [
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "c710db994d948a86383d6b117bc7ea7244e401cba5575a33541139dc80306123",
+          "candidates": [
+            "W1",
+            "W10",
+            "W12"
+          ],
+          "model": [
+            "W1"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "0341ce9a80f18a0b162bfdd7388f0364248924bc29cf32a698e22b42a8dc6bc3",
+          "title": "[科普中国]-向死而生——评黑塞《玻璃球游戏》",
+          "url": "https://www.kepuchina.cn/article/articleinfo?business_type=100&ar_id=263140",
+          "P35": {
+            "eligible": true,
+            "selected": true
+          },
+          "P36": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "c1354f1fb91bd12b53e36fa351d5bd9af2245f88344afac4649cc4ae1b55550e",
+          "title": "黑塞传记作者:他追求自由又渴望秩序",
+          "url": "https://www.chinawriter.com.cn/n1/2017/0612/c404091-29333252.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "862c4eaee08d6d707099415e1fc33052f2b462e211f45664e12c3433c630c9c3",
+          "title": "你绝不能错过的一本神作",
+          "url": "https://pd.qq.com/g/060723gn9i/post/B_653f0666842901001441152197261530360X60",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "5258f94ac7f38f1f3389c9e67d48d67ba50e872a79696bd28a12b04920cb1552",
+          "title": "好书推荐:《玻璃球游戏》 作者:赫尔曼·黑塞",
+          "url": "https://tsg.lcat.edu.cn/info/1082/2532.htm",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "5eb9706a6bda7d03d8901d5bd19303347094009955025eb8938afc048a600a3a",
+          "title": "贵州省图书馆好书推荐《玻璃球游戏》——赫尔曼·黑塞",
+          "url": "https://movement.gzstv.com/news/detail/Hd7N02/",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "49c0af0015b8479a35e1c1ec75573b43e373a636cfa79522502fca101cb65a27",
+          "title": "夜读 理想主义的精神乐园",
+          "url": "https://www.toutiao.com/article/6924625027476341255",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "cc4332f722c3f82325051545dd788704990ec524a54d6b8f18ce56a04a584b90",
+          "title": "愿精神之树常青",
+          "url": "https://www.peopleapp.com/rmharticle/30015662037",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "a243b15abee4658a081aef288c6bab1116dd77a2968e5377459f10ebb1473afc",
+          "title": "推荐书目:《玻璃球游戏》",
+          "url": "https://xcb.zufe.edu.cn/info/1076/15131.htm",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "c7f56adc2d076a44e6361f5d0818607cce39f725cb0a85bfce6c0ba4b439624f",
+          "title": "玻璃球游戏",
+          "url": "https://zzht.me/the-glass-bead-game.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "1d56c073a2e8ca0302fab689bd6e3e811a175d84154d02d831ec4f65a6c6b38a",
+          "title": "向死而生——评黑塞《玻璃球游戏》",
+          "url": "https://kepuchina.cn/more/202011/t20201119_2843200.shtml",
+          "P35": {
+            "eligible": true,
+            "selected": false
+          },
+          "P36": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "b71499947d83daf76982625ee2d77e3f0a87905c6303ebbf726e136032f28050",
+          "title": "这本书真的封神读完久久无法平静 《玻璃球游戏》",
+          "url": "https://pd.qq.com/g/060723gn9i/post/B_b5970666451f0e001441152197261530360X60",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "2564617b667c0b1deb9eddbfa0c9249c7153ee4ec75fbcf9ff5578b0ecf14e36",
+          "title": "《玻璃球游戏》赫尔曼·黑塞-读后感,经典语录,读书笔记-豆瓣评分9.0",
+          "url": "http://www.aodingsy.com/?p=2511",
+          "P35": {
+            "eligible": true,
+            "selected": false
+          },
+          "P36": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W12"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P35": "selected",
+        "P36": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《玻璃球游戏》赫尔曼·黑塞 书评",
+        "黑塞 玻璃球游戏 读后感 评论 魔剧院",
+        "The Glass Bead Game Hesse review analysis scholarly \"Das Glasperlenspiel\" criticism",
+        "《玻璃球游戏》张佩芬 译本 评介 论文 研究 主题 乌托邦 学术"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P36-B4",
+      "capture_sha256": "ab1909b71236335c35b6fc721c26b967bd59e08326727c821b5d995cfe56d8ef",
+      "P35": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P36": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "8e7ed9924910cf346c5cc4979c7a5d000a77fb1f3a7fc33dc5780badfec0ce08",
+          "title": "洋葱牛排胜过爱情",
+          "url": "https://wap.xinmin.cn/content/31362539.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "2b58d2c395301c0400b392d19d1b980ec7c5db6b1bdeb4fdeaea6504c802cc11",
+          "title": "《剧院风情》:在“存在”与“虚无”的更迭中坚守自我的现实意义",
+          "url": "https://www.toutiao.com/article/6800890121278194189/",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "a592223b7fa62f63098b0977767c0802f4151e3b0dda80765df4c83fbc627d83",
+          "title": "剧院风情",
+          "url": "https://www.book345.com/detail/9787305053245-%E5%89%A7%E9%99%A2%E9%A3%8E%E6%83%85",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "20521011af72898e7a86477a3382e92491dbfc438b15d1b0c5ab58a9114a54b0",
+          "title": "一口气读完了《剧院风情》｡实在是精彩!之前还说毛姆是二流作家,现在感觉毛姆叉着腰,骄傲的说:“就我这个二流中的第一名,你们也是望尘莫及!”毛姆太懂爱情,太懂女人",
+          "url": "http://www.sina.cn/news/detail/5179602383145422.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0edbf444166a3807841d36140f2d3fb93b72abff4ab82b2cd611e97d9f9c7fac",
+          "title": "剧院风情(毛姆文集)",
+          "url": "https://comment.dangdang.com/comment/detail/1/23907280/336622169",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "6bfd608ae74a55f119abab7563373c4705f6c91b51ff1a677063c4738898b90f",
+          "title": "剧院风情(毛姆文集)",
+          "url": "https://comment.dangdang.com/comment/detail/1/23907280/336622165",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "2f5e5b58ecbe17d6c6968f55a58070ffb8dbc89a9883cf6651144b9951ecf06d",
+          "title": "剧院风情",
+          "url": "https://www.book345.com/detail/9787532770700-%E5%89%A7%E9%99%A2%E9%A3%8E%E6%83%85",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "852475c4ae97cb7b173c8c9db559fae2f40d21c0b15ac75d33c308d67445df96",
+          "title": "剧院风情(毛姆文集)",
+          "url": "https://comment.dangdang.com/comment/detail/1/23907280/336622168",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "85245a4a7fbfc44ec90d573ba272e3e7f69872bdf2a16dcbb6f8f7eb6fab62a5",
+          "title": "剧院风情",
+          "url": "https://ireader.com.cn/index.php?bid=11126700&ca=bookdetail.index",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "94c9e0febbae3275bd970ae8c5c6822bcb17203bcf7ae131e54b4a7bca55731c",
+          "title": "情感洋葱牛排胜过爱情",
+          "url": "https://www.toutiao.com/article/6532251216154460676/",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "80215045d2e57aff38701a52d3f514719df837940740a6d1b41af3c35801ba7d",
+          "title": "Book Review: Theatre by Somerset Maugham",
+          "url": "http://melmoth.co/2014/10/03/book-review-theatre-by-somerset-maugham",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "0ef8ad0df56a77058d8d4dc2066f32692df4f8fb1b9ff69640dbb11bd43c412f",
+          "title": "“Theatre” by W. Somerset Maugham",
+          "url": "http://willwont.blogspot.com/2007/12/theatre-by-w-somerset-maugham.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P35": "no_candidates",
+        "P36": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "剧院风情 毛姆 书评",
+        "The Theatre: A Novel Somerset Maugham review",
+        "毛姆 剧院风情 读后感 豆瓣 书评 短评",
+        "\"Theatre\" Maugham 1937 New York Times review \"a fine novel\""
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P36-B5",
+      "capture_sha256": "d70996be91beba1c81a2b469e2531d74ad01a839011eeb0081876edf412a8f93",
+      "P35": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P36": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "309a61e1a7574db75829b290bfafa65c94e653d242567e2eb82fe16b002a5b46",
+          "title": "光明日报:鲁迅集外文的收集整理及编辑断想",
+          "url": "https://news.nankai.edu.cn/mtnk/system/2026/10/29/030075066.shtml",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "4528996debf7f73b9e973676c75a53682c877b0f6d4b1cae6cc1a50e902ca11c",
+          "title": "鲁迅自编文集20:集外集",
+          "url": "https://baike.baidu.com/item/%E9%B2%81%E8%BF%85%E8%87%AA%E7%BC%96%E6%96%87%E9%9B%8620%EF%BC%9A%E9%9B%86%E5%A4%96%E9%9B%86/16347489",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "7244b8b6c994f012e67e8ceae1323248f26874dd7c838258ed03936d37845423",
+          "title": "鲁迅集外文的收集整理及编辑断想——写在《鲁迅集外文全集》出版之际",
+          "url": "https://news.gmw.cn/2026-10/24/content_39063357.htm",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "c3d1cd76abfbd0054553bc726b6976af0248a90eff1691094a95500952e457b2",
+          "title": "鲁迅在艰险环境中留下丰厚文化遗产,无异于人间奇迹",
+          "url": "https://www.81.cn/yd_208600/16495904.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "7018e4e9283efbfd051ec679054ef917c0430cafa388da904d5667e0d18705d2",
+          "title": "鲁迅自编文集20:集外集",
+          "url": "https://baike.baidu.com/planet/issue?issueId=9774895",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "82e19c0cb90a10f5b4bd698bd487178dd04c3af93ae2693785c04fb99a1f3677",
+          "title": "集外集/魯迅自編文集",
+          "url": "https://tl.zxhsd.com/kgsm/ts/big5/2026/07/02/6890422.shtml",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "43b1251343133f5e85905629efb84d0c234b3a2c52e97fb6138ef2ccc7ce72c0",
+          "title": "集外集:鲁迅作品单行本",
+          "url": "https://baike.baidu.com/item/%E9%9B%86%E5%A4%96%E9%9B%86%EF%BC%9A%E9%B2%81%E8%BF%85%E4%BD%9C%E5%93%81%E5%8D%95%E8%A1%8C%E6%9C%AC/61072265",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "0513c8a9360b1d615eca2c9920d7d98ed4ba447f4b95f6084a9c334fd9d21914",
+          "title": "集外集",
+          "url": "https://baike.baidu.com/item/%E9%9B%86%E5%A4%96%E9%9B%86/61394810",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "c695adc7f1b3f5e288f36d3c55b7cca8c1e46c92303260c73231aaa6d122d3a4",
+          "title": "刘运峰:鲁迅集外文的收集整理及编辑断想——写在《鲁迅集外文全集》出版之际",
+          "url": "https://www.aisixiang.com/data/184613.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "fa33356160bd77ad9d2540140a902f0e2b5bb631d76f6ad20f243beb0f08dbac",
+          "title": "集外集",
+          "url": "https://baike.baidu.com/item/%E9%9B%86%E5%A4%96%E9%9B%86/64998897",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "843df4a26942d50e2c4ea50f6d30b8bb6177a77bde564dce828adf423b039b30",
+          "title": "集外集 - 鲁迅作品 免费编辑 修改义项名",
+          "url": "https://baike.so.com/doc/3814073.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "54610dca0075df9ae43a9e32798b39dc900ca191ac620160fe8d0d63691f591f",
+          "title": "鲁迅自编文集20:集外集 免费编辑 添加义项名",
+          "url": "https://baike.so.com/doc/26117956-27311318.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P35": "no_candidates",
+        "P36": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "鲁迅 集外集 书评 研究",
+        "《集外集》 鲁迅 评介 论文",
+        "《集外集》 鲁迅 1935 初版 研究 论文 考释 版本",
+        "读《集外集》 鲁迅 书评 读后感"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P36-B6",
+      "capture_sha256": "edbbf4e2b316729096aa94af14b959144d4e92344665bf595b768f2ceb319007",
+      "P35": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W4",
+          "W6",
+          "W7",
+          "W8",
+          "W12"
+        ],
+        "model": [
+          "W8",
+          "W12",
+          "W4",
+          "W7"
+        ],
+        "final": [
+          "W8",
+          "W12",
+          "W4",
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "371b76298818a61e35fc0dc8cbea3c59e15f70d72ef5bc0728c83d348b51fa25",
+          "candidates": [
+            "W1",
+            "W2",
+            "W4",
+            "W6",
+            "W7",
+            "W8",
+            "W12"
+          ],
+          "model": [
+            "W8",
+            "W12",
+            "W4",
+            "W7"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P36": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W4",
+          "W6",
+          "W7",
+          "W8",
+          "W12"
+        ],
+        "model": [
+          "W8",
+          "W12",
+          "W4",
+          "W7"
+        ],
+        "final": [
+          "W8",
+          "W12",
+          "W4",
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "371b76298818a61e35fc0dc8cbea3c59e15f70d72ef5bc0728c83d348b51fa25",
+          "candidates": [
+            "W1",
+            "W2",
+            "W4",
+            "W6",
+            "W7",
+            "W8",
+            "W12"
+          ],
+          "model": [
+            "W8",
+            "W12",
+            "W4",
+            "W7"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "da2428ed24119523c6d67333f47f318acd21c4c6c58acf3d063c8ea99cdee343",
+          "title": "莫言《白狗秋千架》解读",
+          "url": "https://m.ruiwen.com/wenxue/moyan/205338.html",
+          "P35": {
+            "eligible": true,
+            "selected": false
+          },
+          "P36": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "aedb6fc3f76e6b012ea1d44172b1cb273fc091fdbdfd79a1a26f8792cc906d4d",
+          "title": "#以书之名# 命运与乡土的悲歌——读《白狗秋千架》有感",
+          "url": "https://m.toutiao.com/a1830930420563980/",
+          "P35": {
+            "eligible": true,
+            "selected": false
+          },
+          "P36": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "2f15468a4058265f7eacc9ade70f8b932eec67b80d78a5d3700e84642925aeb6",
+          "title": "白狗鞦韆架",
+          "url": "http://www.jendow.com.tw/wiki/%E7%99%BD%E7%8B%97%E9%9E%A6%E9%9F%86%E6%9E%B6",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "f0e9ef30497cfba0754d7446db44bda60483b82b1094f8f184f210cc957666ca",
+          "title": "莫言短篇小说《白狗秋千架》以凝练的乡土叙事,书写底层人物的命运悲剧,兼具文学形式美感与深刻的人文内涵｡作品以乡村女性暖的人生变故为核心,依托精巧的叙事结构与厚重",
+          "url": "https://www.toutiao.com/a1864717070154752?channel=",
+          "P35": {
+            "eligible": true,
+            "selected": true
+          },
+          "P36": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0cd0070e38faad5d87c9b933d449dece4ae6069b2dcf8b673bdfa8544b1a9003",
+          "title": "白狗秋千架",
+          "url": "https://baike.baidu.com/item/%E7%99%BD%E7%8B%97%E7%A7%8B%E5%8D%83%E6%9E%B6",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "ec9d7e5f71afd0253d17740cb360c3e7c9a915ca37cc17409a39c06c67c41098",
+          "title": "读《白狗秋千架》",
+          "url": "https://xiaobao.xaut.edu.cn/info/10614/330322.htm",
+          "P35": {
+            "eligible": true,
+            "selected": false
+          },
+          "P36": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "b8b48f615b4161a0a2b683b04679fb200d164e6d68cfe20fb50ba0c36bf6570f",
+          "title": "《白狗秋千架》:选择决定命运,她原本有三次机会摆脱悲剧人生",
+          "url": "https://www.163.com/dy/article/G84KIEVU0541BWK3.html",
+          "P35": {
+            "eligible": true,
+            "selected": true
+          },
+          "P36": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "b3670f9bd9b3e4476d49e5eb4a9ec83a81a2487dde9abf95f3ac81547add20c7",
+          "title": "程光炜:小说的读法——莫言的《白狗秋千架》",
+          "url": "https://www.toutiao.com/article/7469251722473488933/",
+          "P35": {
+            "eligible": true,
+            "selected": true
+          },
+          "P36": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "044f5a386aa52cce39ad821f7e6530db7433dc641268a79ea940f11976f09cea",
+          "title": "赵天成:“脱裤子”的还乡故事",
+          "url": "https://www.chinawriter.com.cn/n1/2017/0315/c404030-29146521.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "a423a3e86b47a655df4ca3d218ca1d04d887cf49ef7d1f1fc05dd9fc863b78b8",
+          "title": "读懂莫言《白狗秋千架》一次跌落两种人生藏着乡土里最残酷的命运",
+          "url": "https://m.toutiao.com/article/7702717390634631715",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "7364ffb476b9978d22b2b16a99fb3ae3c1b1ebfcbeb88dcd9917f3fb674ca8c9",
+          "title": "《白狗秋千架》读后感摘抄",
+          "url": "https://www.wenzhangba.com/jingdianjingxuan/202011/993648.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "b5585895b6c102d521649dd3c337b17721bcec43b7bcd2a07782ee3621f6f461",
+          "title": "消解诗意原乡后的别样乡愁——读莫言《白狗秋千架》有感",
+          "url": "https://www.fx361.com/page/2017/0506/1875499.shtml",
+          "P35": {
+            "eligible": true,
+            "selected": true
+          },
+          "P36": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "options": [
+        "W1",
+        "W6"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P35": "selected",
+        "P36": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "莫言 白狗秋千架 书评",
+        "《白狗秋千架》 评论 读后感 莫言"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P36-B7",
+      "capture_sha256": "8b0854a538064ff3481079f401d555c3009f06d003cc220a7af976749a238dc0",
+      "P35": {
+        "candidates": [
+          "W12"
+        ],
+        "model": [
+          "W12"
+        ],
+        "final": [
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "af21630c84c8612d0da7aaf44ea66c9fe20387cafcc7bec9500adbf9c7840f43",
+          "candidates": [
+            "W12"
+          ],
+          "model": [
+            "W12"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P36": {
+        "candidates": [
+          "W12"
+        ],
+        "model": [
+          "W12"
+        ],
+        "final": [
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "af21630c84c8612d0da7aaf44ea66c9fe20387cafcc7bec9500adbf9c7840f43",
+          "candidates": [
+            "W12"
+          ],
+          "model": [
+            "W12"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "2abc09666848d7c026665ecd467759b12ca6ea6eb67928cb969164892a908211",
+          "title": "灵魂的事",
+          "url": "https://www.duozhuayu.com/books/71612124161378478",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "96762bddd3337d8051b56d1864ce50fba3fced73cb737b75d7c153cf128e9de5",
+          "title": "叩问生命的意义———读史铁生文集《灵魂的事》有感",
+          "url": "http://www.wldsb.com/wldsw_content/2023-10/30/content_10607851.htm",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "6fbcce6c45428c1f8ae98596161e760d734cae5215e718cdd6645fc01cd61cd2",
+          "title": "关 于 信 仰",
+          "url": "https://nyzy.hncourt.gov.cn/public/detail.php?id=7519",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "9b1dd41cb1cceee36501790541a57f84dd8153d6d58cbf504ac98cb68be7f213",
+          "title": "《灵魂的事》:爱是人类惟一的救助",
+          "url": "https://blog.sina.com.cn/s/blog_4dd04ec101000b5n.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "900c58739e3e8ffadc1214b8e83b157bb2e2088686c184f11718150c75ea8d38",
+          "title": "靈魂的事",
+          "url": "https://webpac.ntcu.edu.tw/WebpacMobile/bookdetail.do?action=view_1&id=79787",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "447796fbabfb59cdcd5e81a3c433144d0a0801b08dbd204dccc25574ee230cde",
+          "title": "灵魂的事",
+          "url": "https://comment.dangdang.com/comment/detail/1/20923485/336226085",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "890779e71ebc6304d5c6986dd92f7761b7a6dcb9266eb87f2147354898c1ddc2",
+          "title": "灵魂的事",
+          "url": "https://comment.dangdang.com/comment/detail/1/20923485/336226083",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "360018802bc8e603ce4e35004db561a55b580465f274fbbac379b0d95b0aef6b",
+          "title": "《灵魂的事》",
+          "url": "https://old.library.sh.cn/dzyd/spxc/list.asp?spid=5199",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "01f51f76426cd994130124a85d17de92cc9e27dc1ab552c20c5a1776e924c651",
+          "title": "体会生命极其高贵的意义",
+          "url": "http://pc.cmrnn.com.cn/shtml/zggsb/20160406/83658.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "ac6f8d95119104e4f7866de08f3c09520a2858e7fcb8dd335ad2783284f8820a",
+          "title": "灵魂的事",
+          "url": "https://comment.dangdang.com/comment/detail/1/20923485/336226081",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "79ad70b3229165bb842380e064585892bed4d95bf02fc92fa137095de150cdba",
+          "title": "灵魂的事读后感",
+          "url": "https://www.hujiang.com/c/xxyygq/p1129964",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "92c0247393e15bd918f2eaf47344020b993c44db19b0a178774df56240932665",
+          "title": "史铁生《灵魂的事》读后感,经典语录,读书笔记-豆瓣评分9.0",
+          "url": "http://www.aodingsy.com/?p=2461/",
+          "P35": {
+            "eligible": true,
+            "selected": true
+          },
+          "P36": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P35": "selected",
+        "P36": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "史铁生 《灵魂的事》 书评",
+        "《灵魂的事》史铁生 读后感 评论 赏析"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P36-B8",
+      "capture_sha256": "dc69f02a16bd43f52c45bd9f9ce636deddab8a324329078e8ecd5dbb0f2698d0",
+      "P35": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W10"
+        ],
+        "model": [
+          "W6",
+          "W10"
+        ],
+        "final": [
+          "W6",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "3fcbaae758093a7cbff36aeb53c0b72900c1eb96532078bf6987de4287a2952c",
+          "candidates": [
+            "W3",
+            "W6",
+            "W10"
+          ],
+          "model": [
+            "W6",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P36": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W10"
+        ],
+        "model": [
+          "W6",
+          "W10"
+        ],
+        "final": [
+          "W6",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "3fcbaae758093a7cbff36aeb53c0b72900c1eb96532078bf6987de4287a2952c",
+          "candidates": [
+            "W3",
+            "W6",
+            "W10"
+          ],
+          "model": [
+            "W6",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "2bc08283f888d36841a1c4e26017496f52a10d8b30924d23020f428b6108490a",
+          "title": "刘震云-我叫刘跃进",
+          "url": "https://m.bookschina.com/2583849.htm",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "424ef845d43ccc8628faa31bef472c78e6242f3e7dddb865b341b7b40b6b2329",
+          "title": "我叫刘跃进",
+          "url": "https://www.dedao.cn/ebook/reviews?id=5kMLgX2vKGy7x5M8YRoDQbLgqkEeAw2vO6wBNn2r6ljVPO1mX9ad4JZpzZn1RbeE",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "c44cd9c45b466eccbf88f4c19c8edb960bd80bdfe79cc838b452080a61c4390d",
+          "title": "如何评价刘震云的《我叫刘跃进》",
+          "url": "https://www.toutiao.com/article/7367575733834695180/",
+          "P35": {
+            "eligible": true,
+            "selected": false
+          },
+          "P36": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "2149e7f83e160c97fb489ea184b1d97efe0e22df686e166caa497f0e52758883",
+          "title": "靳元元荐书:《我叫刘跃进》",
+          "url": "https://www.hbue.edu.cn/12/24/c9265a332324/page.htm",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "34fc53e9853b2b54368d97a2cef782c2bb0bf0e0a5e0d3cfed3bab57f39fbede",
+          "title": "《刘震云-我叫刘跃进》的评论",
+          "url": "https://m.bookschina.com/review/2583849",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "e053815823c00e7d43fd2216c810913f332ab34a6fb4a997dc7691dcc9ed41d0",
+          "title": "刘跃进与时代的荒诞协奏曲——刘震云长篇小说《我叫刘跃进》读后感",
+          "url": "https://m.dingxinwen.cn/detail/170CD1B041B94578BE649A30C8C00FBF?categoryId=-2&categoryId=-2%2C-2",
+          "P35": {
+            "eligible": true,
+            "selected": true
+          },
+          "P36": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "a7e801a9f84dfc401494f823e19afd3c2b9b26d42f3502da255433145b90bab2",
+          "title": "好书推荐:《我叫刘跃进》—刘震云",
+          "url": "https://www.toutiao.com/article/7195954705737236995/",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "7ed44bb5a3eccd419ffe18b21da056cb7da34b009952977004c8642e5a4b9a00",
+          "title": "刘震云《我叫刘跃进》写骨头缝儿里的“拧巴”",
+          "url": "https://zqb.cyol.com/content/2007-11/12/content_1951211.htm",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "b0287ec07e9ec369a9189a4ec5961cc49dce8b58852eeb4e61f538d8651cf7f9",
+          "title": "《我叫刘跃进》:生活中的“玩笑”,只是另一种口吻讲述的无奈",
+          "url": "https://www.toutiao.com/article/7045512267643126285/",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "f4b543df2de6064cc05eb8fe2829ff76758e83ba5fd6c4ffbea7372adc855891",
+          "title": "欲望永无止境 名利皆是浮云——《我叫刘跃进》书评",
+          "url": "https://www.toutiao.com/article/7666437034059301412",
+          "P35": {
+            "eligible": true,
+            "selected": true
+          },
+          "P36": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "cb0520d0700ed574660ade002ea030d67ebdb7534bdda9073510b516a0ac7258",
+          "title": "《我叫刘跃进》读后感摘抄",
+          "url": "http://www.hxsight.com/article-95-273130-0.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "7c5ebca06e1c18a00f47d75c98f02603a72fc509bc3d1ad47163a511e273c9bc",
+          "title": "欲罢不能",
+          "url": "http://www.zhld.com/szb/wbpc/col/202412/12/content_262162.html",
+          "P35": {
+            "eligible": false,
+            "selected": false
+          },
+          "P36": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W4"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P35": "selected",
+        "P36": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《我叫刘跃进》刘震云 书评",
+        "我叫刘跃进 刘震云 小说 评论 读后感",
+        "《我叫刘跃进》 论文 研究 评论 文学 期刊",
+        "刘震云 我叫刘跃进 叙事 艺术 论文 CNKI"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

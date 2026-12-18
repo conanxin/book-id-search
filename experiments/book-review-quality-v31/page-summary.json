@@ -1,0 +1,169 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P32",
+  "screen": false,
+  "safe": true,
+  "P31": {
+    "matched": 5,
+    "distinct": 4,
+    "books": 4,
+    "two": 0,
+    "duplicates": 0
+  },
+  "P32": {
+    "matched": 5,
+    "distinct": 4,
+    "books": 4,
+    "two": 0,
+    "duplicates": 0
+  },
+  "tasks": [
+    {
+      "task": "P32-B1",
+      "P31": {
+        "matched": [],
+        "independent": []
+      },
+      "P32": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P32-B2",
+      "P31": {
+        "matched": [],
+        "independent": []
+      },
+      "P32": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P32-B3",
+      "P31": {
+        "matched": [],
+        "independent": []
+      },
+      "P32": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P32-B4",
+      "P31": {
+        "matched": [
+          "W1"
+        ],
+        "independent": [
+          [
+            "W1"
+          ]
+        ]
+      },
+      "P32": {
+        "matched": [
+          "W1"
+        ],
+        "independent": [
+          [
+            "W1"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P32-B5",
+      "P31": {
+        "matched": [],
+        "independent": []
+      },
+      "P32": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P32-B6",
+      "P31": {
+        "matched": [
+          "W10"
+        ],
+        "independent": [
+          [
+            "W10"
+          ]
+        ]
+      },
+      "P32": {
+        "matched": [
+          "W10"
+        ],
+        "independent": [
+          [
+            "W10"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P32-B7",
+      "P31": {
+        "matched": [
+          "W2",
+          "W7"
+        ],
+        "independent": [
+          [
+            "W2"
+          ]
+        ]
+      },
+      "P32": {
+        "matched": [
+          "W2",
+          "W7"
+        ],
+        "independent": [
+          [
+            "W2"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P32-B8",
+      "P31": {
+        "matched": [
+          "W8"
+        ],
+        "independent": [
+          [
+            "W8"
+          ]
+        ]
+      },
+      "P32": {
+        "matched": [
+          "W8"
+        ],
+        "independent": [
+          [
+            "W8"
+          ]
+        ]
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "task": "P32-B7",
+      "a": "W2",
+      "b": "W7",
+      "left": 1295,
+      "right": 3590,
+      "common": 0
+    }
+  ]
+}

@@ -1,0 +1,1729 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P16",
+  "unique_inputs": 84,
+  "summary": {
+    "batches": 7,
+    "sources": 84,
+    "returned": {
+      "yes": 77,
+      "no": 1,
+      "uncertain": 6
+    },
+    "P15": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 16,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 24,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 6,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P16": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 16,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 24,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 6,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [
+    {
+      "task": "P16-B7",
+      "capture_sha256": "7c602ba1001e37b046f09368264ef04ce2fe44cadc8cc731e92cc16cb1318305",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "stage": "search",
+      "status": 400
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P16-B1",
+      "capture_sha256": "b17a3e6abaf3dfae9215a8695da5ad4c9f316c1219b6ebedb0ccca643c0211af",
+      "P15": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W7",
+          "W10"
+        ],
+        "model": [
+          "W7",
+          "W10",
+          "W1"
+        ],
+        "final": [
+          "W7",
+          "W10",
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P16": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W7",
+          "W10"
+        ],
+        "model": [
+          "W7",
+          "W10",
+          "W1"
+        ],
+        "final": [
+          "W7",
+          "W10",
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "b50ecedfa0ac840058232e4838d21924cfc152fe254e2d760c7614fa71d66ec3",
+          "title": "【国交书评】双城烽火燃旧世,爱与希望绽新枝——《双城记》",
+          "url": "https://newgjjl.jlufe.edu.cn/info/1025/3119.htm",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "5292120f47adef475ff0bae5894cd27f228a3d88df82009fb0dfa264cfbb752c",
+          "title": "书评《双城记》:历史的回音壁前 我们是否仍在重复咒语?",
+          "url": "http://www.xhgz.org.cn/Home/NaviInfo/0ba16267-ef0d-456a-8bfc-6d685fe6c07b",
+          "P15": {
+            "eligible": true,
+            "selected": false
+          },
+          "P16": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "026e7cf44616188462f17b28a9439f6189a8fe363059ad1572a36a58a3176502",
+          "title": "复原经受革命的人类心灵:《双城记》为何历经150年依然映照着当下?",
+          "url": "http://www.libraryplus.co.kr/bookReview/brDetail?idx=50282",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "c0ae2d62aa1919d24e7c60ad509a49c32521daea99c222508808a5a744a9bab7",
+          "title": "关于《双城记》的一点感想",
+          "url": "http://www.shfzb.com.cn/shfzb/h5/html5/2022-10/10/content_150411_673373.htm",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "cd3986cdeedf8d3a622a949937fd50afe16457ec5f56e730439de614f61b44d3",
+          "title": "《双城记》:在历史的洪流中寻找救赎与希望",
+          "url": "https://app.upc.edu.cn/wap/material?id=24914",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "f33b05efbe53baacdbf479f77ed90f24e23afd2aadbb3852edff782d26f87613",
+          "title": "《双城记》:狄更斯人道主义思想的进步性与局限性",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=e5a23826b16c770f7bac3789",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "b446dfe53a45850cd528b7176b63df47629d37b1c3f41daf8bc5ead17d2e90e8",
+          "title": "《双城记》:时代良知与仁爱精神",
+          "url": "https://news.sciencenet.cn/sbhtmlnews/2019/7/347391.shtm",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "7acf0c917a0e8775c4ff5f75ca84d8a94655958ba1bcc6582ffdf75442d48547",
+          "title": "评《双城记》:失败可种下希望 胜利能衍生邪恶",
+          "url": "https://www.chinanews.com.cn/cul/2014/02-17/5846493.shtml",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "56db710d8c6542dc3c03239a8e0418680005f6081c5c5f36bb6722128dcc6470",
+          "title": "《双城记》的戏剧性审美",
+          "url": "https://www.cssn.cn/skgz/bwyc/202209/t20220915_5497713.shtml",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "b2beb6b1ff0e20bf8f84e1e5c9eda38548e8c92105368139a1e373eca8f385ab",
+          "title": "书评《双城记》:历史的回音壁前 我们是否仍在重复咒语?",
+          "url": "https://www.163.com/dy/article/JRQPGCHG0553XAYL.html",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "be8b3a300d4799f3f493815ccd51430c02e4918aa9d772de43bfb224c3bfca52",
+          "title": "Review: A Tale of Two Cities by Charles Dickens",
+          "url": "http://joelsbookshelf.blogspot.co.uk/2012/06/review-tale-of-two-cities-by-charles.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "0659ed3a30da9eea9520cccda1a46a6c38688a62ca6d778ada60c4424fef87ad",
+          "title": "A Tale of Two Cities by Charles Dickens (review)",
+          "url": "https://muse.jhu.edu/article/756622/summary",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "狄更斯 双城记 书评 研究 评论",
+        "A Tale of Two Cities Dickens book review criticism",
+        "《双城记》 学术论文 研究 叙事 结构 论文 CNKI 狄更斯",
+        "A Tale of Two Cities scholarly criticism Carol Tore George Hardman Victorian novel study"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P16-B2",
+      "capture_sha256": "7aed4d371128f84f3a7788e577d2403382b9ad3640d0a8ba4654ed018c938c3f",
+      "P15": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P16": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "67b06cd593893ea1601b01786ad26d0cda64ba3123f7685da5c5dcb15889e04f",
+          "title": "《童年》的阅读心得",
+          "url": "https://m.diyifanwen.com/fanwen/dushuxindetihui/21710141.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "a30dbe7db7294f32eac952f01bbc7f7c13f6764e68e56f9883ab2d2d29e60ce1",
+          "title": "【小学生作文】照亮苦难,启迪成长——读《童年》有感",
+          "url": "https://news.hubeidaily.net/pc/c_3758394.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "a93df02e025a0a6242ad489baac3cdbe38db34e8ba2b3d351c13e6ec5f33d29d",
+          "title": "苦难里的光:读高尔基《童年》有感",
+          "url": "https://txnews.zjol.com.cn/jiaoyutiandi/xueshengxiuchang/202611/t20261119_7835472.shtml",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "0ab83089eaa3a0f2b1d49ad1ab89fccc415863e5b58fda35409428276d3a92a1",
+          "title": "《童年》的阅读心得",
+          "url": "https://m.diyifanwen.com/fanwen/dushuxindetihui/10205385.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "397319f0333f4b076192c519d91331de20549f45f6aa502d84c8b842dc3547cf",
+          "title": "童年永存 ——重温〔苏联〕高尔基的小说《童年》",
+          "url": "https://vip.chinawriter.com.cn/member/nbsjn/viewarchives_166020.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "9b20582500ab3664579cb99cadf6d36b6fce19805c09cbf48679a5eb22bf5394",
+          "title": "暑假阅读之读《童年》有感",
+          "url": "https://epaper.hbnews.net/epaper/hbrb/PC/content/202610/21/content_224796.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "ff0449a9737b0c173c655a14f3a6779eaa036e1bb70c0dec7851f9ca49f2f1c4",
+          "title": "扎根在尘埃里的童年之花 ——读《童年》后有感",
+          "url": "https://hpqz.wuhaneduyun.cn/index.php?id=1613908726&r=space/person/blog/view",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "e5e364cfa9bd3deaa1e8e631cef873a24da34eb510179ef6fc3c9a5aa1cb5a12",
+          "title": "童年不适合阅读《童年》",
+          "url": "https://www.chinawriter.com.cn/n1/2017/0322/c405175-29160212.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "6a9a0f97a71743e068e163b7fc322228abfd014c41f8204ac060d8340d24b0df",
+          "title": "浅读《童年》",
+          "url": "https://lcsjyy.lcedu.cn/studio/index.php?r=studio/post/view&sid=300017&id=121563",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "16f9bd26841cadf01106d48382a5db97d390360b2714ee147f5fc592e07c80f8",
+          "title": "【共赏百本好书】赵域舒一股生生不息的力量——再读高尔基《童年》",
+          "url": "https://app.cqrb.cn/html/2022-06-15/1238415_pc.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "e332f916cef69252debac1a5d6e9c37ef6adc97000b9759b7f964e5e93ff588b",
+          "title": "高尔基用三部曲告诉你——如何面对人生中的不可思议",
+          "url": "https://www.thepaper.cn/newsDetail_forward_11936094",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "2da685acb7487aa814d748ac5396aaf2b21fd9c4af3d50b92d681ecf978f1076",
+          "title": "论无产阶级新人的成长历程——读高尔基自传体三部曲",
+          "url": "https://www.qikanchina.com/thesis/view/27148",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "高尔基 《童年》 书评 阅读 评论",
+        "高尔基 童年 自传体三部曲 研究 论文 分析",
+        "《童年》高尔基 豆瓣 读书 短评 书评",
+        "《童年》高尔基 人物形象 外祖母 主题 教学设计 名著导读 赏析"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P16-B3",
+      "capture_sha256": "3dfb3bd8da8fde3ac21bd8bef4ce245bb9b91c6a947d701b703de44508b6fdb2",
+      "P15": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P16": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "c1fda2fb697cd19c294034ec620c8285186457ea0d0ba34e14607e939d328c55",
+          "title": "《昆虫记》读后感",
+          "url": "https://szb.snkjb.com/sxkjb/20231227/html/page_07_content_002.htm",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "7aa6e45bbe883d1175dfb52b6a30050c94b752edcabbcb22ef6f0618f28e2b14",
+          "title": "一虫一世界——《昆虫记》读后感",
+          "url": "http://www.esx.tn.czedu.cn/html/article3132981.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "d556cbb846b09a7409d072b179c4baf7b02e85fde3dffd868b75ee42b513c7d0",
+          "title": "章华文苑荒石园的灯塔——读《昆虫记》有感",
+          "url": "https://news.hubeidaily.net/pc/c_5338414.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "1bf75314777ccaf5af8b7670f079e5be978ec6571cd20c71b4ae90cffa7ebaf0",
+          "title": "《昆虫记》读后感",
+          "url": "https://www.wszw.com/article/detail.jsp?articleId=624719",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "5fb018a02022efc4a82f12e53e36d88617d321567254ba6858293bd5409e88f1",
+          "title": "尊重生命 学会坚持 ——《昆虫记》读后感",
+          "url": "https://mip.55087.cn/article/809057.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "71133c01e4fd4a6a23a5f16a9db21323dd47561567ea36ffd924ff9c4ed0f7dd",
+          "title": "《昆虫记》读后感",
+          "url": "https://www.rzw.com.cn/lsjz/2023-09-07/KXgw1a07GU3iJR6t.html",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "932c0e0da6c94b5119bb35378e3c9cb1d41608a6948888f16c10ba6492fb7be7",
+          "title": "《昆虫记》读后感",
+          "url": "https://blog.sina.com.cn/s/blog_893abfe40100xjzw.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "0cb0873139551c306d1371a9855818fba7bb6f2f77d43939246c9014589ca9d6",
+          "title": "章华文苑地下四年,阳光一夏——读《昆虫记》有感",
+          "url": "https://news.hubeidaily.net/mobile/c_5338377.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "967dc79fb16836a553c381cc142198788bbe0cf6acab87c9d664d573098ebf69",
+          "title": "课外书读后感作文400字左右 读《昆虫记》有感",
+          "url": "https://mip.55087.cn/article/810330.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "6ca12b8736094b6b0d411220435e65d052bcef19c8a17c61dd406939c6528d66",
+          "title": "《昆虫记》读后感",
+          "url": "https://szb.hz66.com/hzwb/html/2019-02/17/content_13_2.htm",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "ca2d40d3df5b9c26a38a734269e1a3379d5ee14a9b2c6916d1611979a2661e12",
+          "title": "《昆虫记》一本值得代代相传的好书",
+          "url": "https://www.tcdj.gov.cn/phone/info_10360.aspx",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "56e9ab2f59e8f1495392754e729fa159199a87553289c9797daa5a606ad8d8f5",
+          "title": "法布尔《昆虫记》:价值远未得到足够评估",
+          "url": "https://www.chinanews.com.cn/cul/2014/07-07/6357940.shtml",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《昆虫记》书评 读后感 蒋华 改写",
+        "昆虫记 法布尔 书评 赏析",
+        "昆虫记 蒋华 改写 少儿 注音 读本 评价",
+        "《昆虫记》研究 评论 论文 法布尔 文学性 分析",
+        "昆虫记 蒋华改写 绘本 读后感 拼音版 小学生 推荐"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P16-B4",
+      "capture_sha256": "00cfeee7867405ea31888a4058972fc0004b3b9b131a7b6b1f6dd6f41767c9f1",
+      "P15": {
+        "candidates": [
+          "W4",
+          "W6",
+          "W8",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W8",
+          "W4"
+        ],
+        "final": [
+          "W8",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P16": {
+        "candidates": [
+          "W4",
+          "W6",
+          "W8",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W8",
+          "W4"
+        ],
+        "final": [
+          "W8",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "2fd4028e527ca049d5ea88d9abdc272b72154f3e1c4d4bab6b0dbf795771d206",
+          "title": "《朝花夕拾》问世一百年:十篇“回忆记”,半部鲁迅传",
+          "url": "https://www.81.cn/yd_208600/16484225.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "7d49907509dbae4c62237101402fbaf68dc9645f496ad43ff3e069a9af410196",
+          "title": "《朝花夕拾》何以常读常新?",
+          "url": "https://www.peopleapp.com/column/30053082948-500007682228?utm_source=qeh&promote=true",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "f762fcb74b43976f63eafa40d0273dfedee98362649d26c4c489ee950831a246",
+          "title": "朝花夕拾",
+          "url": "https://hnxlib.com/xstj_xstj/1166.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "27fd711b67e629579220a83319a905ae32aca4263684f8516843af3779dd21e5",
+          "title": "重读《朝花夕拾》:教育成长主题和典型化",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0223/c419384-32034556.html",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "8aa323e9af4a4ff585de94fce9f20121ba5aae188571bc7eda6de330a4200220",
+          "title": "作为“真假莫辨”的复杂文本,《朝花夕拾》如何探照鲁迅人生的蜕变节点?",
+          "url": "https://m.thepaper.cn/baijiahao_20466975",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "ec7721f4c93eb9e41d7f842166c022b45dcd2732cc51a189921bd73c202a2e84",
+          "title": "读《朝花夕拾》有感",
+          "url": "https://epaper.hbnews.net/epaper/hbrb/PC/content/202610/21/content_224721.html",
+          "P15": {
+            "eligible": true,
+            "selected": false
+          },
+          "P16": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "8d662f51c195817062bb4c653299a96571305f3d8da6c237ca4db157ebd56f6d",
+          "title": "《朝花夕拾》——十篇“回忆记”,半部鲁迅传",
+          "url": "https://www.news.cn/book/20260904/18d0acc7b9d34fb6b14a21b718dbaed5/c.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "4582413460e0da81a90c1a1c5b4e7298654b42e850d02bc140d316a83f99b2b8",
+          "title": "重读《朝花夕拾》:漂泊之路上的回忆闪烁",
+          "url": "https://www.chinawriter.com.cn/n1/2022/0428/c419384-32410615.html",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "8f10b0835568358e082e1402d3d31c9a4a83fbf3d2caa4f814a1a12c5ce0396b",
+          "title": "人间烟火的精神气息——读吴俊《文学的个人史:鲁迅传述和〈朝花夕拾〉》",
+          "url": "https://www.chinawriter.com.cn/n1/2022/1009/c404030-32541482.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "c2a3526d34f26a7752fc76ff59f470b75efc0d816ddc30c5d1ce2db2150bbf65",
+          "title": "十篇“回忆记”,半部鲁迅传(一起读经典)",
+          "url": "https://book.youth.cn/zx/202609/t20260904_16851647.htm",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "40eab79598042e1b42753c0d74cb30c2436fee3dbc8b68b13e40d27156ecbfc1",
+          "title": "回忆童年的“小美好” ——《朝花夕拾》读后感",
+          "url": "http://xnnews.com.cn/wenyu/xlyz/202007/t20200716_2152789.shtml",
+          "P15": {
+            "eligible": true,
+            "selected": false
+          },
+          "P16": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "8c0cb094fe458faea19121479acd787fdc0713e54d233f38445b543ac318c62d",
+          "title": "读《朝花夕拾》有感",
+          "url": "https://www.nnjn.gov.cn/zl/nnsjnqtsg/dzyd/dsxd/t6542411.html",
+          "P15": {
+            "eligible": true,
+            "selected": false
+          },
+          "P16": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "朝花夕拾 鲁迅 书评 研究",
+        "《朝花夕拾》评论 读后感 分析",
+        "吴俊 文学的个人史 鲁迅传述和朝花夕拾 书评",
+        "朝花夕拾 学术论文 回忆性散文 文体 研究 中国现代文学研究"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P16-B5",
+      "capture_sha256": "35706e5a41051854b2a50f7471c1b768c2698b097a84e5414468fea47c534594",
+      "P15": {
+        "candidates": [
+          "W2",
+          "W6",
+          "W9"
+        ],
+        "model": [
+          "W6",
+          "W9",
+          "W2"
+        ],
+        "final": [
+          "W6",
+          "W9",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P16": {
+        "candidates": [
+          "W2",
+          "W6",
+          "W9"
+        ],
+        "model": [
+          "W6",
+          "W9",
+          "W2"
+        ],
+        "final": [
+          "W6",
+          "W9",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "66ea68c9cf71b6b2b1d867798382112a6711e2f3db0cfcd4e6107528affb9ad8",
+          "title": "再谈林海音小说《城南旧事》:分不清的海与天",
+          "url": "https://news.bjd.com.cn/2026/08/29/11938300.shtml",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "41512402a0ecd52e75c074330ef7c4b17cb79a5ae704f3d88e0d54e7973822df",
+          "title": "读林海音《城南旧事》",
+          "url": "https://www.shlgbj.gov.cn/zt/blog/view.html?id=1588751",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "ffb08a0dbae16192e914d4d604430cc9ae02583eea54326573453052d03832b3",
+          "title": "從城南走出談林海音《城南舊事》的小說美學",
+          "url": "https://www.kmdn.gov.tw/1117/1271/1274/31420/?cprint=pt",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "c7cbdfaed029dfc3315728d5bce8c7eb399bec1e659f9c62f212c309dbf9e676",
+          "title": "记忆北京与精神还乡——以林海音《城南旧事》为中心",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0715/c404030-31784025.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "8804c60902070c848f57cdeba6cd55abaf72523157bbf21ce8b97cc471e4895d",
+          "title": "林海音笔下的乡愁与女性",
+          "url": "https://image.chinawriter.com.cn/n1/2025/0516/c404063-40481493.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "7ed5e6419abf1b146866b4d4a5d0525431abf3a4b5f5880bc91d6da6e9cf9e77",
+          "title": "林海音《城南旧事》的诗性叙事",
+          "url": "http://xueshu.qikan.com.cn/preview/1/190/2342765",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "7160ee57efc0560d892f7d36897b896efbc0394b93b265d054ff1d21b3c6a685",
+          "title": "《城南旧事》:苦念的故乡,永存的童年-今日头条-手机光明网",
+          "url": "https://m.gmw.cn/toutiao/2025-12/11/content_38471463.htm",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "9041017b9c3e4af90220a890eb4a9e494d9647cae7fef0a4c548133fe681cdb0",
+          "title": "《城南旧事》:儿童眼中的北京地图",
+          "url": "https://www.chinawriter.com.cn/n1/2020/1014/c404072-31891057.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "980a6f10cdd49627f7131c0dfb48b1176cd8bf93511a37b52bf362fa190330d2",
+          "title": "告别,是成长的必修课——读《城南旧事》有感",
+          "url": "https://www.yzx.gov.cn/5302/5303/5306/content_4055468.html",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "33f195c9422fe0af31c0b4e9fef8cc18f77e2aecac85ff244ecb4a742105438b",
+          "title": "林海音笔下的乡愁与女性",
+          "url": "https://bjxc-app.bjd.com.cn/content/s686743f0e4b0bd64e2e07757.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "83161b22f92d5860a9cba65311bebc740c559e571e7304bcb2f4ba39be422808",
+          "title": "《城南旧事》:儿童眼中的北京地图 王 璇 2020年10月14日 来源:文艺报",
+          "url": "https://wyb.chinawriter.com.cn/Pad/content/202010/14/content56690.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "04b5a8f45ae8d050b52938a8661c5345ace05d6736b26e1351692ddbffc5fc21",
+          "title": "《城南旧事》导读",
+          "url": "https://school.bsedu.org.cn/xh/app/info/doc/index.php/95",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "林海音 城南旧事 书评 研究",
+        "《城南旧事》 评论 赏析 导读",
+        "《城南旧事》 论文 叙事视角 精神返乡 童心 研究",
+        "林海音 城南旧事 台湾 副刊 书评 傅光明 林海音传"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P16-B6",
+      "capture_sha256": "69abb3de484c537e680e8ea88b1b6d58c4658ed5ac4d83c2a7b5fd5f0543e1aa",
+      "P15": {
+        "candidates": [
+          "W1",
+          "W5",
+          "W6",
+          "W8",
+          "W11"
+        ],
+        "model": [
+          "W6",
+          "W8",
+          "W1",
+          "W11"
+        ],
+        "final": [
+          "W6",
+          "W8",
+          "W1",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P16": {
+        "candidates": [
+          "W1",
+          "W5",
+          "W6",
+          "W8",
+          "W11"
+        ],
+        "model": [
+          "W6",
+          "W8",
+          "W1",
+          "W11"
+        ],
+        "final": [
+          "W6",
+          "W8",
+          "W1",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "5cf1a55431289facbc687e4f1d87452fd29e5a2f6b8d056ab5d9152d13505420",
+          "title": "那份幸福 那份辛酸——读余华《在细雨中呼喊》有感",
+          "url": "https://www.qdhnews.com.cn/content/content_9634165.html",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "1d95e4765ecc2ab076ad229259dbcf6ff447a5fddfa3bea4f4512212b8054b18",
+          "title": "“读书伴履职 书香绕舒法”(第十六期)丨《在细雨中呼喊》",
+          "url": "http://scfy.ahcourt.gov.cn/article/detail/2025/09/id/9447797.shtml",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "fafa9cb4ba46d35e0193458d95402b8db0e1b2345a6143594a6235d937d33ae3",
+          "title": "书荐丨《在细雨中呼喊》:余华第一部长篇小说,一部少年成长的心灵史",
+          "url": "https://m.qlwb.com.cn/detail/21115314.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "dacd60032ae8020bd8229a1c4416088d26b60b014c51337b0d38a2b4ee4888b3",
+          "title": "从《青春之歌》看女性的独立 在细雨中呼喊的余华",
+          "url": "https://nt.jsjc.gov.cn/zt/jcwh/202101/t20210114_173171.shtml",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "edbf03ac5b8d3c9fdc5937e4b7360b77a6e79c0a2dde959cda059d6ffef21c0c",
+          "title": "读《在细雨中呼喊》有感",
+          "url": "https://szb.snkjb.com/sxkjb/20261111/html/page_07_content_005.htm",
+          "P15": {
+            "eligible": true,
+            "selected": false
+          },
+          "P16": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "75ba365829c796b050a1122952ca4ea8ce01824e5cc4267f8c0f70961e725cb7",
+          "title": "“决胜疫情 书香澄城”线上推荐(六十八)国家公共文化【荐读时刻】《在细雨中呼喊》荒诞而苦涩的真实",
+          "url": "https://chengcheng.sxplsc.org.cn/gzdt/202003/t20200311_1030280.htm",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "8bc3ab40be293201acc9efb235691100bc9d473b104ad2b1a2268b21bea07c86",
+          "title": "“好书我推荐”——《在细雨中呼喊》(余华)",
+          "url": "https://www.dalianjjjskf.jcy.gov.cn/jcwh/wyzp/201909/t20190910_2681094.shtml",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "416d4e7f4a185d7a5878c8eb100880330a3516876d4bc8234431bd7e00347b3d",
+          "title": "书香法院 “品经典”读书分享之116——读《在细雨中呼喊》有感",
+          "url": "https://chinagscourt.gov.cn/Show/87280",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "9efcc58e0ffb1bfc66ab31799f6e1890c2d3f375b9dbfbbd64f1eeec5cb5e41a",
+          "title": "【天天悦读】《在细雨中呼喊》一个笑中带泪的故事",
+          "url": "https://www.peopleapp.com/rmharticle/30028378453",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "98d9ec7eacced290c0de749600514ffdc4266616106f19a33ca2e77cff080129",
+          "title": "《在细雨中呼喊》有限的篇幅中蕴藏了丰富的情感内涵",
+          "url": "https://dxs.moe.gov.cn/zx/a/ds_xcjs/221221/1822386.shtml",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "18e4afcc5ce4c55c5ec7867845bd9cd8cd06a7e2aff42cfdcc5885c12f44c285",
+          "title": "陶书茶吧065:人生的本质就是一个人活着 ——《在细雨中呼喊》读后感//陶玉山",
+          "url": "https://www.zdwx.com//news/show_4257070.html",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "277bf78458173f6a5b718d85e3942078f60c866d6de09847caf0ac05185cf2ff",
+          "title": "在细雨中呼喊读后感精选",
+          "url": "http://lzmy123.com/jingdianwenzhang/116972.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "在细雨中呼喊 余华 书评",
+        "余华 在细雨中呼喊 读后感 评论 小说",
+        "《在细雨中呼喊》 文学评论 研究 余华 叙事 论文",
+        "于无声处听惊雷 在细雨中呼喊 书评"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P16-B8",
+      "capture_sha256": "7e6cfd4f8bb60bf28b2f803b56bf9e470d34b98145c7a95e0c514a93e514f520",
+      "P15": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W5",
+          "W8",
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W1",
+          "W8",
+          "W3"
+        ],
+        "final": [
+          "W1",
+          "W8",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P16": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W5",
+          "W8",
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W1",
+          "W8",
+          "W3"
+        ],
+        "final": [
+          "W1",
+          "W8",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "3067164aa5e774abaf2c3e27ce1c19c1220f8f115edb635abfe84c29befdfe8a",
+          "title": "学生作文在困挫中绽放生命之花——读《我与地坛》有感",
+          "url": "https://news.hubeidaily.net/pc/c_3333408.html",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "a11d36f3b7883973ca8502bc197bd41d763cf7dcbe9ebbcee8a8f919a9c89e39",
+          "title": "嘘,听地坛一声不响——读史铁生作品《我与地坛》",
+          "url": "http://www.huantai.gov.cn/art/2018/4/20/art_4848_1391167.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "995fa1b92d0315d75905bdd42311ce58221c5344537b26a35bd4b7644bc90060",
+          "title": "寻找地坛——读《我与地坛》有感",
+          "url": "https://www.sdcourt.gov.cn/qdhsfy/394056/394067/9323754/index.html",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "5d406c726f7a2e269193bf38c20cb8c1b4870a259d8e55bfbb5288aba929b98f",
+          "title": "【书香润法·每月一书】11月,学会审视生命,并与苦难和解——《我与地坛》",
+          "url": "https://sjzxlfy.hebeicourt.gov.cn/article/detail/2025/12/id/9093915.shtml",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "3a16c12709a81300222bfcbe4a3ef2301cb8c50ddec893cde54a689634a7ce40",
+          "title": "【书韵前检】如何面对苦难,如何“好好活着”——《我与地坛》读后感",
+          "url": "https://www.shenzhen.jcy.gov.cn/qhjc/qjdt/content/post_1951691.html",
+          "P15": {
+            "eligible": true,
+            "selected": false
+          },
+          "P16": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "ca8043b0dae936d1a10c9a90844e1d725685bdfd2a985ba4c36a774b8e5bd211",
+          "title": "在生命的长河里——《我与地坛》荐书分享",
+          "url": "https://www.hunanbb.gov.cn/bbjgjs/ztzl3/sxbb/202206/t20220628_26528291.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "eef3c4fd28dbe5dcaa03696910d2763fa962ed7e324bcf341f7dbb2dde0751d8",
+          "title": "荐书全院读丨史铁生:《我与地坛》",
+          "url": "http://www.zysfy.hbfy.gov.cn/DocManage/ViewDoc?docId=86af8e2c-c27e-4a5f-80ae-84ba35b4d364",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "76afb3daabd6700d0659e5f2c1194a3421a0a3f38162d844e4ca0b6a30e5b892",
+          "title": "在地坛的褶皱里触摸生命的重量——读《我与地坛》有感",
+          "url": "https://www.hn93.gov.cn/content/646941/99/15104209.html",
+          "P15": {
+            "eligible": true,
+            "selected": true
+          },
+          "P16": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "a064863fd6fc33c50c1059e4ae300771041ac36df8be39de6a7eb11b2e003f80",
+          "title": "再读《我与地坛》(吴东颖)",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=17179348146229014615&item_id=17179348146229014615",
+          "P15": {
+            "eligible": true,
+            "selected": false
+          },
+          "P16": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "719c5e67aae709f5fdfabdd0de16d03cd24c8e0e752339826d0fd71a9a5e9144",
+          "title": "《我与地坛》带来的精神疗愈",
+          "url": "https://www.studytimes.cn/xxwy/202512/t20251224_85193.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "4dcae1ff07558824590f94f9b6641c22e18a3e731a9340ea1f32bf42a5703052",
+          "title": "《我与地坛》读后感",
+          "url": "https://rf.jiangxi.gov.cn/jxsgfdybgs/gdsxh/pc/list/content/content_1854356205839511552.html",
+          "P15": {
+            "eligible": true,
+            "selected": false
+          },
+          "P16": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "3f80747152ee6f7015b015ea6dce1573b057f40fcf802ecae1a5073eb688ff67",
+          "title": "人生如逆旅 我亦是行人",
+          "url": "https://www.peopleweekly.cn/html/2020/fzwy_0616/33668.html",
+          "P15": {
+            "eligible": false,
+            "selected": false
+          },
+          "P16": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《我与地坛》史铁生 书评",
+        "史铁生 我与地坛 读后感 评论 散文",
+        "《我与地坛》 研究 论文 史铁生散文 艺术特征 论文",
+        "史铁生《我与地坛》 书评 时代文学 中国作家网 评析"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P31",
+  "total": 1227,
+  "panels": [
+    {
+      "task": "P19-B1",
+      "id": "W8",
+      "label": "no"
+    },
+    {
+      "task": "P22-B3",
+      "id": "W8",
+      "label": "no"
+    },
+    {
+      "task": "P23-B1",
+      "id": "W1",
+      "label": "no"
+    },
+    {
+      "task": "P24-B1",
+      "id": "W1",
+      "label": "no"
+    },
+    {
+      "task": "P24-B4",
+      "id": "W10",
+      "label": "no"
+    },
+    {
+      "task": "P25-B2",
+      "id": "W5",
+      "label": "no"
+    },
+    {
+      "task": "P25-B4",
+      "id": "W10",
+      "label": "no"
+    },
+    {
+      "task": "P25-B5",
+      "id": "W4",
+      "label": "no"
+    },
+    {
+      "task": "P26-B3",
+      "id": "W1",
+      "label": "no"
+    },
+    {
+      "task": "P26-B6",
+      "id": "W9",
+      "label": "no"
+    },
+    {
+      "task": "P27-B1",
+      "id": "W8",
+      "label": "no"
+    },
+    {
+      "task": "P27-B2",
+      "id": "W3",
+      "label": "no"
+    },
+    {
+      "task": "P27-B2",
+      "id": "W5",
+      "label": "no"
+    },
+    {
+      "task": "P27-B2",
+      "id": "W6",
+      "label": "no"
+    },
+    {
+      "task": "P28-B1",
+      "id": "W5",
+      "label": "no"
+    },
+    {
+      "task": "P30-B2",
+      "id": "W1",
+      "label": "no"
+    }
+  ],
+  "rows": [
+    {
+      "task": "P30-B1",
+      "id": "W9",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "sameFamily": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    },
+    {
+      "task": "P30-B2",
+      "id": "W5",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "sameFamily": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    },
+    {
+      "task": "P30-B2",
+      "id": "W6",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "sameFamily": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    },
+    {
+      "task": "P30-B2",
+      "id": "W10",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "sameFamily": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    },
+    {
+      "task": "P30-B3",
+      "id": "W3",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "sameFamily": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    },
+    {
+      "task": "P30-B3",
+      "id": "W9",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "sameFamily": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    },
+    {
+      "task": "P30-B4",
+      "id": "W5",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "sameFamily": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    },
+    {
+      "task": "P30-B4",
+      "id": "W8",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "sameFamily": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    },
+    {
+      "task": "P30-B6",
+      "id": "W7",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    },
+    {
+      "task": "P30-B7",
+      "id": "W8",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    },
+    {
+      "task": "P30-B8",
+      "id": "W7",
+      "label": "yes",
+      "variants": {
+        "otherTitle": false,
+        "competingAttribution": false,
+        "ratingPanel": false,
+        "film": false,
+        "titleCut": false,
+        "excerptCut": false
+      }
+    }
+  ]
+}

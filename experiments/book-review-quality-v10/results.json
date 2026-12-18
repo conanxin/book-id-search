@@ -1,0 +1,1424 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P11",
+  "unique_inputs": 72,
+  "summary": {
+    "batches": 6,
+    "sources": 72,
+    "returned": {
+      "yes": 58,
+      "no": 2,
+      "uncertain": 12
+    },
+    "P10": {
+      "selected": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 3,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P11": {
+      "selected": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 3,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 1,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 1,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 1,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "tasks": [
+    {
+      "task": "P11-B1",
+      "capture_sha256": "aea03ad465068d2905ace84055450a91f6d7afa5be884dbdb9dd449c46aa1c3e",
+      "P10": {
+        "candidates": [
+          "W8",
+          "W10"
+        ],
+        "model": [
+          "W8",
+          "W10"
+        ],
+        "final": [
+          "W8",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P11": {
+        "candidates": [
+          "W8",
+          "W10"
+        ],
+        "model": [
+          "W8",
+          "W10"
+        ],
+        "final": [
+          "W8",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "b0334edd95423e5a17fd0be0ecd250aa2450231d9a13d8da8b7a7810976ac5af",
+          "title": "《社会契约论》:现代民主制度的基石",
+          "url": "https://www.legaldaily.com.cn/newzt/content/2024-04/24/content_8988710.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "c6f959a3dfc6aa50acbc02ebd5f00179ef78fc2af0a58a7d36a5232980e19dbf",
+          "title": "《社会契约论》导读",
+          "url": "https://www.sju.edu.cn/tsjy/5a/77/c6052a88695/page.htm",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "33eecee3ce4ba4dc306f9fdbcbcdf1e15d7680ba52b88d2e75e2b496caae3fab",
+          "title": "国家是怎样形成的——读《社会契约论》",
+          "url": "https://www.stu.sdu.edu.cn/info/1266/4757.htm",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "53ce8dd030f31e4b2e6cd81d22a3ee2e79c7eaeda15c1d4baebf194f9567494a",
+          "title": "《社会契约论》读书札记",
+          "url": "http://sxgy.sxfywcourt.gov.cn/article/detail/2017/11/id/3067767.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "b7673a9caea6533faa319e83fbd3e9409d78ed83bbc7daf85d77af1bcea62834",
+          "title": "读《社会契约论》有感",
+          "url": "https://www.jsfy.gov.cn/article/31234.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "9efa15fc1a93a40ecd46805d812d05724195ec1fe60fa52013d4511077b2ef22",
+          "title": "《社会契约论》读书笔记",
+          "url": "http://fy.xjbt.gov.cn/c/2013-09-30/563544.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "9f60a13cba31571b1e59824b3c5e9b2d6d4ce969a509430d398008636d2b92da",
+          "title": "民二庭 读忆小记:《社会契约论》",
+          "url": "http://hjsfy.hunancourt.gov.cn/article/detail/2017/10/id/3028647.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "ad699ee5db872a4f87006a81367c7b7a8770697b2833447bf55ac16fdafb4a3d",
+          "title": "法是社会契约的产物吗——重读卢梭《社会契约论》",
+          "url": "https://acftu.workercn.cn/c/2022-08-04/7124209.shtml",
+          "P10": {
+            "eligible": true,
+            "selected": true
+          },
+          "P11": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "0e921b87cde4d5974624b092dad0b4aef94aa4a726a20abfff346f62fa69fc3b",
+          "title": "读《社会契约论》有感(观后感)",
+          "url": "https://jazy.jxfy.gov.cn/article/detail/2010/05/id/5587033.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "99399119a2b19020372bc11cfe55dddc6e6851ec39d2210d6e5544d14e3df314",
+          "title": "卢梭《社会契约论》读后感",
+          "url": "https://www.93.gov.cn/m/site/content.do?id=255085",
+          "P10": {
+            "eligible": true,
+            "selected": true
+          },
+          "P11": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "0835afb3ef23657ce592e5522f979342f820b10be608adb09eafa287fdcbaad4",
+          "title": "刘清平:卢梭《社会契约论》的深度悖论解析",
+          "url": "https://www.aisixiang.com/data/141384.html?utm_source=openai",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "7d48e12dd25baba4815621a2388425dfaf7a0cd0932bb743a2f56bdf03ad98b6",
+          "title": "｢好书推荐｣《社会契约论》书评",
+          "url": "https://i.ifeng.com/c/7gX5HmqFovA",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "社会契约论 卢梭 书评 导读",
+        "卢梭《社会契约论》书评",
+        "The Social Contract Rousseau book review general will critique",
+        "卢梭 社会契约论 书评 搜狐 豆瓣 深度解读 学术"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P11-B2",
+      "capture_sha256": "182987f3ba8ffbd07e9d4494dbb9047547b65d2693daed5a5efa9b5973aefda7",
+      "P10": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P11": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "b7e3457457c89d5d5595b0d059fbdb721ae31ad7ba83a9d9c006699eef3e16e8",
+          "title": "《傲慢与偏见》读后感",
+          "url": "https://iyc.unipus.cn/reviewsController/detail/47468",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "f5da175722e679e3b0d0383dc29099fbaadc97716ad0048ba734f60cfa61a7bb",
+          "title": "破傲慢之障,解偏见之迷——《傲慢与偏见》读后感",
+          "url": "https://tidenews.com.cn/tmh_news.html?id=69d217c632279600010c8438",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "eef8157a0ea7a1bb923a310682fb7a123e1788a2fb14de86def6a6f255614045",
+          "title": "《傲慢与偏见》读书心得体会",
+          "url": "https://m.diyifanwen.com/fanwen/dushuxindetihui/12603092.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "04ee3ff0076edeffa581f5afc260c45f749fdf3d0ecb9efc0cd61e537246c9ce",
+          "title": "小说傲慢与偏见读后感",
+          "url": "https://www.ruiwen.com/duhougan/2473490.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "74f12ffd28050e8d6af70cb3ab0594851d811868ccf31b4e66ddfa680c788469",
+          "title": "《傲慢与偏见》读后感1500字",
+          "url": "https://m.diyifanwen.com/qitafanwen/duhougan/21050653.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "b46ee4bfa4b282b9486278df9e656e009b21ce5203fa7749059bf7190e99139b",
+          "title": "读傲慢与偏见的读后感",
+          "url": "https://m.diyifanwen.com/qitafanwen/duhougan/12472375.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "50e7b577e8b2b33c17c1b479b63e9bffe6b3f9103bbdf7a4374502add9aab95d",
+          "title": "《傲慢与偏见》的读后感",
+          "url": "https://www.ruiwen.com/duhougan/3644011.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "de4b7b8c2d23e7119f02cd18c6580639863d7a551ba22828d1ffe264e8977571",
+          "title": "傲慢与偏见读后感",
+          "url": "https://m.diyifanwen.com/zuowen/yingyongwen/dhg/2185157.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "87ffff9cbf4262e35f9fa35002e10c92215e8d3b860effb7bd81a6a44f31d229",
+          "title": "傲慢与偏见阅读感想及读后感",
+          "url": "https://m.5068.com/zuowendaquan/a632457.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "b7a90ed02da12274dfa093706354c0538aab5ea80d5b26038f8908e0dc70f273",
+          "title": "《傲慢与偏见》读后感",
+          "url": "https://sh.jiajiaoban.com/e/20180830/5b879f92aa1ad.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "90712cbaf85a0706b32ee84f7eea33613695441a9c0a034aac3b3fe90213b75e",
+          "title": "Pride and Prejudice by Jane Austen",
+          "url": "https://www.bookreviewguide.com/books/pride-and-prejudice",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "309fa968c9a85c1b68de8100bd5b59fc77b918e6b4e4030b6d215d3c104e3270",
+          "title": "Pride and Prejudice by Jane Austen",
+          "url": "https://willtheyeverlearn.co.uk/lavinia/reviews-2/reviews/pride-and-prejudice/",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "傲慢与偏见 简·奥斯丁 书评 读后感",
+        "Pride and Prejudice Jane Austen book review criticism",
+        "傲慢与偏见 学术 研究 论文 奥斯汀 叙事 性别 主题",
+        "Pride and Prejudice scholarly analysis irony free indirect discourse feminist criticism academic article"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P11-B3",
+      "capture_sha256": "0cb97aabe7aa9ad6f14de33dbc28c4fdc37c41e8d5915a9c0ce83040708b78b0",
+      "P10": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P11": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "b493a2d9d52d25365666bc96dfac8bf438c21e2b4c47932723f4c7287cfcf542",
+          "title": "恐惧.魔幻.写实 特搜欧威尔《一九八四》",
+          "url": "https://www.chinatimes.com/cn/newspapers/20210827000672-260115",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "62760adb86b4cf2cc409ba36b444558aafa68a018ff29599620e33df1f5f231e",
+          "title": "乔治·奥威尔《一九八四年》:崭新的新语言",
+          "url": "http://elib.hflib.com/Elib/ShdhView.aspx?id=F3D04B8C65C52831",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "35b4dd03300c061df75d773ad7bfd7c8b3d07b597ee54cc0c2b6c2bf176bed6d",
+          "title": "一九八四",
+          "url": "https://comment.dangdang.com/comment/detail/1/25252568/337044969",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "2dbfd78e1dcc23d4ebe00211f699750f4a5c2ffd2ecc175c21a837b50bba5205",
+          "title": "为什么说奥威尔的《1984》可能是在讽喻当今",
+          "url": "https://www.bbc.com/ukchina/simp/vert-cul-44333736",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "d99296d7d8be07705edd4cb1ecbfc9e807ec9744fd2a31a6cd3ab72fda1120eb",
+          "title": "1984 (英)乔治·奥威尔",
+          "url": "https://book.qq.com/kol-rec/sqc29c294b52ba68d1",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "fe7ebc4c74331a4bd478629b6ca604b5da994e8e5d185f6d10c63b1296650a50",
+          "title": "《一九八四》 免费编辑 添加义项名",
+          "url": "https://baike.so.com/doc/5459303.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "e8ef0f4ea0a5c24326937b66aedde301fa37880440a33af1379f1567780e55a6",
+          "title": "《一九八四》",
+          "url": "https://dltsg.chaoxing.com/show/recommendbook/detail?id=13&nodeId=488",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "f258541f86265b0dfe00b88a6c5f6acbc9a80969a88afcc0e45fce0fa9b43acc",
+          "title": "好书推荐第115期——《一九八四》作者:乔治·奥威尔",
+          "url": "https://lib.hbesxy.edu.cn/info/1090/3541.htm",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "56833e46bb676880c143840aedee601782378cfb2ba163399fdb866dbe4dfe08",
+          "title": "资本暴政下的极权鬼影——漫谈《一九八四》",
+          "url": "https://review.youngchina.org/archives/2979.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "8deedefe84176e66394c31280b7a6ba134a7b9aaae1a51fca19a75f9468fc197",
+          "title": "恐懼.魔幻.寫實 特搜歐威爾《一九八四》",
+          "url": "https://www.chinatimes.com/newspapers/20210827000672-260115",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "43721f09b6fafdeb28d94bf1bc2a6ebbe73fe1b70f0c96c2796e651f2704775b",
+          "title": "1984",
+          "url": "https://readlite.in/books/1984",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "bb3cbea6058158de93f6e61358f63fa8015aba682947bb019819c3c29beeb2fb",
+          "title": "Critical Insights into George Orwell’s 1984 Reviews",
+          "url": "http://flibos.com/articles/critical-insights-george-orwell-1984",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "一九八四 乔治·奥威尔 书评",
+        "1984 Orwell book review criticism analysis"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P11-B4",
+      "capture_sha256": "81ddaffc93352116b45f8d9f35ee94e9ca1d2d93d929392ee7edaa93bf916928",
+      "P10": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P11": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "7dfab0331036c91f8ad8d768664f999609e08ac49e73ea66970e81ed4009b419",
+          "title": "《西游记》何以常改常新?",
+          "url": "https://www.cet.com.cn/whpd/whrd/10254670.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "4b503759a66df219372de317f3c745ec9be0b39488d1c5c324d34dad1ba77168",
+          "title": "热点追踪丨《西游记》何以常改常新?",
+          "url": "https://www.workercn.cn/c/2025-09-09/8600666.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "d7ab7cf8125b99bfb0d5c7193ea884919ef96ab84b8df6666d13ca970b0a0bc5",
+          "title": "天津日报:热点追踪 跨越时代 全球传播 《西游记》何以常改常新?(图)",
+          "url": "https://www.nankai.edu.cn/_redirect?siteId=264&columnId=17474&articleId=577172",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "990ff24785a6470489fc16ff5dbb5da36eee94702c331070d7571dee63dbaf1a",
+          "title": "文艺评论丨火了五百年的神魔小说:《西游记》的众创之路与当代启示",
+          "url": "https://tidenews.com.cn/news.html?id=3246995&cnl=SOHU&source=000038",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "4d083b181bbe3bd66dbe69729955c917a407a2f197518b95f68c1ccccfeefd6f",
+          "title": "近二十年来的《西游记》书写",
+          "url": "https://news.gmw.cn/2018-11/26/content_32041708.htm",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "934a50b064f7143d4ba9ce33a8aba054e5d2b24dfb2f81308d149de09829c6da",
+          "title": "从《西游记》读出创新思维",
+          "url": "https://epaper.gmw.cn/blqs/html/2016-03/01/nw.D110000blqs_20160301_1-08.htm",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "2d35ed804b788eee981094e0bdf8957e2c037299a0c28b16baa3ac56ea6c9947",
+          "title": "如何理解《西游记》中的全真教成分",
+          "url": "https://www.rmzxb.com.cn/c/2023-01-31/3284402.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "cb03f1ef0b85132cd5d30ea8fc2fa84b0b50a483ec0288c3a421a46e18da9f9b",
+          "title": "近二十年来的《西游记》书写",
+          "url": "https://k.sina.com.cn/article_2810373291_a782e4ab02000w7pg.html?loc=40&doct=0",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "0fcd1b0630662e2c3fc6dc983c3bbe91168e21126c939f902d702ef03de54fb1",
+          "title": "《西游记》书评",
+          "url": "https://www.ggzx.net/doc/release?resourceId=dc67dbc25d6f528&resourceType=3",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "568a69411c07f52ba3025c02b72a135ac3c76ac4d2f21c3c5bab29916b7b511b",
+          "title": "《西游记》何以常改常新?",
+          "url": "https://www.ce.cn/culture/gd/202509/t20250915_2475719.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "c024d6ac605033b2a6d83a9e0f77f75697e7411f0cc14a5e779a6329f2919c20",
+          "title": "吴承恩著《西游记》新证",
+          "url": "http://lsqn.ybask.com/wenhua/gdwx/200908/143715.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "57ce68a03581058917a67102be7e1bfefa689a7f73a6b4f8570b79908c642f70",
+          "title": "不可误读的《天启淮安府志》和《先府宾墓志铭》——兼谈《西游记》作者之争的学理与方法论",
+          "url": "https://hysz.cbpt.cnki.net/portal/journal/portal/client/paper/150b9d9b2c715fe276851d73e6e395a7",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "西游记 书评 研究 评论",
+        "吴承恩 西游记 学术评论 论文 研究",
+        "读后感 西游记 1000字 书评 赏析",
+        "《西游记》 书评 豆瓣 评分 评论 神魔小说 艺术特色"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P11-B5",
+      "capture_sha256": "e803881a55fc8c35713d5425e70b77db40c663ff9b6d9c6c503a50b78094861d",
+      "P10": {
+        "candidates": [
+          "W2",
+          "W4",
+          "W5",
+          "W10"
+        ],
+        "model": [
+          "W4",
+          "W10",
+          "W5",
+          "W2"
+        ],
+        "final": [
+          "W4",
+          "W10",
+          "W5",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P11": {
+        "candidates": [
+          "W2",
+          "W4",
+          "W5",
+          "W10"
+        ],
+        "model": [
+          "W4",
+          "W10",
+          "W5",
+          "W2"
+        ],
+        "final": [
+          "W4",
+          "W10",
+          "W5",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "d188a4475801834f63d04b8f11f4fdb0c9868bea8aed41e2a1b6b3010b5231ef",
+          "title": "黄土之魂,精神脊梁 ——读陈忠实著作《白鹿原》有感",
+          "url": "https://youyangnews.cn/api/construction/preview/article?channelcode=A001006&device=1&infoid=1512400333156909056",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "0c45bde0537cefe8f253fea98f8d20816de45fb1114a3c006a4a68923f4c731c",
+          "title": "民族百年奋进的文学再现 ——读《白鹿原》有感",
+          "url": "https://bjmyfy.bjcourt.gov.cn/article/detail/2022/09/id/6933877.shtml",
+          "P10": {
+            "eligible": true,
+            "selected": true
+          },
+          "P11": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "6a4a4d1c8c917b5455dc03006f74a7e4a0b843a27374ac75a2d44d037736193b",
+          "title": "《白鹿原》与儒家礼教",
+          "url": "https://gzszx.gov.cn/wstd/wsmb/31562.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "f8d6698ab91f54bd6537b0a12b4387da2d578cf9a42c9a71bf057782102c22af",
+          "title": "重读《白鹿原》",
+          "url": "https://paper.people.com.cn/rmrbhwb/html/2016-05/25/content_1682294.htm",
+          "P10": {
+            "eligible": true,
+            "selected": true
+          },
+          "P11": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "2c3cb1542bf0d3f68a298d30d752491d1c50a3b635f56fff5e68cb8a800a9a93",
+          "title": "第1491期【书香法院】挣脱思想桎梏 守望心灵袤原 ——读陈忠实《白鹿原》有感",
+          "url": "https://m.thepaper.cn/rss_newsDetail_19500215",
+          "P10": {
+            "eligible": true,
+            "selected": true
+          },
+          "P11": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "03361156cd8496ed341ec687c36d7fea36c33fe1acdcd0c9e7c7829a89852f0e",
+          "title": "法苑荐读:《白鹿原》",
+          "url": "http://sxlnfy.sxfywcourt.gov.cn/article/detail/2025/08/id/8952561.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "17cd7b5da3a8ffd5a7c6f2459dcc7436c05ccb15944062f4f5468e8ddb715ddc",
+          "title": "陈忠实:倔强通透的书写者已经远行",
+          "url": "https://www.chinanews.com.cn/cul/2016/05-05/7859382.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "99ddeee0119231805bfcc9d40606d596aa6191d8928432d1dc4494567de521b7",
+          "title": "白鹿为枕送忠实",
+          "url": "https://finance.china.com.cn/roll/20160501/3703240.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "b06121088d4afe7d135e9e8cb7053798cd9587c082e1075fe83177d267fccd56",
+          "title": "陈忠实完成了“垫棺做枕”的人生长篇",
+          "url": "https://www.xinhuanet.com/politics/2016-05/11/c_128976274.htm",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "a77ae925809916b5888436301719e64eb8408852c0665c6cc4fbc840f46c2523",
+          "title": "《白鹿原》:注定是一部要改变当代文学史叙事结构的作品",
+          "url": "https://art.rmlt.com.cn/2016/1109/444951.shtml",
+          "P10": {
+            "eligible": true,
+            "selected": true
+          },
+          "P11": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "ac2550580414b3d8e367ff4e0cf3b38f303d765cecb7dccdafbd91c3223a24e5",
+          "title": "雷达谈《白鹿原》:以文化精神观照乡土中国",
+          "url": "https://culture.people.com.cn/n1/2016/0618/c1013-28454985.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "4f14cea44fcfc522fa63ffc5ba958dfc4529d8d3c34b961cab3144dffecccdcb",
+          "title": "《白鹿原》:永恒的精神感染力",
+          "url": "https://www.chinawriter.com.cn/bk/2016-05-11/87692.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "白鹿原 陈忠实 书评",
+        "白鹿原 陈忠实 小说 评论 研究 乡土",
+        "白鹿原 论文 叙事 人物 塑造 学术 研究 CNKI",
+        "《白鹿原》书评 争议 性描写 陈忠实 长篇小说 评论"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P11-B6",
+      "capture_sha256": "6ab7d275425d8abd47df19faaeee27eb599c1b17c078800d3f912147ed9ffe56",
+      "P10": {
+        "candidates": [
+          "W2",
+          "W3",
+          "W4",
+          "W5"
+        ],
+        "model": [
+          "W2",
+          "W3",
+          "W4"
+        ],
+        "final": [
+          "W2",
+          "W3",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P11": {
+        "candidates": [
+          "W2",
+          "W3",
+          "W4",
+          "W5",
+          "W11"
+        ],
+        "model": [
+          "W2",
+          "W4",
+          "W11"
+        ],
+        "final": [
+          "W2",
+          "W4",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "b49e6ecdb0a5b72fa34facefdd995f6d0b8bf7c8f614ba7ba1134e2d8208f2b0",
+          "title": "萧红的童心绽放与精神还乡",
+          "url": "https://www.cssn.cn/skgz/bwyc/202208/t20220803_5463424.shtml",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "f9ee9105516e532c59df8dcc3e25cbaeae6a8b334c6b7edad4ffdbeddbc6998e",
+          "title": "陈建宾:叙事诗､风土画与歌谣——重读《呼兰河传》",
+          "url": "https://www.chinawriter.com.cn/n1/2017/0404/c404030-29187908.html",
+          "P10": {
+            "eligible": true,
+            "selected": true
+          },
+          "P11": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "9ab2d12470aa6d97c6a3b7a42b97974f6ca1102ed112fa312ca40ef214dcf13d",
+          "title": "读《呼兰河传》:对故乡的爱,自然流淌",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0915/c404030-32227317.html",
+          "P10": {
+            "eligible": true,
+            "selected": true
+          },
+          "P11": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "258f3a8bc76b38a773e4e200bdb986d4640fd6fbb181e1fb1e28e052b4c2e7ad",
+          "title": "重读萧红的《呼兰河传》",
+          "url": "https://dalidaily.dlzrm.cn/202603/11/content_78748.html",
+          "P10": {
+            "eligible": true,
+            "selected": true
+          },
+          "P11": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "7dba3575884ae0fe6186ff01790e8574f18408734c80981aeff7f700348b7410",
+          "title": "对故乡的爱,自然流淌——读《呼兰河传》有感",
+          "url": "https://m.gmw.cn/baijia/2021-09/15/35164323.html",
+          "P10": {
+            "eligible": true,
+            "selected": false
+          },
+          "P11": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "aff5bb5e74aa9f5263886d795a909553927866208048a62e8575964082506029",
+          "title": "写在呼兰河大地的传记",
+          "url": "https://vip.chinawriter.com.cn/member/huangxiaoyang/viewarchives_484567.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "ed0bda5b7479d3a7288d9f46696ec1e820f757115bcdc29f3b6b45bb1c2c6bef",
+          "title": "【株检新声·好书推荐】谭卓仪:《呼兰河传》",
+          "url": "https://www.zhuzhou.jcy.gov.cn/jcwh/202402/1823892691897810984.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "51d1ede3ac0394794384767158dac509ef57d6221353517400b324af796d36be",
+          "title": "《呼兰河传》:对故乡的爱,自然流淌",
+          "url": "https://www.peopleapp.com/rmharticle/30024227862",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "edcb32ba54ec323e537cd8b1ef8c7d20a9ddb511cb6b75ec44db0acc8da851cf",
+          "title": "【天天悦读】《呼兰河传》:家乡回忆录",
+          "url": "https://www.peopleapp.com/rmharticle/30028954082",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "583c379e5c57ae2fda613bc8a78a3fab5a775c3012b752788aed47799e49480c",
+          "title": "一双童眼映出的震惊 ——读萧红并《呼兰河传》",
+          "url": "https://tag.chinawriter.com.cn/member/changpingwenyi/viewarchives_832633.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "88a9ed2281b6b814167b7197571ad15833f49c8dff26eccf47ffca68a338c9ae",
+          "title": "《呼兰河传》:自由的诗意悲剧",
+          "url": "http://www.puapp.net/wp/c/94953.html",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "820d1edbe7d0735da7185ad5d9ef1a99d23cb76288d69d26e570fd466f7ceb85",
+          "title": "论萧红《呼兰河传》的创作特点",
+          "url": "http://xueshu.qikan.com.cn/preview/1/283/2819340",
+          "P10": {
+            "eligible": false,
+            "selected": false
+          },
+          "P11": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "呼兰河传 萧红 书评 评价",
+        "《呼兰河传》 研究 评论 论文 文学史",
+        "茅盾 《呼兰河传》 序 叙事诗 风土画 歌谣 评价",
+        "呼兰河传 主题 研究 童心 乡土 论文 中国现代文学研究丛刊"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

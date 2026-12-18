@@ -1,0 +1,19 @@
+{
+  "attempts": 224,
+  "texts": 160,
+  "priorMatches": 150,
+  "locked": [
+    {
+      "task": "P29-B2",
+      "id": "W7",
+      "previous": "absent",
+      "text_sha256": "15d6bcff60cc1dc21ffa284f201ddbf21cac0328aa26d5b4debc55ac9551909b"
+    },
+    {
+      "task": "P29-B6",
+      "id": "W1",
+      "previous": "absent",
+      "text_sha256": "15d6bcff60cc1dc21ffa284f201ddbf21cac0328aa26d5b4debc55ac9551909b"
+    }
+  ]
+}

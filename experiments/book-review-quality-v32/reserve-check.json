@@ -1,0 +1,1052 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P33",
+  "inputs": 118,
+  "scenarios": 311,
+  "offered": 7,
+  "rows": [
+    {
+      "task": "P18-B8",
+      "id": "W5",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W6",
+          "original": [
+            "W3",
+            "W9",
+            "W10"
+          ],
+          "choices": [
+            "W3",
+            "W5",
+            "W9",
+            "W10"
+          ]
+        },
+        {
+          "first": "W9",
+          "original": [
+            "W3",
+            "W6"
+          ],
+          "choices": [
+            "W3",
+            "W5",
+            "W6"
+          ]
+        },
+        {
+          "first": "W10",
+          "original": [
+            "W3",
+            "W6"
+          ],
+          "choices": [
+            "W3",
+            "W5",
+            "W6"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P19-B3",
+      "id": "W8",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W2",
+          "original": [
+            "W3"
+          ],
+          "choices": [
+            "W3",
+            "W8"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P20-B8",
+      "id": "W7",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W4",
+          "original": [
+            "W6",
+            "W8",
+            "W9",
+            "W11"
+          ],
+          "choices": [
+            "W6",
+            "W7",
+            "W8",
+            "W9",
+            "W11"
+          ]
+        },
+        {
+          "first": "W6",
+          "original": [
+            "W4",
+            "W8",
+            "W9",
+            "W11"
+          ],
+          "choices": [
+            "W4",
+            "W7",
+            "W8",
+            "W9",
+            "W11"
+          ]
+        },
+        {
+          "first": "W8",
+          "original": [
+            "W4",
+            "W6",
+            "W11"
+          ],
+          "choices": [
+            "W4",
+            "W6",
+            "W7",
+            "W11"
+          ]
+        },
+        {
+          "first": "W9",
+          "original": [
+            "W4",
+            "W6",
+            "W11"
+          ],
+          "choices": [
+            "W4",
+            "W6",
+            "W7",
+            "W11"
+          ]
+        },
+        {
+          "first": "W11",
+          "original": [
+            "W4",
+            "W6",
+            "W8",
+            "W9"
+          ],
+          "choices": [
+            "W4",
+            "W6",
+            "W7",
+            "W8",
+            "W9"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P21-B1",
+      "id": "W6",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W7",
+          "original": [
+            "W9",
+            "W10"
+          ],
+          "choices": [
+            "W6",
+            "W9",
+            "W10"
+          ]
+        },
+        {
+          "first": "W9",
+          "original": [
+            "W7",
+            "W10"
+          ],
+          "choices": [
+            "W6",
+            "W7",
+            "W10"
+          ]
+        },
+        {
+          "first": "W10",
+          "original": [
+            "W7",
+            "W9"
+          ],
+          "choices": [
+            "W6",
+            "W7",
+            "W9"
+          ]
+        },
+        {
+          "first": "W11",
+          "original": [
+            "W7",
+            "W9"
+          ],
+          "choices": [
+            "W6",
+            "W7",
+            "W9"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P21-B3",
+      "id": "W1",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W8",
+          "original": [
+            "W11"
+          ],
+          "choices": [
+            "W1",
+            "W11"
+          ]
+        },
+        {
+          "first": "W11",
+          "original": [
+            "W8"
+          ],
+          "choices": [
+            "W1",
+            "W8"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P22-B1",
+      "id": "W6",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W1",
+          "original": [
+            "W4"
+          ],
+          "choices": [
+            "W4",
+            "W6"
+          ]
+        },
+        {
+          "first": "W4",
+          "original": [
+            "W1"
+          ],
+          "choices": [
+            "W1",
+            "W6"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P22-B7",
+      "id": "W4",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W3",
+          "original": [],
+          "choices": [
+            "W4"
+          ]
+        },
+        {
+          "first": "W9",
+          "original": [],
+          "choices": [
+            "W4"
+          ]
+        },
+        {
+          "first": "W12",
+          "original": [],
+          "choices": [
+            "W4"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P23-B2",
+      "id": "W4",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W6",
+          "original": [],
+          "choices": [
+            "W4",
+            "W5"
+          ]
+        },
+        {
+          "first": "W8",
+          "original": [],
+          "choices": [
+            "W4",
+            "W5"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P23-B2",
+      "id": "W5",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W6",
+          "original": [],
+          "choices": [
+            "W4",
+            "W5"
+          ]
+        },
+        {
+          "first": "W8",
+          "original": [],
+          "choices": [
+            "W4",
+            "W5"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P23-B8",
+      "id": "W11",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W1",
+          "original": [
+            "W3",
+            "W6",
+            "W8",
+            "W12"
+          ],
+          "choices": [
+            "W3",
+            "W6",
+            "W8",
+            "W11",
+            "W12"
+          ]
+        },
+        {
+          "first": "W3",
+          "original": [
+            "W1",
+            "W6",
+            "W8",
+            "W12"
+          ],
+          "choices": [
+            "W1",
+            "W6",
+            "W8",
+            "W11",
+            "W12"
+          ]
+        },
+        {
+          "first": "W6",
+          "original": [
+            "W1",
+            "W3",
+            "W12"
+          ],
+          "choices": [
+            "W1",
+            "W3",
+            "W11",
+            "W12"
+          ]
+        },
+        {
+          "first": "W8",
+          "original": [
+            "W1",
+            "W3",
+            "W12"
+          ],
+          "choices": [
+            "W1",
+            "W3",
+            "W11",
+            "W12"
+          ]
+        },
+        {
+          "first": "W12",
+          "original": [
+            "W1",
+            "W3",
+            "W6",
+            "W8"
+          ],
+          "choices": [
+            "W1",
+            "W3",
+            "W6",
+            "W8",
+            "W11"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P24-B5",
+      "id": "W1",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W2",
+          "original": [
+            "W3",
+            "W4",
+            "W10"
+          ],
+          "choices": [
+            "W1",
+            "W3",
+            "W4",
+            "W7",
+            "W10"
+          ]
+        },
+        {
+          "first": "W3",
+          "original": [
+            "W2",
+            "W4",
+            "W10"
+          ],
+          "choices": [
+            "W1",
+            "W2",
+            "W4",
+            "W7",
+            "W10"
+          ]
+        },
+        {
+          "first": "W4",
+          "original": [
+            "W2",
+            "W3",
+            "W10"
+          ],
+          "choices": [
+            "W1",
+            "W2",
+            "W3",
+            "W7",
+            "W10"
+          ]
+        },
+        {
+          "first": "W10",
+          "original": [
+            "W2",
+            "W3",
+            "W4"
+          ],
+          "choices": [
+            "W1",
+            "W2",
+            "W3",
+            "W4"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P24-B5",
+      "id": "W7",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W2",
+          "original": [
+            "W3",
+            "W4",
+            "W10"
+          ],
+          "choices": [
+            "W1",
+            "W3",
+            "W4",
+            "W7",
+            "W10"
+          ]
+        },
+        {
+          "first": "W3",
+          "original": [
+            "W2",
+            "W4",
+            "W10"
+          ],
+          "choices": [
+            "W1",
+            "W2",
+            "W4",
+            "W7",
+            "W10"
+          ]
+        },
+        {
+          "first": "W4",
+          "original": [
+            "W2",
+            "W3",
+            "W10"
+          ],
+          "choices": [
+            "W1",
+            "W2",
+            "W3",
+            "W7",
+            "W10"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P24-B8",
+      "id": "W9",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W4",
+          "original": [
+            "W11",
+            "W12"
+          ],
+          "choices": [
+            "W9",
+            "W11",
+            "W12"
+          ]
+        },
+        {
+          "first": "W11",
+          "original": [
+            "W4",
+            "W12"
+          ],
+          "choices": [
+            "W4",
+            "W9",
+            "W12"
+          ]
+        },
+        {
+          "first": "W12",
+          "original": [
+            "W4",
+            "W11"
+          ],
+          "choices": [
+            "W4",
+            "W9",
+            "W11"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P29-B2",
+      "id": "W8",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W3",
+          "original": [
+            "W5",
+            "W7"
+          ],
+          "choices": [
+            "W5",
+            "W7",
+            "W8",
+            "W11"
+          ]
+        },
+        {
+          "first": "W5",
+          "original": [
+            "W3",
+            "W7"
+          ],
+          "choices": [
+            "W3",
+            "W7",
+            "W8",
+            "W11"
+          ]
+        },
+        {
+          "first": "W7",
+          "original": [
+            "W3",
+            "W5"
+          ],
+          "choices": [
+            "W3",
+            "W5",
+            "W8",
+            "W11"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P29-B2",
+      "id": "W11",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W3",
+          "original": [
+            "W5",
+            "W7"
+          ],
+          "choices": [
+            "W5",
+            "W7",
+            "W8",
+            "W11"
+          ]
+        },
+        {
+          "first": "W5",
+          "original": [
+            "W3",
+            "W7"
+          ],
+          "choices": [
+            "W3",
+            "W7",
+            "W8",
+            "W11"
+          ]
+        },
+        {
+          "first": "W7",
+          "original": [
+            "W3",
+            "W5"
+          ],
+          "choices": [
+            "W3",
+            "W5",
+            "W8",
+            "W11"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P29-B6",
+      "id": "W6",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W1",
+          "original": [
+            "W3",
+            "W8"
+          ],
+          "choices": [
+            "W3",
+            "W6",
+            "W8"
+          ]
+        },
+        {
+          "first": "W8",
+          "original": [
+            "W1",
+            "W3"
+          ],
+          "choices": [
+            "W1",
+            "W3",
+            "W6"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P29-B7",
+      "id": "W6",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W2",
+          "original": [
+            "W3",
+            "W5",
+            "W7",
+            "W8",
+            "W9",
+            "W10"
+          ],
+          "choices": [
+            "W3",
+            "W5",
+            "W6",
+            "W7",
+            "W8",
+            "W9",
+            "W10"
+          ]
+        },
+        {
+          "first": "W3",
+          "original": [
+            "W2",
+            "W5",
+            "W7",
+            "W8",
+            "W9",
+            "W10"
+          ],
+          "choices": [
+            "W2",
+            "W5",
+            "W6",
+            "W7",
+            "W8",
+            "W9",
+            "W10"
+          ]
+        },
+        {
+          "first": "W5",
+          "original": [
+            "W2",
+            "W3",
+            "W7",
+            "W8",
+            "W9",
+            "W10"
+          ],
+          "choices": [
+            "W2",
+            "W3",
+            "W6",
+            "W7",
+            "W8",
+            "W9",
+            "W10"
+          ]
+        },
+        {
+          "first": "W7",
+          "original": [
+            "W2",
+            "W3",
+            "W5",
+            "W8",
+            "W9",
+            "W10"
+          ],
+          "choices": [
+            "W2",
+            "W3",
+            "W5",
+            "W6",
+            "W8",
+            "W9",
+            "W10"
+          ]
+        },
+        {
+          "first": "W8",
+          "original": [
+            "W2",
+            "W3",
+            "W5",
+            "W7",
+            "W9",
+            "W10"
+          ],
+          "choices": [
+            "W2",
+            "W3",
+            "W5",
+            "W6",
+            "W7",
+            "W9",
+            "W10"
+          ]
+        },
+        {
+          "first": "W9",
+          "original": [
+            "W2",
+            "W3",
+            "W5",
+            "W7",
+            "W8",
+            "W10"
+          ],
+          "choices": [
+            "W2",
+            "W3",
+            "W5",
+            "W6",
+            "W7",
+            "W8",
+            "W10"
+          ]
+        },
+        {
+          "first": "W10",
+          "original": [
+            "W2",
+            "W3",
+            "W5",
+            "W7",
+            "W8",
+            "W9"
+          ],
+          "choices": [
+            "W2",
+            "W3",
+            "W5",
+            "W6",
+            "W7",
+            "W8",
+            "W9"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P31-B6",
+      "id": "W6",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W2",
+          "original": [
+            "W5",
+            "W8",
+            "W11"
+          ],
+          "choices": [
+            "W5",
+            "W6",
+            "W8",
+            "W11"
+          ]
+        },
+        {
+          "first": "W5",
+          "original": [
+            "W2",
+            "W8",
+            "W11"
+          ],
+          "choices": [
+            "W2",
+            "W6",
+            "W8",
+            "W11"
+          ]
+        },
+        {
+          "first": "W8",
+          "original": [
+            "W2",
+            "W5",
+            "W11"
+          ],
+          "choices": [
+            "W2",
+            "W5",
+            "W6",
+            "W11"
+          ]
+        },
+        {
+          "first": "W11",
+          "original": [
+            "W2",
+            "W5",
+            "W8"
+          ],
+          "choices": [
+            "W2",
+            "W5",
+            "W6",
+            "W8"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P31-B8",
+      "id": "W6",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W1",
+          "original": [
+            "W3",
+            "W4",
+            "W5",
+            "W8"
+          ],
+          "choices": [
+            "W3",
+            "W4",
+            "W5",
+            "W6",
+            "W8"
+          ]
+        },
+        {
+          "first": "W3",
+          "original": [
+            "W1",
+            "W5",
+            "W8"
+          ],
+          "choices": [
+            "W1",
+            "W5",
+            "W6",
+            "W8"
+          ]
+        },
+        {
+          "first": "W4",
+          "original": [
+            "W1",
+            "W5"
+          ],
+          "choices": [
+            "W1",
+            "W5",
+            "W6"
+          ]
+        },
+        {
+          "first": "W5",
+          "original": [
+            "W1",
+            "W3",
+            "W4",
+            "W8"
+          ],
+          "choices": [
+            "W1",
+            "W3",
+            "W4",
+            "W6",
+            "W8"
+          ]
+        },
+        {
+          "first": "W8",
+          "original": [
+            "W1",
+            "W3",
+            "W5"
+          ],
+          "choices": [
+            "W1",
+            "W3",
+            "W5",
+            "W6"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P32-B7",
+      "id": "W3",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W2",
+          "original": [
+            "W7",
+            "W10"
+          ],
+          "choices": [
+            "W3",
+            "W7",
+            "W10"
+          ]
+        },
+        {
+          "first": "W7",
+          "original": [
+            "W2",
+            "W10"
+          ],
+          "choices": [
+            "W2",
+            "W3",
+            "W10"
+          ]
+        },
+        {
+          "first": "W10",
+          "original": [
+            "W2",
+            "W7"
+          ],
+          "choices": [
+            "W2",
+            "W3",
+            "W7"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P32-B8",
+      "id": "W3",
+      "label": "yes",
+      "for": [
+        {
+          "first": "W12",
+          "original": [
+            "W8"
+          ],
+          "choices": [
+            "W3",
+            "W8"
+          ]
+        }
+      ]
+    }
+  ]
+}

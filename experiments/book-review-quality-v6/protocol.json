@@ -1,0 +1,119 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P7",
+  "frozen_at": "2026-12-17T01:24:01.887199+00:00",
+  "parent_commit": "cae65a0b856889892c9d87756356bfd2df50f53e",
+  "prior_service_sha256": "5d13968eba7b4481724e425d4ad6dc4db09ebb0ca8c630bf0bad1254adcc8600",
+  "scope": "direct_book_review",
+  "question": "查找直接评论这本书的书评或研究，并提供可核对的网页来源。",
+  "read_first": 0,
+  "budgets": {
+    "search_requests": 3,
+    "selection_requests": 3,
+    "page_read_attempts": 0,
+    "automatic_retries": 0
+  },
+  "labels": "Developer-assistant annotation of catalog/title/excerpt without viewing model or gate outputs. Frozen labels. Not independently verified.",
+  "rubric": {
+    "yes": "Visible independent analysis or evaluation focused on this work, including a distinct substantial section of a comparative essay.",
+    "no": "Other work, copied description, shopping/catalog/ratings collection, interview, list or course recommendation without distinct independent criticism.",
+    "uncertain": "Insufficient text, uncertain focus, mixed evidence or page type not resolved. Exclude from confusion matrices and retain for review."
+  },
+  "screen": "Compare selected IDs, drafts and source snapshots exactly against P6 with identical captured inputs. Guide is separate, never a selected hit. Require at least one fresh yes in guide, zero fresh no or uncertain in guide and complete trials for a positive diagnostic screen. Any known negative in guide or change to strict results fails. No release inference or post-reveal tuning.",
+  "selection": "Three fixed ordered query pools. First result among the first 20 with exact main title (split at a colon or double space), nonblank author and valid catalog ID. New search tasks only, not necessarily unseen mentions in the old corpus.",
+  "groups": [
+    [
+      "乡土中国",
+      "中国历代政治得失",
+      "中国历史研究法"
+    ],
+    [
+      "围城",
+      "边城",
+      "呼兰河传"
+    ],
+    [
+      "人间词话",
+      "谈美",
+      "艺术与人生"
+    ]
+  ],
+  "attempts": [
+    {
+      "query": "乡土中国",
+      "items": 20,
+      "position": 1
+    },
+    {
+      "query": "围城",
+      "items": 20,
+      "position": 1
+    },
+    {
+      "query": "人间词话",
+      "items": 20,
+      "position": 1
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P7-B1",
+      "query": "乡土中国",
+      "book_id": "13009358_000008296100",
+      "expected_catalog": {
+        "id": "13009358_000008296100",
+        "title": "乡土中国",
+        "author": "费孝通著",
+        "publisher": "北京：人民出版社",
+        "year": 2012,
+        "pages": 120,
+        "isbn": "9787010104140"
+      }
+    },
+    {
+      "task": "P7-B2",
+      "query": "围城",
+      "book_id": "13295263_000007939550",
+      "expected_catalog": {
+        "id": "13295263_000007939550",
+        "title": "围城",
+        "author": "钱钟书著",
+        "publisher": "桂林：漓江出版社",
+        "year": 1997,
+        "pages": 359,
+        "isbn": "7540715790"
+      }
+    },
+    {
+      "task": "P7-B3",
+      "query": "人间词话",
+      "book_id": "13057790_000000390809",
+      "expected_catalog": {
+        "id": "13057790_000000390809",
+        "title": "人间词话",
+        "author": "王国维著；孙晓云书",
+        "publisher": "南京：南京出版社",
+        "year": 1993,
+        "pages": 45,
+        "isbn": "7805608881"
+      }
+    }
+  ],
+  "frozen_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "3459b277a0673d8ad6fecc8c31581084f42d0301e1baa3012e998b739cc01ee3",
+    "apps/api/src/ai/book-web-review-candidate.ts": "42e44884f536c68908421a11cee4686f54e461902d3b4eb9b58d740c382c3dc1",
+    "apps/web/src/library/bookWebResearch.ts": "be9b6657d30038051319a40b6ce98b3b20615810c6f2d63b8a0b47f951e3a143",
+    "apps/web/src/library/BookWebResearch.tsx": "1eb0d346b14288f493df751f1444547befe47f3e193e82ff62b3891a91367233",
+    "experiments/book-review-quality-v5/confirmation-results.json": "0c60910ac932f7471934f94943b5056a173df4f56b1626f0e5b4cce502f4ccad",
+    "apps/web/src/library/BookWebResearch.test.tsx": "ddadff728a31ae6dafe3ab3116f420f83367d1901d57753c71cf4995b10e125c",
+    "apps/api/src/ai/book-web-research.test.ts": "f6e0855013b9018ad9e8b1036008f86821dac5120cdedfc328262def6ea0f435",
+    "apps/web/src/library/bookWebResearch.test.ts": "a0df1b3c5575900a42901d1d196a09460f902224d66a4542c0b61d254617b56c",
+    "apps/web/src/library/book-ai.css": "9652823f519cbd8c413038154bb8eb3f4c3d07451655656bd84261edb85c2c3e",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358",
+    "apps/web/src/library/bookWebReviewGuide.ts": "17d30b81b2c106597a8b6ffd0f8a5a3cbc4b9c7d60e6b61cdb21404f47ca7b6a",
+    "experiments/book-review-quality-v6/evaluate.ts": "0f01e7159ee1d1af42dd291cd452bbbe423c7b693a1bebc44a6f5bb6113fa260",
+    "experiments/book-review-quality-v6/capture.ts": "abafab4b15f19b3af9d450926470742f9ea0fe536bed3ee8e49ee88fefec1e12",
+    "apps/api/src/ai/book-web-source-clues.ts": "fb2f55e494457c8211306cf4fea3a7acfda7c05348652262ed0d09108fe28aa4",
+    "scripts/book-web-research-live-trial.ts": "8ca6f8676efac009faf2a38d907bfc15e253959ebfc0d1a77386bfa0838de4ef",
+    "apps/api/src/ai/minimax-web-search.ts": "da57fbc0991c38793f0b53fe95252331de0e0a23e0c3ec746679502976272cc0"
+  }
+}

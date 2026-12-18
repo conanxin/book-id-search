@@ -1,0 +1,38 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P38",
+  "pairs": 462,
+  "overlaps": [
+    {
+      "task": "P38-B1",
+      "a": "W5",
+      "b": "W7",
+      "left": 891,
+      "right": 653,
+      "common": 329
+    },
+    {
+      "task": "P38-B5",
+      "a": "W2",
+      "b": "W9",
+      "left": 904,
+      "right": 864,
+      "common": 817
+    },
+    {
+      "task": "P38-B6",
+      "a": "W7",
+      "b": "W10",
+      "left": 863,
+      "right": 842,
+      "common": 703
+    },
+    {
+      "task": "P38-B7",
+      "a": "W2",
+      "b": "W10",
+      "left": 832,
+      "right": 775,
+      "common": 680
+    }
+  ]
+}
