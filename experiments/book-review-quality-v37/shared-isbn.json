@@ -1,0 +1,68 @@
+{
+  "query": "7806064982",
+  "limit": 20,
+  "pages": [
+    {
+      "page": 1,
+      "digest": "dc5a388ae2abc105f947596d43281ad8ea46f13762ba1fdba24333f0aefeffda",
+      "count": 20,
+      "exact": 20
+    },
+    {
+      "page": 2,
+      "digest": "639b21be4af8ded37a93b10639b84d38b6c6b62c9d7453c6c4d35fec9d82f256",
+      "count": 20,
+      "exact": 20
+    },
+    {
+      "page": 3,
+      "digest": "e236390b2fdc16edb367d8a72b232966d36503d1f6d47e48a7e4c191eea73d1e",
+      "count": 20,
+      "exact": 20
+    },
+    {
+      "page": 4,
+      "digest": "6eeff385a26defa5c81000126ae4869e662fae199eba69671cec5d7e2a0d4d8c",
+      "count": 20,
+      "exact": 20
+    },
+    {
+      "page": 5,
+      "digest": "7546fd1c80859f8f9767de7ee2deba205827c985bf85519ccfedee642efa54ff",
+      "count": 20,
+      "exact": 20
+    }
+  ],
+  "exact_ids": 100,
+  "exact_titles": 98,
+  "examples": [
+    {
+      "title": "基督山伯爵  中",
+      "id": "13323920_000006075815",
+      "isbn": "7806064982",
+      "year": 2002,
+      "publisher": "长春：吉林摄影出版社"
+    },
+    {
+      "title": "基督山伯爵  下",
+      "id": "13323927_000006075814",
+      "isbn": "7806064982",
+      "year": 2002,
+      "publisher": "长春：吉林摄影出版社"
+    },
+    {
+      "title": "十日谈  上",
+      "id": "13347180_000006371006",
+      "isbn": "7806064982",
+      "year": 2002,
+      "publisher": "长春：吉林摄影出版社"
+    },
+    {
+      "title": "罪与罚",
+      "id": "13470933_000008003637",
+      "isbn": "7806064982",
+      "year": 2004,
+      "publisher": "长春：吉林摄影出版社"
+    }
+  ]
+}

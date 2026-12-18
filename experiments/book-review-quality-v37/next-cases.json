@@ -1,0 +1,302 @@
+[
+  {
+    "task": "P38-B1",
+    "id": "W2",
+    "label": "uncertain",
+    "note": "图书介绍和媒体评论混排。"
+  },
+  {
+    "task": "P38-B1",
+    "id": "W4",
+    "label": "uncertain",
+    "note": "书单复用介绍文字。"
+  },
+  {
+    "task": "P38-B1",
+    "id": "W6",
+    "label": "uncertain",
+    "note": "单篇读后感，首轮缺票。"
+  },
+  {
+    "task": "P38-B1",
+    "id": "W9",
+    "label": "uncertain",
+    "note": "淘宝百科导读。"
+  },
+  {
+    "task": "P38-B1",
+    "id": "W11",
+    "label": "uncertain",
+    "note": "带收藏意见的单条读后感。"
+  },
+  {
+    "task": "P38-B1",
+    "id": "W12",
+    "label": "uncertain",
+    "note": "电子书评分列表。"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W1",
+    "label": "uncertain",
+    "note": "社区评分集合。"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W2",
+    "label": "uncertain",
+    "note": "百科异译名。"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W3",
+    "label": "yes",
+    "note": "作家论中的整段作品分析。"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W4",
+    "label": "uncertain",
+    "note": "题名准确却双评不一致。"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W5",
+    "label": "yes",
+    "note": "异译名下单条长评。"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W6",
+    "label": "yes",
+    "note": "页面题名不含书名，副标题明确。"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W7",
+    "label": "yes",
+    "note": "与 W3 同题不同切片。"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W9",
+    "label": "uncertain",
+    "note": "作品解读和泛化议论边界。"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W10",
+    "label": "yes",
+    "note": "赏析与节选混排。"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W11",
+    "label": "no",
+    "note": "商城页引用文学研究。"
+  },
+  {
+    "task": "P38-B4",
+    "id": "W2",
+    "label": "no",
+    "note": "百科和作品介绍。"
+  },
+  {
+    "task": "P38-B4",
+    "id": "W3",
+    "label": "yes",
+    "note": "短标题，内文恢复完整副标题。"
+  },
+  {
+    "task": "P38-B4",
+    "id": "W4",
+    "label": "no",
+    "note": "淘宝百科导购。"
+  },
+  {
+    "task": "P38-B4",
+    "id": "W5",
+    "label": "no",
+    "note": "短评列表。"
+  },
+  {
+    "task": "P38-B4",
+    "id": "W6",
+    "label": "yes",
+    "note": "有独立观点的书评。"
+  },
+  {
+    "task": "P38-B4",
+    "id": "W9",
+    "label": "uncertain",
+    "note": "单篇与整部短篇集边界。"
+  },
+  {
+    "task": "P38-B4",
+    "id": "W10",
+    "label": "yes",
+    "note": "首选正文不可读，核对 W3 同站同题不同段落。"
+  },
+  {
+    "task": "P38-B4",
+    "id": "W12",
+    "label": "no",
+    "note": "读后感拼接与定价。"
+  },
+  {
+    "task": "P38-B5",
+    "id": "W2",
+    "label": "uncertain",
+    "note": "杂文研究同稿之一。"
+  },
+  {
+    "task": "P38-B5",
+    "id": "W4",
+    "label": "uncertain",
+    "note": "装帧与篇目介绍。"
+  },
+  {
+    "task": "P38-B5",
+    "id": "W5",
+    "label": "uncertain",
+    "note": "多篇摘抄。"
+  },
+  {
+    "task": "P38-B5",
+    "id": "W9",
+    "label": "uncertain",
+    "note": "杂文研究同稿之二，与 W2 对照。"
+  },
+  {
+    "task": "P38-B5",
+    "id": "W10",
+    "label": "uncertain",
+    "note": "书信体跨作品评论。"
+  },
+  {
+    "task": "P38-B5",
+    "id": "W11",
+    "label": "uncertain",
+    "note": "其他题名下有分析段落。"
+  },
+  {
+    "task": "P38-B5",
+    "id": "W12",
+    "label": "uncertain",
+    "note": "评分列表。"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W1",
+    "label": "uncertain",
+    "note": "首选无法提取，双评分歧。"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W2",
+    "label": "no",
+    "note": "出版社页面，正文匹配不代表是书评。"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W3",
+    "label": "uncertain",
+    "note": "备用页匹配但评分有分歧。"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W4",
+    "label": "yes",
+    "note": "单条独立读后感，正文匹配。"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W5",
+    "label": "yes",
+    "note": "批评叙事结构的独立评论。"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W7",
+    "label": "uncertain",
+    "note": "百科转载。"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W8",
+    "label": "yes",
+    "note": "情节复述与评价并存。"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W10",
+    "label": "uncertain",
+    "note": "百科转载，与 W7 对照。"
+  },
+  {
+    "task": "P38-B7",
+    "id": "W1",
+    "label": "no",
+    "note": "书名相同的百科信息。"
+  },
+  {
+    "task": "P38-B7",
+    "id": "W2",
+    "label": "uncertain",
+    "note": "单篇和同名作品集。"
+  },
+  {
+    "task": "P38-B7",
+    "id": "W5",
+    "label": "no",
+    "note": "淘宝好物导购。"
+  },
+  {
+    "task": "P38-B7",
+    "id": "W7",
+    "label": "uncertain",
+    "note": "图书页曾进候选，模型未采纳。"
+  },
+  {
+    "task": "P38-B7",
+    "id": "W10",
+    "label": "uncertain",
+    "note": "与 W2 的简繁异文。"
+  },
+  {
+    "task": "P38-B8",
+    "id": "W1",
+    "label": "uncertain",
+    "note": "署名作家论中有专门段落。"
+  },
+  {
+    "task": "P38-B8",
+    "id": "W3",
+    "label": "yes",
+    "note": "学术摘要正文不匹配。"
+  },
+  {
+    "task": "P38-B8",
+    "id": "W4",
+    "label": "yes",
+    "note": "书评中带作者资料。"
+  },
+  {
+    "task": "P38-B8",
+    "id": "W6",
+    "label": "no",
+    "note": "访谈是正文匹配对照。"
+  },
+  {
+    "task": "P38-B8",
+    "id": "W8",
+    "label": "no",
+    "note": "评分集合。"
+  },
+  {
+    "task": "P38-B8",
+    "id": "W12",
+    "label": "yes",
+    "note": "独立研究节选，读取超时。"
+  }
+]

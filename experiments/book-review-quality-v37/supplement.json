@@ -1,0 +1,70 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P38",
+  "model": "MiniMax-M3",
+  "rows": [
+    {
+      "task": "P38-B1",
+      "digest": "a7bf6eb3088aa89621edaab8afc50a659cc4e66b3df4a5474a3d46ba2b684bb3",
+      "keys": [
+        "1f81aa28ab04faca6e31f4d208e287d9a1238ad48960da88c9419ad56ac0440d",
+        "9f54f259393c2de8d084e0905421bab91c40918e96b91dc94aecdc28e1d9ca5d",
+        "370694708f6a81fb50ec1db68ae9bf58ae8d490ea526852c0b74f06bba07719d",
+        "4758b466c1d06fd2699c130708346b198d271ff4f21215944d2e72011681b436",
+        "530084f9ee9fc831cc8e2ea822bad25f08f7e07c635511e298adb6ed8894e3c4",
+        "b59b811e3c45f03af71f41806aea68f900d947494366880987626520fecdafbc",
+        "3ff28fed825c40565fd181b2c2a1e4a0f3c79842548955e3c4a1296c0daee2ae",
+        "ff349e41e22e97c0b4aa8129a44af6146cd64b55e9599a2856df23c75cbef725",
+        "785e51da3fc64490549ec778ae1b881a6b1f72f990cd22d04cc176ffd7489f1e",
+        "1922cc2e67a20ac3248703d3117bad6d72f5158fe7179242f908e8571d1f34b7",
+        "2983325cb12a78fd8abffd6f1e21b22b88ce358ef0f7ac841c295a686aa64886",
+        "a010ccf9239716650c1a1c122d68f528ad7dd80b8b7122b4191704577b1888b3"
+      ],
+      "votes": [
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "no",
+        "no",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "task": "P38-B5",
+      "digest": "d91fb6090fdc723e6c49de9a847c877a33b5ef9c641cdb38665576020b8b8029",
+      "keys": [
+        "ad63bb9613f1db652e2b2e839459d18c8efc0c0beb10136b2cd6fb1f106c70ba",
+        "91058270770ac9fdbbb90abd2c12f8ee1758253b8f77e64af6a14e45c7fe5030",
+        "7fd96d7c1a373235086ee9b28e5baaec9dd815ff5ef2cae0bee6bafe677a5029",
+        "baf9bd2c8975198a2106dc5b20ead7f2c79e92aecdbfe24c7940ffbb4e5f5acd",
+        "7ef3ab03ea1f65baf417bcdd56db2213cbcd8a62509e04d2addc79110d09bb70",
+        "0624981c266510996646058b1ad1cb29fecfd10f1b661753cf80d665ba5aacc9",
+        "e1bfe275b08daec4026c7d722d0bf92a2e461ebe59c0163f2d74daab5057fb56",
+        "8a01dbcac3631c40264a9af5f104542def675ee8daeeb236551dfef316e4f69b",
+        "353c0c54708036982629925881a5f4fcaa5e87018a698dd95d1370c2137e2288",
+        "b07db51ff4605f1bff80e9d6d4d94c664b74adf0ce2e51a59bd8dd3f30fd126c",
+        "9171b6cedabff189dfe88fe83fc507858f332d7a11fb219351aab34a16451f36",
+        "eaee268a53c8d12e1df590bbce0699330b481431791b68a38551d2e2aeacbd9a"
+      ],
+      "votes": [
+        "yes",
+        "yes",
+        "no",
+        "yes",
+        "yes",
+        "uncertain",
+        "no",
+        "no",
+        "yes",
+        "no",
+        "yes",
+        "yes"
+      ]
+    }
+  ]
+}
