@@ -1,0 +1,167 @@
+[
+  {
+    "task": "P25-B1",
+    "strict": [],
+    "runs": []
+  },
+  {
+    "task": "P25-B2",
+    "strict": [],
+    "runs": []
+  },
+  {
+    "task": "P25-B3",
+    "strict": [
+      "W3",
+      "W7"
+    ],
+    "runs": [
+      {
+        "primary": "W3",
+        "added": null,
+        "originalIds": [
+          "W3"
+        ],
+        "consistent": true
+      },
+      {
+        "primary": "W7",
+        "added": null,
+        "originalIds": [
+          "W7"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "task": "P25-B4",
+    "strict": [],
+    "runs": []
+  },
+  {
+    "task": "P25-B5",
+    "strict": [
+      "W3",
+      "W6",
+      "W10"
+    ],
+    "runs": [
+      {
+        "primary": "W3",
+        "added": null,
+        "originalIds": [
+          "W3"
+        ],
+        "consistent": true
+      },
+      {
+        "primary": "W6",
+        "added": null,
+        "originalIds": [
+          "W6"
+        ],
+        "consistent": true
+      },
+      {
+        "primary": "W10",
+        "added": null,
+        "originalIds": [
+          "W10"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "task": "P25-B6",
+    "strict": [],
+    "runs": []
+  },
+  {
+    "task": "P25-B7",
+    "strict": [
+      "W3"
+    ],
+    "runs": [
+      {
+        "primary": "W3",
+        "added": null,
+        "originalIds": [
+          "W3"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "task": "P25-B8",
+    "strict": [
+      "W3",
+      "W4",
+      "W5",
+      "W6",
+      "W8",
+      "W10",
+      "W12"
+    ],
+    "runs": [
+      {
+        "primary": "W3",
+        "added": null,
+        "originalIds": [
+          "W3"
+        ],
+        "consistent": true
+      },
+      {
+        "primary": "W4",
+        "added": null,
+        "originalIds": [
+          "W4"
+        ],
+        "consistent": true
+      },
+      {
+        "primary": "W5",
+        "added": null,
+        "originalIds": [
+          "W5"
+        ],
+        "consistent": true
+      },
+      {
+        "primary": "W6",
+        "added": null,
+        "originalIds": [
+          "W6"
+        ],
+        "consistent": true
+      },
+      {
+        "primary": "W8",
+        "added": null,
+        "originalIds": [
+          "W8"
+        ],
+        "consistent": true
+      },
+      {
+        "primary": "W10",
+        "added": null,
+        "originalIds": [
+          "W10"
+        ],
+        "consistent": true
+      },
+      {
+        "primary": "W12",
+        "added": null,
+        "originalIds": [
+          "W12"
+        ],
+        "consistent": true
+      }
+    ]
+  }
+]

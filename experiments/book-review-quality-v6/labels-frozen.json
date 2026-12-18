@@ -1,0 +1,205 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P7",
+  "locked_at": "2026-12-17T01:26:20.816968+00:00",
+  "method": "Provisional developer-assistant labels using public title and excerpt previews with expanded ambiguous passages. Model decisions, candidate and guide results withheld until this file was locked. No human verification.",
+  "tasks": [
+    {
+      "task": "P7-B1",
+      "labels": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "reason": "署名分析学术表达与比喻。"
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "reason": "结合阅读感受讨论社会秩序。"
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "reason": "导读具体分析命名与处理案例的方法。"
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "reason": "分章解读乡土性与信任关系。"
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "reason": "从作品概念谈个人经验。"
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "reason": "学术文章区分研究路径并提出批评。"
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "reason": "图书馆条目带有理论评价，难辨独立撰写还是介绍材料。"
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "reason": "从讲稿风格与差序格局谈重读体验。"
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "reason": "对读两书，论证本书的理论性质。"
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "reason": "荐书页含完整个人重读和方法评论。"
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "reason": "电子书推荐、内容介绍及读者区。"
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "reason": "电子书推荐与内容摘要。"
+        }
+      ],
+      "capture_sha256": "859a185f7428302a2806815a2210ce2450b061ebfe93cef6ebfade3923d525a5"
+    },
+    {
+      "task": "P7-B2",
+      "labels": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "reason": "评论注释、讽刺与阅读感受。"
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "reason": "署名评论，与 W1 高度相似，独立按来源标注。"
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "reason": "重读经历与具体讽刺场景的评价。"
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "reason": "分析语言风格并联系生活。"
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "reason": "从幽默和象征展开读后随笔。"
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "reason": "结合主人公结局分析作品的感染力。"
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "reason": "个人短文举例分析比喻及人物刻画。"
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "reason": "有独立思考段落，结合人物分析选择困境。"
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "reason": "以细节和语言技巧为据的阅读体会。"
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "reason": "评价日常细节与人物塑造的艺术效果。"
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "reason": "书单有讨论本书的段落，难以分辨宣传介绍与独立评价。"
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "reason": "从讽刺笔法和主人公性格分析命运。"
+        }
+      ],
+      "capture_sha256": "1b04b3b81474880621eaa6139dddf7ee972465d05f4ef78cadb15e36c58cdee7"
+    },
+    {
+      "task": "P7-B3",
+      "labels": [
+        {
+          "id": "W1",
+          "label": "no",
+          "reason": "旧书实拍销售。"
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "reason": "各版本及研究书目清单。"
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "reason": "百科内容与作者介绍。"
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "reason": "馆配信息和原文材料。"
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "reason": "商品与评分页。"
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "reason": "出版资料、库存及读者评分。"
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "reason": "书城商品及简介。"
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "reason": "旧书商品详情。"
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "reason": "馆藏题录和简介。"
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "reason": "作者简介和作品原文，未见独立书评。"
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "reason": "书法家的另一部作品连载。"
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "reason": "书法拍品介绍。"
+        }
+      ],
+      "capture_sha256": "e22c296838afe4cad07a494945c11587cc616a4ec6086bca885573aba2a0a30c"
+    }
+  ]
+}

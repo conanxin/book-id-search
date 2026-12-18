@@ -1,0 +1,94 @@
+{
+  "batches": 95,
+  "positions": 1131,
+  "pairs": 6180,
+  "oldPairs": 18,
+  "newPairs": 23,
+  "changed": [
+    {
+      "task": "P29-B2",
+      "ids": [
+        "W8",
+        "W12"
+      ],
+      "before": [
+        "W8",
+        "W12"
+      ],
+      "after": [
+        "W8"
+      ],
+      "reverse": [
+        "W12"
+      ]
+    },
+    {
+      "task": "P29-B5",
+      "ids": [
+        "W5",
+        "W11"
+      ],
+      "before": [
+        "W5",
+        "W11"
+      ],
+      "after": [
+        "W5"
+      ],
+      "reverse": [
+        "W5"
+      ]
+    },
+    {
+      "task": "P29-B8",
+      "ids": [
+        "W2",
+        "W8"
+      ],
+      "before": [
+        "W2",
+        "W8"
+      ],
+      "after": [
+        "W2"
+      ],
+      "reverse": [
+        "W8"
+      ]
+    },
+    {
+      "task": "P29-B8",
+      "ids": [
+        "W2",
+        "W9"
+      ],
+      "before": [
+        "W2",
+        "W9"
+      ],
+      "after": [
+        "W2"
+      ],
+      "reverse": [
+        "W9"
+      ]
+    },
+    {
+      "task": "P29-B8",
+      "ids": [
+        "W8",
+        "W9"
+      ],
+      "before": [
+        "W8",
+        "W9"
+      ],
+      "after": [
+        "W8"
+      ],
+      "reverse": [
+        "W9"
+      ]
+    }
+  ]
+}
