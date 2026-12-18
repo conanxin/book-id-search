@@ -1,0 +1,172 @@
+[
+  {
+    "id": "possessive",
+    "task": "P20-B1",
+    "reply": [
+      "W6"
+    ],
+    "before": [],
+    "expected": [
+      "W6"
+    ],
+    "capture_sha256": "4a2a689566e1d00acce1554925b9c9eacbc34a68ae1766c23bee3ecb91defce5",
+    "P20": {
+      "candidates": [],
+      "final": []
+    },
+    "P21": {
+      "candidates": [
+        "W6",
+        "W8",
+        "W10"
+      ],
+      "final": [
+        "W6"
+      ]
+    }
+  },
+  {
+    "id": "traditional-heading",
+    "task": "P20-B1",
+    "reply": [
+      "W10"
+    ],
+    "before": [],
+    "expected": [
+      "W10"
+    ],
+    "capture_sha256": "4a2a689566e1d00acce1554925b9c9eacbc34a68ae1766c23bee3ecb91defce5",
+    "P20": {
+      "candidates": [],
+      "final": []
+    },
+    "P21": {
+      "candidates": [
+        "W6",
+        "W8",
+        "W10"
+      ],
+      "final": [
+        "W10"
+      ]
+    }
+  },
+  {
+    "id": "play-text",
+    "task": "P20-B4",
+    "reply": [
+      "W10"
+    ],
+    "before": [],
+    "expected": [
+      "W10"
+    ],
+    "capture_sha256": "60d1a23f3dfe09099a47a5df0315e6252a476900d842f49b9429ed555704c4b9",
+    "P20": {
+      "candidates": [
+        "W4",
+        "W8"
+      ],
+      "final": []
+    },
+    "P21": {
+      "candidates": [
+        "W4",
+        "W8",
+        "W10"
+      ],
+      "final": [
+        "W10"
+      ]
+    }
+  },
+  {
+    "id": "stage-production",
+    "task": "P20-B4",
+    "reply": [
+      "W2"
+    ],
+    "before": [],
+    "expected": [],
+    "capture_sha256": "60d1a23f3dfe09099a47a5df0315e6252a476900d842f49b9429ed555704c4b9",
+    "P20": {
+      "candidates": [
+        "W4",
+        "W8"
+      ],
+      "final": []
+    },
+    "P21": {
+      "candidates": [
+        "W4",
+        "W8",
+        "W10"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "literary-form",
+    "task": "P20-B7",
+    "reply": [
+      "W5"
+    ],
+    "before": [],
+    "expected": [
+      "W5"
+    ],
+    "capture_sha256": "eeb04246d2e35cbe2692b00233efb06c9266a17e6912b5e9a49d2ae7dddcc83b",
+    "P20": {
+      "candidates": [
+        "W2",
+        "W4",
+        "W9"
+      ],
+      "final": []
+    },
+    "P21": {
+      "candidates": [
+        "W2",
+        "W4",
+        "W5",
+        "W9"
+      ],
+      "final": [
+        "W5"
+      ]
+    }
+  },
+  {
+    "id": "realism",
+    "task": "P20-B8",
+    "reply": [
+      "W9"
+    ],
+    "before": [],
+    "expected": [
+      "W9"
+    ],
+    "capture_sha256": "57a10a1846ce65c1075500bdda90f1ef22bfe76e6f2a8dd0491cd6fca544eaca",
+    "P20": {
+      "candidates": [
+        "W4",
+        "W6",
+        "W8",
+        "W11"
+      ],
+      "final": []
+    },
+    "P21": {
+      "candidates": [
+        "W4",
+        "W6",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "final": [
+        "W9"
+      ]
+    }
+  }
+]
