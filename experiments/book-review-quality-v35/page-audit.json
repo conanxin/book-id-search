@@ -1,0 +1,199 @@
+[
+  {
+    "task": "P36-B1",
+    "id": "W5",
+    "reason": "shared",
+    "label": "yes",
+    "url": "http://foreignliterature.cass.cn/wxgh/wxgh_7/202002/t20200205_5793533.html",
+    "receipt_sha256": "2ccb13ae35363dfde8cc300a6f7177b4ee6ae120358ff2e8b99731908a39ab5e",
+    "correspondence": "match",
+    "chars": 11817,
+    "truncated": false,
+    "title_in_text": true,
+    "excerpt_overlap": 753,
+    "text_sha256": "f5afdf92374ae3d697176eb4fc3acedcc03c030b1972b4c22be25b092074ab22"
+  },
+  {
+    "task": "P36-B1",
+    "id": "W1",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://www.britannica.com/topic/Adventures-of-Huckleberry-Finn-novel-by-Twain",
+    "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+    "error": "BOOK_SOURCE_UNAVAILABLE"
+  },
+  {
+    "task": "P36-B2",
+    "id": "W5",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://www.fx361.com/page/2009/0429/29348485.shtml",
+    "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+    "error": "BOOK_SOURCE_TIMEOUT"
+  },
+  {
+    "task": "P36-B2",
+    "id": "W1",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://m.bookschina.com/582536.htm",
+    "receipt_sha256": "f08eca231062e04f12d1a62f9880db1bb169365494bc6ce6970c4d9eed47a1ec",
+    "correspondence": "absent",
+    "chars": 105,
+    "truncated": false,
+    "title_in_text": false,
+    "excerpt_overlap": 3,
+    "text_sha256": "cf3de3eb5e90a079ca7ee29fa343a5db5ad60dc71f415def1a8406f906854559"
+  },
+  {
+    "task": "P36-B3",
+    "id": "W1",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://www.kepuchina.cn/article/articleinfo?business_type=100&ar_id=263140",
+    "receipt_sha256": "9da37315ec8a46373053e007d25432251fae37824a207f3b1966e716fd00f527",
+    "correspondence": "match",
+    "chars": 4975,
+    "truncated": false,
+    "title_in_text": true,
+    "excerpt_overlap": 898,
+    "text_sha256": "2f9711257386517fe3a32321c7cbaaff66a8b4ebae4646c0d2c0359dca0fc23c"
+  },
+  {
+    "task": "P36-B3",
+    "id": "W2",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://www.chinawriter.com.cn/n1/2017/0612/c404091-29333252.html",
+    "receipt_sha256": "a08be9a08c3751c5efeeda2d5e037f8278b04f14402315fc07e8e2b79248109c",
+    "correspondence": "match",
+    "chars": 4447,
+    "truncated": false,
+    "title_in_text": true,
+    "excerpt_overlap": 873,
+    "text_sha256": "91a811f03fd1c33eea6dfbc13fb50bbe4c021f019623a0c0b36249f3f6d4cdd2"
+  },
+  {
+    "task": "P36-B4",
+    "id": "W3",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://www.book345.com/detail/9787305053245-%E5%89%A7%E9%99%A2%E9%A3%8E%E6%83%85",
+    "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+    "error": "BOOK_SOURCE_TIMEOUT"
+  },
+  {
+    "task": "P36-B5",
+    "id": "W2",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://baike.baidu.com/item/%E9%B2%81%E8%BF%85%E8%87%AA%E7%BC%96%E6%96%87%E9%9B%8620%EF%BC%9A%E9%9B%86%E5%A4%96%E9%9B%86/16347489",
+    "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+    "error": "BOOK_SOURCE_UNAVAILABLE"
+  },
+  {
+    "task": "P36-B6",
+    "id": "W4",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://www.toutiao.com/a1864717070154752?channel=",
+    "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+    "error": "BOOK_SOURCE_UNREADABLE"
+  },
+  {
+    "task": "P36-B6",
+    "id": "W7",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://www.163.com/dy/article/G84KIEVU0541BWK3.html",
+    "receipt_sha256": "a77310476c5ce80ff4e471400f6f9d6d34588491b3cdcefe9a7fe5755768efc7",
+    "correspondence": "match",
+    "chars": 8982,
+    "truncated": false,
+    "title_in_text": true,
+    "excerpt_overlap": 729,
+    "text_sha256": "4ac6bd23e06fc21da7356d9cc3c987bbed4718179f4b471f4f5e6230b7a3bcf0"
+  },
+  {
+    "task": "P36-B6",
+    "id": "W8",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://www.toutiao.com/article/7469251722473488933/",
+    "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+    "error": "BOOK_SOURCE_UNREADABLE"
+  },
+  {
+    "task": "P36-B6",
+    "id": "W12",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://www.fx361.com/page/2017/0506/1875499.shtml",
+    "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+    "error": "BOOK_SOURCE_TIMEOUT"
+  },
+  {
+    "task": "P36-B6",
+    "id": "W1",
+    "reason": "contrast",
+    "label": "uncertain",
+    "url": "https://m.ruiwen.com/wenxue/moyan/205338.html",
+    "receipt_sha256": "649af1179d65a209315d972ee411a9d637aa212ff320215e5a4d9c9a4fcd7444",
+    "correspondence": "match",
+    "chars": 3264,
+    "truncated": false,
+    "title_in_text": true,
+    "excerpt_overlap": 449,
+    "text_sha256": "463ea245baafb2da49f3f43a62eed80f1c972d7ffab83882d5ac5580d7eef4cf"
+  },
+  {
+    "task": "P36-B7",
+    "id": "W12",
+    "reason": "shared",
+    "label": "yes",
+    "url": "http://www.aodingsy.com/?p=2461/",
+    "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+    "error": "BOOK_SOURCE_UNAVAILABLE"
+  },
+  {
+    "task": "P36-B7",
+    "id": "W1",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://www.duozhuayu.com/books/71612124161378478",
+    "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+    "error": "BOOK_SOURCE_UNREADABLE"
+  },
+  {
+    "task": "P36-B8",
+    "id": "W6",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://m.dingxinwen.cn/detail/170CD1B041B94578BE649A30C8C00FBF?categoryId=-2&categoryId=-2%2C-2",
+    "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+    "error": "BOOK_SOURCE_UNREADABLE"
+  },
+  {
+    "task": "P36-B8",
+    "id": "W10",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://www.toutiao.com/article/7666437034059301412",
+    "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+    "error": "BOOK_SOURCE_UNREADABLE"
+  },
+  {
+    "task": "P36-B8",
+    "id": "W1",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://m.bookschina.com/2583849.htm",
+    "receipt_sha256": "13188bc2213929892533adf695d883cbf93560ca74868edebfe769345d52b5d3",
+    "correspondence": "absent",
+    "chars": 105,
+    "truncated": false,
+    "title_in_text": false,
+    "excerpt_overlap": 3,
+    "text_sha256": "cf3de3eb5e90a079ca7ee29fa343a5db5ad60dc71f415def1a8406f906854559"
+  }
+]

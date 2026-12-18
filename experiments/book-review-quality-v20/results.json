@@ -1,0 +1,1869 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P21",
+  "unique_inputs": 93,
+  "summary": {
+    "batches": 8,
+    "sources": 93,
+    "returned": {
+      "yes": 62,
+      "no": 4,
+      "uncertain": 27
+    },
+    "P20": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 14,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P21": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 14,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P21-B1",
+      "capture_sha256": "1fd076204226718a439e4e17931dfd1008d509c3033354977824616cc06aff6f",
+      "P20": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P21": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "27b3df6437eaa2acdf3e307fc6a76ec4f1df26ca2aa4b8ee00cd2f04d3dd8a6a",
+          "title": "前夜(屠格涅夫著長篇小說)",
+          "url": "http://science.newton.com.tw/wiki/%E5%89%8D%E5%A4%9C/3352676",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "3ea6a809ea112eabb7d0b1d4abb6cd45d24b6baa475089e367a56b57440956e4",
+          "title": "罗亭·前夜",
+          "url": "https://baike.baidu.com/item/%E7%BD%97%E4%BA%AD%C2%B7%E5%89%8D%E5%A4%9C/16424326",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "41c0c511f7590069d4bc7c6059b7100cc5ecfd63d0360c453a1361c00b18f174",
+          "title": "前夜 - 伊万·屠格涅夫",
+          "url": "https://www.dushubiji-yutori.com/2026/08/qian-ye-tugeniefu.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "145f912191b18ef55af990b527f977208cc736b1d4e410e69b58ee351e8992cd",
+          "title": "前夜",
+          "url": "https://baike.baidu.com/item/%E5%89%8D%E5%A4%9C/3352676",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "ca2058a923141367848dd14c61d77c031de03702f906585d1b99547138413e7d",
+          "title": "前夜 编辑",
+          "url": "https://www.koudaibk.com/doc-view-22381.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "cf8217dc75a32b7062173abcb80df6e1a05de2f09d66fc2c9b5c6bf68ed31661",
+          "title": "《前夜》:真正的成长,是告别空想,选择躬身行动",
+          "url": "https://www.toutiao.com/article/7643094301051781683",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "99696da35dc0df6e71b66af186a2f0d46dad3673df0cfc210dc7a53dd33b923f",
+          "title": "破晓之前的灵魂觉醒:屠格涅夫《前夜》书评",
+          "url": "https://k.sina.com.cn/article_1627888924_m61079d1c033019xnq.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "30506894093e3660c99b7876b562548f6db4565bd00c5b2e291a8bc78db642bc",
+          "title": "前夜",
+          "url": "https://baike.baidu.com/item/%E3%80%8A%E5%89%8D%E5%A4%9C%E3%80%8B/3352676",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "39eab0cd84dbecc9ce735c9250d7cfa0d9b3a27384b9d43ee0a8742ab1b029da",
+          "title": "蔚蓝与尘埃的交响——读《前夜》有感",
+          "url": "https://www.meipian.cn/5npjrhg6",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "8554ebaf1acbcc098f34632a56c0956504a90948caa2f1ad495aa5ead496e09c",
+          "title": "初一暑假读后感:《前夜》",
+          "url": "https://www.zhongkao.com/e/20110728/4e3136692a5e4.shtml",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "937836279183a28f580cb6c3a3d620fa5d6d29b4a1cfdebfee20c5f4091ebe58",
+          "title": "《前夜》讀後感",
+          "url": "http://www.mingyanjiaju.org/fanwen/xiaoxueshengduhougan/2626234.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "f80b3e0e336a5d60af680fb2f7362ada5075963685b878b3dd3b39b97349a8d1",
+          "title": "Aan de vooravond",
+          "url": "https://read.libraryofalexandria.com/nl/read/top3500-07491/1?with=zh-CN",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P20": "no_candidates",
+        "P21": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "屠格涅夫 《前夜》 书评 研究",
+        "屠格涅夫 前夜 赏析 读后感",
+        "杜勃罗留波夫 《真正的日子什么时候到来》 前夜 评屠格涅夫",
+        "Turgenev On the Eve novel review analysis \"On the Eve\" 1860 Insarov Elena"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P21-B2",
+      "capture_sha256": "3ec3516c612e4c50b4fe192ad2fd196b211dc3e51a0a377eb15992cc2fc71f1a",
+      "P20": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P21": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "be011a301cf178d7ae2da8aff557f9e07c388dc5b80b117e09345bee26548bd4",
+          "title": "阿·约·克罗宁",
+          "url": "https://baike.sogou.com/v63393390.htm",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "25892643760c00358c346d2cb2a6057c62afb28b5f77cc83e23e8e034070fe67",
+          "title": "重登《城堡》——我与书的悲欢之六",
+          "url": "https://blog.sina.com.cn/s/blog_686c0af20102x7u5.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "4babbf148df7bd046a2fbea59ce30cfc77311140ad88f89b6cf4817bd8b94d7d",
+          "title": "城堡",
+          "url": "https://baike.baidu.com/item/The%20Citadel/56342636",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "2ce5dfba215d207d151261128b4dc2ce55de16431fc4619a6f7d8f98ddee1880",
+          "title": "AJ Cronin 论医学伦理",
+          "url": "https://zh-cn.brownstone.org/articles/a-j-cronin-on-medical-ethics",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "bf178c816d8279148936f54780a27b4a7364ea07229d4ded1e29305f9d0952b0",
+          "title": "未经审视的现状的危险",
+          "url": "https://zh-cn.brownstone.org/articles/the-danger-of-an-unexamined-status-quo",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "187f206a6bd2f4d79490f80ebe2a1d430db4a0283d5409d2e6067a83fe6fab48",
+          "title": "[英国]克罗宁《城堡》",
+          "url": "https://www.wellnovel.com/jingdian/wgxs/4029.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "02fc033e78e48e343420b30402575467a35989502a6b23e72039dac5ee874fe5",
+          "title": "阿·約·克羅寧",
+          "url": "https://www.newton.com.tw/wiki/%E9%98%BF%C2%B7%E7%B4%84%C2%B7%E5%85%8B%E7%BE%85%E5%AF%A7/6722418",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "19985b4c01a630c2ac172d754c3158b4cee589adfdcba7f4ce806e6f34c1a498",
+          "title": "【克罗宁的《城堡》】",
+          "url": "https://blog.sina.com.cn/s/blog_4cfbe0890102vwsr.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "9d12195105c6397abce068e9fb0d4975aff2137fc939ac035ce6a6bae288a5a2",
+          "title": "城堡 [英国]克罗宁",
+          "url": "https://www.kekeshici.com/shicizhoubian/xiaoshuo/waiguo/35598.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "a19901fc4b80fc5e36c288b1a24bb0d7d30c6a5b3fb0ca2db2cce61eaf9c3fb5",
+          "title": "《城堡·克罗宁·查·艾谨上》原文读后感赏析",
+          "url": "http://53thu.com/b34440.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "1e887bcf106bbf9cca1a5a28914191778f89a49eb973b97dc8e472cca0c7a2dc",
+          "title": "克里姆林宫的枢机主教",
+          "url": "https://www.book345.com/detail/9787532754175",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "c265610d4b2871e0d7d52ba30fad01394a94d32c079e40da53911d416442a54a",
+          "title": "Critical Overview",
+          "url": "https://www.enotes.com/topics/keys-kingdom/critical-overview",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P20": "no_candidates",
+        "P21": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "阿·约·克罗宁 城堡 书评",
+        "Кронин Замок (Crooning Castle) роман отзыв критика",
+        "\"The Citadel\" A.J. Cronin 1937 novel review criticism Guardian",
+        "克罗宁 城堡 曼逊 读后感 赏析 医院 医生 小说评价",
+        "The Citadel Cronin review Times Literary Supplement 1937 critical reception assessment"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P21-B3",
+      "capture_sha256": "4b86695708deafc417971c4b08449d9fccc8c299545e8c1683a84746205f976e",
+      "P20": {
+        "candidates": [
+          "W11"
+        ],
+        "model": [
+          "W11"
+        ],
+        "final": [
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P21": {
+        "candidates": [
+          "W11"
+        ],
+        "model": [
+          "W11"
+        ],
+        "final": [
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "4bad33d3b8745a47cfceb1ae5aca3b26257f4260dfc09c51e4f06385ea23150a",
+          "title": "小说《变色龙》赏析",
+          "url": "https://m.diyifanwen.com/jiaoan/jiunianjiyuwenjiaoan/453507.htm",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "d193ad54cae99b016d84af0fa90d5a96122e9c5646688922a744c4428b582c67",
+          "title": "【全民阅读推进月】读《变色龙》有感作者:梁太武",
+          "url": "https://m.thepaper.cn/baijiahao_4137301",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "fcbb3ee5667eb0171e788d60bb740372597db299d254d3339ccecdb7ca12a53d",
+          "title": "今晚报:具有时代特征的“变色龙”",
+          "url": "https://news.nankai.edu.cn/mtnk/system/2016/08/28/000293816.shtml",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "60617f73db4ef2d14fd6bee7d855e23c2b6b39705d7520a4443df2a1852cf7a8",
+          "title": "变色龙",
+          "url": "https://baike.baidu.com/item/%E5%8F%98%E8%89%B2%E9%BE%99/1389433",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "29f36f17258feaa440c7e30b5c8e1b80888adb5f3570be37cc61a3c4910eae21",
+          "title": "龙飞:具有时代特征的“变色龙”",
+          "url": "https://news.nankai.edu.cn/nkzs/system/2016/08/23/000293438.shtml",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "a764899e3889e94c459d298e7bb88fc988dba95516134fb85289ec59a122af6e",
+          "title": "变色龙(俄国作家契诃夫创作的讽刺小说)",
+          "url": "https://baike.sogou.com/v64443915.htm",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "d967d61d4ef07729a172d1ead7f74be46aea23f33e4f258686a25248f3306937",
+          "title": "变色龙",
+          "url": "https://baike.baidu.com/item/%E8%AE%8A%E8%89%B2%E9%BE%8D/1389433",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "c9e3ab4f58fba2d73269e643b098ffc00067bfeb0f545bc393a772a1914e7b96",
+          "title": "析契诃夫的《变色龙》",
+          "url": "https://yuwen.chazidian.com/xiangxi-122095/",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "cf30f5cfaa34e9a85dd2c87a2885cc33aaf1f04e3f56cb03bf37f0b4d49a4391",
+          "title": "变色龙",
+          "url": "https://wapbaike.baidu.com/view/28482.htm",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "36dec9a430e89979e4f7ac715632686ba0432584031f09e2a5aaa564508a5c09",
+          "title": "Critical Analysis of “The Chameleon” by Anton Chekhov",
+          "url": "https://literaturetimes.com/critical-analysis-of-the-chameleon-by-anton-chekhov/",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "2020daaee7e0b64ad5e87e5ca603737f8483dc4f88e12b1465877b463d73c7ba",
+          "title": "IB中文A:《变色龙》作品主题分析",
+          "url": "https://www.lingceed.com/blog/ib-chinese-a-bian-se-long-zuo-pin-zhu-ti-fen-xi",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "5378ae2b2c6314947b11ffa927fec9cb1ef2a444a7e10d7d5f11c5bfd9b1fd4b",
+          "title": "Provide a critical analysis of \"The Chameleon\" by Anton Chekhov.",
+          "url": "https://www.enotes.com/homework-help/please-provide-critical-analysis-story-chameleon-1139331",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P20": "selected",
+        "P21": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "契诃夫 变色龙 书评 赏析",
+        "Chekhov \"The Chameleon\" story analysis criticism",
+        "契诃夫《变色龙》讽刺艺术探析 期刊 论文",
+        "Хамелеон Чехов рассказ литературная критика смысл образа Очумелов"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P21-B4",
+      "capture_sha256": "5444bcdaf6495704ae381a63de95020e7d72262eb6eeebf3949aebb55796632a",
+      "P20": {
+        "candidates": [
+          "W2"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P21": {
+        "candidates": [
+          "W2"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "9fee32e4c5013cb1cafa843cf77d95611b35a15414fe7ec26cbe417fd2d49fd1",
+          "title": "Emma Review",
+          "url": "https://utoread.com/reviews/emma-review",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "cd6fa546c1b704cb82afa6a99ea0b0cf3f5f2b1cf51538233d099fa7d2123a73",
+          "title": "简·奥斯汀《爱玛》书评爱玛简·奥斯汀奈特利先生傲慢与偏见理智与情感_新浪新闻",
+          "url": "https://sina.cn/news/detail/5336681159860195.html",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "ca178d74eb24ed26e3b3f4452f029e8a230615e99ab0abd1dc42de71202529df",
+          "title": "Emma – Jane Austen",
+          "url": "https://orianahofer.blog/2024/12/04/emma-jane-austen/",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "d903419e9a214658666b543a2f2380d6f5117f4e9f560a1805521ab511c4382d",
+          "title": "Emma by Jane Austen Book Review (with analysis and critical summary)",
+          "url": "https://thoughtfulcritic.com/reviews/novel/emma-by-jane-austen-book-review-with-analysis-and-critical-summary/",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "fc331e19bed64066da2678410fc1e0bb2b4a979bb5568928e801eda95fb31336",
+          "title": "Emma by Jane Austen Review: A Satirical Matchmaking Comedy",
+          "url": "https://luvembooks.com/books/classics/emma",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "747d63d9278a97851d7e89fb8c43ede0ce506a1fc63937b5de74c9ec744b30e5",
+          "title": "Emma",
+          "url": "https://inquiral.com/book/emma",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "9e1a5062603864a51d5be9ec752a1defff99167795782d6fc620ae49df57c7cd",
+          "title": "Emma by Jane Austen Book Review (with analysis and critical summary)",
+          "url": "https://thoughtfulcritic.com/?p=287/",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "f719a1f21f4657583cc7bfd12cc9eb52b67d66a98c5d07d41019f2327f4e037d",
+          "title": "Review: Emma by Jane Austen",
+          "url": "https://www.joyfulicity.com/post/review-emma-by-jane-austen",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "4b229026336fee4541cfda94534f0d02a9b5c6f55f451d37b28334c807ac9b6e",
+          "title": "“Emma” Book Summary & Reviews Written by Jane Austen (1815)",
+          "url": "https://classicliterature.info/?p=301",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P20": "selected",
+        "P21": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "Jane Austen Emma book review analysis",
+        "《爱玛》奥斯汀 书评 研究"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P21-B5",
+      "capture_sha256": "8aba925c1fb71ccb242a51c314bd9d6d932bea43d39b38cca33c823b57937aa8",
+      "P20": {
+        "candidates": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "model": [
+          "W2",
+          "W9",
+          "W4"
+        ],
+        "final": [
+          "W2",
+          "W9",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P21": {
+        "candidates": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "model": [
+          "W2",
+          "W9",
+          "W4"
+        ],
+        "final": [
+          "W2",
+          "W9",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "c5069287b844099c52963d6c1da53802eff5c3655ee66ce19452101ba09cef62",
+          "title": "【天天悦读】《飘》:情不知所起,一往而深",
+          "url": "https://www.peopleapp.com/rmharticle/30028267466",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "cb9b2ac97795f4e23adb99b5741604048257a3026dd4a97126fcc32e99f387f2",
+          "title": "明天又是新的一天 ——读《飘》有感",
+          "url": "https://www.nnjn.gov.cn/zl/nnsjnqtsg/dzyd/jpsp/t4453469.html",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "ce0a13416277901f000d7df32915a132eab11b34c90e5abf10f671a4c12ef37d",
+          "title": "《飘》",
+          "url": "http://wlrb.cqwulong.cn/html/2022-05/06/content_25392_14785666.htm",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "8d46ef0d2b8b2877ef4dfc770731e7a2e5fea5c2fc75e2a4ac2a3477b09ccdbc",
+          "title": "读《飘》有感",
+          "url": "https://news.hubeidaily.net/pc/c_2896992.html",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "efee0bb0cfcb8578f7c8263f6f7d3e31655bf295d3a4ddb4a194607193323eb0",
+          "title": "《飘》:明天永远充满希望",
+          "url": "https://dxs.moe.gov.cn/zx/a/xyh_xyh_cqlgdx/220822/1800248.shtml?source=ds_xcjs",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "a9e1b78f75b9ed2b3e3f708a14db1fcad22681e252aed5df3cd70d2963e962bd",
+          "title": "在《飘》的乱世长卷中,触摸人性的温度与时代的脉搏",
+          "url": "https://m.qlwb.com.cn/detail/25995424.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "cef07d74de3c0fa23ea9df6c99dd49b5cf6dcdbe5925d89e3a69d257f26abb0f",
+          "title": "历久不衰的爱情挽歌",
+          "url": "https://m.cqrb.cn/paper/cqrb/202205/03/content_371273.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "398b4677fb36bff9c7841fa4e0a1d6460894a7f761b733619ef0d805a0c1e802",
+          "title": "乱世浮沉中的生命赞歌——《飘》作品评析",
+          "url": "https://www.toutiao.com/article/7630103736014225946",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "f11127f89d236b89f0d42c560d32079a6308ea1bb855492f8b2a32786e6e9099",
+          "title": "微书评----《飘》",
+          "url": "https://news.sdust.edu.cn/info/1009/5672.htm",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "06dc55879cbdbfac2e227f8a5cffb7e22824d5c760658e3cf84b45f0a438ade0",
+          "title": "第58期:《飘》",
+          "url": "https://lib.haut.edu.cn/info/1309/3768.htm",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "f7983d260dd4bec875615253cac67ec43a2b955664c7bc47d661d28e4144e880",
+          "title": "Gone With The Wind, one hundred years on",
+          "url": "https://www.themycenaean.org/?p=34574",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "bddb587705267781465a2a7273d776fd0141b3aea0d6bfd9847c928a5864fb99",
+          "title": "Gone With the Wind by Margaret Mitchell",
+          "url": "https://beta.thestorygraph.com/book_reviews/e089c6b1-2f2d-47ef-ac33-1d82454844db/content_warning/13",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P20": "selected",
+        "P21": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《飘》 玛格丽特·米切尔 书评",
+        "Margaret Mitchell Gone with the Wind book review criticism",
+        "《飘》 女性主义 蓄奴制 \"南方种植园文明的挽歌\" 论文 批评",
+        "《飘》 豆瓣读书 评分 书评 玛格丽特·米切尔 争议",
+        "米切尔《飘》 研究 论文 南方种植园 神话 种族 批评 学术"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P21-B6",
+      "capture_sha256": "e5c559055e4b068557ce1a574a1383a1c19a92529464d53f5b9e0e81b8da2a6a",
+      "P20": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P21": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "7127f38238a70165472fff4ca263df2c879fa9e38491e378c8c8cfcaf25f5bab",
+          "title": "关于《李尔王》",
+          "url": "http://www.heyuanxw.com/2017/wenhua_0821/414795.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "309dbde62fd042dc92c391060299d96f4671a4ffa6b290ab936d8178440fea03",
+          "title": "《李尔王》的人性呼唤",
+          "url": "https://leader.hunnu.edu.cn/info/1009/6884.htm",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "d2a2200f29837b72fe8ecee53e17bb4160fa48cdffbf3d754d3b042ae86c141d",
+          "title": "李尔王",
+          "url": "https://www.dedao.cn/ebook/reviews?id=bxEYR1zAbZMmVzK4p1oxl67XeNaB83OevV092GJERgryYQdDnqjkPLvO5eOZ8Nqr",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "2d3ea1b6444f12547ade11c96bafcc64b15538fd0e19c05f17ddd3a27472f67f",
+          "title": "《李尔王》的情节再探析—— 李尔故事的陌生化",
+          "url": "https://zwwx.web-32.com/Article.asp?id=147",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "10941573908027ce69d23cba9c8f0f858eadde3ac3331b573827d6822e54cf88",
+          "title": "投稿書評李爾王",
+          "url": "https://youth.books.com.tw/articles/309444",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "c49acadd2e8ae42dcbc3ab2a56628bc582fde15c8219b68904489edcb753e256",
+          "title": "投稿書評King Lear 李爾王",
+          "url": "https://youth.books.com.tw/articles/9518",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "5c798ad43912a148b4f3544cb898bb5930dcde6a16bdad5e3fa6b680228f3e3b",
+          "title": "李尔王",
+          "url": "https://www.dedao.cn/ebook/detail?id=bxEYR1zAbZMmVzK4p1oxl67XeNaB83OevV092GJERgryYQdDnqjkPLvO5eOZ8Nqr",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "5fd9127c0e120bd9e41e8e886bce55f19663e297de2f69e5dc0a2a78d163a196",
+          "title": "《李尔王》:文艺复兴的隐暗面",
+          "url": "https://www.chinawriter.com.cn/wgwy/2016/2016-05-11/272019.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "6cbf18781e287a4546a169694695e6e597f6b228cd56359380a1b27e898f1621",
+          "title": "读读《李尔王》:人最大的愚蠢,是识人不清､认爱不明",
+          "url": "https://www.toutiao.com/article/7638619039480201766",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "16a333dfbf189cdc36d260f1dc388ec673ec7ecf49a72ecd01c2156bce7fcd35",
+          "title": "李尔王",
+          "url": "https://ubook.reader.qq.com/book-detail/36680606",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "dfbf6ba9ec88cab3639e86bcdc0eb0aac8bbedbf6eacb47bd2e506fd638eb920",
+          "title": "King Lear",
+          "url": "https://www.editorsreads.com/books/king-lear",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "aef248e9285cf2fda1fe9c63d1908be020b3f35f434ebb4ebf596acca95e51a3",
+          "title": "Why King Lear Remains Shakespeare's Greatest Tragedy",
+          "url": "https://www.artsentertainment.cc/Theater/Drama/101199.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P20": "no_candidates",
+        "P21": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "《李尔王》书评 莎士比亚 评论",
+        "King Lear criticism review Shakespeare"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P21-B7",
+      "capture_sha256": "6cefab30bd71175db06e23fd42f7aba7f898e9efafa974fd9a0f58ac30745ad5",
+      "P20": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W8",
+          "W9"
+        ],
+        "model": [
+          "W5",
+          "W2",
+          "W8"
+        ],
+        "final": [
+          "W5",
+          "W2",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P21": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W8",
+          "W9"
+        ],
+        "model": [
+          "W5",
+          "W2",
+          "W8"
+        ],
+        "final": [
+          "W5",
+          "W2",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "64d81882f38f549ea9fc18365ae74d0822193e0ae4a9a35ad205f690f4e09da5",
+          "title": "《故事新编》在鲁迅文学世界中的位置",
+          "url": "https://cssn.cn/skgz/bwyc/202406/t20240617_5759089.shtml",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "01003ab5e1bf4da2a9270bdc3f73076dfa1696af97c299447ac546a3029954c5",
+          "title": "《故事新编》:“悬想”它是一种元叙事",
+          "url": "https://wap.ipub.exuezhe.com/Wz/Wz_main/110091",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "ac8d0c28a3081497751301efe572ea2c362c83c0144f4fb1a70a17542037ad78",
+          "title": "“必须待到我忘了努力,才又感到淡淡的哀愁”",
+          "url": "https://www.chinawriter.com.cn/n1/2025/0429/c404064-40471078.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "aec449a4d5270857ba53c53e4b8b767c29d849f739d4f56d055248f253a12f70",
+          "title": "《故事新编》阅读笔记",
+          "url": "https://tag.chinawriter.com.cn/member/luolongIII/viewarchives_697547.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "ec0b5ef45b583a1b632d4036d615b37da11deb8e3837cb076501b289f3063da2",
+          "title": "钱理群:我每次读《故事新编》,都觉得心里堵得慌",
+          "url": "https://m.thepaper.cn/baijiahao_16320231",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "e0c734f9648d5ae3734620ffb4ea33e5bffd8f804ceb687eb0041e287282be59",
+          "title": "《故事新编》是一部特殊的“长篇小说”",
+          "url": "https://shekebao.com.cn/detail/6/29858",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "8498efc71c02b66ad17e2fb83c8a447b55a28d9959cac1fe041552957e04243d",
+          "title": "卓越的讽刺文学——《故事新编》",
+          "url": "https://luxunlib.com/documents/21317",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "c554a6bf69d8eb4915a51b41655caf1bf9edaa62e8a175945075bb0f455f8066",
+          "title": "重读《故事新编》:“复数的”史书",
+          "url": "https://www.chinawriter.com.cn/n1/2026/0324/c419384-40687987.html",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "2f7367f4bd6b281fe1da7017b5b1b3c45651a7870b75ee0ca1a771ebb7188ef0",
+          "title": "重读鲁迅《故事新编》:鲁迅先生的幽默､想象力和怀疑精神",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=a2db9e0aaba8bff4eeb7772c",
+          "P20": {
+            "eligible": true,
+            "selected": false
+          },
+          "P21": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "2f41007363b3a167b0eca453edcfce0df2f4955146e6f7552ad1f940692cf000",
+          "title": "鲁迅自编文集:故事新编",
+          "url": "https://www.dedao.cn/ebook/reviews?id=Z1GDBjp8o9nDz1NZyd5MXvBj6RKEVwNjjVwAp4aGOkJmYQrLbP7e2glqxl9qNPeX",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "b4487cea0d0e8a035c74504a924eeeffdc63f07da458cf25d7df976de372f72e",
+          "title": "故事新编读书笔记",
+          "url": "https://m.diyifanwen.com/zuowen/dushubiji/2208819.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "96bf002defed3f36867b8d12bf11417e38ef45b0c11979bce4108b1adc534fac",
+          "title": "故事新编",
+          "url": "https://baike.baidu.com/view/363629.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P20": "selected",
+        "P21": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《故事新编》鲁迅 书评 研究 评论",
+        "鲁迅 故事新编 读书笔记 评价 小说集",
+        "《故事新编》 汪晖 拟古史 元叙事 研究",
+        "故事新编 豆瓣 短评 书评 鲁迅 小说集"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P21-B8",
+      "capture_sha256": "159deabd67553625bc173c311553d9e0bb3f9b1687918ae1c592e07156048465",
+      "P20": {
+        "candidates": [
+          "W2",
+          "W6",
+          "W7",
+          "W9",
+          "W12"
+        ],
+        "model": [
+          "W7",
+          "W6",
+          "W2"
+        ],
+        "final": [
+          "W7",
+          "W6",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P21": {
+        "candidates": [
+          "W2",
+          "W6",
+          "W7",
+          "W9",
+          "W12"
+        ],
+        "model": [
+          "W7",
+          "W6",
+          "W2"
+        ],
+        "final": [
+          "W7",
+          "W6",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "6d6d5a6d6072e7acf36fbbdc0e51b69764d478bcb342650ea4e92a1af36bcbb6",
+          "title": "何以为“家”:从巴金的《家》到《憩园》",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0624/c404064-31176107.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "2888d60b2f138736c5ee4ba1790ca70857ac67080c7d1e45fa655425c8189fe0",
+          "title": "读书巴金的小说《憩园》,没落的藜阁,故园的春梦",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=4507e454443418e14d612df0",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "09f6bea0f96944895e6fcaadbaec4cccc6ccbf65bb16cfed01f698966157fbbd",
+          "title": "憩园",
+          "url": "https://baike.com/wikiid/376557535849143074",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "fce4fc0c2ccd1fd2c9b287d3b409e6d21a2448d2ca6f6c2ae3b4957e99be8ddb",
+          "title": "何以为“家”:从巴金的《家》到《憩园》",
+          "url": "https://wyb.chinawriter.com.cn/content/201906/24/content50209.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "5e429a509d341995daa37652f365cf9b2ff7b6d38416ef5e74b04e0c9c84a371",
+          "title": "花溪的烟火与烟云",
+          "url": "https://www.chinawriter.com.cn/n1/2024/1220/c404018-40386382.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "cac0f46397443a2f05bab561be5ed13a5caf8ba7adc8003d2867c2a09fd6784c",
+          "title": "评巴金《憩园 》",
+          "url": "https://www.ruiwen.com/news/73.htm",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "4dd62c1e82f87ce803ebbd899130208f8b63ff95bde7035bf2ec166c2ec3708b",
+          "title": "理想·自由·人性 ——对巴金《憩园》多重意蕴的解读",
+          "url": "https://tg.bass.org.cn/CN/PDF/10.13262/j.bjsshkxy.bjshkx.180804",
+          "P20": {
+            "eligible": true,
+            "selected": true
+          },
+          "P21": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "754508f4207562fc353157903f23985586ea01f0c85d54a727de1fdc9b90c12d",
+          "title": "巴金《憩园》:愿揩干每一双流泪的眼睛,金钱以外还有选择",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=624e65ac63d8088856133464",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "63a1c8630911eb5c8858921e748d987ea7ad796c382eeff1d7b7823d55c1ea3c",
+          "title": "巴金《憩园》读后感",
+          "url": "https://blog.sina.com.cn/s/blog_59753d1f0100lnjp.html",
+          "P20": {
+            "eligible": true,
+            "selected": false
+          },
+          "P21": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "4d6de0333b1aba3f7333dd3ffdec69974c55881bea5d834716d43c9ebf65fb64",
+          "title": "巴金《憩园》",
+          "url": "https://blog.sina.com.cn/s/blog_4836ee2f0101ik61.html",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "3d73d25cbf6d13ca480a5d26a2c6699cf5111e845de14615806f43f631ece06e",
+          "title": "憩园读后感",
+          "url": "https://www.hujiang.com/c/yingyuzhuanba/p1077944",
+          "P20": {
+            "eligible": false,
+            "selected": false
+          },
+          "P21": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "81722f36c80552cb7b28406dd5413c4cc38a7255fd04bd86d842b8a0699b186c",
+          "title": "我读《憩园》",
+          "url": "https://wsa.jianshu.io/p/0c937ea26fad",
+          "P20": {
+            "eligible": true,
+            "selected": false
+          },
+          "P21": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P20": "selected",
+        "P21": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "巴金 憩园 书评",
+        "《憩园》 巴金 小说 赏析 评论 读后感",
+        "李广田 评《憩园》 巴金 论文",
+        "《憩园》 巴金 研究论文 期刊 家庭伦理 悲悯"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

@@ -1,0 +1,1896 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P23",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 67,
+      "no": 22,
+      "uncertain": 7
+    },
+    "P22": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 7,
+        "no": 0,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 4,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P23": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 7,
+        "no": 0,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 4,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P23-B1",
+      "capture_sha256": "d273bc3b0e84b0960e971d99275e2421b1a007979955be952e109e8ec6342606",
+      "P22": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P23": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "f92eb07a71241c3f0670fab0b9706736cb7622ad90fe4293927cd430f2de1dcd",
+          "title": "到灯塔去",
+          "url": "https://www.book345.com/detail/9787532752546-%E5%88%B0%E7%81%AF%E5%A1%94%E5%8E%BB",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "10a6544904f88174dc43016aeb64dafa6a57e169e486c3b1144ef4c497569a2d",
+          "title": "文学名著·译文名著精选:到灯塔去",
+          "url": "https://pickbuy.tongji.edu.cn/Baseinfo/Product?ID=13218784",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "7b62fb968d4fb7f1c61b0f4cdc2032b97c71b7cbdaed9362325eecd4e10c58b9",
+          "title": "[英国]弗吉尼亚･伍尔夫《到灯塔去》",
+          "url": "https://www.wellnovel.com/jingdian/wgxs/3935.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "0a35cadd200d44d4f8bf48b4d92877479a0964532c335ab15d149905d34d900b",
+          "title": "到灯塔去",
+          "url": "https://www.dedao.cn/ebook/reviews?id=rJRdy1qe4xAVBgZrvdGmz8ykaop6QWXvXpwEJnD7LR51qb2KY9NPMXOljVa28m5K",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "5355b1a7d82395c5e192cdad4270ac7ff9c7ac4327678610d08a4f12a4471208",
+          "title": "到灯塔去(译文名著精选)",
+          "url": "https://m.on.qq.com/read/1025500407/4",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "d2ce176d19e1b94ea2be4f3d9ab58a3a5965358f885956d2c725b64d8b094536",
+          "title": "双语译林:到灯塔去(附英文版1本)",
+          "url": "https://www.book345.com/detail/9787544785693-%E5%8F%8C%E8%AF%AD%E8%AF%91%E6%9E%97-%E5%88%B0%E7%81%AF%E5%A1%94%E5%8E%BB-%E9%99%84%E8%8B%B1%E6%96%87%E7%89%881%E6%9C%AC",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "af0799e6fdac32ae959e588891725f2312bebbccca7ae3b8525325387cc57e4b",
+          "title": "到灯塔去",
+          "url": "https://shopguyue.com/products/%E5%88%B0%E7%81%AF%E5%A1%94%E5%8E%BB",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "c4cb0aac5c1b676efd253cdae8500d6b601d9a992195bf1bff218b41398b67b5",
+          "title": "到灯塔去 [英国]弗吉尼亚·伍尔夫",
+          "url": "https://www.kekeshici.com/shicizhoubian/xiaoshuo/waiguo/34947.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "b335a4fc06453bf7eb47eab4837bc00a42c92a8079d09f1d74cf945aa8f3afb2",
+          "title": "到灯塔去(伍尔夫文集)",
+          "url": "https://ikan.qq.com/qqvideo/bookInfo.html?bid=24242767",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "5698bbacfa6dff1e2d33d278078f43af14095ccc221e9b12a281b27ca428c7c0",
+          "title": "书名:到灯塔去(译文名著精选)作者名:(英)弗吉尼亚·伍尔夫本章字数:9121字更新时间:2020-07-09 17:40:10",
+          "url": "https://m.read.qq.com/read/1025500407/4",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "05e1e4cf35d1f875a3e232a786ec66dfbd2e6751f0487b67c620b6d045971758",
+          "title": "Lighthouse",
+          "url": "http://www.cscanada.net/index.php/sll/article/download/j.sll.1923156320140801.4181/5597",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "2be7f1b8c1ec4394b7800f883627a23857be1166331ce3d475ea40dabefa45ea",
+          "title": "Maternal Presence against Paternal Authority: Parental Roles in To The Lighthous",
+          "url": "https://www.ijcrt.org/download.php?file=IJCRT2510028.pdf",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P22": "no_candidates",
+        "P23": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "《到灯塔去》弗吉尼亚·吴尔夫 书评 译本 评论",
+        "Virginia Woolf To the Lighthouse criticism review scholarly study",
+        "到灯塔去 瞿世镜 译本序 书评 意识流 现代文库 百部最佳英语小说",
+        "To the Lighthouse reviews criticism \"Times Literary Supplement\" 1927 Conrad Aiken reception"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P23-B2",
+      "capture_sha256": "0c9ded2504adc0be67b563098bb53ab8980486365ad5103a3c0c7e2623ed27a6",
+      "P22": {
+        "candidates": [
+          "W6",
+          "W8"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P23": {
+        "candidates": [
+          "W6",
+          "W8"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "49f6deb2c5eb3be2192223c93b91150d088fccf460b2cdab858aaef1b4bec9eb",
+          "title": "“理智”與“情感”之間(經典流芳)",
+          "url": "https://yn.people.com.cn/BIG5/n2/2022/0425/c372453-35239622.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "32fd9b0e3324191e9bdfcb54f01d3c366635776541fc3663af8c1da20a1c9355",
+          "title": "平行的矛盾与双重的抵达",
+          "url": "https://epaper.cqrb.cn/cqrb/2022-01/07/006/content_rb_295308.htm",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "6c959f1c53cabc4ea5cf22e2920dfb09f35e0378cb22ee6cb098c27aaddd6e1c",
+          "title": "“理智”与“情感”之间(经典流芳)",
+          "url": "https://paper.people.com.cn/rmrbwap/html/2022-04/25/nw.D110000renmrb_20220425_1-17.htm",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "9f3de8fe7285e9df73a6e2b22c331098ad3691c166a95404b5e57f5f69ce7767",
+          "title": "经典重读丨激情的意义:为什么读《理智与情感》",
+          "url": "https://www.peopleapp.com/rmharticle/30029560695",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "52389ddcc4089a8613f94e35cf5c3a685a0a3316de9d24a76ae0b8082c4f55de",
+          "title": "激情的意义:为什么读《理智与情感》",
+          "url": "https://www.chinawriter.com.cn/n1/2022/0728/c404092-32487636.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "e87768e5214ddd9cc94d3cf76e3d08061288cd8295e4a57b7621035b99d8a2d0",
+          "title": "【共赏百本好书】周航平行的矛盾与双重的抵达——评简·奥斯汀《理智与情感》",
+          "url": "https://app.cqrb.cn/html/2022-01-06/1181077.html",
+          "P22": {
+            "eligible": true,
+            "selected": true
+          },
+          "P23": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "88a5b73223705fcd5e0bf5baacfaa6e9d5c7a51193c7cedf45111dcb5447c259",
+          "title": "亲爱的奥斯丁,世人误解了你两百年",
+          "url": "https://www.chinawriter.com.cn/n1/2017/0720/c404091-29417842.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "aabecb612653fcaf118ef8b40ee36a53dbcc08715e6c208364ffb2311c415787",
+          "title": "平行的矛盾与双重的抵达 ——评简·奥斯汀《理智与情感》",
+          "url": "https://cq.cqnews.net/html/2022-01/07/content_928949888210968576.html",
+          "P22": {
+            "eligible": true,
+            "selected": false
+          },
+          "P23": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "06186c06ef1188985f43620a5920bf5e94e2d26b67814822dff5317a69d08d51",
+          "title": "英剧《理智与情感》:站在情感的天平两端",
+          "url": "https://wenyi.gmw.cn/2019-05/29/content_32875882.htm",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "412a8f0b95b657c63b10129d6c4282dd5091684db7d4a96e5313ad9d1c93cac6",
+          "title": "理智与情感,生活中的常规课",
+          "url": "https://www.chinawriter.com.cn/n1/2016/1219/c404092-28959770.html?from=singlemessage&isappinstalled=0",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "e76f822b42113f86105b63a9b9f81e50f5e82acb8962948369e7933e17b8ec62",
+          "title": "Sense and Sensibility",
+          "url": "http://en.wikipadia.org/wiki/Sense_and_Sensibility",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "da3383b7c627385fb1056d0b80048b908b5778e3f69755d8dc4df3fe997576fd",
+          "title": "Sense and Sensibility",
+          "url": "https://www.editorsreads.com/books/sense-and-sensibility",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P22": "selected",
+        "P23": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "理智与情感 简·奥斯汀 书评",
+        "Sense and Sensibility Jane Austen book review criticism",
+        "Sense and Sensibility Jane Austen analysis essay Marxist feminist criticism Norton",
+        "《理智与情感》读后感 书评 豆瓣 简·奥斯汀"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P23-B3",
+      "capture_sha256": "4d1ca88d45f44fc1a5f7126151525495fd68251a803a93c0abc8df4d722873f2",
+      "P22": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P23": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "1ad2dd09a26dd33f327343fd647d7e3cad930591826e76d91c5efdaa7007f69c",
+          "title": "美国的悲剧——德莱塞的小说",
+          "url": "https://szzy.7lue.cn/read/62ec3747b5c3bbd050e709569d850f22/2fdf8a2d826bac5cfe5f005c441815ad.md",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "586739c90fbcd5ea0a8dee37cac9d5fcc33161b24d8844e6ebea5ac09c2073df",
+          "title": "德莱塞:美国的悲剧,体现现实主义原则",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=b05f0ad891c6a62e064403ae",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "6ce8b8f6fca0e53888545477c34b370b9166fd7f5a608bffc96aacf1dae20f0e",
+          "title": "｢德莱塞｣美国的悲剧:爱情不过是野蛮竞争中的一件工具",
+          "url": "https://www.toutiao.com/article/6823739602533089800/?upstream_biz=toutiao_pc",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "d022b762f016f660a08110802e14c5f05e7732cf7caa9c754cf3b11a38c5de35",
+          "title": "《美国悲剧》的还原性阐释:乡下人进城的命运之殇",
+          "url": "https://cssn.cn/wx/wx_wgwx/202208/t20220802_5443147.shtml",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "4bd9681981f1c042979c3d555c0e9744fd43cf8bfbdcd879e32c0b60160f10ca",
+          "title": "美国的悲剧(上下)",
+          "url": "https://baike.baidu.com/item/%E7%BE%8E%E5%9B%BD%E7%9A%84%E6%82%B2%E5%89%A7(%E4%B8%8A%E4%B8%8B)/12193489",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "464d9441660ce5ec800e8455a289053df5fa42419937ad89684893005e83960b",
+          "title": "从“美国悲剧”到“人类喜剧”",
+          "url": "https://www.shlgbj.gov.cn/zt/blog/view.html?id=1826866",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "b00788bb14eeca4c1902e7538d2925876f16e839de18c31f0dedef0b5890bff2",
+          "title": "德莱塞和他的长篇小说《美国悲剧》",
+          "url": "https://gutj.blogchina.com/879457.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "bf1dce83b8963adf0efb60abdc83b74b1d5621d9afa5dd6f8d371b51fa6a45dc",
+          "title": "再读德莱塞的《美国悲剧》:一个物欲横流､金钱至上的时代悲剧!",
+          "url": "https://ximalaya.com/sound/809825885",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "f1adca6c3697580119b8e333f30be6d7f2cffae19e55c2a4901d14fcd32728ae",
+          "title": "博集典藏馆:美国悲剧",
+          "url": "https://baike.baidu.com/item/%E5%8D%9A%E9%9B%86%E5%85%B8%E8%97%8F%E9%A6%86%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%82%B2%E5%89%A7/16446359",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "0f076badb12e3ecbfc0311d57733990c98512733cf92ec707ecd1c12b63483c1",
+          "title": "美国悲剧",
+          "url": "https://baike.baidu.com/item/%E7%BE%8E%E5%9B%BD%E6%82%B2%E5%89%A7/2230877",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "85845f29465ae50e9e4de92ccd2c7d394353dc580bbbc33509a245bd909091b7",
+          "title": "Analysis of Theodore Dreiser’s An American Tragedy",
+          "url": "https://literariness.org/2025/07/14/analysis-of-theodore-dreisers-an-american-tragedy/",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "3833cf920d2d76319b87b40dd5c75e276cbcbe08de0da164d818ac4c2fab0097",
+          "title": "An American Tragedy: Essay Q&A",
+          "url": "https://f.novelguide.com/an-american-tragedy/essay-questions",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P22": "no_candidates",
+        "P23": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "美国的悲剧 德莱塞 书评",
+        "\"An American Tragedy\" Dreiser criticism review essay",
+        "德莱塞 美国的悲剧 论文 研究 现实主义 自然主义 学术",
+        "\"An American Tragedy\" Dreiser review \"New York Times\" 1925 OR Scholarly review literary criticism"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P23-B4",
+      "capture_sha256": "50b0584c4ad5536036f9eff87a21ff941fbfc8da0e57657f9b826b1a51974232",
+      "P22": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P23": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "61e9335605e7879321595a8ccad42422ae7b57c01ad1d147feb3eb840f7a10cd",
+          "title": "《威尼斯商人》三重解读",
+          "url": "https://zjfzb.zjol.com.cn/html/2026-11/02/content_4531191.htm",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "289dc7397e277cbdf3ab21b996fb5783eb67d79129c2e042fc994c7a7af4b539",
+          "title": "【共沐书香 文润法院】读《威尼斯商人》有感:守程序之规 践正义之诺",
+          "url": "https://m.thepaper.cn/baijiahao_31985625",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "b0e7640e7b34c61880b99ed5a1446cded6878a37584976f6fae9cbc5d036bbd7",
+          "title": "吹过热那亚､的黎波里､里斯本的风,也吹过他的窗户",
+          "url": "https://m.cyol.com/gb/articles/2022-02/25/content_KBzYnhBAn.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "50d0edc956aeba6b9bfa2eadfb6824867cadbbdf5d462b386d64d5116cde3ccb",
+          "title": "契约精神和人文主义精神",
+          "url": "http://chinanewsnet.cn/view.php?d=143093",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "9792a5651372aecfd42f0723bcdce18b6eeb6a215bd48d6511e2e41fc99392de",
+          "title": "文艺评论丨从《威尼斯商人》看莎士比亚的时代:吹过热那亚､的黎波里､里斯本的风, 也吹过他的窗户",
+          "url": "https://www.peopleapp.com/rmharticle/30026561423",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "452cbbf9f5a2823e4cc4dba1f22563a713d0d9f04f92a899e5af6def7cd3aeca",
+          "title": "破脸谱桎梏,塑立体人性",
+          "url": "https://paper.wlxww.com/html/2026-07/29/content_3072451.htm",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "8f92f3ba47ae5e33f0661d0b807a1add60221ec7bbb5fa8f737951911784a353",
+          "title": "威尼斯商人(新译莎士比亚全集)",
+          "url": "https://www.dedao.cn/ebook/reviews?id=donM9vjLM8m6d5YQ7lvJGVz2Xgaqb3pZQZY0nBRyejENkP1KZo9rD4OApxpxkY7K",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "2abb0c47322b5fc6282017f279d95a8a3ad07bee35f9baca2b828ded4bd4be35",
+          "title": "《威尼斯商人》:成年人世界没有绝对善恶,只有立场与偏见",
+          "url": "https://www.toutiao.com/article/7643820392888533544",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "df6b52105483a1b959e8293c4c27057a2849c31c8abe43a3777bde81dada04cd",
+          "title": "书单书评人文主义和契约精神——《威尼斯商人》读后感",
+          "url": "https://www.civillaw.com.cn/t?id=34838",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "5ee4f726fc3e45e27146b4fddc050984bf77f5d5ce4ee7836a2e9c10b7a8ee1e",
+          "title": "《威尼斯商人》 中的法律与暴力",
+          "url": "https://cssn.cn/skgz/bwyc/202308/t20230804_5677054.shtml",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "fb1c8acc9810ccbac164f05d107dc8d04ec33870ba1c73b86d521be0f54fda61",
+          "title": "The Merchant of Venice Review",
+          "url": "https://utoread.com/reviews/the-merchant-of-venice-review",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "099c3536f9882cd3fac9ab5e1960de9c4b2852dce1fa2bff2a237ee2aa6ac0c7",
+          "title": "The Adaptable Educator’s Book Review – The Merchant of Venice by William Shakesp",
+          "url": "https://renminds.org/2026/03/12/the-adaptable-educators-book-review-the-merchant-of-venice-by-william-shakespeare",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P22": "no_candidates",
+        "P23": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "威尼斯商人 莎士比亚 书评",
+        "The Merchant of Venice Shakespeare review criticism",
+        "威尼斯商人 夏洛克 犹太 学术 研究 评论 观点",
+        "Folger Shakespeare Merchant of Venice \"problem play\" antisemitism scholarly essay"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P23-B5",
+      "capture_sha256": "e617f1c5c3e8956f07c119cfbfd755325337e0cdea5a9b9469878c9ff48173bd",
+      "P22": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P23": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "cfc23f45c1ef462d528191c3386ec1dec6a6c380bddaad3dd0fc6d2224ea33c9",
+          "title": "青年",
+          "url": "https://baike.baidu.com/item/%E9%9D%92%E5%B9%B4/50360323",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "edba750692e604d22595249f43462f319bbc836cdc0ea64640e7de3421965ccc",
+          "title": "列夫.托尔斯泰自传体小说:青年.精装(自传体小说) 本书特色 1851 年,列夫·托尔斯泰跟随",
+          "url": "https://baike.baidu.com/planet/issue?issueId=6469471",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "87b991783554c701fd7bcbff05be6f7c49668d557a84be75aba0f00fa528d2f6",
+          "title": "团委十月推荐阅读",
+          "url": "https://www.bjcyh.com.cn:4443/Html/News/Articles/67889.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "3494ca4b93ac6f95324170462a9813b8b8dde666ccbcc34bbca768b24589196a",
+          "title": "青年",
+          "url": "https://www.baike.com/wikiid/6966948560399553800",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "f8f72a076ffe2445793ae70ff22fa285cce1026231526ecffd5ec28127668809",
+          "title": "青年",
+          "url": "https://baike.baidu.com/item/%E9%9D%92%E5%B9%B4%EF%BC%88%E5%88%97%E5%A4%AB%C2%B7%E6%89%98%E5%B0%94%E6%96%AF%E6%B3%B0%E8%87%AA%E4%BC%A0%E4%BD%93%E5%B0%8F%E8%AF%B4%EF%BC%89/56842895",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "723c1e39609afd4a82d2398f251ebb81a4da5dbb0def151e7263d11cd0befae6",
+          "title": "青年",
+          "url": "https://m.bookdao.com/book.aspx?bookid=3416397",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "32ac5fc5f22b8f9982f153e14b0ab8d914fc563c0f7c3954b1728b309f97b9d1",
+          "title": "青春 - 列夫·托尔斯泰",
+          "url": "https://www.dushubiji-yutori.com/2026/08/qingchun-liefu-tuoersitai.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "fac8964839d8cd3af2fe3988f427c1dfbe0ed905742b472d249f16f3feefc149",
+          "title": "青年",
+          "url": "https://www.book345.com/detail/9787020147212-%E9%9D%92%E5%B9%B4",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "153cdeb714b57ccbb7124578ddbcba4e6d26797c5d4fd5345546ae4a16e0ea53",
+          "title": "列夫·托尔斯泰跟随哥哥去高加索",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11855405",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "878a95f929ed0a6accf488c5c4876d8644697c766d2dda2ee7817ffdbf7fbf96",
+          "title": "青年",
+          "url": "https://tsjs.hbkjxy.cn/bookInfo_0100910865.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "d6f44863307e4b5465a1de9566e8c7e7ad54e8c4587860271e5b23b1e2303193",
+          "title": "Youth",
+          "url": "https://readingrate.com/books/youth",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "f9793ee0492e3668e306a6028a1472b651c48acd4c830db8b9b8cf71f808a913",
+          "title": "Детство. Отрочество. Юность",
+          "url": "https://goodreads.com/book/show/52670130",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P22": "no_candidates",
+        "P23": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "托尔斯泰 《青年》 书评 研究",
+        "Tolstoy \"Youth\" Отрочество book review analysis",
+        "托尔斯泰 青年 三部曲 评析 尼古连卡 心灵辩证法 论文",
+        "Tolstoy Юность Отрочество критика Дружинин Гинзбург исследование роман",
+        "\"Юность\" Толстой 1857 критика Дружинин письмо отзыв современники",
+        "托尔斯泰 《青年》 豆瓣 短评 书评 读后感"
+      ],
+      "search_calls": 6
+    },
+    {
+      "task": "P23-B6",
+      "capture_sha256": "e98a0d23a687737772d8ac547a1a734a15b1b2596c66f7b1f9db4b2fa9e52016",
+      "P22": {
+        "candidates": [
+          "W3",
+          "W9"
+        ],
+        "model": [
+          "W3",
+          "W9"
+        ],
+        "final": [
+          "W3",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P23": {
+        "candidates": [
+          "W3",
+          "W9"
+        ],
+        "model": [
+          "W3",
+          "W9"
+        ],
+        "final": [
+          "W3",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "114424771f281f8bbab306e17701395cc6beefac262ceec1ee10e49fa9d0fa7b",
+          "title": "好书推荐第132期——《包法利夫人》作者:福楼拜",
+          "url": "https://lib.hbesxy.edu.cn/info/1090/3621.htm",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "363e851ebd8d798a256ad2adaba0609e73cf048b812c9dbe21f4bf7491178fa6",
+          "title": "包法利夫人 作者:(法)福樓拜 羅國林 許淵沖 譯 ISBN:9787505732957 - 台灣高等教育出版社",
+          "url": "https://thep.com.tw/book/%E5%8C%85%E6%B3%95%E5%88%A9%E5%A4%AB%E4%BA%BA/1284658",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "73434a969badf44abecafa3ec4d58e869e1b0f914f22ceeebbd53928d1043d01",
+          "title": "好读丨追求梦幻爱情 走向寂灭人生 ——读福楼拜《包法利夫人》有感",
+          "url": "https://tzapp.taizhou.com.cn/webDetails/news?id=3370774&tenantId=64",
+          "P22": {
+            "eligible": true,
+            "selected": true
+          },
+          "P23": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "ea31f76ed5b0e234e1b604f382dedbffb13a7e12be7b983f4cb33b08d67be013",
+          "title": "周末阅读——《包法利夫人》",
+          "url": "https://www.peopleapp.com/rmharticle/30016594368",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "9b05cfc359718b9dfd2e7b0abf99af1fdb43137b3c8d58f7dd5e165c0096c241",
+          "title": "苏童:谈谈《包法利夫人》",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0525/c404092-31722261.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "2bfcaeb407d722614e63b3baf86966cd4125bc72cb75b1324224cf5cc543ad7d",
+          "title": "评小说《包法利夫人》",
+          "url": "https://bjgy.bjcourt.gov.cn/article/detail/2011/08/id/883024.shtml",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "9869d9aabbc2dd55e0881b7e6758ccab5aedd9c13dd06d2f8e2a8a6bfb93e4ef",
+          "title": "《包法利夫人》:有关爱情的人性诘问",
+          "url": "https://m.gmw.cn/toutiao/2020-08/26/content_34123159.htm",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "737b3b955f933ed859047c8a999736cf76e3100dbd6fcb635f5093bbc309d214",
+          "title": "反抗庸俗:福楼拜的文体实验",
+          "url": "https://m.gmw.cn/baijia/2020-06/24/33937476.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "c25339b1c96247e785848449813dca4dacea9c7d0f6a3afaeaa386933cc47816",
+          "title": "一面无限同情,一面冷静到冷酷——读福楼拜 《包法利夫人》",
+          "url": "https://wenhui.whb.cn/third/yidian/201806/12/200607.html",
+          "P22": {
+            "eligible": true,
+            "selected": true
+          },
+          "P23": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "80d1b7b3b624e1a28abd0bf7fdd7766cd8d7cf5d87d8f8b7f4933d5a70128308",
+          "title": "包法利夫人:时代与个人的悲剧",
+          "url": "https://wenyi.gmw.cn/2019-04/24/content_32771681.htm",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "a33d3e03fc382b70ec69f72e931e7e2067c06a78dffaab1ed3bc75b8b1d02fe4",
+          "title": "Reading, Imagination, and Love: The Fate of Women in Madame Bovary",
+          "url": "https://ejournal.press.ntu.edu.tw/index.php?act=Article/view/1938&lang=en",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "ddacfc9b2de19391819be1e778882ecc317a14810cc6b92f4b311014b04da9e2",
+          "title": "All you need to know about the books you meant to read",
+          "url": "https://www.independent.co.uk/news/education/education-news/talkback-5644074.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P22": "selected",
+        "P23": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《包法利夫人》福楼拜 书评 赏析",
+        "Madame Bovary 福楼拜 书评 研究 评论",
+        "包法利夫人 研究 论文 客观叙事 福楼拜 艺术特色 论文",
+        "《包法利夫人》导读 解读 论文 site:cnki.net OR 外国文学研究"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P23-B7",
+      "capture_sha256": "7647751b68da26201fe686e40554499773caf9695d303681ea8d71bed1c52d04",
+      "P22": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W10",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W5",
+          "W10",
+          "W2"
+        ],
+        "final": [
+          "W5",
+          "W10",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P23": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W10",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W5",
+          "W10",
+          "W2"
+        ],
+        "final": [
+          "W5",
+          "W10",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "8bf7461fa0a605b280d3cf53e4f0f838514f3637eb60aa7ce6ea89f26b08683b",
+          "title": "鲁迅博物馆常务副馆长黄乔生: 经典《阿Q正传》经得起时间的磨洗读",
+          "url": "https://www.peopleapp.com/rmharticle/30028901892",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "45794554c696c5331041f5d9a6b302a7646cea51b8534356dbb05e1f28dc831c",
+          "title": "鲁迅先生小说《阿Q正传》的思想深度(杨美)",
+          "url": "https://www.chinawriter.com.cn/wxpl/2016/2016-05-16/272323.html",
+          "P22": {
+            "eligible": true,
+            "selected": true
+          },
+          "P23": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "9c56d6834769023298d2612597e4891170cfb82020c1f005d08b6e1a62520a2f",
+          "title": "阿Q——100年",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2021-08/25/nw.D110000zhdsb_20210825_1-05.htm",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "d2aba082445830b3e6dd0c46cc52ae1b64129ee215cb64f2370f4b1839e6cc43",
+          "title": "阿Q正傳",
+          "url": "https://toronto.overdrive.com/media/9968013",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "4d7c8033224505ad0ff8212f37a1f3c49426e6875e90fbb0ca116a1b0f8aed2f",
+          "title": "重读《阿Q正传》:痛感的消失与恢复",
+          "url": "https://www.chinawriter.com.cn/n1/2021/1012/c419384-32250317.html",
+          "P22": {
+            "eligible": true,
+            "selected": true
+          },
+          "P23": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "e8fc9dab1d8c6674a094a1ea251931a345d12032f34aa358d61bfb25534824df",
+          "title": "张梦阳:《阿Q正传》的意义",
+          "url": "https://www.chinawriter.com.cn/n1/2021/1203/c404064-32298203.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "9b2d1c7221fb84c239b23d68e4a9dea1a85b9152e0b749281c2d7002c0b4ba61",
+          "title": "张梦阳:阿Q——100年",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0827/c404063-32210157.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "5c442d2540fd6575e4922bf87f6f71f8782144456fc123dc7ce06214c3b9f55a",
+          "title": "由《阿Q正传》谈鲁迅作品的五种读法",
+          "url": "https://t.m.youth.cn/transfer/toutiao/url/book.youth.cn/zx/202107/t20210731_13144447.htm",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "ff48ec1a4c6b31c4d549457b20b3976831e687a791c1e4e489629b315577667a",
+          "title": "《阿Q正传》断想",
+          "url": "https://tag.chinawriter.com.cn/member/xiaofei1/viewarchives_747491.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "bffb6eea61b7924c60dc3b8b969e896293dbe733da527809f9fa251ee047f1bc",
+          "title": "读鲁迅经典《阿Q正传》",
+          "url": "https://cyu.ihwrm.com/index/article/articleinfo.html?doc_id=956229",
+          "P22": {
+            "eligible": true,
+            "selected": true
+          },
+          "P23": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "cc40cf1e3549323bf3ad0a7e483836a43fc18de212699b85eb5de990e1e2320e",
+          "title": "《阿Q正传》读后感",
+          "url": "https://www.rzw.com.cn/szgz/2023-09-07/vM69vLQjOTUXflaE.html",
+          "P22": {
+            "eligible": true,
+            "selected": false
+          },
+          "P23": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "efa52e384ca9177b5751669c0238b8be967ee752bc61ef3465b6ede09e5ee5d6",
+          "title": "《阿Q正傳》讀後感",
+          "url": "https://www.hkedcity.net/eworks/detail?work_id=60fe28e8d65ee10a5a7a0111",
+          "P22": {
+            "eligible": true,
+            "selected": false
+          },
+          "P23": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P22": "selected",
+        "P23": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "阿Q正传 鲁迅 书评 研究 评论",
+        "《阿Q正传》 赏析 读后感 精神胜利法 解读",
+        "阿Q正传 学术论文 研究 鲁迅 中国现代文学 研究综述",
+        "阿Q正传 冯雪峰 论阿Q正传 王冶秋 十四遍 经典 研究史"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P23-B8",
+      "capture_sha256": "ea36d49ed2a58a0200d7b0ecc93af5cb0395149d98fa031117964d342b2aa8f1",
+      "P22": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W12"
+        ],
+        "model": [
+          "W3",
+          "W12"
+        ],
+        "final": [
+          "W3",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P23": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W12"
+        ],
+        "model": [
+          "W3",
+          "W12"
+        ],
+        "final": [
+          "W3",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "94c52abf3950ebede993d9602c4a1aa047a38ae8846d3c135fc76f59320db885",
+          "title": "读刘震云《我不是潘金莲》有感",
+          "url": "http://dhzjw.gov.cn/html/xcgz_1543_14267.html",
+          "P22": {
+            "eligible": true,
+            "selected": false
+          },
+          "P23": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "06d4f14a591e45c0af31e45517d3d1047a1c096e796994d07a999ba4aee82356",
+          "title": "严肃的荒诞——由同一部作品的两种相反的看法说开去",
+          "url": "https://www.chinawriter.com.cn/bk/2014-06-18/76516.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "4074981d50875411e0f07acc8af1e3b053674d15eec81db278690e604d19ee2f",
+          "title": "徐勇 徐刚:评《我不是潘金莲》",
+          "url": "https://www.chinawriter.com.cn/n1/2016/1127/c404030-28900591.html",
+          "P22": {
+            "eligible": true,
+            "selected": true
+          },
+          "P23": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "63a095a141d839fb60e5e18046be209d4e26d5a05373256625542f88b3a28987",
+          "title": "探討荒誕的底線(組圖)",
+          "url": "https://big5.cctv.com/gate/big5/news.cntv.cn/20120808/102787.shtml",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "f013f37399d3974b76451a2648c2c95819b8ea883186a59012dc6fbb600ba2ab",
+          "title": "越“绕”越丰饶",
+          "url": "https://wyb.chinawriter.com.cn/content/201210/10/content34400.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "6dbe72d7aa949ff2e1b6419c853a2037c6d18d2bfcfe6022fe75d0651c9f2a58",
+          "title": "刘震云长篇小说《我不是潘金莲》越“绕”越丰饶",
+          "url": "https://ku.m.chinanews.com/wapapp/cns/gj/zw/4238413.shtml?target=_self",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "c463fe3d3f453c1225435973ad18112c066370ab5f601592fd4d70fd54d5927d",
+          "title": "《我不是潘金莲》:直抵存在之困",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2012-09/19/nw.D110000zhdsb_20120919_1-09.htm?div=-1",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "b603b72ee599b8cecfa545d1483ff61bcc253fc75bd7c29b254d4dc5c665e4e8",
+          "title": "刘震云《我不是潘金莲》越“绕”越丰饶",
+          "url": "https://www.chinanews.com.cn/cul/2012/10-10/4238413.shtml",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "c969a67bbe669fa0f9d75dad66d32124158088880765524ae67e0a335b50018a",
+          "title": "刘震云:用喜剧的眼睛看透悲剧(兴安)",
+          "url": "https://www.chinawriter.com.cn/wxpl/2013/2013-07-26/168499.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "1e7b0be35d86db3a65cb6e4f3bfed33be104e2d69d4eec72e85504ea8b696f41",
+          "title": "刘震云和《我不是潘金莲》的女性悖论",
+          "url": "https://www.workercn.cn/papers/grrb/2012/08/27/7/news-5.html",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "3571c0f1ab39739c97be0a6c3c196f820b4169a41af59c0561951dbdf865605e",
+          "title": "从小说中看问题——评刘震云新作《我不是潘金莲》",
+          "url": "https://hzsb.cbpt.cnki.net/portal/journal/portal/client/paper/34bae24612d2c7be2268deb542bb01fe",
+          "P22": {
+            "eligible": false,
+            "selected": false
+          },
+          "P23": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "da832ee8e9f63e999a2991df1a33e32e4eccb07da68e016f74bc71e512eee46b",
+          "title": "刘震云《我不是潘金莲》的荒诞叙事",
+          "url": "https://www.scholarmate.com/S/GWyclv",
+          "P22": {
+            "eligible": true,
+            "selected": true
+          },
+          "P23": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "outcomes": {
+        "P22": "selected",
+        "P23": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "我不是潘金莲 刘震云 书评",
+        "刘震云 我不是潘金莲 评论 论文 研究",
+        "《我不是潘金莲》 读后感 豆瓣 短评",
+        "我不是潘金莲 小说 文学评论 荒诞 底层 上访 论文 期刊"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

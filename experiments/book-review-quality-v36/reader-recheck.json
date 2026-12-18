@@ -1,0 +1,189 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P37",
+  "scope": "Development diagnosis only. One request per failed P36 primary URL via the existing fetcher. Milliseconds are cumulative from start of each request. No retries.",
+  "rows": [
+    {
+      "id": "P36-B2-W5",
+      "host": "www.fx361.com",
+      "prior": "BOOK_SOURCE_TIMEOUT",
+      "events": [
+        [
+          "dns",
+          30,
+          [
+            4,
+            4,
+            6,
+            6
+          ]
+        ]
+      ],
+      "error": "BOOK_SOURCE_TIMEOUT",
+      "phase": "connection-or-headers",
+      "ms": 20013
+    },
+    {
+      "id": "P36-B7-W12",
+      "host": "www.aodingsy.com",
+      "prior": "BOOK_SOURCE_UNAVAILABLE",
+      "events": [
+        [
+          "dns",
+          50,
+          [
+            4
+          ]
+        ]
+      ],
+      "error": "BOOK_SOURCE_UNAVAILABLE",
+      "phase": "connection-or-headers",
+      "ms": 137
+    },
+    {
+      "id": "P36-B6-W8",
+      "host": "www.toutiao.com",
+      "prior": "BOOK_SOURCE_UNREADABLE",
+      "events": [
+        [
+          "dns",
+          28,
+          [
+            4,
+            6
+          ]
+        ],
+        [
+          200,
+          155
+        ]
+      ],
+      "size": 72914,
+      "scripts": 2,
+      "articles": false,
+      "ms": 165,
+      "static_text": "none"
+    },
+    {
+      "id": "P36-B8-W10",
+      "host": "www.toutiao.com",
+      "prior": "BOOK_SOURCE_UNREADABLE",
+      "events": [
+        [
+          "dns",
+          83,
+          [
+            4,
+            6
+          ]
+        ],
+        [
+          200,
+          168
+        ]
+      ],
+      "size": 72914,
+      "scripts": 2,
+      "articles": false,
+      "ms": 177,
+      "static_text": "none"
+    },
+    {
+      "id": "P36-B8-W6",
+      "host": "m.dingxinwen.cn",
+      "prior": "BOOK_SOURCE_UNREADABLE",
+      "events": [
+        [
+          "dns",
+          95,
+          [
+            4
+          ]
+        ],
+        [
+          301,
+          134
+        ],
+        [
+          "dns",
+          187,
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        ],
+        [
+          200,
+          253
+        ]
+      ],
+      "size": 6341,
+      "scripts": 13,
+      "articles": false,
+      "ms": 254,
+      "static_text": "script notice only"
+    },
+    {
+      "id": "P36-B6-W4",
+      "host": "www.toutiao.com",
+      "prior": "BOOK_SOURCE_UNREADABLE",
+      "events": [
+        [
+          "dns",
+          28,
+          [
+            4,
+            6
+          ]
+        ],
+        [
+          301,
+          186
+        ],
+        [
+          "dns",
+          190,
+          [
+            4,
+            6
+          ]
+        ],
+        [
+          200,
+          271
+        ]
+      ],
+      "size": 72914,
+      "scripts": 2,
+      "articles": false,
+      "ms": 282,
+      "static_text": "none"
+    },
+    {
+      "id": "P36-B6-W12",
+      "host": "www.fx361.com",
+      "prior": "BOOK_SOURCE_TIMEOUT",
+      "events": [
+        [
+          "dns",
+          50,
+          [
+            4,
+            4,
+            6,
+            6
+          ]
+        ]
+      ],
+      "error": "BOOK_SOURCE_TIMEOUT",
+      "phase": "connection-or-headers",
+      "ms": 20020
+    }
+  ]
+}

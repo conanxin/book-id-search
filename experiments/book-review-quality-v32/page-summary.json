@@ -1,0 +1,146 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P33",
+  "screen": false,
+  "safe": true,
+  "P32": {
+    "matched": 3,
+    "distinct": 3,
+    "books": 3,
+    "two": 0,
+    "duplicates": 0
+  },
+  "P33": {
+    "matched": 3,
+    "distinct": 3,
+    "books": 3,
+    "two": 0,
+    "duplicates": 0
+  },
+  "tasks": [
+    {
+      "task": "P33-B1",
+      "P32": {
+        "matched": [],
+        "independent": []
+      },
+      "P33": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P33-B2",
+      "P32": {
+        "matched": [],
+        "independent": []
+      },
+      "P33": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P33-B3",
+      "P32": {
+        "matched": [],
+        "independent": []
+      },
+      "P33": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P33-B4",
+      "P32": {
+        "matched": [],
+        "independent": []
+      },
+      "P33": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P33-B5",
+      "P32": {
+        "matched": [],
+        "independent": []
+      },
+      "P33": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P33-B6",
+      "P32": {
+        "matched": [
+          "W6"
+        ],
+        "independent": [
+          [
+            "W6"
+          ]
+        ]
+      },
+      "P33": {
+        "matched": [
+          "W6"
+        ],
+        "independent": [
+          [
+            "W6"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P33-B7",
+      "P32": {
+        "matched": [
+          "W3"
+        ],
+        "independent": [
+          [
+            "W3"
+          ]
+        ]
+      },
+      "P33": {
+        "matched": [
+          "W3"
+        ],
+        "independent": [
+          [
+            "W3"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P33-B8",
+      "P32": {
+        "matched": [
+          "W8"
+        ],
+        "independent": [
+          [
+            "W8"
+          ]
+        ]
+      },
+      "P33": {
+        "matched": [
+          "W8"
+        ],
+        "independent": [
+          [
+            "W8"
+          ]
+        ]
+      }
+    }
+  ],
+  "pairs": []
+}

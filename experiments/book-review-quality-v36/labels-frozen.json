@@ -1,0 +1,583 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P37",
+  "locked_at": "2026-12-18T07:30:38.478817+00:00",
+  "method": "Single AI annotation of shuffled titles and excerpts, withheld identifiers, model choices and page outcomes. Unresolved evidence stays uncertain. No independent second vote, report as exploratory.",
+  "receipts": {
+    "P37-B1": "e4dcb46cfa45b96b2f4c12236f47ad8545b2541a4a0164faa0641618b6b9865e",
+    "P37-B3": "d8cd7e9a061f331865591b13f36216080abc192a1ce0b4fcb24d1583315e90e0",
+    "P37-B4": "6c7ae79360d3a55c796b5151c16d352499fb8791d607f601118cd23d69de6ffa",
+    "P37-B5": "85c0b85744e6a8c309fedc6fc1641e5ed611a87b33bf95edd8a59eb5e8cba06b",
+    "P37-B6": "42df62b1ee9f3323960a42fec1b1d8bd6fae400d28245a64556cfb4549067df7",
+    "P37-B7": "094164001d252e55f4db2dd67edbbfdf5a5e538151eb81a1f7ca13762d71b8bc",
+    "P37-B8": "3142801371196c94ef0940d1418aa42ef7ab2bace969d36b718a9e1b02a954ce"
+  },
+  "items": [
+    {
+      "input_sha256": "325b073adfee2b6eddeec2ed4ab7c15830ea3374ba166bf3217efe3b7b528588",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "906f0581764df1928e8c5c4c7dc210b3b520eee661bfb2e1cc1fd513ff6b4fd7",
+      "votes": [
+        "uncertain"
+      ],
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "13c42a95a9610b293eb1e7bec0e7625ffab636b9a2a8779c500639de1626aa38",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "b138a166385d2ae2b6a8d55df97718b065984b5bb681a09d39879cda0ec5aedf",
+      "votes": [
+        "uncertain"
+      ],
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "8417ea2363f7738ad261ae5f90ae6a5b6e64e6a84c2af509f27812f6b1e104fb",
+      "votes": [
+        "uncertain"
+      ],
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "a82eeb8e0d064a44b9e745d725416db5107f94fe3628b7e0c5e5e047069febda",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "c5d6e5aa2e296589d41532fac6c3ff907361f8e92abd399ed274461875a32384",
+      "votes": [
+        "uncertain"
+      ],
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "ac3a2c8821b1a4820cf72935452a7268a2a9ce83e1b9ee77b3c2bcb112947ecf",
+      "votes": [
+        "uncertain"
+      ],
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "97114f5e7057ee17573f7ed286a2e2fc8556caf0c995ecce0324641873fd7049",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "25bdc2caff31a53c2afe6909f74e07de63e66f2f9624163b05f6b779fada6ab6",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "492d9bb46376407dd5d646e70951cc267e170af8759ead5722c089d71779b0ac",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "377dec668e4d4a71757c634020afb635e4098fa73d1ebe370df02aea6bea013a",
+      "votes": [
+        "uncertain"
+      ],
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "13e07c5266da14e75231a81170b18514e18d3a5d54d82a597ef028113b5424c9",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "c6b336552668dde55efd0d050947ed9f0b070b4e5495b0f7a663a2bfc47fd468",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "c0bd463410e50feffc1b38f5979ba099e4af775a8e8095ed438c156b9dbe8974",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "71bd0985d23bf184eb2d92ff94d3a1fc07e546370603afecfed8458e67331c30",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "d55281dbe46a9536dc818ea9840cac78b32de9040b3cf92cbd1411c5c75f6bb6",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "3c2ce2f4a54b54b35f3bb67acbfdaf77ecb4340c6265b9d39ac2c0105bf9795c",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "e1afe3ebb3540d21d68467f5776cb40846daf6d98ffbb7de7c796f2a6eb75249",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "668723154017f71134e9b8482559060ea8b6bdb28e145481538ec6c2c1cf16bb",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "eea681baa03f422f2d0c59e98249a831512c7eac58a901341299c884f7fefe6e",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "df3205a2fcdae36c2ddcdc80b4f39b930c0eafb893c7fa86ef248efc9b70c889",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "344b0b4d7991a9f340ee1cd1dd0af12a6df2d6321a435d016a84e6fd4d1db6b8",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "f69bafdb55a505b7597e362a022289643158b92858ec3d195817693c185e6eaf",
+      "votes": [
+        "uncertain"
+      ],
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "00dc833de68f68b46a7bfbee5078fc627a50c383f27d98ff88cdc12198b1ca0a",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "e3ee250d72aa455599a1b654317fff337924add51ad2a497120b3829213a061d",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "9f8ed09ffe3d41630f7a38d44f208c01aa4868fa79f10bf4b6d96bb6bfd2ca07",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "fbb9575ef26a7f0daaa7052ea5e886fe48e88937cff3c7424f38d1bbd70010f1",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "58868b89c144d31b464039323dc6355776def26dc6cf5404f08524ca2d2575ee",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "2b20bbcf4735d2c8015624b405390dcabe80b00108effa41e3a0f85d675ef123",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "0027d81d19e8f24d6635b61becfd14040df1c907ebd4062d5a83a22ddb3626f0",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "9588821fabeba86ed19b0350c36ddfabfccb80f76bc591cbaf99e5063b3a110a",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "2347dda50d5c0dc24449de429c977a6f6f12bbae1743c93ff349c4819ecdc89a",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "441f01b1451546d0da0e9a84b1b250cd1e6909a8a724047ad99a3a7ed4c4df4a",
+      "votes": [
+        "uncertain"
+      ],
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "b24d7d47b062e597ffcb74fa7f82455a2ec2701f3d9170a898a370303fef002f",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "6f07d1ade2256a5f23d2b804f34c47062b97c98c00176b7af7c588255c4e8cf6",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "d86b0db91e9b339b17d876134074f3fbd7d1c89a9b17f09e7f970f01bb36e81a",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "102da62911bf792126f0ebc7eadf85763fd057cd0cfb895cf96f924a00fe61eb",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "08d28df31c13d3db87f5ce8e31b6f8f826d1fe24657d5f53d2862032489ab32a",
+      "votes": [
+        "uncertain"
+      ],
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "b3dfc9cc88db934fa8e2be7bbee74896c74cd191ba4c890ad2e61006af12a436",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "8ba701eb25edafb01ff05353a6e84b6f7f156bd9cd742c81bed383cba9382ec7",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "547495add326bebf55e8f9d5c97bdab17eb3fc8b01bd3236cc1296e99410f6e0",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "c4b5b273419a759efed36756907ffeb965058190abba5979e95599644634f5a3",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "2bd6513289da3b5ad8ba68181a297846488520d89d50e7e9784de60d1e496533",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "fb84db737eed2db1e1d1b850ef35f418db588793e016bb899c50cdaef0ad6bfb",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "49aa0a1602bc4ba224188a3826e6f7873a7479913db07564b1d2d7606a26cdf0",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "42a13fe69e1e6b8c9743dc024df400fc423b20e081cce67b3ec67b4c3bea67c7",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "42942dd76eca674e10ae27d3e5ed5b1da43e1b06c6cb12b3c4566b59c7484ffb",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "ab881fb7c55bf874ae18d95d6db075ea1cb130f3e7d15cae964172e63ff1b1cf",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "dbc0f57bd3606ce1e9eae63d293219733f2b98baaf6007cb045b7036119410f0",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "77978407709b2eb64adff8438480e0bbca714a35f4c4faeccee1f3e8bc09b022",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "5256a6b31a510a082c9fe8aa49bc0bc1c1814568f54090e1f806a196499c721c",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "b0011ecc9d0adcfc9b03dfb700f9eecb2d398767e62a3a25bb8728d3b3a5d004",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "f6202df1d3aac1cb63beb6bd4e3c1bca15deabe3682ef1da0695693a98115cfc",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "b5a8ed3ce6d3657920fc7cdf3d64e47503b45c92d86d391ed1d9853335c854b2",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "8daee3337929c2822b7795764a60966df4458f032e1e0182f2c1119991d72974",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "608b32c4623c029e5e254788ef8e26a5ae926fe2b849247d813898e754fcec59",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "d91ce36273b70b6271c171713593cb6214567ebc7380873c2f3c1ffece959c7a",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "cb8ac96dfc734673e2cd301a9201a14b7ed99d83afcbd74ec5213a91030b618f",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "759d3a601ff8388663703c67c1eb1e1b27297e2b5f0fac2ee96c369f20da308b",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "ce7233f75b16a712332c7e556d8930f205f8d770d2358c97b6320bc56f3409fe",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "ff512a37e7498a99881f8d4811310101520c436d8af3de4606ae8f471d1f25c8",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "0130804b769779be2ea9872d65d299f36cd26158fdf94159f372444d09d01144",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "b2da38eb6366016c390a7412916bfa0f246dae25bf23a048efe9819af66e7a37",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "ab28685d1cb67f01dc55920368d3df91183a1cc84dc156c9fadb144794711c73",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "eca0a905ad067aee21f3a68a1e69d82550d722c3b3824d27e5a0f66e1b1bdfc5",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "4c2846f3b494ce51398117319e7a6e5e5daea3376f9a103b761e775a789ed1b2",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "f795501e2833fedc398a85560f4d56cbc00f14a43a2970bceea4945933772f77",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "1843da981e35ba9283dd1ec549ce9e1e49b74d5c605be494c9cc2b2c27395c48",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "616d2d6672d76da1ee50bf75ec05a26264122a79fae134918d2eb84841c32d58",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "0cf66a0145af6b91fd54d074f257e603c18224f8bd7d2cbd99ff13611cb531e7",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "cef37cad91673066af560d92fdecf4bf60c8ce979eaa10d0e392a8074fe9745d",
+      "votes": [
+        "uncertain"
+      ],
+      "label": "uncertain"
+    },
+    {
+      "input_sha256": "a8a9fe3d10a60e8feb0a302df5f112309b8aec04cc6208e22d558cfe2e201350",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "9797b2b4eb26fb957c00708b629f7f918d1e186da637eb9bf077294d23dac727",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "8a8da218b00e53c84db803a655cb03af5e2919c53804782dc82d636f5c04e85f",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "f3c5a05e85a3ac513a4485364ac2f2e2adf0af46eb1d3ff9a1cf0de50328e1be",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "6feb17463319771cd97f1075a8f3d36c25f3860afacbdae69f1a2cdc42194249",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "c03dba20464537db320869ce93147b906e98969113b053fccaa249a0719bd4f3",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "2800e3b892e787d4420910189e1f79452e594c27a9dc5f92648fefab7475276b",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    },
+    {
+      "input_sha256": "b75a5306a0f3dcf677e9b74a69efbd8c139572cac20b1d7f893312b98686d553",
+      "votes": [
+        "yes"
+      ],
+      "label": "yes"
+    },
+    {
+      "input_sha256": "a961e6c562514245b2cd07f041147337a72da9bbf9a55832566f0494b10971f6",
+      "votes": [
+        "no"
+      ],
+      "label": "no"
+    }
+  ]
+}

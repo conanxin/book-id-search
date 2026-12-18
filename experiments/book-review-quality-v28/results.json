@@ -1,0 +1,2264 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P29",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 65,
+      "no": 19,
+      "uncertain": 12
+    },
+    "P28": {
+      "proposed_outside": 0,
+      "supplemental_calls": 1,
+      "selected": {
+        "yes": 15,
+        "no": 1,
+        "uncertain": 2
+      },
+      "eligible": {
+        "yes": 20,
+        "no": 2,
+        "uncertain": 3
+      },
+      "requests": 8,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P29": {
+      "proposed_outside": 0,
+      "supplemental_calls": 1,
+      "selected": {
+        "yes": 15,
+        "no": 1,
+        "uncertain": 2
+      },
+      "eligible": {
+        "yes": 20,
+        "no": 2,
+        "uncertain": 3
+      },
+      "requests": 8,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P29-B1",
+      "capture_sha256": "7a9f6689fab63d776121f3d6fcc3f173796ebee018edc407cae01b9358334aae",
+      "P28": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "6598ad32c17cefe33500f48462c67dfd613613bbbaf20612cae729c0d42317f3",
+          "candidates": [
+            "W4"
+          ],
+          "model": [
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P29": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "6598ad32c17cefe33500f48462c67dfd613613bbbaf20612cae729c0d42317f3",
+          "candidates": [
+            "W4"
+          ],
+          "model": [
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "358c45b8c096ac913493c8e2e4b295f0193ff71dbba44d2c1fea7d6e3059504b",
+          "title": "圣诞故事集",
+          "url": "https://www.book345.com/detail/9787532759293-%E5%9C%A3%E8%AF%9E%E6%95%85%E4%BA%8B%E9%9B%86",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "62c33ee860727d4ae31d349af782d42dfc4adf292739b0037f606388bd1d86a3",
+          "title": "狄友市威说跑文济标案采更斯别集:圣诞故事集 免费编辑 添加义项名",
+          "url": "https://baike.so.com/doc/26560986-27827034.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "6b060635faf7d8338ece52a6af685cc33b6882d71d4ef9a2097f7a2569a4150b",
+          "title": "『簡體書』圣诞故事集",
+          "url": "https://search.megbook.com.hk/mall/detail.jsp?proID=3740015",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "2e163ef3a8bf5387ace58818797515c74f31a781c6e6707833099fe8a6832637",
+          "title": "狄更斯名著:圣诞故事集,值得一读!",
+          "url": "https://post.smzdm.com/talk/p/ad2rwkrk/",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "3bd798c37ec3685d0629ec0388e6d0e22a80aa1b8ddbcde26b5b4e479bb614a7",
+          "title": "Der Kampf des Lebens",
+          "url": "https://read.libraryofalexandria.com/de/read/top3500-07802/1?with=zh-CN",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "589949804524d87bf9776c65b52caecdd1f54ca4f20ebd98c677259291a92eb8",
+          "title": "圣诞节夜晚的奇遇",
+          "url": "https://baike.baidu.com/planet/issue?issueId=9960883",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "123b235a556b811125dff3a1d65ddc465d6e6c1cf668b228680672259260ca40",
+          "title": "狄更斯圣诞故事系列",
+          "url": "https://www.book345.com/detail/9787568020527-%E7%8B%84%E6%9B%B4%E6%96%AF%E5%9C%A3%E8%AF%9E%E6%95%85%E4%BA%8B%E7%B3%BB%E5%88%97",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "b43c599831efed8d44c9eb734b5add91caef6c311e5cffb76d4c2ca6d8bd917a",
+          "title": "圣诞故事集(狄更斯别集) 百度百科",
+          "url": "https://novel.qq.com/kol-rec/sq21cf437f1758d270",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "5fbfc4ecdb5731e948fcd3659ba7dfaef628cf1dd92609afcb738a0b81bad3d8",
+          "title": "狄更斯別集:聖誕故事集",
+          "url": "https://www.newton.com.tw/wiki/%E7%8B%84%E6%9B%B4%E6%96%AF%E5%88%A5%E9%9B%86%EF%BC%9A%E8%81%96%E8%AA%95%E6%95%85%E4%BA%8B%E9%9B%86/19676632",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "4474a9f420bc8c929ddac677058a3be1879e4419d51ba1bbd829b7018aa43ba9",
+          "title": "圣诞节的那些传统,居然是由这位文学家“发明”的?",
+          "url": "https://www.lifeweek.com.cn/h5/article/detail.do?artId=189074",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "0a57f65c2ae0f965590533e4f49890c03373e7c4d52bad08e0cd217b141ec114",
+          "title": "Charles Dickens' A Christmas Carol",
+          "url": "http://www.goodreads.com/en/book/show/6827356-sherlock-holmes",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "807302bb26a1f283aa8c7f4153727120ad7217ae8e1f289a54addb74ba0da59e",
+          "title": "A Christmas Carol by Charles Dickens — A Ghost Story Bound in Goatskin and Owed ",
+          "url": "https://heritagediner.com/a-christmas-carol-charles-dickens-review",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P28": "selected",
+        "P29": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "查尔斯·狄更斯 圣诞故事集 书评",
+        "Dickens A Christmas Carol book review criticism \"Christmas Stories\"",
+        "狄更斯 圣诞故事集 译者前记 严庆 点评 童书 阅读",
+        "Dickens \"Christmas Books\" \"The Haunted Man\" \"The Battle of Life\" scholarly study criticism Christmas stories collection"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P29-B2",
+      "capture_sha256": "73109cefd280b9129a96cc98b2a264370dc3035185b06e77c3ccbe4e2833df0b",
+      "P28": {
+        "candidates": [
+          "W3",
+          "W5",
+          "W7"
+        ],
+        "model": [
+          "W5",
+          "W7"
+        ],
+        "final": [
+          "W5",
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "6abaa0a5ae905064baaec195e9df394ab2b8a4681c56b228e8a102427fcf46e6",
+          "candidates": [
+            "W3",
+            "W5",
+            "W7"
+          ],
+          "model": [
+            "W5",
+            "W7"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P29": {
+        "candidates": [
+          "W3",
+          "W5",
+          "W7"
+        ],
+        "model": [
+          "W5",
+          "W7"
+        ],
+        "final": [
+          "W5",
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "6abaa0a5ae905064baaec195e9df394ab2b8a4681c56b228e8a102427fcf46e6",
+          "candidates": [
+            "W3",
+            "W5",
+            "W7"
+          ],
+          "model": [
+            "W5",
+            "W7"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "6198c905c4615d7e150e98e05858bdd71ef0c214c537ca243bf810327bb3635d",
+          "title": "王子與貧兒 · 譯本序",
+          "url": "https://www.shicihui.com/zh-tw/book/wangziyupiner/370415",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "23f2d046fb86f0967c751816b3078e5ccd377e6b9f683c41ccc3ba264a452071",
+          "title": "王子与贫儿",
+          "url": "http://yyslib.dps.qikan.cn/tvheng/maga/text-read?id=duzh20261811",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "be888fcd43e3ba8ac965eaca9a6c096b80f318cfe5066b890792093e89b0e168",
+          "title": "【外语名师说阅读】变形记——读“黑猫英语分级读物”之《王子与贫儿》",
+          "url": "https://js.xuexi.cn/local/detail.html?6E9D852F0075DEF5A5B44097C3EBECDA=839F189DBDAED408231C0F39ED0D915165DBAA533453E60F31A6B34C77B89FAC&AC11F3C9EE565CEDC2B7AA9B8914E5A6=81E0083613E7BA24BB6391D5D5C94C79&D33FA5C955359659FFCA6FA4AB1778C8=A98F367643966F64FB88C85F744A5736C993BEB45984955655B4A184B6DE2622&FD0CA7A0771E7C74EA5F38101D0C3A49=1E43BFFBDC9BBC15A3E7A300ECB81016",
+          "P28": {
+            "eligible": true,
+            "selected": false
+          },
+          "P29": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "405629b2348955a5341bdd9318dfcbeab8d1026e340ee20862d3534f3598bce2",
+          "title": "《王子和贫儿》:虚构的和真实的",
+          "url": "https://www.gmw.cn/01ds/2007-11/21/content_701171.htm",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "18c9b8ed6fb1761dbb3f242a1f823e60c29a4411f3f2f444dbdca8e9ed540333",
+          "title": "浅析《王子与贫儿》",
+          "url": "https://www.cooboys.com/it/202208/254159.html",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "b374c5b40b990f85b4a14ec9c903602c0e1fdf511894d1e33267484566aa5acf",
+          "title": "夜读 环境塑造人",
+          "url": "https://www.toutiao.com/article/6932064729238372877",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "2aee25838427d9b4998a1f97ef7d93477706ff5e9228aa988828a2175982d5b8",
+          "title": "马克·吐温著名小说:《王子与贫儿》",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1612678911&r=space/person/blog/view",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "499d080fa4e70ba57723c02145e1559cfda9d93f7cc2b84d8b9f4f2b8761866f",
+          "title": "马克·吐温小说《王子与贫儿》读后感",
+          "url": "https://m.diyifanwen.com/zuowen/chuzhongduhouganzuowen/035657960.htm",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "6b7be708eceec2af55976f50cc4461503c013719d970a242d36ea2cab51b9a96",
+          "title": "王子与贫儿 · 译本序",
+          "url": "https://www.shicihui.com/book/wangziyupiner/370415",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "609607eaa67240e4cd4bb5452576cc901562721b94debd407e42daa51070c77d",
+          "title": "一中校园读书节:好书推荐",
+          "url": "https://school.sjyz.sjedu.cn/yz/dsj/hstj_list.asp?sno=G10537",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "b00d15bb2917d7544f53a4836df3a6421220f95af3cd86e32c20b39c8e16b075",
+          "title": "读《王子与贫儿》有感",
+          "url": "https://www.yuwenmi.com/duhougan/1059664.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "b20cb5873ff212652f6c6ea32a3e0e5b1ce24def0fc350cb16780f6f27fc0340",
+          "title": "《王子与贫儿》读后感",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1612584444&r=space%2Fperson%2Fblog%2Fview&sid=F259F9A532C77692E04010AC73D40970",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P28": "selected",
+        "P29": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "王子与贫儿 马克·吐温 书评",
+        "《王子与贫儿》评论 赏析 读后感",
+        "王子与贫儿 论文 研究 马克·吐温 身份互换 主题分析",
+        "\"The Prince and the Pauper\" review criticism Mark Twain analysis",
+        "马克·吐温 王子与贫儿 硕士论文 儿童文学 论文 研究 CNKI",
+        "王子与贫儿 翻译研究 译本 翻译 评析 马克吐温"
+      ],
+      "search_calls": 6
+    },
+    {
+      "task": "P29-B3",
+      "capture_sha256": "abee7af78f7d4d70a949ccb547840b3170b397cb79fb0eb4c3e066b0d0796c01",
+      "P28": {
+        "candidates": [
+          "W4",
+          "W6"
+        ],
+        "model": [
+          "W4",
+          "W6"
+        ],
+        "final": [
+          "W4",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "bce900b26fddfcc622bb9b809b32cc8a623120c0349af1ac0d17ac3a8f20c903",
+          "candidates": [
+            "W4"
+          ],
+          "model": [
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": {
+          "digest": "adcfb7e954a76b41048f0a29d0865fd1423ad4dd6f633e65c475ba677d0d84ad",
+          "candidates": [
+            "W6"
+          ],
+          "model": [
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        }
+      },
+      "P29": {
+        "candidates": [
+          "W4",
+          "W6"
+        ],
+        "model": [
+          "W4",
+          "W6"
+        ],
+        "final": [
+          "W4",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "bce900b26fddfcc622bb9b809b32cc8a623120c0349af1ac0d17ac3a8f20c903",
+          "candidates": [
+            "W4"
+          ],
+          "model": [
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": {
+          "digest": "adcfb7e954a76b41048f0a29d0865fd1423ad4dd6f633e65c475ba677d0d84ad",
+          "candidates": [
+            "W6"
+          ],
+          "model": [
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        }
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "83539b923c3b20212d0b203fe150fdb78cb4de8086d0a7ab28333e39ffce0474",
+          "title": "永不凋零的浪漫——《夜莺与玫瑰》书评",
+          "url": "https://www.ihwrm.com/index/doc/info/doc_id/4576244.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "baec1f9f69acc0329d089075749b98d149c81b038a08c0ab871ad736078a2a33",
+          "title": "夜鶯與玫瑰",
+          "url": "https://www.ydn.com.tw/tw/news/ugC_News_Detail.aspx?ID=635222",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "787301aa4cf91db51552ee9daa446498e4780b3bb521f12194e46ef4ffeeb281",
+          "title": "书香中南 “碎心” 启示:在现实浪潮中,寻爱､懂友､修己",
+          "url": "https://news.qq.com/rain/a/20241130A06V5600",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "e05e35c05aabdb1dd57ac9de747dfe9449e7f38af5a0fd08238654283bec9c58",
+          "title": "文猛:爱情的玫瑰为谁而开——读王尔德的《夜莺与玫瑰》",
+          "url": "https://www.cdzjw.vip/index.php/article/dushiquan/12179.html",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c385b9f9005bbdb710fffa5849621c2e6fa53939cf90218eba0aeda8caafe047",
+          "title": "好的童话是心灵之歌",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0901/c404072-31329845.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "631cee04b4909c3ecfd84db2f03f165481044637721431718b2738f855036575",
+          "title": "浅谈《夜莺与玫瑰》:有点偏向于黑童话",
+          "url": "https://www.peopleapp.com/rmharticle/30009548103",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "a1ee52447aeb2fc4dc383e65f1a5b6f429dd0b6d61eb61f2821ce7deb0faad4c",
+          "title": "爱情的玫瑰为谁而开",
+          "url": "https://m.cqrb.cn/paper/cqrb/202207/22/content_380654.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "87d9e4303c31a18007e476a6e428b87a5f66196fa1bc6217555fcd5846bb660b",
+          "title": "名著与画 沃格勒与王尔德的《夜莺与蔷薇》",
+          "url": "https://whb.cn/zhuzhan/bihui/20180203/188544.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "08ebdb9dde1a341bbaae16a3580112cd9b2ea9a8068e5606f5c9d19098cc6914",
+          "title": "《夜莺与玫瑰》:始终贯穿着超脱的唯美艺术主义",
+          "url": "https://article.xuexi.cn/articles/index.html?art_id=15117267109439678191",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "8a91b5af522c4bfeb2594f637e442e478d6ea78f431ff1fa44123040bcfb1f27",
+          "title": "《夜莺与玫瑰》:王尔德悲剧童话的背后,是对美至死不渝的追求",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=65ce853147562bd32e3eeb61",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "0eef65a92dc56fb4b353253f8328c4b32e759a93bcd3f7ad56151bcc3a8b533d",
+          "title": "Is Oscar Wilde critiquing love in \"The Nightingale and the Rose\"?",
+          "url": "https://www.enotes.com/homework-help/is-oscar-wilde-critiquing-love-in-the-nightingale-2062245",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "cadf56fae14607fb989fcddc9acfca04da3f94656074d45eb67d12a3bca7b0d1",
+          "title": "Anything but a simple fairy-tale",
+          "url": "https://www.cherwell.org/?p=97667",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P28": "selected",
+        "P29": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "夜莺与玫瑰 王尔德 书评",
+        "\"The Nightingale and the Rose\" Oscar Wilde review criticism analysis"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P29-B4",
+      "capture_sha256": "229693d4f01eafb13f45f688975a2bca1324d48eb2e4211695419bfc9340f445",
+      "P28": {
+        "candidates": [
+          "W3",
+          "W5"
+        ],
+        "model": [
+          "W3"
+        ],
+        "final": [
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a693b33222d1683ce7fcbceb8185e6d19dc980011a29486562f408eb99802639",
+          "candidates": [
+            "W3",
+            "W5"
+          ],
+          "model": [
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P29": {
+        "candidates": [
+          "W3",
+          "W5"
+        ],
+        "model": [
+          "W3"
+        ],
+        "final": [
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a693b33222d1683ce7fcbceb8185e6d19dc980011a29486562f408eb99802639",
+          "candidates": [
+            "W3",
+            "W5"
+          ],
+          "model": [
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "30dd9febee01e393f52095c45ddbf7ab1eb5c048f042d71980c92c4b47ec99ac",
+          "title": "悲剧的诞生",
+          "url": "https://lib.scu.edu.cn/engine2/general/66263208/detail?engineInstanceId=12926525&pageId=2299562&typeId=",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "6a9890bc44efa132c5247c21447216a562feea24af02eba7d4e532a84746fb15",
+          "title": "《悲剧的诞生》",
+          "url": "http://www.sss.net.cn/114004/1130.aspx",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "b26fb15d6f84561939748c9c2557bca3ef350c169fb75565dc43ab0f19a4715d",
+          "title": "吴增定:如何阅读尼采《悲剧的诞生》?",
+          "url": "https://m.thepaper.cn/baijiahao_20856995",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "5c8fbe63305f942a358be0b367a51b14d5bdc2fb8cd81801693d9ab6866648aa",
+          "title": "《悲剧的诞生》 尼采 尼采一鸣惊人的巨作,也是读者理解尼采美学和哲学的入门书",
+          "url": "https://www.dogbook.cc/5479.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "acee72f053fa366d825715e4883f4d9d5d984e429ec42c91c2aa49652dedc766",
+          "title": "【专栏】尼采与《悲剧的诞生》",
+          "url": "https://www.cssn.cn/zx/wgzx/202512/t20251226_5963447.shtml",
+          "P28": {
+            "eligible": true,
+            "selected": false
+          },
+          "P29": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "10ce59e507d5da045e1d78a646a3974c7041b2b22b245b351db0f6469564ec9f",
+          "title": "从《悲剧的诞生》看悲剧的起源问题",
+          "url": "https://wenyi.gmw.cn/2019-11/20/content_33335008.htm",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "20076821e353596b51eb6d9c7162c5a401fbf8523990aa11b2c876925ad26404",
+          "title": "《悲剧的诞生》",
+          "url": "http://sss.net.cn/114004/1130.aspx",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "4e10d639a3e9b88c032d6c881605b30b43f8271136d381cc9012bef061b846dd",
+          "title": "宅读(重读《悲剧的诞生》)",
+          "url": "https://www.shlgbj.gov.cn/zt/blog/view.html?id=1468302",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "b10d2460672207ffcc03e6a30a7778ecad8548123f045aea27783b24fefa451f",
+          "title": "与悲苦的人生共舞",
+          "url": "https://news.ifeng.com/c/7fbdC8vIMiT",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "cd8310f936d9c1247d1093f559296ae4880c2e10d37e5a9225b61fffaac87a3d",
+          "title": "生命与艺术——读《悲剧的诞生》看尼采的人生悲剧观",
+          "url": "https://www.ncpssd.cn/Literature/articleinfo?id=41539124&type=journalArticle",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "79d0f6ae3cb79f88fb336f029bfa27466f1ca9ded2970222cff699bc4753f05a",
+          "title": "論尼采《悲劇的誕生》之生命與藝術哲學",
+          "url": "https://medium.com/suninrain1003/%E8%AB%96%E5%B0%BC%E9%87%87-%E6%82%B2%E5%8A%87%E7%9A%84%E8%AA%95%E7%94%9F-%E4%B9%8B%E7%94%9F%E5%91%BD%E8%88%87%E8%97%9D%E8%A1%93%E5%93%B2%E5%AD%B8-c8f26c4935c5",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "43bfd5fc359f40b83596d2a8759b2bc75e2acb2927ead7b67e967ccec3f64ed1",
+          "title": "文学类研究生文学评论小辑(三)",
+          "url": "https://wxy.qhmu.edu.cn/wxy/info/1034/1495.htm",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P28": "selected",
+        "P29": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "悲剧的诞生 尼采 书评",
+        "\"悲剧的诞生\" 尼采 评述 导读 论文",
+        "吴增定 尼采与悲剧 悲剧的诞生 要义疏解 导读",
+        "悲剧的诞生 尼采 读后感 酒神 日神 形而上的慰藉 评介",
+        "维拉莫维茨 尼采 悲剧的诞生 批评 希腊悲剧 书评",
+        "悲剧的诞生 周国平 译本 解读 学术 述评 光明日报 中国社会科学网"
+      ],
+      "search_calls": 6
+    },
+    {
+      "task": "P29-B5",
+      "capture_sha256": "eb6b597183fff23f9a48f30ac8553e8fb09e9265cb28decec7fbbcfe7228badc",
+      "P28": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W7",
+          "W11"
+        ],
+        "model": [
+          "W5",
+          "W11"
+        ],
+        "final": [
+          "W5",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a06f590f990255570bde14d5ea57e626827cc6eb9614aa4bab15ec22a1aea541",
+          "candidates": [
+            "W2",
+            "W5",
+            "W7",
+            "W11"
+          ],
+          "model": [
+            "W5",
+            "W11"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P29": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W7",
+          "W11"
+        ],
+        "model": [
+          "W5",
+          "W11"
+        ],
+        "final": [
+          "W5",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a06f590f990255570bde14d5ea57e626827cc6eb9614aa4bab15ec22a1aea541",
+          "candidates": [
+            "W2",
+            "W5",
+            "W7",
+            "W11"
+          ],
+          "model": [
+            "W5",
+            "W11"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "56b041cd0fcb238342a2c6627e7d516994df6228a0793c26722e3f166f9d7948",
+          "title": "纪念鲁迅先生:《孤独者》解读",
+          "url": "https://blog.sina.cn/dpool/blog/s/blog_85b5bf160102zqey.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "6eb26fa2782b774ca6b178353018505ed89398dd8874c5168f38ce24cd265045",
+          "title": "孤独者",
+          "url": "https://www.book345.com/detail/9787559428226-%E5%AD%A4%E7%8B%AC%E8%80%85",
+          "P28": {
+            "eligible": true,
+            "selected": false
+          },
+          "P29": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "c9953d2cf4ca621de6c3fe11366b436ff3f589b1e218bba035a78cb4e5fb3cb8",
+          "title": "文化漫谈丨丧钟为“我”而鸣:漫谈鲁迅《孤独者》里的生死观",
+          "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_45161078eb144552",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "b5ca0326ae0dd2620eb6ac97e2a1069269c432799f0bf3f47dddf8af541b9b18",
+          "title": "鲁迅《孤独者》:在寂寞里奔驰的猛士,不惮前驱,却在孤独里绝望",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=b66f184489c4db980cfd007c",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "954180ba5b423649258fe87863841b697e8d06b6d3674c1611ea786ff56cbba9",
+          "title": "重读《孤独者》:“盛装的画像”",
+          "url": "https://www.chinawriter.com.cn/n1/2024/1111/c419384-40358207.html",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "5566e4fc213500aa41920d52176d8d844713c84a8b74545ff361895e4531bc87",
+          "title": "“生存”的政治与“生活”的自觉——重释鲁迅思想与文学中的一条重要线索",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1119/c404064-40836897.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "0488e4374760c2c61f1a385c8b0bb5c858e7206309ddfc29974f9a91e28dbb77",
+          "title": "再读鲁迅的《孤独者》:大革命之后,为什么一切仿佛回到了原点",
+          "url": "https://www.163.com/dy/article/L2UG54Q20543HTZK.html",
+          "P28": {
+            "eligible": true,
+            "selected": false
+          },
+          "P29": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "cd24fe4ae4be4646a71165d694be6891a56e1f18b6c7507f629466ad6d0f4767",
+          "title": "孤独者",
+          "url": "https://www.book345.com/detail/9787555906124-%E5%AD%A4%E7%8B%AC%E8%80%85",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "09852b42d10224b689beec4a944cd395231d0bdfbeefdb64b8cd8d692700c861",
+          "title": "致敬经典鲁迅小说《孤独者》唯一醒着的人就会成为孤独者",
+          "url": "https://m.qlwb.com.cn/detail/27273435.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "517f23c937884dadbaa42edfcbb3f03e43b8015a47e5717f0cf76af5fe019622",
+          "title": "孤独者",
+          "url": "https://baike.baidu.com/item/%E3%80%8A%E5%AD%A4%E7%8B%AC%E8%80%85%E3%80%8B/1511178",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "3cf7297db270a0ea1cbedd8a04e3e29d07081345d0c508d514be8b78cd0857ae",
+          "title": "“盛装的画像”——《孤独者》与鲁迅小说的镜像动力",
+          "url": "https://hlsy.cbpt.cnki.net/portal/journal/portal/client/paper/3cc99be10410d818d4f147f2f4cd72f9",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "334d4c767d41cd5b4ded30d41823875be3297e8ff198f9a40aadc86319ea10bf",
+          "title": "魏连殳",
+          "url": "https://baike.baidu.com/view/3438815.htm",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P28": "selected",
+        "P29": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "鲁迅 孤独者 书评 研究评论",
+        "《孤独者》 鲁迅 小说 分析 论文 魏连受",
+        "《孤独者》李希凡 \"惨伤里夹杂着愤怒和悲哀\" 论孤独者魏连殳",
+        "汪卫东 \"梦魇\" 中的姊妹篇 在酒楼上 与 孤独者 鲁迅研究月刊"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P29-B6",
+      "capture_sha256": "a2a16cd47b9d19cf981700d6cb5f103f26f3294e97edbef5e6f5641c42546a59",
+      "P28": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W8"
+        ],
+        "model": [
+          "W3",
+          "W1",
+          "W8"
+        ],
+        "final": [
+          "W3",
+          "W1",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "0664804c891ff1f5310cbf858a82b42cf21f7563f837880784197d3f60e9304e",
+          "candidates": [
+            "W1",
+            "W3",
+            "W8"
+          ],
+          "model": [
+            "W3",
+            "W1",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P29": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W8"
+        ],
+        "model": [
+          "W3",
+          "W1",
+          "W8"
+        ],
+        "final": [
+          "W3",
+          "W1",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "0664804c891ff1f5310cbf858a82b42cf21f7563f837880784197d3f60e9304e",
+          "candidates": [
+            "W1",
+            "W3",
+            "W8"
+          ],
+          "model": [
+            "W3",
+            "W1",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "abc797a7eccae3e8c436f44d9fff4a5aa383f7567852e9a1726c372e0fcec401",
+          "title": "无言的悲怆——读莫言的《透明的红萝卜》",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1611484411&r=space%2Fperson%2Fblog%2Fview&sid=F259F9A880067692E04010AC73D40970",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "8e0bedd3d2905b2b4ddbb7ab5551b93e72bad00ac088c929a7c9c42e0d1082ed",
+          "title": "透明的红萝卜",
+          "url": "https://baike.baidu.com/item/%E9%80%8F%E6%98%8E%E7%9A%84%E7%B4%85%E8%98%BF%E8%94%94/3182428",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "063e44b8bad17e0487fd9d1cb074574899be3e09044dfaf6974ef796415e8c90",
+          "title": "无源之 “真”,无根之 “艺”——评莫言《透明的红萝卜》",
+          "url": "https://m.toutiao.com/article/7613302937083494963/",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "9d9525a880f6ba5b46e87f298a8c40f0d44f6064e4be2e2afa8fdfdb2d33ddcb",
+          "title": "透明的红萝卜",
+          "url": "https://www.dedao.cn/ebook/reviews?id=ZykJDGjQ7AOLNa642rbP8dkEgemKDwd7mA3XoVRjpBxl95MJzqvYGynZ18MEl5Bo",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "bb328283867d8a87d2c5c5b84b7ed24cb7bdc74a307f9bd839845c9115cf5af5",
+          "title": "《透明的胡萝卜》:黑孩身上有着童年莫言的印记",
+          "url": "http://www.cciff.cn/article/headlines/4762",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "d3a2b1e253811363ce313a2f6180ec54bf890ed2846ff066c81f03c4eb399306",
+          "title": "莫言《透明的红萝卜》一枚虚幻的萝卜藏尽童年最孤独的苦难与温柔",
+          "url": "https://m.toutiao.com/article/7702716626777309730",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "ad501b697a371c8fb639d3636a5efbbfa161ebfcb8405a6ad698c1d9659004f3",
+          "title": "莫言,一路风景走向诺贝尔(孟庆龙)",
+          "url": "https://www.chinawriter.com.cn/wxpl/2013/2013-06-27/165665.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "16ee5ad561a4c16433e2ce117be0f27b7e2b2cd7ce2cf59131da6193cb2e5956",
+          "title": "《透明的红萝卜》:读懂了国人的苦难与饥饿,也读懂了莫言的人生",
+          "url": "https://www.163.com/dy/article/JF9RHVFQ0521TFK8.html",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "75f621178f37e02a6a7ae74f8b5cf71e566bb955faee3723b930f73d4b5dae01",
+          "title": "苦难酿成金色的梦",
+          "url": "https://epaper.qlwb.com.cn/qlwb/content/20210222/ArticelA11002SA.htm",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "49eff6935d3e22afc10d16bb60a74f0d59d66bb3236158365946a131afb11be7",
+          "title": "如果你想认识一个真实的莫言,看他这本《透明的红萝卜》就够了",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=aeb9b7bbef084b7b3a2720e6",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "f17dfd3ba8d502b20a3b6bb80a301dcfba1ee43cb7ff17709e91aa32f29aca4b",
+          "title": "【好书推荐】莫言:我是一个讲故事的人",
+          "url": "https://6nis.ycwb.com/app/template/displayTemplate/news/newsDetail/100009/54016095.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "520b99b412ecf1b856b9b08e6cb33890549940d73db2ec00911bbe252be66e74",
+          "title": "莫言的感觉流",
+          "url": "https://m.gmw.cn/gmsogh/202511/07/38397560.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P28": "selected",
+        "P29": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《透明的红萝卜》莫言 书评 评析",
+        "透明的红萝卜 评论 小说研究 莫言 高密东北",
+        "《透明的红萝卜》 教学 名著导读 赏析 文章",
+        "从《透明的红萝卜》看莫言与拉美魔幻现实主义 王莹 同济大学"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P29-B7",
+      "capture_sha256": "de9f19de4df8837510dd9305e2756ae02417bf0fde05e7fe2352e7783b3ad13f",
+      "P28": {
+        "candidates": [
+          "W2",
+          "W7",
+          "W8",
+          "W9",
+          "W10"
+        ],
+        "model": [
+          "W8",
+          "W9",
+          "W7",
+          "W10"
+        ],
+        "final": [
+          "W8",
+          "W9",
+          "W7",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "487328f04cb1dab6183fa659830ab7baf5bac9a08af6cf39fe6adcf20bb035da",
+          "candidates": [
+            "W2",
+            "W7",
+            "W8",
+            "W9",
+            "W10"
+          ],
+          "model": [
+            "W8",
+            "W9",
+            "W7",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P29": {
+        "candidates": [
+          "W2",
+          "W7",
+          "W8",
+          "W9",
+          "W10"
+        ],
+        "model": [
+          "W8",
+          "W9",
+          "W7",
+          "W10"
+        ],
+        "final": [
+          "W8",
+          "W9",
+          "W7",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "487328f04cb1dab6183fa659830ab7baf5bac9a08af6cf39fe6adcf20bb035da",
+          "candidates": [
+            "W2",
+            "W7",
+            "W8",
+            "W9",
+            "W10"
+          ],
+          "model": [
+            "W8",
+            "W9",
+            "W7",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "4e53f0249934ca3337658ff5b6f1725eeeb5a4c68267a149ac626439adcead0e",
+          "title": "史铁生小说中的东方美学——论《务虚笔记》",
+          "url": "https://www.chinawriter.com.cn/2013/2013-06-25/165494.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "da84ebf7ce30c22e16063e47ddcaf97f0f9186f2c0b30d6cab5a1edae37d9dbb",
+          "title": "《务虚笔记》:探索生命的智慧",
+          "url": "https://k.sina.com.cn/article_7517400647_1c0126e47059045740.html",
+          "P28": {
+            "eligible": true,
+            "selected": false
+          },
+          "P29": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "688599171aae9202f740733e90da6ca3ddaa648a7bd92f4e93208682c18997cc",
+          "title": "【百本好书送你读】泥文推开“人生”的门,于虚实之间活出真实——读史铁生小说《务虚笔记》有感",
+          "url": "https://cqrb.cn/wenlv/yuedu/2026-03-18/2604432_pc.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "8049af2daba1653acb4576e5a16960b0c65d7d1daecab1c7fd538354ec71843d",
+          "title": "推开“人生”的门,于虚实之间活出真实",
+          "url": "https://epaper.cqrb.cn/cqrb/2026-03/20/008/content_rb_357939.htm",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "816988fc43861d90ca971775ec8edc1f0b25cb33dec21bc18071ec24866f455e",
+          "title": "《务虚笔记》——心灵之作",
+          "url": "http://gw.yndlzfy.gov.cn/article/detail/2016/03/id/4430772.shtml",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "ef6298e8e86ebcd48668bfb9fcdcad47c7252f693d6f607037aea9cf06a3c9a9",
+          "title": "精神世界的理想国——掩卷《务虚笔记》",
+          "url": "http://www.dyxcb.org/?whwy/18471.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "ae8cf66568bbc9a91bcb1446c6402b3ae83e590c0cd790701c835d8668d9c77f",
+          "title": "走入心灵的迷宫——读《务虚笔记》",
+          "url": "https://www.peopleapp.com/rmharticle/30021368071",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "5b7d687036618961f42efe54b82bb3facfae5d4d93bec34ca796229a171e269e",
+          "title": "无奈的务虚——重读史铁生《务虚笔记》",
+          "url": "https://tag.chinawriter.com.cn/member/npwy/viewarchives_834470.html",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "53367c5962d93ae70209344f6523891ea2b1cc1ec17bac5b0a926818b91dc2c7",
+          "title": "悲悯的“先锋”——读《务虚笔记》",
+          "url": "http://www.cnpubg.com/book/2010/0119/13053.shtml",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "095ebf0889b7608cb1a422dcc5cfb3cea339cb5d7e6a77e0e5aa55065e66a3f4",
+          "title": "史铁生《务虚笔记》:形象思辨下的生命哲学",
+          "url": "https://www.chinawriter.com.cn/n1/2023/1019/c404030-40098816.html",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "6e028a0ec4a73abdc52c2451aa201048165474f5d499c79c89cfe2d7cb024c22",
+          "title": "务虚笔记",
+          "url": "https://baike.baidu.com/item/%E5%8A%A1%E8%99%9A%E7%AC%94%E8%AE%B0/65710326",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "68be1d6a73f123f26b6e8a62055b65fb35c08d0eaa3dfd12b41e1f7a7e8533ae",
+          "title": "史铁生文学经典化历程初探",
+          "url": "https://www.chinawriter.com.cn/n1/2024/0521/c404064-40240067.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P28": "selected",
+        "P29": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《务虚笔记》史铁生 书评",
+        "务虚笔记 史铁生 小说 评论 研究"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P29-B8",
+      "capture_sha256": "f3650f5bff06159f99575ffe226f2bcf23a5f1abd936a5c70daaab5e8dd17f87",
+      "P28": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W8",
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W2",
+          "W5",
+          "W11"
+        ],
+        "final": [
+          "W2",
+          "W5",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b8dfadd90a3cf7a7abe8eadf06e7b8765123f8ee792a25c63c309337832b6251",
+          "candidates": [
+            "W2",
+            "W5",
+            "W8",
+            "W9",
+            "W11"
+          ],
+          "model": [
+            "W2",
+            "W5",
+            "W11"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P29": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W8",
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W2",
+          "W5",
+          "W11"
+        ],
+        "final": [
+          "W2",
+          "W5",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b8dfadd90a3cf7a7abe8eadf06e7b8765123f8ee792a25c63c309337832b6251",
+          "candidates": [
+            "W2",
+            "W5",
+            "W8",
+            "W9",
+            "W11"
+          ],
+          "model": [
+            "W2",
+            "W5",
+            "W11"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "79b73b9f1d3a39bfd7cd4e18ba3d16a612bded16ade7a442905a0a04e962eeb9",
+          "title": "【镇检·悦读】一场如梦似幻的体验——《现实一种》",
+          "url": "http://www.hazhenping.jcy.gov.cn/sitesources/zpxjcy/page_pc/zxdt/articlef57399fe661349c88fea264efa86ac81.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "f69e36f9f971c85eea94bdc5824d2441a3992da9498729d0eb9064760c39c15c",
+          "title": "余华:《现实一种》",
+          "url": "http://www.cpls.org.cn/abc/2020-04-29/165430.html",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "806cb6e850dcab778bdc3ee26edd534bcbd35dbe99b0c2151346794c727fd645",
+          "title": "现实一种",
+          "url": "https://baike.baidu.com/item/%E7%8F%BE%E5%AF%A6%E4%B8%80%E7%A8%AE/63087537",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "bd0107e5e04737719ccc2cfd5615facb1e453ac51b51456e739a237938415657",
+          "title": "一种现实:是围观者也是瓜分者(2)",
+          "url": "https://barb.sznews.com/PC/content/202009/06/content_915706.html",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "fb40971a0b8ebc88445e23ab4423c56d0e480be93ab8e99159cdaa729bbbe3e8",
+          "title": "(名篇探赏)余华《现实一种》的荒诞特征",
+          "url": "https://www.nygz.xhedu.sh.cn/site/site117/detail/11702_82659b0b-6705-423c-a266-471753185640.html",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "14adb387069adde93996823363019903184ea96adabee0f7c55a90665912ebfd",
+          "title": "余华《现实一种》:最刺骨的人性真相,藏在最亲近的家人之间",
+          "url": "https://m.toutiao.com/article/7706144170829709885",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "e8d259b655591f4e6f2950acdd927f01ad4fd54010c2f96f686634ccff3d038f",
+          "title": "现实一种:修訂間差異",
+          "url": "https://factpedia.org/index.php?diff=3400909&title=%E7%8E%B0%E5%AE%9E%E4%B8%80%E7%A7%8D",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "2e19dc46c90f939e068a5b6ca36154fd357e1d95a6a54fd507ed91baad7d0783",
+          "title": "陈晓明:余华的残酷与准确——重读《现实一种》〔评论〕",
+          "url": "https://www.toutiao.com/article/6901489354611393032/?wid=1779168479533",
+          "P28": {
+            "eligible": true,
+            "selected": false
+          },
+          "P29": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "108f64fabbe49a4b3fb6432de4c934fadfb9a001435fa6f3b24260af8df90af7",
+          "title": "纪念创刊70年经典回顾 余华:《现实一种》",
+          "url": "http://m.zuojiawang.com/html/gelvshi/41515.html",
+          "P28": {
+            "eligible": true,
+            "selected": false
+          },
+          "P29": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "e7b0b0c2328985e8818e3d7842a4bc0838865c1b3c9bbc9554e446f34a82bf52",
+          "title": "余华《现实一种》:兄弟反目,互相报复,血腥冷酷是人间本色",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=b3e54008b857c32773648f3e",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "1c9fdaa129a77f74b31001edcea9b18b2ccd1b80b6e7151290210caf47695539",
+          "title": "《現實一種》:余華式的暴力美學,一段野蠻文化的消亡史",
+          "url": "https://kknews.cc/zh-tw/n/v5y4mna.html",
+          "P28": {
+            "eligible": true,
+            "selected": true
+          },
+          "P29": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "0535fc106b25a8a7563089014dafbd601e416926003d1c8e88d267103eb79d95",
+          "title": "現實一種",
+          "url": "https://factpedia.org/index.php?title=%E7%8E%B0%E5%AE%9E%E4%B8%80%E7%A7%8D",
+          "P28": {
+            "eligible": false,
+            "selected": false
+          },
+          "P29": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P28": "selected",
+        "P29": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "余华 现实一种 书评",
+        "《现实一种》 余华 评论 导读 赏析",
+        "余华 现实一种 论文 先锋叙事 研究 CNKI",
+        "《现实一种》 论文 余华 暴力 零度写作 学术期刊"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

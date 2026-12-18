@@ -1,0 +1,102 @@
+[
+  {
+    "task": "P12-B1",
+    "search_capture_sha256": "ac9bea7e3e35be3c8e515dec5739edd975ad2bbf93cf8a9a806f165c7f45da46",
+    "selector_input_sha256": "ff985b68bc10b59c95fc25472bdc7c56d881a94bc850d145f5a94fe38063ee65",
+    "response_sha256": "b6abc1cb61caf3411d973e033079feff65e1bd2ff99183e30e3c8ae07ef088c8",
+    "candidates": [
+      "W4",
+      "W5",
+      "W9"
+    ],
+    "selected": [
+      {
+        "id": "W4",
+        "label": "yes"
+      },
+      {
+        "id": "W5",
+        "label": "yes"
+      },
+      {
+        "id": "W9",
+        "label": "yes"
+      }
+    ]
+  },
+  {
+    "task": "P12-B2",
+    "search_capture_sha256": "5ba52cd10271c5f71ffe98be7cd6f54c1b246d0feb04a5cfc5fa3d3176fe10a2",
+    "selector_input_sha256": "a38f31c8d5ea691b915f730060639097f7cc7ff095fee837f71469e723af886e",
+    "response_sha256": "84f4da14773a4b5bef11682f61fa1df57290a6518807f8f06324e94256e16c00",
+    "candidates": [
+      "W2",
+      "W4",
+      "W6"
+    ],
+    "selected": [
+      {
+        "id": "W4",
+        "label": "yes"
+      },
+      {
+        "id": "W2",
+        "label": "yes"
+      },
+      {
+        "id": "W6",
+        "label": "yes"
+      }
+    ]
+  },
+  {
+    "task": "P12-B3",
+    "search_capture_sha256": "0f5196b8a5e111c93143da2edb817aa130949264a6e51fb89f4315974290e83f",
+    "selector_input_sha256": "a5447bb77e517c36ca4f5511ef9d9eba968c5b134228d2cb2510f50417f04b64",
+    "response_sha256": "f22f96f08cabbc219314efc23f965e6031c49e3af8aa4432e5c12f5cca66b349",
+    "candidates": [
+      "W1",
+      "W8",
+      "W10"
+    ],
+    "selected": [
+      {
+        "id": "W1",
+        "label": "yes"
+      },
+      {
+        "id": "W10",
+        "label": "yes"
+      },
+      {
+        "id": "W8",
+        "label": "yes"
+      }
+    ]
+  },
+  {
+    "task": "P12-B4",
+    "search_capture_sha256": "d3e3b98ffe185cdbffa1b1a197aa2ad1340a68898d88f56d77ff8b7dde90ca6e",
+    "selector_input_sha256": "47150a32cf789930c01205e01fc8472c8ca922a7f56ce8f04ddd92b5ac389eb4",
+    "response_sha256": "49fe2fc0264a443bdb27eb7dcf2588a73f3e7d261f25f1fddb851c224f071805",
+    "candidates": [
+      "W4",
+      "W11",
+      "W12"
+    ],
+    "selected": [
+      {
+        "id": "W4",
+        "label": "yes"
+      },
+      {
+        "id": "W12",
+        "label": "yes"
+      },
+      {
+        "id": "W11",
+        "label": "yes"
+      }
+    ]
+  }
+]
