@@ -78,6 +78,10 @@ jobs:
           apps/api/src/ai/book-web-review-relation.test.ts
           apps/api/src/ai/book-web-review-options.test.ts
           apps/api/src/ai/book-web-review-titles.test.ts
+          apps/api/src/ai/book-web-review-quotation.test.ts
+          apps/api/src/ai/book-web-review-studies.test.ts
+          apps/api/src/ai/book-web-review-reprints.test.ts
+          apps/api/src/ai/book-web-review-manual.test.ts
           experiments/book-review-quality-v1/evaluate.test.ts
           experiments/book-review-quality-v2/evaluate.test.ts
           apps/api/src/ai/book-web-source-clues.test.ts

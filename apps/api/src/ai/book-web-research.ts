@@ -328,6 +328,7 @@ export function createBookWebResearchService(deps: {
       checkCancelled(signal);
       if (!generated?.ok) return unselected();
       let selected: string[] | null;
+      let attemptedSupplement: string | undefined;
       try { selected = parseSelection(generated.content, sources); }
       catch (error) {
         checkCancelled(signal);
@@ -349,6 +350,7 @@ export function createBookWebResearchService(deps: {
           const extra = alternatives.find(s => s.id === id);
           const remaining = deadline - Date.now();
           if (extra && remaining > 0) {
+            attemptedSupplement = extra.id;
             checkCancelled(signal);
             try {
               const reply = await (deps.provider ?? chatCompletion)(selectionMessages([extra]), {
@@ -363,7 +365,17 @@ export function createBookWebResearchService(deps: {
           }
         }
       }
-      const alternatives = strict && selected ? reviewAlternatives(selectionSources, selected, sources) : [];
+      // Manual recovery is not another model choice. Only complete, single
+      // articles may join the options, and a declined supplement stays out.
+      // Compare each option against every citation, including the supplement.
+      let alternatives: string[] = [];
+      if (strict && selected?.length) {
+        const spare = reserve.filter(s => !reviewCandidates.has(s.id) && s.id !== attemptedSupplement
+          && !s.truncated && singleReviewArticle(s));
+        const recovery = new Set(recoverReviewIds(spare, clueBook));
+        const pool = sources.filter(s => reviewCandidates.has(s.id) || recovery.has(s.id));
+        alternatives = reviewAlternatives(pool, selected, sources);
+      }
       return selected ? { ...base, draft: selectedDraft(selected), citedSourceIds: selected,
         ...(alternatives.length ? { reviewAlternativeIds: alternatives } : {}),
         source: "web_research", generatedAt: completedAt() } : insufficient();

@@ -8,8 +8,18 @@ export function quotedCommentator(text: string, name: string): boolean {
   // survives, including an author explicitly introduced as the speaker.
   for (let i = 1; i < parts.length; i++) {
     const before = parts[i - 1], after = parts[i];
-    if (!/(?:^|[\s。.!?,;:、”」』"—–-])(?:正如|如|就像|据)?(?:作家|评论家|评论者)? *$/u.test(before)
-      || /(?:作者|著者) *(?:是|为|系|[:,])? *(?:作家)? *$/u.test(before)) return false;
+    // A quotation can follow the verb, or the cited person can be the
+    // agent in a passive construction. Never join fields across the newline.
+    // An independent writing credit in the other field still defeats this veto.
+    if (/(?:书评作者|书评人|评论者|评者|撰文|译者|翻译|主编) *:? *$/u.test(before)
+      || /^ *(?:撰文|评介|书评人|主编|编译|翻译|译)(?:$|[\s,。:;!?])/u.test(after)) continue;
+    if (/(?:作者|著者) *(?:是|为|系|[:,])? *(?:作家)? *$/u.test(before)) return false;
+    if (/(?:被|由) *(?:作家|评论家)? *$/u.test(before)
+      && /^ *(?:先生|女士)? *(?:曾经|曾|也|又)? *(?:称作|称为|稱作|稱为|誉为|譽为|形容为|概括为|表述为|比作|叫作|叫做|命名为) *[:]? *["“「『‘']/u.test(after)) continue;
+    if (/(?:引用|援引|借用|套用)(?:了)? *$/u.test(before)
+      && /^ *(?:先生|女士)? *(?:的(?:一段|一句|这句|那句)?(?:话|話|名言|原话|原話|说法|观点|名句|评语)|所说的?) *[,;:]? *["“「『‘']/u.test(after)) continue;
+    if (/^ *(?:先生|女士)? *(?:评|点评|评述|评论|评析|读|重读) *《》/u.test(after)) continue;
+    if (!/(?:^|[\s。.!?,;:、”」』"—–-])(?:正如|如|就像|据)?(?:作家|评论家|评论者)? *$/u.test(before)) return false;
     // Punctuation can introduce reported speech without opening quotes.
     // Use spaces only so a verb in the excerpt cannot complete a headline.
     if (/^ *(?:先生|女士)? *(?:曾经|曾|也|又|还)?(?:这样|如此|所)?(?:说|讲)(?:道|过|的)? *[:,“「『"‘']/u.test(after)) continue;

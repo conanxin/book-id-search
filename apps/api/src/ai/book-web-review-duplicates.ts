@@ -211,7 +211,51 @@ function renamedReview(a: Source, b: Source): boolean {
   return Math.min(x.length,y.length)>=width && sharesPassage(x,y,width,100);
 }
 
+// An editorial column can add a short label, or a work and signature,
+// to a plain headline. A shared title by itself is never a reason to merge.
+// This alphabet is private to long cross-script comparisons.
+const extraPairs = "進进術术繆缪醫医護护沒没緊紧職职區区擺摆該该蘭兰盧卢剛刚紐纽約约報报惡恶譴谴濫滥衛卫習习憤愤脅胁東东將将災灾願愿別别卻却夠够憐怜當当嘗尝況况隨随勝胜偉伟";
+const columnMap = new Map([...scriptMap, ...extraPairs.match(/../gu)!.map(p => [p[0],p[1]] as const)]);
+function columnReprint(a: Source, b: Source): boolean {
+  const fold = (s:string) => comparisonText(s).replace(/\p{Script=Han}/gu, ch => columnMap.get(ch) ?? ch);
+  const plain = /^\p{Script=Han}{7,32}$/u;
+  const h = fold(compact(a.title)), k = fold(compact(b.title));
+  const short = plain.test(h) ? h : plain.test(k) ? k : "";
+  if (!short || new Set(short).size < 6) return false;
+  const other = short === h ? k : h;
+  const column = /^(?:品读经典|经典重读|名著赏析|文学评论):(\p{Script=Han}+)$/u.exec(other);
+  const signed = /^《([^《》]{2,24})》:(\p{Script=Han}+)\(\p{Script=Han}{2,4}\)$/u.exec(other);
+  if (other !== short && column?.[1] !== short && signed?.[2] !== short) return false;
+
+  const prose = (s:Source) => compact(s.excerpt).replaceAll(compact(s.title),"")
+    .replace(/^\p{Script=Han}{2,14}(?:报|网|频道)。/u,"")
+    .replace(/[“「『"][^”」』"]{24,}[”」』"]/gu,"")
+    .replace(/[^\p{L}\p{N}]/gu,"");
+  const x=prose(a), y=prose(b), size=Math.min(x.length,y.length);
+  if (size < 430 || size < .91*Math.max(x.length,y.length)) return false;
+  const raw=x.slice(-size), copy=y.slice(-size), left=fold(raw), right=fold(copy);
+  if (signed) {
+    const work = signed[1].replace(/[^\p{L}\p{N}]/gu,"");
+    if (work.length < 2 || !left.includes(work) || !right.includes(work)) return false;
+  }
+  if (new Set(left).size<120 || new Set(right).size<120) return false;
+  // Same-script pairs need an explicit editorial wrapper and identical prose.
+  // Otherwise require genuine script differences throughout, not local edits.
+  if (raw===copy) return other!==short;
+  for (let i=0; i<3; i++) {
+    const start=Math.floor(size*i/3), end=Math.floor(size*(i+1)/3);
+    let errors=0, variants=0;
+    for (let j=start; j<end; j++) {
+      if (left[j]!==right[j]) errors++;
+      else if (raw[j]!==copy[j]) variants++;
+    }
+    if (errors > .025*(end-start) || variants < 10) return false;
+  }
+  return true;
+}
+
 function likelySameArticle(a: Source, b: Source): boolean {
+  if (columnReprint(a,b)) return true;
   const left = articlePage(a), right = articlePage(b);
   if (left && right && left.article===right.article && left.heading===right.heading && left.page!==right.page) return true;
   if (renamedReview(a,b) || parallelEssay(a,b)) return true;
@@ -277,7 +321,7 @@ export function independentReviewPair(primary: Source, extra: Source): boolean {
   return !sharesPassage(a, b, 96, 32);
 }
 
-/** Keep the search order. Only consider the original selector pool. Do not
+/** Keep the search order. Only consider screened cards in this result. Do not
  * borrow from unrelated cards or reintroduce an abstract of a selected study. */
 export function reviewAlternatives(pool: Source[], selected: string[], sources: Source[]): string[] {
   const cited = sources.filter(s => selected.includes(s.id));
