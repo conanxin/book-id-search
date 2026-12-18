@@ -1,0 +1,62 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P39",
+  "pairs": 528,
+  "overlaps": [
+    {
+      "task": "P39-B1",
+      "a": "W5",
+      "b": "W6",
+      "left": 665,
+      "right": 634,
+      "common": 550
+    },
+    {
+      "task": "P39-B1",
+      "a": "W8",
+      "b": "W9",
+      "left": 905,
+      "right": 832,
+      "common": 730
+    },
+    {
+      "task": "P39-B2",
+      "a": "W6",
+      "b": "W7",
+      "left": 755,
+      "right": 746,
+      "common": 630
+    },
+    {
+      "task": "P39-B4",
+      "a": "W1",
+      "b": "W6",
+      "left": 814,
+      "right": 822,
+      "common": 723
+    },
+    {
+      "task": "P39-B5",
+      "a": "W6",
+      "b": "W9",
+      "left": 825,
+      "right": 846,
+      "common": 709
+    },
+    {
+      "task": "P39-B5",
+      "a": "W11",
+      "b": "W12",
+      "left": 860,
+      "right": 862,
+      "common": 794
+    },
+    {
+      "task": "P39-B8",
+      "a": "W7",
+      "b": "W9",
+      "left": 877,
+      "right": 898,
+      "common": 820
+    }
+  ]
+}

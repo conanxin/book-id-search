@@ -75,7 +75,7 @@ describe("mirrors and independent options", () => {
 describe("novel-specific discussion outside extensive quotations", () => {
   const h = "文坛的众生相——读《寻欢作乐》";
   const detail = "《寻欢作乐》被视为毛姆的情感自传。毛姆在《寻欢作乐》中描绘文艺圈，笔锋犀利。";
-  const varied = Array.from({length:430},(_,i)=>String.fromCodePoint(0x5300+i)).join("");
+  const varied = Array.from({length:430},(_,i)=>String.fromCodePoint(0x6300+i)).join("");
   const check = (body: string, heading=h) => focusedSection("寻欢作乐",[writer],heading,body);
   it("requires work attribution and an independent judgment",()=>{
     expect(check(detail+varied)).toBe(true);

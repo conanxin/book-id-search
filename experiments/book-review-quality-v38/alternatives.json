@@ -1,0 +1,500 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P39",
+  "requested": 4,
+  "rows": [
+    {
+      "task": "P38-B1",
+      "selected": [],
+      "broken": [],
+      "pool": [],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P38-B3",
+      "selected": [],
+      "broken": [],
+      "pool": [],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P38-B4",
+      "selected": [
+        "W10"
+      ],
+      "broken": [
+        "W10"
+      ],
+      "pool": [
+        "W10"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [
+        {
+          "sourceId": "W10",
+          "copyId": "W3"
+        }
+      ],
+      "mirrors": [
+        {
+          "sourceId": "W10",
+          "copyId": "W3"
+        }
+      ],
+      "pages": [
+        {
+          "id": "W10",
+          "url": "https://www.xgll.com.cn/cityMini/site/content/9045320261030115347.html",
+          "label": "yes",
+          "state": "BOOK_SOURCE_UNREADABLE",
+          "reused": true,
+          "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce"
+        },
+        {
+          "id": "W3",
+          "url": "https://epaper.xgll.com.cn/zh_CN/2026-10/30/content_99254838.html",
+          "label": "yes",
+          "state": "match",
+          "reused": false,
+          "receipt_sha256": "16c99ea1f1a137518e28e2356c482fe988114f5b7ece3c6212f5abff6a73dd54"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P38-B5",
+      "selected": [],
+      "broken": [],
+      "pool": [],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P38-B6",
+      "selected": [
+        "W4",
+        "W1"
+      ],
+      "broken": [
+        "W1"
+      ],
+      "pool": [
+        "W1",
+        "W3",
+        "W4"
+      ],
+      "manual": [],
+      "choices": [
+        "W3"
+      ],
+      "options": [
+        "W3"
+      ],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W4",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=d967b90342309e4e4a398268",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "920b6ff1649a3654064bc2cbe207ff197abcbcdc823ab647393418749c88ccb7"
+        },
+        {
+          "id": "W1",
+          "url": "https://www.toutiao.com/article/7374372373702738441",
+          "label": "uncertain",
+          "state": "BOOK_SOURCE_UNREADABLE",
+          "reused": true,
+          "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce"
+        },
+        {
+          "id": "W3",
+          "url": "https://pweb.d.ireader.com/index.php?bid=12823509&ca=bookdetail.index",
+          "label": "uncertain",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "b9176931274cd8da37243b97886c624b64f9773284c23341fac876b14198ac30"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P38-B7",
+      "selected": [],
+      "broken": [],
+      "pool": [
+        "W7"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P38-B8",
+      "selected": [
+        "W3",
+        "W12"
+      ],
+      "broken": [
+        "W3",
+        "W12"
+      ],
+      "pool": [
+        "W3",
+        "W12"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W3",
+          "url": "https://d.wanfangdata.com.cn/Periodical/sd-sx202003263",
+          "label": "yes",
+          "state": "absent",
+          "reused": true,
+          "receipt_sha256": "fdb4690b936ee1d570cd1bdfe14099e09d5ec0a9cede58539617a2ce560d3cac"
+        },
+        {
+          "id": "W12",
+          "url": "https://www.fx361.com/page/2017/1231/26027604.shtml",
+          "label": "yes",
+          "state": "BOOK_SOURCE_TIMEOUT",
+          "reused": true,
+          "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P39-B1",
+      "selected": [
+        "W6"
+      ],
+      "broken": [],
+      "pool": [
+        "W6"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W6",
+          "url": "https://m.diyifanwen.com/zuowen/sinianjiduhougan/2109055.html",
+          "label": "uncertain",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "ad16f433538b1e2a8951dc5d6c2856167574235a246df743983c72be63eda69a"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P39-B2",
+      "selected": [
+        "W1",
+        "W5",
+        "W8"
+      ],
+      "broken": [],
+      "pool": [
+        "W1",
+        "W3",
+        "W5",
+        "W8",
+        "W10"
+      ],
+      "manual": [],
+      "choices": [
+        "W3"
+      ],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W1",
+          "url": "https://www.bjdclib.cn/shtt/dspd/sp/201703/t20170320_16429.html",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "c8602412c810cb2a785631afda765bc6e834568eeda9fccb49a9e26a7e3bd05c"
+        },
+        {
+          "id": "W5",
+          "url": "https://szjggw.hangzhou.gov.cn/art/2012/11/13/art_811806_256023.html",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "75dce85a474cd638da4165f813d0263c9d87e090bde5fc5e975efddec6f187bc"
+        },
+        {
+          "id": "W8",
+          "url": "https://news.hubeidaily.net/pc/c_4656531.html",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "d88bbdbe110f3321dc24e555302f07e825276c7594f60197ddcfe1f77ac6ac9b"
+        }
+      ],
+      "pairs": [
+        {
+          "a": "W1",
+          "b": "W5",
+          "left": 1461,
+          "right": 976,
+          "common": 0
+        },
+        {
+          "a": "W1",
+          "b": "W8",
+          "left": 1461,
+          "right": 1209,
+          "common": 0
+        },
+        {
+          "a": "W5",
+          "b": "W8",
+          "left": 976,
+          "right": 1209,
+          "common": 0
+        }
+      ]
+    },
+    {
+      "task": "P39-B3",
+      "selected": [
+        "W10"
+      ],
+      "broken": [],
+      "pool": [
+        "W10"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W10",
+          "url": "https://news.hubeidaily.net/pc/c_5909097.html",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "a587cdb0f153860251492f87d7861c42336c25a33f1e3d5fb70ad28690aa1f23"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P39-B4",
+      "selected": [],
+      "broken": [],
+      "pool": [],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P39-B5",
+      "selected": [
+        "W4"
+      ],
+      "broken": [
+        "W4"
+      ],
+      "pool": [
+        "W4"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W4",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/subject/34858967/",
+          "label": "uncertain",
+          "state": "BOOK_SOURCE_UNAVAILABLE",
+          "reused": true,
+          "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P39-B6",
+      "selected": [
+        "W7",
+        "W10"
+      ],
+      "broken": [
+        "W7",
+        "W10"
+      ],
+      "pool": [
+        "W7",
+        "W8",
+        "W10"
+      ],
+      "manual": [
+        "W6"
+      ],
+      "choices": [
+        "W6",
+        "W8"
+      ],
+      "options": [
+        "W6",
+        "W8"
+      ],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W7",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/review/15631188",
+          "label": "yes",
+          "state": "BOOK_SOURCE_UNAVAILABLE",
+          "reused": true,
+          "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05"
+        },
+        {
+          "id": "W10",
+          "url": "https://www.toutiao.com/w/1863631895280708/",
+          "label": "yes",
+          "state": "BOOK_SOURCE_UNREADABLE",
+          "reused": true,
+          "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce"
+        },
+        {
+          "id": "W6",
+          "url": "https://feng.ifeng.com/c/7lelWTLK3fb",
+          "label": "yes",
+          "state": "match",
+          "reused": false,
+          "receipt_sha256": "a21ed1534645a1d6b69eb4b82bfa9a1c18c525479e4fb80a91422152bc05451a"
+        },
+        {
+          "id": "W8",
+          "url": "https://m.ximalaya.com/sem/sound/908185437",
+          "label": "uncertain",
+          "state": "match",
+          "reused": false,
+          "receipt_sha256": "3ef9edeb09d0b64e38e87749652b9d1c76345a31bbafa934a517ab7d6522b081"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P39-B7",
+      "selected": [],
+      "broken": [],
+      "pool": [],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P39-B8",
+      "selected": [
+        "W7",
+        "W6",
+        "W3"
+      ],
+      "broken": [
+        "W7",
+        "W6"
+      ],
+      "pool": [
+        "W3",
+        "W6",
+        "W7",
+        "W11"
+      ],
+      "manual": [],
+      "choices": [
+        "W11"
+      ],
+      "options": [
+        "W11"
+      ],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W7",
+          "url": "https://m.gmw.cn/baijia/2020-04/04/33714147.html",
+          "label": "yes",
+          "state": "BOOK_SOURCE_UNREADABLE",
+          "reused": true,
+          "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce"
+        },
+        {
+          "id": "W6",
+          "url": "https://m.gmw.cn/baijia/2020-03/10/33635368.html",
+          "label": "yes",
+          "state": "BOOK_SOURCE_UNSUPPORTED",
+          "reused": true,
+          "receipt_sha256": "71587593416366d6d79013416242acf280175b4365a73ec19dea2c48d82d066f"
+        },
+        {
+          "id": "W3",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0317/c404030-31635649.html",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "5a8eae3b22422419b2316995461d1fcd3e70f4c7790f72fb2a7ec060de28c4f1"
+        },
+        {
+          "id": "W11",
+          "url": "https://www.toutiao.com/article/6820023602864194052/",
+          "label": "yes",
+          "state": "BOOK_SOURCE_UNREADABLE",
+          "reused": false,
+          "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce"
+        }
+      ],
+      "pairs": []
+    }
+  ]
+}
