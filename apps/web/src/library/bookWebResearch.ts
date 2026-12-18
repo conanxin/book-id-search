@@ -34,6 +34,8 @@ export interface BookWebResearchSource {
   reviewPassage?: unknown;
 }
 export interface BookWebResearchResponse {
+  /** Original candidate IDs after a rejected strict selection. Never citations. */
+  manualReviewIds?: string[];
   scope?: "direct_book_review";
   bookId: string;
   question: string;
@@ -222,6 +224,10 @@ function validResponse(value: unknown, bookId: string, question: string): value 
   if (sources.reduce((sum, source) => sum + source.excerpt.length, 0) > 24000
     || new Set(sources.map(source => webUrl(source.url))).size !== sources.length) return false;
   const known = new Set(sources.map(source => source.id));
+  const manual = value.manualReviewIds;
+  if (manual !== undefined && (value.scope !== "direct_book_review" || value.source !== "unselected_sources"
+    || !Array.isArray(manual) || !manual.length || new Set(manual).size !== manual.length
+    || manual.some(id => typeof id !== "string" || !known.has(id)))) return false;
   const cited = new Set(value.citedSourceIds as string[]);
   const markers = new Set(Array.from(value.draft.content.matchAll(/\[((?:W|S)\d+)\]/g), match => match[1]));
   if (Array.from(cited).some(id => !known.has(id)) || markers.size !== cited.size

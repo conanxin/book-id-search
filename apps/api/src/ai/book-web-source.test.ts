@@ -133,3 +133,14 @@ describe("static publication wrappers", () => {
     expect((await reader.read(BOOK,{sourceToken:token})).text).toBe("可见内容");
   });
 });
+
+it.each(["", "正在加载…", "Loading..."])("reads visible prose beyond an empty app shell %s", async shell => {
+  const story = "文章有独立可读的文字，须由读者判断与节选是否一致。".repeat(10);
+  const {reader, token} = setup(htmlPage('<main>'+shell+'</main><div hidden><article>隐藏</article></div><article>'+story+'</article><aside>其他</aside>'));
+  expect((await reader.read(BOOK,{sourceToken:token})).text).toBe(story);
+});
+
+it("does not replace a visible restriction notice with a different article", async () => {
+  const {reader, token} = setup(htmlPage("<main>登录后阅读全文</main><article>"+"其他文章".repeat(80)+"</article>"));
+  expect((await reader.read(BOOK,{sourceToken:token})).text).toBe("登录后阅读全文");
+});

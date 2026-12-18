@@ -29,6 +29,8 @@ export interface BookWebResearchSource {
 export type BookWebResearchScope = "direct_book_review";
 
 export interface BookWebResearchResponse {
+  /** Original candidate IDs after a rejected strict selection. Never citations. */
+  manualReviewIds?: string[];
   scope?: BookWebResearchScope;
   bookId: string;
   question: string;
@@ -337,7 +339,11 @@ export function createBookWebResearchService(deps: {
         { signal, temperature: 0.2, maxTokens: 1024, timeoutMs: 60_000, requireCompleted: true }); }
       catch { return unselected(); }
       checkCancelled(signal);
-      if (!generated?.ok) return unselected();
+      if (!generated?.ok) {
+        const result = unselected();
+        if (strict && generated?.status === 400) result.manualReviewIds = selectionSources.map(s => s.id);
+        return result;
+      }
       let selected: string[] | null;
       let attemptedSupplement: string | undefined;
       try { selected = parseSelection(generated.content, sources); }

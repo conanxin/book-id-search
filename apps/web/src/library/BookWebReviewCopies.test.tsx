@@ -139,3 +139,23 @@ it("retains the excerpt when neither a grant nor an eligible copy exists",async(
   expect(screen.queryByText(/选本题名不同/)).not.toBeNull();
   expect(readBookWebSource).not.toHaveBeenCalled();
 });
+
+it("opens the original card after rejected selection and leaves reading manual", async()=>{
+  const r=result();
+  r.source="unselected_sources";
+  r.citedSourceIds=[];
+  delete r.reviewCopies;
+  r.manualReviewIds=["W3"];
+  r.draft={title:"待核对的网页资料",content:"已完成网页搜索，但本次自动挑选未完成。下方保留搜索返回的资料，可以打开原链接核对或读取网页正文。"};
+  const {assertBookWebResearchResponse}=await import("./bookWebResearch");
+  assertBookWebResearchResponse(r,bookId,r.question,"direct_book_review");
+  for(const manualReviewIds of [[],["W2","W2"],["W7"],[42]]) {
+    expect(()=>assertBookWebResearchResponse({...r,manualReviewIds},bookId,r.question,"direct_book_review")).toThrow();
+  }
+  expect(()=>assertBookWebResearchResponse({...result(),manualReviewIds:["W3"]},bookId,r.question,"direct_book_review")).toThrow();
+  await search(r);
+  await click("核读候选 W3 · 转载页");
+  expect(document.activeElement?.getAttribute("data-web-source-id")).toBe("W3");
+  expect(screen.queryByText("已选中")).toBeNull();
+  expect(readBookWebSource).not.toHaveBeenCalled();
+});

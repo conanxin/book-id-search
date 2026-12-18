@@ -112,7 +112,13 @@ function extract(page: BookWebSourcePage): { title: string; text: string } {
     const nested = children(node);
     for (let i = nested.length - 1; i >= 0; i--) stack.push(nested[i]);
   }
-  const text = collectText(main ?? article ?? body ?? document);
+  let text = collectText(main ?? article ?? body ?? document);
+  // Some static editions leave an empty app mount before the visible article.
+  // Never fall back to the surrounding body or traverse hidden content.
+  if (main && article && /^(?:(?:正在)?加载中?|loading)?[.…。]*$/iu.test(text.trim())) {
+    const candidate = collectText(article);
+    if (candidate.length >= 120) text = candidate;
+  }
   return { title, text: text || collectText(body ?? document) };
 }
 

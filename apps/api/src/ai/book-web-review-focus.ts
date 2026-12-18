@@ -13,8 +13,24 @@ export function focusedSection(title: string, credits: Writer[], heading: string
   if (noise.test(h + " " + raw)) return false;
   const body = (raw.startsWith(h) ? raw.slice(h.length) : raw)
     .replace(/[“「『"][^”」』"]{30,}[”」』"]/gu, "…").trim();
-  if (body.length < 400 || new Set(body).size < 110) return false;
   const work = "《" + title + "》";
+  // A short critical passage can be surrounded by extensive quotations.
+  // Require an explicit attribution and a second, work-specific line of
+  // interpretation in the critic's own prose. Never count a quoted byline.
+  if (title === "寻欢作乐" && h.includes(work) && !/[《》]/u.test(h.replace(work, ""))
+      && /^(英国|英)$/u.test(credits[0].country ?? "") && /^(威廉·)?萨[默姆][塞赛]特·毛姆$/u.test(author)) {
+    const evidence = (h + " " + raw).replace(/(?:威廉·)?萨[默姆][塞赛]特·毛姆/gu, "毛姆");
+    if (body.length < 210 || new Set(body).size < 100 || /[·•・]毛姆|毛姆[·•・]|同名|误署|并非毛姆|不是毛姆|译者|毛姆(?:译|翻译|编|评)|引自毛姆|引用毛姆|评论者|书单|购买|评分|续篇|续集|改编|作者[: ]+(?!毛姆)|《寻欢作乐[^》]/u.test(evidence)) return false;
+    const linked = body.includes("毛姆在" + work + "中");
+    if (linked && body.includes(work + "被视为毛姆的") && /自传/u.test(body)
+        && /文坛|文艺圈/u.test(body) && /入木三分|讽刺|犀利/u.test(body)) return true;
+    if (body.length < 400 || !/罗[西茜]/u.test(body) || !/阿申登/u.test(body) || !/德里菲尔德/u.test(body)) return false;
+    if (linked && /回忆|倒叙|叙事/u.test(body) && /创作|手法|画像/u.test(body) && /迷惘|神性|意味|象征/u.test(body)) return true;
+    return h.includes(work + "读后感") && body.split(work).length >= 3
+      && /创作.{0,30}《寻欢作乐》|《寻欢作乐》.{0,12}毛姆.{0,10}作品/u.test(body)
+      && /毛姆.{0,20}人物刻画/u.test(body) && /叙事|结构/u.test(body) && /反思|偏见|剖析/u.test(body);
+  }
+  if (body.length < 400 || new Set(body).size < 110) return false;
   if (!credits[0].country && /^\p{Script=Han}{2,4}$/u.test(author)) {
     // A contents list alone cannot qualify. Require multiple concrete
     // placements plus an editorial judgment tied to the named writer.

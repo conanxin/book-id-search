@@ -57,6 +57,25 @@ function compatibleSurname(person:Credit) {
       return /^(?:美|美国)$/u.test(person.country??"") && name==="马克·吐温";
     case "加缪": case "劳伦斯": case "毛姆":
       return authorIdentity(person)===family;
+    case "肖洛霍夫":
+      return /^(苏|苏联|俄|俄罗斯)$/u.test(person.country ?? "") && /^米哈[依伊]尔(?:·亚历山德罗维奇)?·肖洛霍夫$/u.test(name);
+    case "陀思妥耶夫斯基": case "陀斯妥耶夫斯基":
+      return /^(俄|俄国|俄罗斯)$/u.test(person.country ?? "") && /^(?:费|费[奥奧]多尔)(?:·米哈[依伊]洛维奇)?·陀[思斯]妥耶夫斯基$/u.test(name);
+    case "契诃夫":
+      return /^(俄|俄国|俄罗斯)$/u.test(person.country ?? "") && /^安东?(?:·巴甫洛维奇)?·契诃夫$/u.test(name);
+    case "巴尔扎克": case "大仲马": case "小仲马": case "福楼拜": case "莫泊桑": case "雨果":
+      return /^(法|法国)$/u.test(person.country ?? "")
+        && /^(?:[奥欧]诺雷(?:·德)?·巴尔扎克|亚历山大·[大小]仲马|[格居古]斯塔夫·福楼拜|居伊(?:·德)?·莫泊桑|维克多(?:·马里)?·雨果)$/u.test(name);
+    case "克罗宁": case "伍尔夫":
+      return /^(英|英国)$/u.test(person.country ?? "")
+        && /^(?:阿(?:奇博尔德)?·约(?:瑟夫)?·克罗宁|弗吉[尼妮][亚娅]·伍尔夫)$/u.test(name);
+    case "德莱塞": case "斯坦贝克":
+      return /^(美|美国)$/u.test(person.country ?? "")
+        && /^(?:西奥多·德莱塞|约翰(?:·[埃欧]内斯特)?·斯坦贝克)$/u.test(name);
+    case "王尔德":
+      return /^(英|英国|爱|爱尔兰)$/u.test(person.country ?? "") && name === "奥斯卡·王尔德";
+    case "尼采":
+      return /^(德|德国)$/u.test(person.country ?? "") && /^弗里德里希(?:·威廉)?·尼采$/u.test(name);
     default: return true;
   }
 }

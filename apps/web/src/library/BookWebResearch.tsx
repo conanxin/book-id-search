@@ -257,6 +257,11 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
       <BookWebSourceComparison bookId={bookId} generation={generation} initialQuestion={response.question} />
       {response.source === "unselected_sources" ? <section aria-label="待核对的网页资料">
         <p className="book-web-selection-notice">{response.draft.content}</p>
+        {response.manualReviewIds?.length ? <div role="group" aria-label="手动核读候选">
+          <p>筛选服务未接受本次请求。以下候选可手动核读，未计入推荐。</p>
+          {response.manualReviewIds.map(id => <button key={id} type="button" className="library-text-button"
+            onClick={() => showSource(id)}>核读候选 {id} · {response.sources.find(s => s.id === id)?.title}</button>)}
+        </div> : null}
         {reviewGuide}
         {allSourceCards}
       </section> : response.source === "insufficient_sources" ? <div className="library-empty">{response.draft.content}</div> : <>

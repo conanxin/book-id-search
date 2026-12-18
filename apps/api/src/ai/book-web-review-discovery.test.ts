@@ -62,3 +62,33 @@ it.each([short+prose(0),short+" 目录。"+long+"作品列表"+prose(0),short+lo
   short+" 推荐文章中另有一篇"+long+prose(0),short+long+"短文"])("rejects weak or conflicting subtitle evidence %#",excerpt=>{
   expect(reviewCopies(["W1"],[primary,{...copy,excerpt}])).toEqual([]);
 });
+
+it.each([400,429,500])("preserves original cards on selector failure %i without citing them", async status=>{
+  const search=vi.fn().mockResolvedValue({ok:true,queries:["罗亭"],searchCalls:1,results:[
+    {title:"新剧",url:"https://example.org/1",excerpt:"剧评"},
+    {title:"读《罗亭》有感",url:"https://example.org/2",excerpt:"屠格涅夫的《罗亭》是一部杰作。"}
+  ]});
+  const provider=vi.fn().mockResolvedValue({ok:false,status,error:"private reason"});
+  const service=createBookWebResearchService({isEnabled:()=>true,search,provider,
+    getCatalogDocument:async()=>({...book,title:"罗亭",author:"（俄）伊·屠格涅夫著",isbn:""})});
+  const r=await service.research(id,direct);
+  expect(r.source).toBe("unselected_sources");
+  expect(r.manualReviewIds).toEqual(status===400?["W2"]:undefined);
+  expect(r.citedSourceIds).toEqual([]);
+  expect(JSON.stringify(r)).not.toContain("private reason");
+  expect(provider).toHaveBeenCalledOnce();
+  expect((await service.research(id,{question:direct.question})).manualReviewIds).toBeUndefined();
+});
+
+it("requires a matching editorial seam when the newspaper drops a subtitle",()=>{
+  const h="在漫长的雨季里重逢故人",k=h+"——评毛姆《叶之震颤》",site="日报网。";
+  const varied=(start:number,n:number)=>Array.from({length:n},(_,i)=>String.fromCodePoint(start+i)).join("");
+  const seam="毛姆提出疑问，"+varied(0x5000,129);
+  const first={id:"W1",url:"https://epaper.example.org/1",title:h,excerpt:h+site+k+"毛姆在《叶之震颤》中"+varied(0x6000,500)+seam};
+  const second={id:"W2",url:"https://www.example.org/1",title:k,excerpt:k+site+seam+"毛姆写道"+varied(0x7000,510)};
+  const check=(x=first,y=second)=>reviewCopies(["W2"],[x,y]);
+  expect(check()).toEqual([{sourceId:"W2",copyId:"W1"}]);
+  for(const term of [site,"叶之震颤",seam])expect(check(first,{...second,excerpt:second.excerpt.replace(term,"另稿")})).toEqual([]);
+  const quote=(x:typeof first)=>({...x,excerpt:x.excerpt.replace(seam,"“"+seam+"”")});
+  expect(check(quote(first),quote(second))).toEqual([]);
+});

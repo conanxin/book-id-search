@@ -28,10 +28,26 @@ describe("surname-only work attribution",()=>{
   it.each(["译者：安东·黑塞","安东·黑塞译","引用安东·黑塞","托马斯·安东·黑塞","编者 安东·黑塞"])("does not accept secondary credit %s",line=>{
     expect(ambiguousByline([{text:"安东·黑塞",country:"德",fromMetadata:false}],"读黑塞《潮汐》",line)).toBe(true);
   });
+  it.each([
+    ["法","维克多·雨果"],["法","亚历山大·大仲马"],["法","亚历山大·小仲马"],["法","格斯塔夫·福楼拜"],
+    ["法","居伊·德·莫泊桑"],["法","奥诺雷·德·巴尔扎克"],["爱尔兰","奥斯卡·王尔德"],
+    ["俄","安·契诃夫"],["俄","费·陀思妥耶夫斯基"],["苏联","米哈依尔·肖洛霍夫"],
+    ["英","阿·约·克罗宁"],["英","弗吉尼亚·伍尔夫"],["德","弗里德里希·尼采"],
+    ["美","西奥多·德莱塞"],["美","约翰·斯坦贝克"],
+  ])("checks both family and given names for %s %s", (country,text)=>{
+    const family=text.split("·").at(-1)!;
+    const h="重读"+family+"《潮汐》";
+    const credit={country,text,fromMetadata:false};
+    expect(ambiguousByline([credit],h,prose)).toBe(false);
+    expect(ambiguousByline([{...credit,country:"意大利"}],h,prose)).toBe(true);
+    const other={...credit,text:"卡洛·"+family};
+    expect(ambiguousByline([other],h,prose)).toBe(true);
+    expect(ambiguousByline([other],"读"+other.text+"的《潮汐》",prose)).toBe(false);
+  });
   it("preserves a different author's full byline and unrelated surnames",()=>{
     const other={text:"托马斯·劳伦斯",country:"英",fromMetadata:false};
     expect(ambiguousByline([other],"重读托马斯·劳伦斯的《智慧七柱》",prose)).toBe(false);
-    expect(ambiguousByline([{...other,text:"维克多·雨果"}],"读雨果的《悲惨世界》",prose)).toBe(false);
+    expect(ambiguousByline([{...other,text:"乔治·艾略特"}],"读艾略特的《米德尔马契》",prose)).toBe(false);
   });
 });
 

@@ -421,8 +421,20 @@ function restoredSubtitle(a: Source, b: Source): boolean {
   const h = compact(a.title), k = compact(b.title);
   if (!/^\p{Script=Han}{9,28}$/u.test(h) || new Set(h).size < 8 || !k.startsWith(h)) return false;
   const sub = /^——(?:评|读|重读)(\p{Script=Han}{2,4})的《([^《》]{2,16})》$/u.exec(k.slice(h.length));
-  if (!sub) return false;
   const short = compact(a.excerpt), full = compact(b.excerpt);
+  if (!sub) {
+    // Newspaper and e-paper snippets may cover consecutive portions of
+    // one column. Verify the imprint, restored heading and exact seam.
+    const link = /^——(?:评|读|重读)(\p{Script=Han}{2,4})《([^《》]{2,16})》$/u.exec(k.slice(h.length));
+    const imprint = /^\p{Script=Han}{2,12}。/u.exec(short.slice(h.length))?.[0];
+    if (!link || !imprint || !short.startsWith(h + imprint + k) || !full.startsWith(k + imprint)) return false;
+    const left = short.slice(h.length + imprint.length + k.length), right = full.slice(k.length + imprint.length);
+    if (!left.includes("《" + link[2] + "》") || [left, right].some(text => text.length < 450
+        || new Set(text).size < 100 || text.split(link[1]).length < 3
+        || /内容简介|书目推荐|相关链接|推荐阅读|作品列表|书评汇总|ISBN|购买|定价/iu.test(text))) return false;
+    const seam = left.lastIndexOf(right.slice(0, 120));
+    return seam >= 160 && right.startsWith(left.slice(seam)) && consecutive(left, right);
+  }
   const start = short.slice(h.length).replace(/^\p{Script=Han}{2,12}。/u, "");
   if (!short.startsWith(h) || !start.startsWith(k) || !full.startsWith(k)) return false;
   return [start, full].every(text => {

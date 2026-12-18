@@ -71,3 +71,26 @@ describe("mirrors and independent options", () => {
     expect(reviewAlternatives([essay],[],[essay])).toEqual([]);
   });
 });
+
+describe("novel-specific discussion outside extensive quotations", () => {
+  const h = "文坛的众生相——读《寻欢作乐》";
+  const detail = "《寻欢作乐》被视为毛姆的情感自传。毛姆在《寻欢作乐》中描绘文艺圈，笔锋犀利。";
+  const varied = Array.from({length:430},(_,i)=>String.fromCodePoint(0x5300+i)).join("");
+  const check = (body: string, heading=h) => focusedSection("寻欢作乐",[writer],heading,body);
+  it("requires work attribution and an independent judgment",()=>{
+    expect(check(detail+varied)).toBe(true);
+    expect(check(detail)).toBe(false);
+    expect(check("“"+detail+"”"+varied)).toBe(false);
+    expect(check(detail.replace("情感自传","随笔")+varied)).toBe(false);
+    expect(check(detail+varied,h+"与《月亮与六便士》")).toBe(false);
+    expect(check(detail+varied,"另一本小说")).toBe(false);
+    expect(check(detail.replaceAll("毛姆","卡洛·毛姆")+varied)).toBe(false);
+    expect(check("译者序"+detail+varied)).toBe(false);
+  });
+  it("checks characters and narrative interpretation together",()=>{
+    const body="毛姆在《寻欢作乐》中回忆罗茜和德里菲尔德，阿申登凝视画像时感到迷惘。";
+    expect(check(body+varied)).toBe(true);
+    for(const name of ["阿申登","罗茜","德里菲尔德","迷惘","画像","回忆"])expect(check(body.replace(name,"")+varied)).toBe(false);
+    expect(focusedSection("寻欢作乐",[{...writer,text:"卡洛·毛姆"}],h,body+varied)).toBe(false);
+  });
+});
