@@ -41,6 +41,16 @@ function compatibleSurname(person:Credit) {
   const name=fold(person.text), family=name.split("·").at(-1);
   if (!name.includes("·")) return true;
   switch (family) {
+    // Both first-name transliterations occur in catalogued Hemingway
+    // editions. Keep the exception for an explicit full byline below.
+    case "海明威":
+      return (!person.country || /^(美|美国)$/u.test(person.country)) && /^(?:欧内斯特|厄纳斯特|厄内斯特)·海明威$/u.test(name);
+    case "莎士比亚":
+      return (!person.country || /^(英|英国)$/u.test(person.country)) && /^威廉·莎士比亚$/u.test(name);
+    case "狄更斯":
+      return (!person.country || /^(英|英国)$/u.test(person.country)) && /^(查尔斯|查理)·狄更斯$/u.test(name);
+    case "屠格涅夫":
+      return (!person.country || /^(俄|俄国|俄罗斯)$/u.test(person.country)) && /^(?:伊|伊凡|伊万)(?:·(?:谢|谢尔盖耶维奇))?·屠格涅夫$/u.test(name);
     case "黑塞":
       return /^(?:德|德国|瑞士)$/u.test(person.country??"") && /^赫尔?曼·黑塞$/u.test(name);
     case "吐温":

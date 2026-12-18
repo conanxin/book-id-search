@@ -119,3 +119,19 @@ describe("单篇匹配后的其他候选", () => {
     expect(more()).toBeNull();
   });
 });
+
+it("prioritizes unread alternatives from another site only after a failure", async () => {
+  const r = result();
+  r.reviewAlternativeIds = ["W2", "W4"];
+  r.sources[1].url = "https://m.review.example.test/2";
+  r.sources[3].url = "https://magazine.example.test/4";
+  vi.mocked(readBookWebSource).mockRejectedValueOnce(failed);
+  await search(r);
+  await click("读取网页正文 W1");
+  const panel = within(alternatives()!);
+  expect(panel.getAllByRole("button").map(b => b.textContent)).toEqual(["未读 [W4] 独立候选", "未读 [W2] 另一篇"]);
+  await click("未读 [W4] 独立候选");
+  expect(document.activeElement?.getAttribute("data-web-source-id")).toBe("W4");
+  expect(readBookWebSource).toHaveBeenCalledTimes(1);
+  expect(r.reviewAlternativeIds).toEqual(["W2","W4"]);
+});

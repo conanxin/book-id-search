@@ -4,6 +4,7 @@ import { BookWebSourceReadError } from "./bookWebSourceReader";
 
 type State = "unread" | "busy" | "matched" | "failed" | "checked";
 type Options = {
+  failedSites: Set<string>;
   selected: string[];
   choices: BookWebResearchSource[];
   copies: Map<string, BookWebResearchSource[]>;
@@ -46,6 +47,11 @@ function copiesFor(response: BookWebResearchResponse) {
   return copies;
 }
 
+function site(card: BookWebResearchSource) {
+  try { return new URL(card.url).hostname.replace(/^(?:www|m|mobile|wap)\./iu, ""); }
+  catch { return ""; }
+}
+
 // Mounted inside the keyed search result. No page text, tokens or cross-search history are stored.
 export function ReviewOptions({ response, showSource, children }: {
   response: BookWebResearchResponse; showSource: Options["showSource"]; children: ReactNode;
@@ -57,7 +63,8 @@ export function ReviewOptions({ response, showSource, children }: {
   const choices = optionsFor(response);
   const copies = copiesFor(response);
   const selected = response.citedSourceIds;
-  const options = choices.length || copies.size ? { selected, choices, copies, states, showSource, report } : null;
+  const failedSites = new Set(response.sources.filter(s => states[s.id] === "failed").map(site).filter(Boolean));
+  const options = choices.length || copies.size ? { failedSites, selected, choices, copies, states, showSource, report } : null;
   // A successful single citation can invite further reading. Never present
   // an ambiguous copy hint as a second article, even on a malformed response.
   const more = selected.length === 1 && states[selected[0]] === "matched";
@@ -90,7 +97,12 @@ function ChoiceList({ id, options, choices, mode }: {
   const matched = choices.filter(s => states[s.id] === "matched");
   const unread = choices.filter(s => !states[s.id] || states[s.id] === "unread");
   if (!matched.length && !unread.length) return null;
-  const buttons = matched.concat(unread).map(s => <div key={s.id}>
+  // No additional requests or stored host reputation. Prefer a different
+  // site after a failure, preserving rank within each group.
+  const failedHere = (card: BookWebResearchSource) => options.failedSites.has(site(card));
+  const other = unread.filter(card => !failedHere(card));
+  const same = unread.filter(failedHere);
+  const buttons = matched.concat(other, same).map(s => <div key={s.id}>
     <button type="button" className="library-text-button" onClick={() => showSource(s.id)}>
       {states[s.id] === "matched" ? "已读 · 节选匹配" : "未读"} [{s.id}] {s.title}
     </button>
@@ -106,6 +118,7 @@ function ChoiceList({ id, options, choices, mode }: {
     <p className="library-meta">{sameReview
       ? "本次搜索中的这些页面可能是同一篇书评，不计作第二篇，原引用不变。点击定位到来源卡片，未读页面需手动读取。"
       : "以下是同次搜索的其他候选。点击可查看原卡片，未读的网页需另行点击读取。"}</p>
+    {same.length > 0 && other.length > 0 && <p className="library-meta">本次读取失败的网站已排在其他未读来源之后。</p>}
     {buttons}
   </section>;
 }

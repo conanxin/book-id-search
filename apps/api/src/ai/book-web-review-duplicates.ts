@@ -380,6 +380,40 @@ function variantReprint(a: Source, b: Source): boolean {
   return matched >= 0.7*overlap.length;
 }
 
+// An editor can change the headline or trim a column. Compare distinctive
+// prose, not a quoted extract or the title of the book alone.
+function sharedEssay(a: Source, b: Source) {
+  if (a.excerpt.length < 450 || b.excerpt.length < 450) return false;
+  const key = (s: string) => comparisonText(compact(s)).replace(/[^\p{L}\p{N}]/gu, "");
+  const prose = (s: Source) => key(s.excerpt.replace(/[“「『"][^”」』"]{24,}[”」』"]/gu, " ")).replace(key(s.title), "");
+  const x = key(a.title), y = key(b.title);
+  const sameColumn = Math.min(x.length, y.length) >= 7 && (x.endsWith(y) || y.endsWith(x))
+    && !/[《》]|读后感|笔记|摘录|书摘/u.test(a.title + b.title);
+  const work = a.excerpt.match(/读了\p{Script=Han}{2,5}的《[^《》]{2,16}》/u)?.[0];
+  if (sameColumn && work && b.excerpt.includes(work)) {
+    const u = prose(a), v = prose(b);
+    const pos = key(work);
+    if (u.includes(pos) && v.includes(pos) && sharesPassage(u, v, 70, 40)
+        && sharesPassage(u.slice(0, 200), v.slice(0, 200), 36, 23)) return true;
+  }
+  const placements = (s: string): string[] => s.match(/(?:编|收)入了?《[^《》]{2,16}集》/gu) ?? [];
+  const refs = placements(a.excerpt);
+  if (refs.length < 2 || !placements(b.excerpt).some(ref => refs.includes(ref))) return false;
+  const u = prose(a), v = prose(b);
+  return sharesPassage(u, v, Math.max(480, Math.ceil(0.78 * Math.max(u.length, v.length))), 115);
+}
+
+// A second heading followed by a fresh introduction in the middle of
+// another essay signals a compilation. Leave its original card accessible.
+function restartedReview(s: Source) {
+  const body = comparisonText(s.excerpt.normalize("NFKC"));
+  const work = comparisonText(s.title).match(/《(\p{Script=Han}{2,18})》/u)?.[1];
+  if (!work) return false;
+  const restart = new RegExp("[。!?] +" + work + "(?:读后感|读书心得|书评) +《" + work + "》", "u");
+  const match = restart.exec(body);
+  return !!match && match.index >= 40 && /最近我|我有幸|我读完|读了这本/u.test(body.slice(match.index, match.index + 110));
+}
+
 // Keep strong reprint evidence separate from independent recommendations.
 // The link points to an existing card. It never requests the page here.
 export function reviewCopies(selected: string[], sources: Source[]) {
@@ -392,7 +426,7 @@ export function reviewCopies(selected: string[], sources: Source[]) {
     for (const other of sources) {
       if (used.has(other.id) || publicationPanel(other.title,other.excerpt) || site(primary)===site(other)
           || /(?:百科|配送范围|商品详情|加入购物车|购买本书|立即购买|好评率|图书来源)/u.test(other.title+" "+other.excerpt)) continue;
-      if (variantReprint(primary,other) || columnReprint(primary,other)) {
+      if (variantReprint(primary,other) || columnReprint(primary,other) || sharedEssay(primary,other)) {
         copies.push({sourceId,copyId:other.id});
         used.add(other.id);
       }
@@ -402,7 +436,7 @@ export function reviewCopies(selected: string[], sources: Source[]) {
 }
 
 function likelySameArticle(a: Source, b: Source): boolean {
-  if (variantReprint(a,b) || columnReprint(a,b)) return true;
+  if (variantReprint(a,b) || columnReprint(a,b) || sharedEssay(a,b)) return true;
   const left = articlePage(a), right = articlePage(b);
   if (left && right && left.article===right.article && left.heading===right.heading && left.page!==right.page) return true;
   if (renamedReview(a,b) || parallelEssay(a,b)) return true;
@@ -473,7 +507,7 @@ export function independentReviewPair(primary: Source, extra: Source): boolean {
 export function reviewAlternatives(pool: Source[], selected: string[], sources: Source[]): string[] {
   const cited = sources.filter(s => selected.includes(s.id));
   if (!selected.length || cited.length !== selected.length) return [];
-  const remaining = pool.filter(s => !selected.includes(s.id)
+  const remaining = pool.filter(s => !selected.includes(s.id) && !restartedReview(s)
     && cited.every(primary => independentReviewPair(primary, s)));
   return distinctReviewIds(remaining.map(s => s.id), sources);
 }
