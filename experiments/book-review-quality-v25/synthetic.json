@@ -1,0 +1,77 @@
+{
+  "synthetic": true,
+  "rows": [
+    {
+      "task": "P25-B1",
+      "title": "奥兰多",
+      "work": "Orlando",
+      "author": "Virginia Woolf",
+      "matched": true
+    },
+    {
+      "task": "P25-B2",
+      "title": "诺桑觉寺",
+      "work": "Northanger Abbey",
+      "author": "Jane Austen",
+      "matched": true
+    },
+    {
+      "task": "P25-B4",
+      "title": "罗密欧与朱丽叶",
+      "work": "Romeo and Juliet",
+      "author": "William Shakespeare",
+      "matched": true
+    },
+    {
+      "task": "P25-B6",
+      "title": "金银岛",
+      "work": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "matched": true
+    },
+    {
+      "task": "P26-B1",
+      "title": "一间自己的房间",
+      "work": "A Room of One’s Own",
+      "author": "Virginia Woolf",
+      "matched": true
+    },
+    {
+      "task": "P26-B2",
+      "title": "匹克威克外传",
+      "work": "The Pickwick Papers",
+      "author": "Charles Dickens",
+      "matched": true
+    },
+    {
+      "task": "P26-B3",
+      "title": "小红马",
+      "work": "The Red Pony",
+      "author": "John Steinbeck",
+      "matched": true
+    },
+    {
+      "task": "P26-B4",
+      "title": "第十二夜",
+      "work": "Twelfth Night",
+      "author": "William Shakespeare",
+      "matched": true
+    },
+    {
+      "task": "P26-B5",
+      "title": "汤姆·索亚历险记",
+      "work": "The Adventures of Tom Sawyer",
+      "author": "Mark Twain",
+      "matched": false
+    },
+    {
+      "task": "P26-B6",
+      "title": "流动的盛宴",
+      "work": "A Moveable Feast",
+      "author": "Ernest Hemingway",
+      "matched": true
+    }
+  ],
+  "tested": 352,
+  "errors": []
+}

@@ -1,0 +1,2020 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P25",
+  "unique_inputs": 93,
+  "summary": {
+    "batches": 8,
+    "sources": 93,
+    "returned": {
+      "yes": 63,
+      "no": 16,
+      "uncertain": 14
+    },
+    "P24": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 2
+      },
+      "eligible": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 4
+      },
+      "requests": 4,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P25": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 2
+      },
+      "eligible": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 4
+      },
+      "requests": 4,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P25-B1",
+      "capture_sha256": "c7cccc75ee3833739793349d43a38f74a4011cc481c6e1bdaf8656c987b68c28",
+      "P24": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P25": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "cfa923790844c76c2ef1bfde85a1794502181b969b68784066f774e1b5f0ff5d",
+          "title": "Orlando Review",
+          "url": "https://utoread.com/reviews/orlando-review",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "998b9913cde425beacf98354c4d05e4c62278a432f0ed36688ba8fa35521dd0c",
+          "title": "Orlando – by Virginia Woolf – independent book review – Historical Fiction (Engl",
+          "url": "https://tobyasmith.com/2023/08/30/orlando-by-virginia-woolf-independent-book-review-historical-fiction-england",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "cb1b0bfb258970bc02b0e2c4f02a1b764ef4ab1f00bca7f764dfb60af043ed1c",
+          "title": "Ορλάντο",
+          "url": "https://goodreads.com/book/show/15703054/reviews",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "fbeb236c26f8e94479ec2686c949df73845fe6b43ab14e7f818f071a971fcf1f",
+          "title": "A review of Orlando",
+          "url": "https://www.enotes.com/topics/orlando/criticism/criticism/conrad-aiken-essay-date-1929",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0f746611b6d848c59107fd9fd596f1d8e52dd2ff20a4f1ad598737359f47e606",
+          "title": "Orlando",
+          "url": "https://www.editorsreads.com/books/orlando",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "2c30cea5213961ef86be6b82258dfbd21b14ddfcea1ef757f5c78282b4b6a4e8",
+          "title": "Orlando Review — Is It Worth Reading?",
+          "url": "https://lesbianromancereads.com/2026/09/21/orlando-review",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "b82eee526e53be4717356ff271935bd0745bd7fe9e80b19c6ed64e5f8febfbd2",
+          "title": "Book Review: Orlando by Virginia Woolf",
+          "url": "https://ishouldreadthat.co.uk/2018/08/09/book-review-orlando-by-virginia-woolf",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "1cbcf5e4368aea9f19aa56ee06563bfd17fbf9644b2cce69be0014b1e5a3d100",
+          "title": "Book Review: Orlando by Virginia Woolf",
+          "url": "https://medium.com/@bibliolaters/book-review-orlando-by-virginia-woolf-839921c50191",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "939a4e7980ba07e3f4adefcedd08b2e12b137b11fd0d3faa380290e1548a7034",
+          "title": "Quotations from Orlando: still worth reading?",
+          "url": "https://rleighturner.com/?p=71546/",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P24": "no_candidates",
+        "P25": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "Virginia Woolf Orlando book review criticism",
+        "弗吉尼亚·伍尔夫 奥兰多 书评",
+        "Orlando Virginia Woolf New York Times review 1928 \"Orlando\" praise Woolf",
+        "Orlando Woolf literary criticism gender scholarship essay \"Orlando\" analysis novel"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P25-B2",
+      "capture_sha256": "d02c9a1ccba68464ed63f0eba724b22676effdcfcf4a65ec5d14e8e01ce98358",
+      "P24": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P25": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "f4c0b88c2f84f2efc83abdb7560e4daf54c8bd3c33cdb9f80fc5b2642475b13a",
+          "title": "诺桑觉寺",
+          "url": "https://www.book345.com/detail/9787532744305-%E8%AF%BA%E6%A1%91%E8%A7%89%E5%AF%BA",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "dc1a744e931e6f71c416f1c1bcce1bbf8a45120584beefebad9d4b7ae8f17444",
+          "title": "《诺桑觉寺》中的 女性觉醒",
+          "url": "https://paper.wlxww.com/html/2021-04/03/content_3008421.htm",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "2f1cf3ddb85c259495ae03b3b0214a670274ac70abca357d7cd9cf7f06f213cc",
+          "title": "Northanger Abbey 《诺桑觉寺》",
+          "url": "https://m.ximalaya.com/sound/854344706",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "bcc9f3a10623cb994159a1ddc29c35534f4d8bf0b1a187980d5272f2bb4c6a0a",
+          "title": "一个假的爱情故事 ——关于《诺桑觉寺》的几点思考",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/review/8570774",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "e5eb43402e756edeeab5805a68108e1a261b6830dedbed0886a418cbbe9d5dec",
+          "title": "诺桑觉寺",
+          "url": "https://www.book345.com/detail/9787532787340-%E8%AF%BA%E6%A1%91%E8%A7%89%E5%AF%BA",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "2750f116e8d9134d4cf47c2220c1febae22ea76a4c6126597a6a0a1dbbfbb63c",
+          "title": "诺桑觉寺",
+          "url": "https://neodb.social/@ybsww/posts/602643091468781848",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "d2c5c7d037ddbd96e468a6d2599664970c7e2e89d7d87fd304a0ff55e19118f7",
+          "title": "诺桑觉寺",
+          "url": "http://baike.wangchao.net.cn/detail_49814.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "8fc5c7211c9e5827c54b898c875c39f0d9716cafa196dd25a43d1487ab159c09",
+          "title": "诺桑觉寺",
+          "url": "https://goodreads.com/book/show/64412713",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "fdce3791b9f2b3be8a677b3d606630e03de4cbe5ddd4ce0ec26c8c767b774597",
+          "title": "诺桑觉寺",
+          "url": "https://baike.sogou.com/v101957571.htm",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "ac4f4ddd1331b966c724b82b19dfcf3e7f9e9e525812a8fbf26162b267db503a",
+          "title": "诺桑觉寺",
+          "url": "https://baike.baidu.com/item/%E8%AF%BA%E6%A1%91%E8%A7%89%E4%BF%AE%E9%81%93%E9%99%A2",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "e675aaaaf2cc206783107a38100a06f1e07b4b1a155fee409eb938325a2ddbc5",
+          "title": "Northanger Abbey Review",
+          "url": "https://utoread.com/reviews/northanger-abbey-review",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "9fb288637e662328a3632996ac5c6c480ee1c13f831b455aa3767a522de489d1",
+          "title": "Review: Northanger Abbey by Jane Austen",
+          "url": "https://www.bibliofreak.net/2013/05/review-northanger-abbey-by-jane-austen.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P24": "no_candidates",
+        "P25": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "诺桑觉寺 简·奥斯丁 书评",
+        "Northanger Abbey Jane Austen review criticism",
+        "诺桑觉寺 书评 孙致礼 译本 评介 论文",
+        "Northanger Abbey criticism gothic parody scholarly essay meta-fiction satire"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P25-B3",
+      "capture_sha256": "9854ce2601ead556252ca24c2efd4c40d035101de6506afdd256cb6ac1935d85",
+      "P24": {
+        "candidates": [
+          "W3",
+          "W7"
+        ],
+        "model": [
+          "W7",
+          "W3"
+        ],
+        "final": [
+          "W7",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "2f112be92311a20af6b264019c666713007a76a7f08650dcfa71a3701327db21",
+          "candidates": [
+            "W3",
+            "W7"
+          ],
+          "model": [
+            "W7",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P25": {
+        "candidates": [
+          "W3",
+          "W7"
+        ],
+        "model": [
+          "W7",
+          "W3"
+        ],
+        "final": [
+          "W7",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "2f112be92311a20af6b264019c666713007a76a7f08650dcfa71a3701327db21",
+          "candidates": [
+            "W3",
+            "W7"
+          ],
+          "model": [
+            "W7",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "dc60ffc1b2cdbcd08b1c42aaedb8307ad133df003e911fd99dde45d51c019e12",
+          "title": "《人鼠之间》:小说,可以写得像剧本一样戏剧性吗?",
+          "url": "https://www.bjnews.com.cn/detail/156129225515731.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "31a73ed1bc78310cedf2e3028d52947bd72d1664547ca7900585020c30108553",
+          "title": "斯坦贝克《人鼠之间》:仍有人仰望星空",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0108/c404092-31539096.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "cdee122741cc7e57e8b8aa440d0dce481e812598bca21318c33ed39df73aaa2e",
+          "title": "仍有人仰望星空——评约翰·斯坦贝克《人鼠之间》",
+          "url": "https://news.sdust.edu.cn/info/1009/41459.htm",
+          "P24": {
+            "eligible": true,
+            "selected": true
+          },
+          "P25": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "271e4037457750a2847b6effa5f8d817be84251c2ba6e2917cfa92031ca2e15d",
+          "title": "有时候 别无选择",
+          "url": "http://odz.xdkb.net/html/2019-03/31/content_505524.htm",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "d538108b5698f3c38ec5fea41b4b0466b060ed9c2c26a1dba4d3541d8a99226b",
+          "title": "鲁敏:一本薄书和一本厚书",
+          "url": "https://www.chinawriter.com.cn/n1/2021/1018/c404092-32256356.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "fddda07555e99e3487b8d70b8f4e8c5d843b8ed9d7356530f2d3e452874df6f4",
+          "title": "青椒书评丨比梦想更珍贵的是敢于梦想的勇气",
+          "url": "https://news.qq.com/rain/a/20250411A06Z6400",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "b07fcd7e240ae16889e0097ab6ff213d2494bcc8604fe86cb71861a3623683c6",
+          "title": "无字地带更冷峻——评斯坦贝克《人鼠之间》",
+          "url": "https://www.cbbr.com.cn/contents/461/104452.html",
+          "P24": {
+            "eligible": true,
+            "selected": true
+          },
+          "P25": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "ba20cf4816bb4df35c892fe8003774602603e40fb30ccfda3ac580e11f98ab5a",
+          "title": "【书香法院】《人鼠之间》:一本关于忠诚､孤独､希望和失去的寓言",
+          "url": "https://m.thepaper.cn/baijiahao_19155028",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "aec8105e0873ec08885dbe3b7ba48e44319728c02131d04a7b940c636c93450b",
+          "title": "《人鼠之间》:一段弥足珍贵的友谊,一个可望而不可及的美好梦想",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=287cbd9a54416baeaaf470e9",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "f913f29fed1c4de24f04190c4b6c4856e78b1cfe8637dac2c0a1ea79628a7579",
+          "title": "读《人鼠之间》有感",
+          "url": "https://web.chinamcloud.com/yszh32/APP/xxwtbxw/jhbw/61433944.shtml",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "adcedf407c1e67b6bc60e5723738a9b2f230323b228a78a3496e75dd98ab9bce",
+          "title": "Of Mice and Men",
+          "url": "https://kindredowl.com/reviews/book_of-mice-and-men_1937",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "6a360cd2e6c3c25cd93f1d24765525d89ebe3c574248f0740cd08fdc197c59cf",
+          "title": "Banned Books Club: Of Mice and Men",
+          "url": "https://www.library.nashville.org/blog/2025/05/banned-books-club-mice-and-men",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P24": "selected",
+        "P25": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "人鼠之间 斯坦贝克 书评",
+        "Of Mice and Men Steinbeck book review criticism",
+        "《人鼠之间》 斯坦贝克 论文 解读 叙事 研究",
+        "人鼠之间 斯坦贝克 书评 豆瓣 读后感 梦想 美国梦 批评",
+        "斯坦贝克 人鼠之间 书评 止庵 小说史 剧本小说 现代写作 批评"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P25-B4",
+      "capture_sha256": "752e500c9f1b226bad417918d2406b067fa5cedf77f7fe2dc9314eb864720b13",
+      "P24": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P25": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "6252740f4171583002361e623f391aa9cf97310c1d3d9efff2f28908847c592a",
+          "title": "為什麼說《羅密歐與朱麗葉》是一部浪漫抒情悲劇?",
+          "url": "https://www.juduo.cc/club/3395903.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "95d868ec9eb8e39e4f929b7cf4e18b9f876ad6de0f30b99f68c7f04158cbbbfa",
+          "title": "如何評價莎士比亞的作品《羅密歐與朱麗葉》?",
+          "url": "https://www.juduo.cc/club/2476292.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "3e2dc52d88df412cbba78f2732444d566c5222bc18b95869637b23d70a2aa5b5",
+          "title": "经典超越时代:不老的青春诗与爱情剧",
+          "url": "https://thepaper.cn/newsDetail_forward_32435228",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "e8c34a1cfdf889c2d503324ea7b74b8511d4675bba5cbcd8015f024685594ae8",
+          "title": "《罗密欧与朱丽叶》:一见钟情,怎么就变成了悲剧",
+          "url": "https://wuyelaixin.com/culture/romeo-and-juliet",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "e5a83bef5b6eaa484dcd6a1447b912b400d3160e32678a6ac4e963ece9fc346c",
+          "title": "罗密欧与朱丽叶,有多少爱可以重来",
+          "url": "https://wenyi.gmw.cn/2026-07/23/content_38902769.htm",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "497fbceb8137ab2e233b549e55d263e7dfb1694230834853d3b654ab8a7b84df",
+          "title": "要相信年轻,相信未来 ——评北京人艺小剧场《罗密欧与朱丽叶》",
+          "url": "https://wenyi.gmw.cn/2026-08/05/content_38928345.htm",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "53e275f24bc7157dd04ce84d45f098163e6248a3d93707944f5af3534f2307fd",
+          "title": "罗密欧与朱丽叶(译文精选)",
+          "url": "https://www.dedao.cn/ebook/detail?id=DLnMGAEG7gKLyYmkAbPaEXxD8BM4J0L4450ROrpdZn19VNzv2o5e6lqjQQ1poxqy&source=douban",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "e36159bba70412b19ede0d7fd107ee4bcc0b88d8f8403ec7d762176e4003dbb2",
+          "title": "读《罗密欧与朱丽叶》有感",
+          "url": "https://www.wszw.com/article/detail.jsp?articleId=578549",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "cec97149a98d584facb6e1aaceca3c15b1d7c70816f77675d5598febb205c482",
+          "title": "罗密欧与朱丽叶(译文精选)",
+          "url": "https://www.dedao.cn/ebook/detail?id=DLnMGAEG7gKLyYmkAbPaEXxD8BM4J0L4450ROrpdZn19VNzv2o5e6lqjQQ1poxqy",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "32602f73bc8ea100517f570d52bd2758eb1feb75fe0dc33eaa3fa8ce25da3c6b",
+          "title": "罗密欧与朱丽叶",
+          "url": "https://www.book345.com/detail/9787532784653-%E7%BD%97%E5%AF%86%E6%AC%A7%E4%B8%8E%E6%9C%B1%E4%B8%BD%E5%8F%B6",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "9e9c7ed3593731c9c324c0e7fc39dcd27b97f8aa817ba54c24f57e07a4c3357e",
+          "title": "BOOK REVIEW : Romeo and Juliet By William Shakespeare",
+          "url": "https://www.newtimes.co.rw/article/33504/Lifestyle/book-review-romeo-and-juliet-by-william-shakespeare",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "9eebf0886d0ffeef290e88d52da3ad4a4a1fe9edf5c233dc70deae013d086ee7",
+          "title": "The Adaptable Educator’s Book Review – Romeo and Juliet by William Shakespeare",
+          "url": "https://renminds.org/2026/03/16/the-adaptable-educators-book-review-romeo-and-juliet-by-william-shakespeare",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P24": "no_candidates",
+        "P25": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "罗密欧与朱丽叶 书评 莎士比亚 评论",
+        "Romeo and Juliet review criticism Shakespeare book review",
+        "《罗密欧与朱丽叶》 朱生豪 梁实秋 译本 评介 莎士比亚 评论",
+        "罗密欧与朱丽叶 豆瓣 读书 短评 长评 译本 比较"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P25-B5",
+      "capture_sha256": "7f0b2c4789f975945048873eec8570d4db2e0d05389cf0a3c213fa321225e1ee",
+      "P24": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W10"
+        ],
+        "model": [
+          "W3",
+          "W6",
+          "W10"
+        ],
+        "final": [
+          "W3",
+          "W6",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "2ad507d0792d25d1a1c310f80ef4504298c412b21080b1cd1fa3a409fcca39a8",
+          "candidates": [
+            "W3",
+            "W6",
+            "W10"
+          ],
+          "model": [
+            "W3",
+            "W6",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P25": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W10"
+        ],
+        "model": [
+          "W3",
+          "W6",
+          "W10"
+        ],
+        "final": [
+          "W3",
+          "W6",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "2ad507d0792d25d1a1c310f80ef4504298c412b21080b1cd1fa3a409fcca39a8",
+          "candidates": [
+            "W3",
+            "W6",
+            "W10"
+          ],
+          "model": [
+            "W3",
+            "W6",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "bb70f2bbe6256d5738826c6fcbf0e59a420c517229838c9c165ce6d086fa33a3",
+          "title": "我来评一评丨但行好事,莫问前程——我眼中的《九三年》",
+          "url": "https://m.ieduchina.com/school/education/202305/95293.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "9f4c38e92b34c212179de90dc1cadb172481ff519b5024d395a25fd5958bccc6",
+          "title": "《九三年》阅读札记",
+          "url": "https://www.huangshannews.cn/hsnews/web/city/culture/content_4900.shtml",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "3c669f4ac6469fc9e7c999d172fc90da6ff526be436bf37c3a0ef0a526fb1a22",
+          "title": "再读雨果的《九三年》:对专制循环与人道悖论的终极拷问",
+          "url": "https://cul.sohu.com/a/962790249_100026890",
+          "P24": {
+            "eligible": true,
+            "selected": true
+          },
+          "P25": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "3d94b85a5e5796841a3bfac4518b2f3cf6b014adbd6c81dd110b42787291f674",
+          "title": "九三年",
+          "url": "https://www.book345.com/detail/9787532752621-%E4%B9%9D%E4%B8%89%E5%B9%B4",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "96494caff7aa594d3968b6584f63196d17043359c36bb99464da608575bb408e",
+          "title": "雨果最后一部长篇小说《九三年》:那年雨果在北大荒",
+          "url": "https://news.qq.com/rain/a/20240517A0B16F00",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "6f1b660dea0ae84c5a002ce28613c8f318759be45b202230701ad0bdf290c6ec",
+          "title": "一部被忽略的经典——读雨果《九三年》",
+          "url": "http://www.czcdi.gov.cn/jw/c120920/201607/29fccd32f0d4456d8f6918fc7e5770d4.shtml",
+          "P24": {
+            "eligible": true,
+            "selected": true
+          },
+          "P25": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "0afe8d1b42b2dbb57c3b584a26e9d57bc1a47bc4b6029b8d1b8283466f48489e",
+          "title": "九三年",
+          "url": "https://www.tedala.teda.gov.cn/contents/199/3553.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "046f3023c772c82f7ec165e777383266ef4617d782a139d80f7a6a023acfda53",
+          "title": "九三年(雨果文集)",
+          "url": "https://www.dedao.cn/ebook/reviews?id=rEQKv6PKN7rEo2Gxg96ZjApyMvQVlw51xYwXb14PJzDkYaReqd8n5LOmB8d7egBx",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "13903dbc967b03d6c262a6b7adef7f5699c0a90958a4104c3dde378989ecbd72",
+          "title": "说不尽的“九三年”",
+          "url": "https://share.app3.jyb.cn/news_d/acf39b01f2fb2d0be593cf6d2f60a9ce",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "0521fc865e245ee2825f19e74a564e864803c73013656792986a1f0b72daf281",
+          "title": "一部被忽略的经典——读雨果《九三年》",
+          "url": "https://www.ccdi.gov.cn/shudann/hdjlsd/201410/t20141024_41300.html",
+          "P24": {
+            "eligible": true,
+            "selected": true
+          },
+          "P25": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "33fbbb6d6808999a8b4694aa7f5d2985c945e26e916148d08665fdcf75a25432",
+          "title": "悦读马雨露:《九三年》读后感",
+          "url": "http://www.pyfls.com.cn/staticfile/pub/news/1835",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "c2d7803777a6be7450e21d74f5999ac81897b10b916606cf11d828a757bc38e3",
+          "title": "九三年,风雨飘摇,血泪交织,一声叹息——读《九三年》",
+          "url": "https://haozhe.wang/93nian",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P24": "selected",
+        "P25": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "九三年 雨果 书评",
+        "《九三年》雨果 读后感 评价",
+        "九三年 雨果 评价 译制 出版社 书评 学术",
+        "雨果《九三年》研究 论文 争论 革命与人道主义"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P25-B6",
+      "capture_sha256": "42a074b23219a85814ccc9ccddd2ff1db50d87f62a123e3c3c7ec117811a661b",
+      "P24": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P25": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "5a3627557e2d872e7536131f2361e643f54f9218c598920ed5719f66b528f843",
+          "title": "金銀島/經典閱讀解讀點評",
+          "url": "http://newton.com.tw/wiki/%E9%87%91%E9%8A%80%E5%B3%B6%2F%E7%B6%93%E5%85%B8%E9%96%B1%E8%AE%80%E8%A7%A3%E8%AE%80%E9%BB%9E%E8%A9%95",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "31f91330b136965f5144ef8e1b2aabd0b2e0e8449454dd053e81a94bd4a1c61e",
+          "title": "《金银岛》作品点评",
+          "url": "https://m.diyifanwen.com/zuowen/chuerduhougan/1997179.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "391b408d84313f1082c05118a9615bf50a34a69db772ab9fb38ca7fa85e6c275",
+          "title": "经典寻宝小说:金银岛(3) (英文版)(以真实历史背景为题材,充满诱人的冒险气息;在好莱坞被数次改拍成影视作品)",
+          "url": "https://goodreads.com/book/show/168780785",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "be73469044cab7a8399a0034ba98e1da836dec2cfa0f0c3893439543f34752fd",
+          "title": "外国文学名著:金银岛",
+          "url": "https://baike.baidu.com/view/4133674.htm",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "d61f6d0d2069ff962ff75706ead82650cc3ff84105e5a28d5711a9ff299d5c21",
+          "title": "《金银岛》:自教训主义完全解脱(彭懿)",
+          "url": "https://www.chinawriter.com.cn/wxpl/2015/2015-09-23/253963.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "6670b54dc3c2834a388411b9e5a5c329fe3e35eddccfdde58420800b50e99203",
+          "title": "自教训主义完全解脱",
+          "url": "https://wyb.chinawriter.com.cn/content/201509/23/content8840.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "4172f3b5a728ff202cb74813b57713a72e985c4f89a9c7e0611944c61548603a",
+          "title": "treasure island评价",
+          "url": "https://wordln.com/article/343909.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "e0e3b813e7ab8462538a237fff7ef705f67a367a08942bff8000b29036540684",
+          "title": "读《金银岛》有感",
+          "url": "http://www.dxxx.wj.czedu.cn/html/article982417.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "de61302b463459bed5d16cb21a7a61223d1cc9302a1984f1a80f368cc46d5f8c",
+          "title": "金银岛",
+          "url": "https://www.book345.com/detail/9787532761562-%E9%87%91%E9%93%B6%E5%B2%9B",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "8f4a28dd3485c2c04ab433f79e2ac59f31b6c954c023b174da844365f12fada5",
+          "title": "读《金银岛》有感",
+          "url": "https://news.hubeidaily.net/pc/z_464637.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "9ef6def6765f3dc6257583515e3cc438a775a7eef04162cfc78ba80f56a0db45",
+          "title": "Analysis of Robert Louis Stevenson’s Treasure Island",
+          "url": "https://literariness.org/2025/05/21/analysis-of-robert-louis-stevensons-treasure-island/",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "34a5b2fbf105d69723994f81ebce604d84f608866993a477576571dd9d59ae4e",
+          "title": "Treasure Island",
+          "url": "https://writersreview.com/book/treasure-island/",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P24": "no_candidates",
+        "P25": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "金银岛 斯蒂文森 书评",
+        "Treasure Island Stevenson book review literary criticism",
+        "金银岛 论文 叙事 研究 现代主义 洛威·汤森 儿童文学",
+        "金银岛 豆瓣 读书笔记 长评 评价 斯蒂文森"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P25-B7",
+      "capture_sha256": "357cac6bf55c011b6b002a3a4a759761ef4e8b3d4640655a5603124b7075a2df",
+      "P24": {
+        "candidates": [
+          "W3"
+        ],
+        "model": [
+          "W3"
+        ],
+        "final": [
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b2a6a49796e703b497a8b63c6f0e006410d8d19565b9009bb87b5d25686e1fef",
+          "candidates": [
+            "W3"
+          ],
+          "model": [
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P25": {
+        "candidates": [
+          "W3"
+        ],
+        "model": [
+          "W3"
+        ],
+        "final": [
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b2a6a49796e703b497a8b63c6f0e006410d8d19565b9009bb87b5d25686e1fef",
+          "candidates": [
+            "W3"
+          ],
+          "model": [
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "96338f214c4a216307f5f691781c35fcda231461f5496c31778b91a2691d4bb6",
+          "title": "华盖集",
+          "url": "https://www.hongxiu.com/novelbaike/1pcbn19zs6nx3",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "95fd001759f73a785c832126340dfc2b6b4026414bc83de772ae98314ebfbaa7",
+          "title": "华盖集",
+          "url": "https://baike.baidu.com/item/%E3%80%8A%E5%8D%8E%E7%9B%96%E9%9B%86%E3%80%8B/9727514",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "8824d46133f99208b40c95acfa1dbb206e3c4c6f912226d56a54fbdf41c2c2ba",
+          "title": "运交华盖欲何求—今天我们怎样读《华盖集》",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/review/16267608",
+          "P24": {
+            "eligible": true,
+            "selected": true
+          },
+          "P25": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "dc75c49a6319e71c38aafdfd48d8cf2293a794d4ef35a1397ae8e109d0f8ba44",
+          "title": "鲁迅自编文集:华盖集",
+          "url": "https://www.book345.com/detail/9787544743815-%E9%B2%81%E8%BF%85%E8%87%AA%E7%BC%96%E6%96%87%E9%9B%86-%E5%8D%8E%E7%9B%96%E9%9B%86",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "43383642b0f91546e74cc34eacc601c3a421a2b629ae0e88355acce17be00ab3",
+          "title": "鲁迅的《华盖集》",
+          "url": "https://luxunlib.com/documents/3438/",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "fa9f9f22d53c58fb1e7fd76cdaa50fe4e666653e3debd9220bf48a8732881c23",
+          "title": "鲁迅文集:华盖集",
+          "url": "https://baike.baidu.com/item/%E9%B2%81%E8%BF%85%E6%96%87%E9%9B%86:%E5%8D%8E%E7%9B%96%E9%9B%86/56471481",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "c329423ddf29d797e29ece4ca64a59c6476ee2fff6ae296784e6c2a4bb0e3375",
+          "title": "“偏有执滞于小事情的脾气”",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=d44f45244a7241abe3205c75",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "70e148b3e149e822f1967ffc2037e699340dc59fa6d9215853ca26e6e58637dd",
+          "title": "華蓋集",
+          "url": "https://nlb.overdrive.com/library/availablenow/media/9964254",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "4ba940d0b4060d5319fe7c39e62e20b5eb69fea61318be14fa7b177d85a4b5d8",
+          "title": "在路上:漂泊､书信体写作与“杂文自觉”的风格扩张",
+          "url": "https://www.chinawriter.com.cn/n1/2022/0811/c442005-32499819.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "061c95c838009a6c140e742ab844c62c72046b2b8ce42103ce5af870c270d01a",
+          "title": "华盖集(鲁迅著文集)",
+          "url": "https://baike.sogou.com/v6463779.htm",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "85278ae5fdb1eea278d284fc511f334f3822b7ff17f1933d7411b466cb8db2d0",
+          "title": "读书志第二千一百三十九部•《华盖集》",
+          "url": "https://blog.sina.com.cn/s/blog_495ced290102uxda.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "ed263ca959fba31b0bcc4520e9c7bbcd0c253e23efa04d65f2a99fcc32a05f67",
+          "title": "鲁迅为什么给自己的书取名〈华盖集〉?原来他早算出了自己的命",
+          "url": "https://m.toutiao.com/article/7657745950030545417",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P24": "selected",
+        "P25": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《华盖集》 鲁迅 书评 研究",
+        "华盖集 杂文集 评论 鲁迅 1925",
+        "朱自清 鲁迅先生的杂感 华盖集 随感录 尖利性 现实性",
+        "《华盖集》 研究 论文 杂文自觉 转向 评析"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P25-B8",
+      "capture_sha256": "a27c68f4a7836479778349af76d7f048f4cf1bc49bfd8572462bbb568eaa2fbe",
+      "P24": {
+        "candidates": [
+          "W3",
+          "W4",
+          "W5",
+          "W6",
+          "W8",
+          "W10",
+          "W12"
+        ],
+        "model": [
+          "W5",
+          "W4",
+          "W10",
+          "W3"
+        ],
+        "final": [
+          "W5",
+          "W4",
+          "W10",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "1d7a534f241dcf61fd586d5cea0121fc9cd8d16be5e545e15efbe727acee2f5b",
+          "candidates": [
+            "W3",
+            "W4",
+            "W5",
+            "W6",
+            "W8",
+            "W10",
+            "W12"
+          ],
+          "model": [
+            "W5",
+            "W4",
+            "W10",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P25": {
+        "candidates": [
+          "W3",
+          "W4",
+          "W5",
+          "W6",
+          "W8",
+          "W10",
+          "W12"
+        ],
+        "model": [
+          "W5",
+          "W4",
+          "W10",
+          "W3"
+        ],
+        "final": [
+          "W5",
+          "W4",
+          "W10",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "1d7a534f241dcf61fd586d5cea0121fc9cd8d16be5e545e15efbe727acee2f5b",
+          "candidates": [
+            "W3",
+            "W4",
+            "W5",
+            "W6",
+            "W8",
+            "W10",
+            "W12"
+          ],
+          "model": [
+            "W5",
+            "W4",
+            "W10",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "db069432c31a6c7d078066b38bbb7429fec28ff0ca32a1743912522dd7ff8859",
+          "title": "带上旅途的书,认心､认人的《皮囊》",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=d00ea92e4394c713ce980175",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "1e4d3439dd8b97d227c04f2c1a5994ac8c9af53115d0f247f5ad54e1e0d22683",
+          "title": "【馆员荐书】No.17: 皮囊",
+          "url": "https://news.hubeidaily.net/pc/c_3081472.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "f3f87ac7884bdd3f8b751937317e1fb8e3e5b5f9058ea77990180e80edd8d0fd",
+          "title": "书香法院 “品经典”读书分享(五十六)——《皮囊》",
+          "url": "https://thepaper.cn/newsDetail_forward_21615542",
+          "P24": {
+            "eligible": true,
+            "selected": true
+          },
+          "P25": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "8b968dfcef394bfb7110083ab2786b35c4e0419c8096c6a96a28264fe06e5577",
+          "title": "皮囊之下,灵魂的重量——读《皮囊》",
+          "url": "https://m.wj001.com/pzsh/fk/2025-10-31/123056.html",
+          "P24": {
+            "eligible": true,
+            "selected": true
+          },
+          "P25": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "74b9f3a4ed8497bf456419012a8eb60e4958ecce58fadd07b6276231097bac5b",
+          "title": "蔡崇达推散文集《皮囊》 新书获赞“勇敢､有诚意”",
+          "url": "https://www.chinawriter.com.cn/news/2014/2014-12-30/229554.html",
+          "P24": {
+            "eligible": true,
+            "selected": true
+          },
+          "P25": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "a3496f31c68d10ee5ba18092daabcce2ea41cedf9d2017d79691903f638262f1",
+          "title": "读《皮囊》有感",
+          "url": "https://zgh.wuxi.gov.cn/doc/2023/01/04/3858003.shtml",
+          "P24": {
+            "eligible": true,
+            "selected": false
+          },
+          "P25": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "d0bd6b424a236782eb1c5983659ba9522eac42ecf38caa8eb92de09c82b1eb85",
+          "title": "《皮囊》:一场对生命之坚韧的礼赞!",
+          "url": "https://www.globalpeople.com.cn/special/2378.html",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "093e9f918e3bc5502414db87036f3bbb7098594c351b6cfb302b1219df18ad4a",
+          "title": "经济学院“悦”读之《皮囊》",
+          "url": "https://mjx.hfu.edu.cn/2024/0409/c319a37636/page.htm",
+          "P24": {
+            "eligible": true,
+            "selected": false
+          },
+          "P25": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "a3b256202128e235b3efc391079c4245452a5724cac98669530907d374904e09",
+          "title": "《皮囊》裏的憂傷",
+          "url": "https://big5.china.com.cn/gate/big5/finance.china.com.cn/roll/20150227/2974030.shtml",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "7a81e8e94323adf8a237e4b441ad39db0cf750f4c8a871bb28f52d49b640b604",
+          "title": "第59期 :《皮囊》",
+          "url": "https://lib.haut.edu.cn/info/1309/3767.htm",
+          "P24": {
+            "eligible": true,
+            "selected": true
+          },
+          "P25": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "031c87020d281a98647eef0383412664744ebc6ffe33de084bf966e5e520154c",
+          "title": "《皮囊》读后感精选9篇",
+          "url": "https://www.toutiao.com/article/7313773407001526821",
+          "P24": {
+            "eligible": false,
+            "selected": false
+          },
+          "P25": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "de43b8b27f6ff7b2f9b0eaaaf2abf8ed789fa1e917395bca13a41ea2864666bc",
+          "title": "《皮囊》读后感",
+          "url": "https://m.ruiwen.com/xindeganwu/8080894.html",
+          "P24": {
+            "eligible": true,
+            "selected": false
+          },
+          "P25": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P24": "selected",
+        "P25": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "蔡崇达 皮囊 书评",
+        "《皮囊》蔡崇达 读后感 豆瓣  Reviews",
+        "《皮囊》蔡崇达 书评 非虚构 写作 批评 学者 评论文章",
+        "蔡崇达 皮囊 批评 争议 自我叙述 缺点 批评文章"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import { createRequire } from "node:module";
 import { writeFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 import { issueWebSession } from "../apps/api/src/auth/web-session.js";
-import type { BookWebResearchResponse } from "../apps/api/src/ai/book-web-research.js";
+import { createBookWebResearchService, type BookWebResearchResponse } from "../apps/api/src/ai/book-web-research.js";
 import type { BookWebSourceResponse } from "../apps/api/src/ai/book-web-source-contract.js";
 import type { BookWebSourceComparisonResponse } from "../apps/api/src/ai/book-web-source-comparison-contract.js";
 import { createPostgresBookLibraryStore } from "../apps/api/src/s32/postgres/book-library-store.js";
@@ -1416,3 +1416,63 @@ for (const scenario of textContextScenarios) {
     await testInfo.attach("web-source-text-contexts-" + scenario.kind + "-evidence.json", { contentType: "application/json", path });
   });
 }
+
+test("strict review leads group overlapping excerpts without changing the selected clipboard", async ({ page, context }) => {
+  const { token } = issueWebSession({ sub: "book-library-test-owner", name: "合成验证账号", email: "library-test@example.test" }, {
+    secret: "book-library-synthetic-session-secret-for-local-ci-only",
+  });
+  await context.addCookies([{ name: "book_id_search_session_dev", value: token, url: WEB, httpOnly: true, sameSite: "Lax" }]);
+  await context.grantPermissions(["clipboard-read", "clipboard-write"], { origin: WEB });
+  const before = await persisted();
+  const note = "我认为这本书最精彩的部分是对港口史料的分析，作者从小事写出了大变化。";
+  const shared = Array.from({ length: 80 }, (_, i) => "航线" + i + "的调查记录。").join("");
+  const results = ["王海《海上交通史》书评", "王海《海上交通史》读书笔记", "重温王海《海上交通史》读书笔记"].map((title, i) => ({
+    title, url: "https://article.example.test/" + i, excerpt: i ? note + shared : "王海以沿海贸易史为题。", pageAge: null,
+  }));
+  // The screen exercises an actual service response. Only this search POST
+  // is intercepted; the synthetic catalog and provider never leave the test.
+  const service = createBookWebResearchService({
+    getCatalogDocument: async () => ({ id: A, title: "海上交通史", author: "王海著" }),
+    isEnabled: () => true,
+    search: async () => ({ ok: true, searchCalls: 1, queries: ["海上交通史 王海"], results }),
+    provider: async () => ({ ok: true, model: "fixture", content: JSON.stringify({ sourceIds:["W1","W2"], insufficientEvidence:false }) }),
+  });
+  let requests = 0;
+  await page.route("**" + researchPath, async route => {
+    requests++;
+    const body = route.request().postDataJSON();
+    expect(body).toEqual({ question: TEXT_BOOK_REVIEW_PRESET, scope: "direct_book_review" });
+    const response = await service.research(A, body);
+    expect(response.citedSourceIds).toEqual(["W1"]);
+    await route.fulfill({ json: response });
+  });
+  await page.goto("/books/" + A);
+  await expect(page.getByRole("heading", { name: TITLE, exact: true })).toBeVisible();
+  const pane = page.getByRole("complementary", { name: "本书 AI 助手", exact: true });
+  await pane.getByRole("button", { name: "联网研究", exact: true }).click();
+  await pane.getByRole("button", { name: "本书书评", exact: true }).click();
+  await pane.getByRole("button", { name: "联网查资料", exact: true }).click();
+  const guide = pane.getByRole("region", { name: "待核对的书评线索" });
+  await expect(guide.locator("blockquote")).toHaveText(note);
+  await expect(guide).toContainText("2 条节选高度重合");
+  await pane.getByRole("button", { name: "复制结果与来源", exact: true }).click();
+  await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toContain(results[0].url);
+  expect(await page.evaluate(() => navigator.clipboard.readText())).not.toContain(note);
+  await page.setViewportSize({ width: 390, height: 844 });
+  const open = page.getByRole("button", { name: "打开 AI 助手", exact: true });
+  await open.click();
+  await expect(guide).toBeVisible();
+  expect(await guide.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  await guide.getByRole("button", { name: "复制待核对片段与出处" }).click();
+  await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toContain(results[2].url);
+  const copied = await page.evaluate(() => navigator.clipboard.readText());
+  expect(copied).toContain(results[1].url);
+  expect(copied).not.toContain(results[0].url);
+  await guide.getByRole("button", { name: /^核对 W3/ }).click();
+  const card = pane.locator('[data-web-source-id="W3"]');
+  await expect(card).toBeFocused();
+  await expect(card.locator("a").first()).toHaveAttribute("href", results[2].url);
+  await expect(card.locator("blockquote").first()).toHaveText(results[2].excerpt);
+  expect(requests).toBe(1);
+  expect(await persisted()).toEqual(before);
+});

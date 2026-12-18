@@ -1,0 +1,123 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P31",
+  "unique_urls": 84,
+  "tasks": [
+    {
+      "task": "P31-B1",
+      "model": "MiniMax-M3",
+      "missed": {
+        "genre": [
+          "W2"
+        ],
+        "author+genre": [
+          "W4",
+          "W8"
+        ],
+        "title+author+genre": [
+          "W5"
+        ],
+        "title+genre": [
+          "W6",
+          "W10"
+        ]
+      }
+    },
+    {
+      "task": "P31-B2",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+author+genre": [
+          "W1"
+        ],
+        "author+genre": [
+          "W5"
+        ]
+      }
+    },
+    {
+      "task": "P31-B4",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+genre": [
+          "W5"
+        ],
+        "author+genre": [
+          "W6"
+        ],
+        "title+author+genre": [
+          "W7"
+        ],
+        "title+author": [
+          "W11"
+        ]
+      }
+    },
+    {
+      "task": "P31-B5",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+genre": [
+          "W1",
+          "W3",
+          "W9",
+          "W11"
+        ],
+        "title": [
+          "W6",
+          "W7"
+        ]
+      }
+    },
+    {
+      "task": "P31-B6",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+genre": [
+          "W3"
+        ],
+        "genre": [
+          "W4",
+          "W6",
+          "W9",
+          "W10",
+          "W11",
+          "W12"
+        ]
+      }
+    },
+    {
+      "task": "P31-B7",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+genre": [
+          "W1",
+          "W3",
+          "W4",
+          "W7",
+          "W8",
+          "W9",
+          "W10"
+        ],
+        "genre": [
+          "W5",
+          "W12"
+        ]
+      }
+    },
+    {
+      "task": "P31-B8",
+      "model": "MiniMax-M3",
+      "missed": {
+        "genre": [
+          "W6"
+        ],
+        "title": [
+          "W9"
+        ],
+        "title+genre": [
+          "W11"
+        ]
+      }
+    }
+  ]
+}

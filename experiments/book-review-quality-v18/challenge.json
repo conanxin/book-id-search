@@ -1,0 +1,261 @@
+[
+  {
+    "id": "alternate",
+    "task": "P18-B1",
+    "reply": [
+      "W5"
+    ],
+    "before": [],
+    "expected": [
+      "W5"
+    ],
+    "capture_sha256": "0a876c50a5a78644f1e25819b900687d9b15950ae974b4f805c016eed7c401bd",
+    "P18": {
+      "candidates": [],
+      "final": []
+    },
+    "P19": {
+      "candidates": [
+        "W5",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "final": [
+        "W5"
+      ]
+    }
+  },
+  {
+    "id": "technique",
+    "task": "P18-B1",
+    "reply": [
+      "W8"
+    ],
+    "before": [],
+    "expected": [
+      "W8"
+    ],
+    "capture_sha256": "0a876c50a5a78644f1e25819b900687d9b15950ae974b4f805c016eed7c401bd",
+    "P18": {
+      "candidates": [],
+      "final": []
+    },
+    "P19": {
+      "candidates": [
+        "W5",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "final": [
+        "W8"
+      ]
+    }
+  },
+  {
+    "id": "english",
+    "task": "P18-B1",
+    "reply": [
+      "W12"
+    ],
+    "before": [],
+    "expected": [
+      "W12"
+    ],
+    "capture_sha256": "0a876c50a5a78644f1e25819b900687d9b15950ae974b4f805c016eed7c401bd",
+    "P18": {
+      "candidates": [],
+      "final": []
+    },
+    "P19": {
+      "candidates": [
+        "W5",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "final": [
+        "W12"
+      ]
+    }
+  },
+  {
+    "id": "prose",
+    "task": "P18-B2",
+    "reply": [
+      "W1"
+    ],
+    "before": [],
+    "expected": [
+      "W1"
+    ],
+    "capture_sha256": "8e0b57054db2e162e8be7b42a6768aa94510f933d5a802321bdbcb35f4799db0",
+    "P18": {
+      "candidates": [],
+      "final": []
+    },
+    "P19": {
+      "candidates": [
+        "W1",
+        "W7"
+      ],
+      "final": [
+        "W1"
+      ]
+    }
+  },
+  {
+    "id": "ending",
+    "task": "P18-B2",
+    "reply": [
+      "W7"
+    ],
+    "before": [],
+    "expected": [
+      "W7"
+    ],
+    "capture_sha256": "8e0b57054db2e162e8be7b42a6768aa94510f933d5a802321bdbcb35f4799db0",
+    "P18": {
+      "candidates": [],
+      "final": []
+    },
+    "P19": {
+      "candidates": [
+        "W1",
+        "W7"
+      ],
+      "final": [
+        "W7"
+      ]
+    }
+  },
+  {
+    "id": "comparison",
+    "task": "P18-B3",
+    "reply": [
+      "W4"
+    ],
+    "before": [],
+    "expected": [
+      "W4"
+    ],
+    "capture_sha256": "fc880a8519f3e66c3370223629abbeb8e80e8b2ac52b52a360f226e0fd550f1d",
+    "P18": {
+      "candidates": [],
+      "final": []
+    },
+    "P19": {
+      "candidates": [
+        "W4"
+      ],
+      "final": [
+        "W4"
+      ]
+    }
+  },
+  {
+    "id": "critic",
+    "task": "P18-B1",
+    "author": "鲁迅著",
+    "reply": [
+      "W9"
+    ],
+    "before": [
+      "W9"
+    ],
+    "expected": [],
+    "capture_sha256": "0a876c50a5a78644f1e25819b900687d9b15950ae974b4f805c016eed7c401bd",
+    "P18": {
+      "candidates": [
+        "W9"
+      ],
+      "final": [
+        "W9"
+      ]
+    },
+    "P19": {
+      "candidates": [],
+      "final": []
+    }
+  },
+  {
+    "id": "other",
+    "task": "P18-B1",
+    "author": "（日）坂口安吾著",
+    "reply": [
+      "W5"
+    ],
+    "before": [],
+    "expected": [],
+    "capture_sha256": "0a876c50a5a78644f1e25819b900687d9b15950ae974b4f805c016eed7c401bd",
+    "P18": {
+      "candidates": [],
+      "final": []
+    },
+    "P19": {
+      "candidates": [],
+      "final": []
+    }
+  },
+  {
+    "id": "namesake",
+    "task": "P18-B1",
+    "author": "（俄）米哈伊尔·陀思妥耶夫斯基著",
+    "reply": [
+      "W5"
+    ],
+    "before": [],
+    "expected": [],
+    "capture_sha256": "0a876c50a5a78644f1e25819b900687d9b15950ae974b4f805c016eed7c401bd",
+    "P18": {
+      "candidates": [],
+      "final": []
+    },
+    "P19": {
+      "candidates": [],
+      "final": []
+    }
+  },
+  {
+    "id": "film",
+    "task": "P18-B2",
+    "reply": [
+      "W2"
+    ],
+    "before": [],
+    "expected": [],
+    "capture_sha256": "8e0b57054db2e162e8be7b42a6768aa94510f933d5a802321bdbcb35f4799db0",
+    "P18": {
+      "candidates": [],
+      "final": []
+    },
+    "P19": {
+      "candidates": [
+        "W1",
+        "W7"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "edition",
+    "task": "P18-B3",
+    "reply": [
+      "W2"
+    ],
+    "before": [],
+    "expected": [],
+    "capture_sha256": "fc880a8519f3e66c3370223629abbeb8e80e8b2ac52b52a360f226e0fd550f1d",
+    "P18": {
+      "candidates": [],
+      "final": []
+    },
+    "P19": {
+      "candidates": [
+        "W4"
+      ],
+      "final": []
+    }
+  }
+]

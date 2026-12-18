@@ -1,0 +1,81 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P6",
+  "frozen_at": "2026-12-17T00:46:32.930371+00:00",
+  "parent_commit": "051d5236ef5cfcdad2be600ad113b6356f27d90d",
+  "scope": "direct_book_review",
+  "question": "查找直接评论这本书的书评或研究，并提供可核对的网页来源。",
+  "read_first": 2,
+  "budgets": {
+    "search_requests": 3,
+    "selection_requests": 3,
+    "page_read_attempts": 6,
+    "automatic_retries": 0
+  },
+  "read_policy": "First two application sources per work in provider order, never replaced.",
+  "labels": "One assistant with knowledge of the rules. Read title and excerpt with catalog only. Freeze provisional yes/no/uncertain with reasons before viewing reader output, model choices or gate results. Then assess first two reads separately. No human or independent annotator.",
+  "rubric": {
+    "yes": "Visible independent analysis or evaluation focused on this work, including a distinct substantial section of a comparative essay.",
+    "no": "Other work, copied description, shopping/catalog/ratings collection, interview, list or course recommendation without distinct independent criticism.",
+    "uncertain": "Insufficient text, uncertain focus, mixed evidence or page type not resolved. Exclude from confusion matrices and retain for review."
+  },
+  "gate": "Known labeled negatives newly admitted or known final positives lost => fail. Fresh provisional screen requires at least one additional selected yes, no lost selected yes, no newly admitted no at either layer and no newly selected uncertain. Missing provider trials or no measurable improvement => not demonstrated. This is a diagnostic screen, never a release authorization.",
+  "selection_observation": "Catalog metadata visible before rule freeze. Provider snippets unseen until after commit. P4/P5 inputs used for development.",
+  "tasks": [
+    {
+      "task": "P6-B1",
+      "query": "万历十五年",
+      "book_id": "13291585_000007936772",
+      "expected_catalog": {
+        "id": "13291585_000007936772",
+        "title": "万历十五年",
+        "author": "（美）黄仁宇著",
+        "publisher": "北京：九州出版社",
+        "year": 2011,
+        "pages": 318,
+        "isbn": "9787510812262"
+      }
+    },
+    {
+      "task": "P6-B2",
+      "query": "江村经济",
+      "book_id": "13734473_000006973357",
+      "expected_catalog": {
+        "id": "13734473_000006973357",
+        "title": "江村经济",
+        "author": "费孝通著",
+        "publisher": "呼和浩特：内蒙古人民出版社",
+        "year": 2010,
+        "pages": 377,
+        "isbn": "9787204103928"
+      }
+    },
+    {
+      "task": "P6-B3",
+      "query": "The Invention of Tradition",
+      "book_id": "40922708_164023376651",
+      "expected_catalog": {
+        "id": "40922708_164023376651",
+        "title": "THE INVENTION OF TRADITION",
+        "author": "ERIC HOBSBAWM AND TERENCE RANGER",
+        "publisher": "CAMBRIDGE UNIVERSITY PRESS",
+        "year": 2003,
+        "pages": 320,
+        "isbn": "0521437733"
+      }
+    }
+  ],
+  "frozen_source_hashes": {
+    "apps/api/src/ai/book-web-review-candidate.ts": "c9104c30c9471b086400cebb9733ea3ebed6df808f7ae30e1193055ac61c118d",
+    "apps/api/src/ai/book-web-review-candidate.test.ts": "35c1b48415ce6c873e409f91659eaa6c69d5b7263450cbe7a4d6b4adc2289316",
+    "apps/api/src/ai/book-web-research.test.ts": "b65e34e8f1606a214af214b1bcb452b8f1e7149c9109daa0ffbf546da374fb38",
+    "apps/api/src/ai/book-web-research.ts": "5d13968eba7b4481724e425d4ad6dc4db09ebb0ca8c630bf0bad1254adcc8600",
+    "apps/api/src/ai/book-web-source-clues.ts": "fb2f55e494457c8211306cf4fea3a7acfda7c05348652262ed0d09108fe28aa4",
+    "apps/api/src/ai/minimax-web-search.ts": "da57fbc0991c38793f0b53fe95252331de0e0a23e0c3ec746679502976272cc0",
+    "experiments/book-review-quality-v5/baseline-p5.ts": "14fc7d70062eeeba95169e1739483ec7a8ec07e8dfca90111bbe1346a21603db",
+    "experiments/book-review-quality-v5/capture.ts": "beccb60b72e0462c87f9b4554155668dcba148862b907f35e44f55159a0bd38e",
+    "experiments/book-review-quality-v5/evaluate.ts": "df59fc0790dc30370a7ff5f1a7b2f1232b215c134c5ae2812fbf0d1b0275717c",
+    "experiments/book-review-quality-v5/catalog-selection.json": "6f5a4b98294056709f0cec7eed43753a340e3e2e1693a3a8340238a98b5cf9aa",
+    "scripts/book-web-research-live-trial.ts": "8ca6f8676efac009faf2a38d907bfc15e253959ebfc0d1a77386bfa0838de4ef",
+    "experiments/book-review-quality-v4/pipeline-results.json": "4156bc741fee6b9993e9c404afaf3ceb1261b83a95c09e51a4e465dd43368cba"
+  }
+}
