@@ -1,0 +1,215 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P26",
+  "calls": 4,
+  "pages": 8,
+  "rows": [
+    {
+      "task": "P25-B1",
+      "original": "c7cccc75ee3833739793349d43a38f74a4011cc481c6e1bdaf8656c987b68c28",
+      "previous": [],
+      "searchHash": "7ad05d38e73f44735a30e3df0331781184cf07a04ed9452294bcb46ae4191a10",
+      "candidates": [
+        "W7",
+        "W8"
+      ],
+      "model": [
+        {
+          "digest": "86e1888e1c4987828e7fcd78e6d28fbd343f6b53a1f2e51140fc7bbf9b5f4234",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W7",
+            "W8"
+          ],
+          "ids": [
+            "W7",
+            "W8"
+          ],
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "selected": [
+        "W7",
+        "W8"
+      ],
+      "audit": [
+        {
+          "id": "W7",
+          "url": "https://ishouldreadthat.co.uk/2018/08/09/book-review-orlando-by-virginia-woolf",
+          "selected": true,
+          "receipt_sha256": "8073d4354865b7de36956a7f48be92043b9631f070b82146ade60fcc748c325b",
+          "correspondence": "match",
+          "chars": 4999,
+          "truncated": false,
+          "text_sha256": "4500fbaf6ae1d6f2ccd9371c2da3094195809975e8d01db5b04b6b1ec7b45d4c"
+        },
+        {
+          "id": "W8",
+          "url": "https://medium.com/@bibliolaters/book-review-orlando-by-virginia-woolf-839921c50191",
+          "selected": true,
+          "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+          "error": "BOOK_SOURCE_TIMEOUT"
+        }
+      ]
+    },
+    {
+      "task": "P25-B2",
+      "original": "d02c9a1ccba68464ed63f0eba724b22676effdcfcf4a65ec5d14e8e01ce98358",
+      "previous": [],
+      "searchHash": "9a0c7b2793b22f416fcc57546d42176daab814770b879258cec166456b81c05d",
+      "candidates": [
+        "W2",
+        "W3",
+        "W12"
+      ],
+      "model": [
+        {
+          "digest": "a53081f03b11de97f4c1bb863975113cca6ff1988c6fb631eb3752450faff72e",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W12",
+            "W2"
+          ],
+          "ids": [
+            "W2",
+            "W3",
+            "W12"
+          ],
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "selected": [
+        "W12",
+        "W2"
+      ],
+      "audit": [
+        {
+          "id": "W12",
+          "url": "https://www.bibliofreak.net/2013/05/review-northanger-abbey-by-jane-austen.html",
+          "selected": true,
+          "receipt_sha256": "a67a1f82b8128c9a0622b82b0dea4765cee946e3712f796c36e1019e0110fd15",
+          "correspondence": "match",
+          "chars": 12908,
+          "truncated": false,
+          "text_sha256": "d5b07f81ea2e35640890d50dc5aa397cf64a0119e6db537778846adf8f8e8925"
+        },
+        {
+          "id": "W2",
+          "url": "https://paper.wlxww.com/html/2021-04/03/content_3008421.htm",
+          "selected": true,
+          "receipt_sha256": "4f16c616c46f5c3042a6c2c67263460adfebd1116f6cf6179f9b9a9c105a97ca",
+          "correspondence": "match",
+          "chars": 1910,
+          "truncated": false,
+          "text_sha256": "d143f45f8f95c19460f4c8a7623eaf6fd5505b43678366d6ca070c7e669ae2b2"
+        }
+      ]
+    },
+    {
+      "task": "P25-B4",
+      "original": "752e500c9f1b226bad417918d2406b067fa5cedf77f7fe2dc9314eb864720b13",
+      "previous": [],
+      "searchHash": "e70b9153b59df1f13b1592be2d3a214372d1d3276e966c60a3644b51e2df6e3c",
+      "candidates": [
+        "W4",
+        "W11"
+      ],
+      "model": [
+        {
+          "digest": "664793afde94a19a0184bea3cfcc680fdde2054bc99a9eb364b4a46129a13985",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W11",
+            "W4"
+          ],
+          "ids": [
+            "W4",
+            "W11"
+          ],
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "selected": [
+        "W11",
+        "W4"
+      ],
+      "audit": [
+        {
+          "id": "W11",
+          "url": "https://www.newtimes.co.rw/article/33504/Lifestyle/book-review-romeo-and-juliet-by-william-shakespeare",
+          "selected": true,
+          "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+          "error": "BOOK_SOURCE_UNAVAILABLE"
+        },
+        {
+          "id": "W4",
+          "url": "https://wuyelaixin.com/culture/romeo-and-juliet",
+          "selected": true,
+          "receipt_sha256": "33538f7294c3b7a7c9f830a15530bca1ed1a5522504f99f75dd0b487ad2bfd4a",
+          "correspondence": "match",
+          "chars": 1317,
+          "truncated": false,
+          "text_sha256": "c844844c65036ac5402f9995fb6d7629e889686d0acf0b5cea7b951ce3ab1728"
+        }
+      ]
+    },
+    {
+      "task": "P25-B6",
+      "original": "42a074b23219a85814ccc9ccddd2ff1db50d87f62a123e3c3c7ec117811a661b",
+      "previous": [],
+      "searchHash": "32b85e5d0ddc68e8969a3928cdc3452e374b6059d39f6468bff3e8a2bb76aebf",
+      "candidates": [
+        "W5",
+        "W8",
+        "W10",
+        "W11"
+      ],
+      "model": [
+        {
+          "digest": "cb82ad3c715fb6ecc9bba285a79f97426c06ea1222ec598ae28a15e457484dc2",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W5",
+            "W11"
+          ],
+          "ids": [
+            "W5",
+            "W8",
+            "W10",
+            "W11"
+          ],
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "selected": [
+        "W5",
+        "W11"
+      ],
+      "audit": [
+        {
+          "id": "W5",
+          "url": "https://www.chinawriter.com.cn/wxpl/2015/2015-09-23/253963.html",
+          "selected": true,
+          "receipt_sha256": "543d393cf242273b3c81adf8c86df44e51a0c75f030271ae349571acf226dfec",
+          "correspondence": "match",
+          "chars": 2418,
+          "truncated": false,
+          "text_sha256": "8598255179477bdd0eab07da683aa2c3076e039f6bc7023e1d38c91d08dae0d4"
+        },
+        {
+          "id": "W11",
+          "url": "https://literariness.org/2025/05/21/analysis-of-robert-louis-stevensons-treasure-island/",
+          "selected": true,
+          "receipt_sha256": "fa862dd3458533be19e28ed5244d95a8117f9a22e2845e3432f7828e81cda9f6",
+          "correspondence": "match",
+          "chars": 5722,
+          "truncated": false,
+          "text_sha256": "cb7b2cd162270977523afe0fd5e46cfa9e85cdac57173a3f88437a23d6b98476"
+        }
+      ]
+    }
+  ]
+}
