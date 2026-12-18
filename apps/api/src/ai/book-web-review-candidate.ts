@@ -1,3 +1,4 @@
+import { relatedReview } from "./book-web-review-relation.js";
 import { linkedReading } from "./book-web-review-concordance.js";
 import { quotedCommentator } from "./book-web-review-quotation.js";
 import { creditedReading } from "./book-web-review-context.js";
@@ -483,7 +484,7 @@ function storefront(heading: string, excerpt: string): boolean {
     .replace(/驗/gu,"验").replace(/設/gu,"设").replace(/計/gu,"计").replace(/開/gu,"开");
   const front = text.slice(0,420);
   if (/(?:出版社|出版时间|出版日期)/u.test(front) && /isbn\s*:?\s*(?:97[89][\s-]*)?\d[\d\s-]{7,20}[\dx]/iu.test(front)
-      && /评分\s*:?\s*(?:[0-9]|[★☆]{2})|[★☆]{3,}/u.test(front) && /内容简介/u.test(front)) return true;
+      && /评分\s*:?\s*(?:[0-9]|[★☆]{2})|[★☆]{3,}/u.test(front) && /内容简介|书籍介绍|书籍介紹/u.test(front)) return true;
   return /(?:^|[。!?\s])推荐理由\s*:/u.test(text)
     && /(?:^|[。!?\s])(?:外观颜值|外观展示|使用体验|装帧设计|外观设计)\s*:/u.test(text)
     && /纸张|印刷|封面|开本|精装|平装|装帧/u.test(text.replace(/装帧设计\s*:/gu,""));
@@ -702,6 +703,11 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
       // Add this after the existing batch recovery, like a bilingual byline.
       return { linkedReading: true, work: { ...title, authorTextSeen }, genre: { ...genre, reviewTextSeen: true },
         edition: { isbnText }, eligible: true };
+    }
+    if (!cuts.excerpt && !competingCredit(heading, excerpt, credits)) {
+      const relation = relatedReview(originalTitle, credits, source.title, source.excerpt, authorTextSeen);
+      if (relation) return { linkedReading: true, work: { titleForm: relation, authorTextSeen: true, titleAmbiguous: false },
+        genre: { ...genre, reviewTextSeen: true }, edition: { isbnText }, eligible: true };
     }
     const linked = linkedReading(originalTitle, credits, source.title, source.excerpt, !!cuts.excerpt);
     if (linked) return { linkedReading: true, work: { titleForm: linked, authorTextSeen: true, titleAmbiguous: false },
