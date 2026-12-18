@@ -1,0 +1,287 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P5",
+  "annotation_status": "assistant-provisional / human-review-pending",
+  "input_sha256": "d7883fe26ea58ff6c833ea229d9493ac6390bff354d4efe52ab3a46bcd4e451e",
+  "frozen_at": "2026-11-29T03:47:36.381682+00:00",
+  "labels": [
+    {
+      "task": "P5-B1",
+      "sourceId": "W1",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；字面出版信息为中国人民大学出版社 2009-11，未锁定目标目录版本。",
+      "reason": "书单文章中有专门针对本书田野方法、理论贡献和研究局限背景的连续评析，并明确书名与作者；不只是列出推荐书名。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W2",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "未见 ISBN 或可锁定版本的信息。",
+      "reason": "书名、吴飞及研究主题相符，但页面明确分为内容简介、作者简介、推荐理由和他人推荐语，属于课程荐书资料，不能把引用的精彩书评当作该页独立评论。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W3",
+      "label": "uncertain",
+      "work": "支持",
+      "review": "不足",
+      "edition": "未见 ISBN；可见 Paperback 及首次出版日期 2009-11-01，未锁定目标目录版本。",
+      "reason": "条目包含署名读者对本书方法和阅读体验的长评，但同时是评分及评论聚合页；仅凭片段不能确认候选本身是一篇独立评论文章。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W4",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；购书经历不能锁定版本。",
+      "reason": "片段呈现连贯的第一人称读后评析，以本书具体页码、家庭观念及婚姻案例解释两点启发；可见实质评论，缺少署名不抵消这些证据。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W5",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN 或可锁定版本的信息。",
+      "reason": "明确比较本书与另一著作，并提出实证、理论与多元视角的评价标准，具体评判吴飞的论证；属于直接评论目标作品的文章。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W6",
+      "label": "uncertain",
+      "work": "支持",
+      "review": "不足",
+      "edition": "未见 ISBN；页面字面标为电子书，未锁定目标目录版本。",
+      "reason": "电子书条目混有多位用户的评分、摘录和实质读后感；评论内容确实可见，但不能据此确定整个候选是独立评论文章。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W7",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；注释字面引用中国人民大学出版社 2009 年版及具体页码。",
+      "reason": "标题明确为读本书的文章，正文持续分析末章、家庭与国家逻辑及干预项目，并有针对本书的页码注释，评论证据充分。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W8",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；字面记载中国人民大学出版社 2009 年 11 月第一版，未锁定目标目录版本。",
+      "reason": "列出本书及作者后，连续讨论书中案例、正义诉求和家庭政治，提出解释性问题；虽由图书馆页面承载，片段本身呈现评论文章。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W9",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；字面记载中国人民大学出版社 2009 年 11 月第一版，未锁定目标目录版本。",
+      "reason": "明确以吴飞本书为对象，围绕案例与家庭政治展开连续分析和追问，有直接评论证据。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W10",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN 或可锁定版本的信息。",
+      "reason": "标题及摘要明确宣称评介本书，正文进一步评析研究方法、理论脉络和家庭概念，超出一般内容简介。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W11",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "字面书号为 978-7-300-11338-8；可见出版时间 2009.11、330 页，保留其与目录页数的差异。",
+      "reason": "新书快递明确列卖点、出版元数据、内容简介及作者前言；可见文字属于出版宣传和作品摘录，并非独立评论文章。"
+    },
+    {
+      "task": "P5-B1",
+      "sourceId": "W12",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "字面 ISBN 为 9787300113388，与目标目录字面相同；不据此额外推断版本。",
+      "reason": "页面明确是可编辑的图书百科条目，组织为基本信息、内容简介和作者简介，属于资料介绍而非独立评论。"
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W1",
+      "label": "uncertain",
+      "work": "支持",
+      "review": "不足",
+      "edition": "未见 ISBN；仅提本书 1963 年出版，未锁定目标目录版本。",
+      "reason": "片段明确讨论目标书及其隐含理论，但章节主题覆盖作者的历史方法和其他著作；尚不足以确定它是直接评论该书的独立候选文章。"
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W2",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；仅提 1963 年出版，未锁定目标目录版本。",
+      "reason": "完整书名匹配，页面以书评结构列出优点、缺点及具体评价；虽较概括且未见署名，仍有直接评论可见证据。"
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W3",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "未见 ISBN；片段同时提及 1963 年出版和 1968 年修订，未锁定所评版本。",
+      "reason": "明确为百科式概述，含文献标记和汇集他人意见的 Reception 栏；这些引用不构成候选自身的独立书评。"
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W4",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；片段提及 1963 年及 Penguin Modern Classics，未锁定目标目录版本。",
+      "reason": "文章直接评价本书的历史叙事、遗漏及思想影响，并结合原文解释判断；末尾购书提示不改变已出现的实质评论。"
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W5",
+      "label": "uncertain",
+      "work": "支持",
+      "review": "不足",
+      "edition": "未见 ISBN；可见 Kindle Edition、928 页及首次出版日期，未锁定目标目录版本。",
+      "reason": "书目与评分聚合页面中出现署名读者的长篇评析，但候选边界仍是整本书的社区评论汇集，独立文章身份不足。"
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W6",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；字面为 Pelican Books 重印修订本，提及 1963 年精装版，未锁定目标目录版本。",
+      "reason": "以本书为对象持续评价材料运用、阶级叙事、具体章节及结论的不确定性，具备独立评论的实质内容。"
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W7",
+      "label": "uncertain",
+      "work": "支持",
+      "review": "不足",
+      "edition": "未见 ISBN；提及 1963 年及后来的 Pelican 修订本，未锁定目标目录版本。",
+      "reason": "片段围绕本书展开摘要、理论解释、发现和影响介绍，但独立评议与资料汇编的边界不清，不能仅凭这些栏目认定为评论文章。"
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W8",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；提及 1963 年，未锁定目标目录版本。",
+      "reason": "连续的第一人称文章解释为何选择本书，具体评价其档案研究、文风及对自身研究的作用，并用原文支持判断。"
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W9",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN 或可锁定版本的信息。",
+      "reason": "标题明确为书评，正文针对本书叙事形式、理论立场与偏向提出评价并引用文本，直接评论证据充分。"
+    },
+    {
+      "task": "P5-B2",
+      "sourceId": "W10",
+      "label": "uncertain",
+      "work": "支持",
+      "review": "不足",
+      "edition": "未见 ISBN 或可锁定版本的信息。",
+      "reason": "导语明确提到并赞颂目标作品，但仅剩极短的作者纪念介绍；截断片段尚不能显示对该书的实质评论范围。"
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W1",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "字面 ISBN 为 9780807056431；未见目标字面串 080705643X；可见 2001、2nd Beacon paperback ed.、xli, 317 pages。",
+      "reason": "图书馆记录列目录、馆藏及出版元数据，Review 栏明确标为 Jacket 文案；栏目名称不能将封套介绍变成独立书评。"
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W2",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "字面 EAN/UPC 为 9780807056424，Type 为 Ebook；未见目标 ISBN 080705643X。",
+      "reason": "商品页由简介、产品详情、作者介绍和两条媒体推荐语构成；可见评分描述店铺客服，不能充当目标作品的独立评论。"
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W3",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "字面书号为 9780807056431；可见 Paperback、2001-03-28、360 Pages，未见 080705643X 原串。",
+      "reason": "页面呈现书影下载、分类、销售元数据、宣传简介与重复推荐语，属于出版产品介绍，不是这些推荐语所摘自的评论原文。"
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W4",
+      "label": "yes",
+      "work": "支持",
+      "review": "支持",
+      "edition": "未见 ISBN；正文明确引用 Beacon Press 2001 edition 及页码，未据此额外断定目标目录版本。",
+      "reason": "围绕目标作品持续解释并评价自我调节市场、虚构商品和双向运动，结合具体引文讨论其当代意义，直接评议充分。"
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W5",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "字面 ISBN 为 080705643X 和 9780807056431，前者与目标一致；可见 2001、2nd Beacon paperback ed.、xli, 317 pages。",
+      "reason": "片段由著录责任者、载体、主题词、分类号及目录构成，明确是馆藏书目记录而非独立评论文章。"
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W6",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "字面 ISBN 为 9780807056431 / 080705643X，包含目标 ISBN；可见 2001、2nd Edition、360 页。",
+      "reason": "销售页明确说尚无本书读者评论；卖家评分、投稿表单、出版社简介及媒体摘句不能替代独立书评。"
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W7",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "字面 ISBN 为 9780807056431；可见 Trade Paperback、2001-03-28、360 页，未见 080705643X 原串。",
+      "reason": "书店页面展示商品详情、作者介绍及两条带出处的短推荐语，未呈现这些评论的独立文章内容。"
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W8",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "字面 ISBN 为 9780807056431；可见 2001、2nd Beacon paperback ed.、xli, 317 pages，未见 080705643X 原串。",
+      "reason": "图书馆元数据及馆址列表占据页面，Review 内容注明来自 Jacket；这是馆藏介绍和封套文案，不是独立评论。"
+    },
+    {
+      "task": "P5-B3",
+      "sourceId": "W9",
+      "label": "no",
+      "work": "支持",
+      "review": "冲突",
+      "edition": "所给片段未见 ISBN；标题标注 2001、2nd Edition，未锁定目标目录版本。",
+      "reason": "可见销售页、卖家评分与书评提交表单，且明言尚无该书评论；已有内容属于出版社简介，足以识别为商品页而非独立评论。"
+    }
+  ]
+}

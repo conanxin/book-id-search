@@ -1,0 +1,54 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P39",
+  "rejection": {
+    "task": "P38-B2",
+    "offline_calls": 1,
+    "manual": [
+      "W10",
+      "W12"
+    ],
+    "selected": []
+  },
+  "recovery": {
+    "task": "P37-B4",
+    "archive": "aeabaf180af33c03e0edafea64676b9ac54eccbc68b3dcfbacefcf53a9552ee2",
+    "prior": [],
+    "matched": [
+      {
+        "id": "W2",
+        "card": "c6c6896b534d875b6021bff9e030fd3927b79688bfff87af86a5bb7a50217d63",
+        "digest": "5b7002fbf82b7db7ba7b5a05f93e646f092b7b7112286857b145418fd921cd1f",
+        "chars": 1874
+      },
+      {
+        "id": "W3",
+        "card": "dde78f1f0742e436da9c9ad2183ecc19a2ec6781099c0cb0426a33286f3a8905",
+        "digest": "9bfb7f6256c797de980bb8af9eb4225663801cb338521445f2780ee30ff59ab9",
+        "chars": 2004
+      },
+      {
+        "id": "W8",
+        "card": "c754beb114be6ebcc09ecfe6430062ea5dbf4c62b09d12feaafb8665dde38e83",
+        "digest": "e37656415e984afe5f735844ce7e7fcc439f8cc418f963e361d4b855f530c9c2",
+        "chars": 3458
+      }
+    ],
+    "requests": [
+      {
+        "ids": [
+          "W2",
+          "W3",
+          "W8"
+        ],
+        "digest": "8f170af864e3fe150feb50575c34ddaa842580954b63c25541a1a6de54bef451",
+        "status": "ok"
+      }
+    ],
+    "selected": [
+      "W3",
+      "W2",
+      "W8"
+    ],
+    "source": "web_research"
+  }
+}

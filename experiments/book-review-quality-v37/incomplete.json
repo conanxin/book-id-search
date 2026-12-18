@@ -1,0 +1,11 @@
+[
+  {
+    "task": "P38-B2",
+    "stage": "selector",
+    "policy": "P38",
+    "status": 400,
+    "digest": "a67295a95c0a4b59138a5ec0649e642ede5b9da79dc63f911a1cd184efd2e591",
+    "returned": 20,
+    "code": "INCOMPLETE_SELECTOR"
+  }
+]

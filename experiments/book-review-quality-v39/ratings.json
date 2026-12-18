@@ -1,0 +1,117 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P40",
+  "kinds": [
+    "yes",
+    "no",
+    "uncertain"
+  ],
+  "matrix": [
+    [
+      58,
+      4,
+      0
+    ],
+    [
+      3,
+      17,
+      3
+    ],
+    [
+      5,
+      0,
+      6
+    ]
+  ],
+  "paired": 96,
+  "agree": 81,
+  "unavailable": 0,
+  "kappa": 0.6829590488771466,
+  "rows": [
+    {
+      "task": "P40-B1",
+      "counts": 12,
+      "paired": 12,
+      "agree": 10,
+      "unavailable": 0,
+      "disagreements": [
+        "W5",
+        "W8"
+      ]
+    },
+    {
+      "task": "P40-B2",
+      "counts": 12,
+      "paired": 12,
+      "agree": 10,
+      "unavailable": 0,
+      "disagreements": [
+        "W8",
+        "W12"
+      ]
+    },
+    {
+      "task": "P40-B3",
+      "counts": 12,
+      "paired": 12,
+      "agree": 12,
+      "unavailable": 0,
+      "disagreements": []
+    },
+    {
+      "task": "P40-B4",
+      "counts": 12,
+      "paired": 12,
+      "agree": 10,
+      "unavailable": 0,
+      "disagreements": [
+        "W3",
+        "W6"
+      ]
+    },
+    {
+      "task": "P40-B5",
+      "counts": 12,
+      "paired": 12,
+      "agree": 10,
+      "unavailable": 0,
+      "disagreements": [
+        "W11",
+        "W12"
+      ]
+    },
+    {
+      "task": "P40-B6",
+      "counts": 12,
+      "paired": 12,
+      "agree": 10,
+      "unavailable": 0,
+      "disagreements": [
+        "W1",
+        "W4"
+      ]
+    },
+    {
+      "task": "P40-B7",
+      "counts": 12,
+      "paired": 12,
+      "agree": 9,
+      "unavailable": 0,
+      "disagreements": [
+        "W5",
+        "W11",
+        "W12"
+      ]
+    },
+    {
+      "task": "P40-B8",
+      "counts": 12,
+      "paired": 12,
+      "agree": 10,
+      "unavailable": 0,
+      "disagreements": [
+        "W1",
+        "W5"
+      ]
+    }
+  ]
+}

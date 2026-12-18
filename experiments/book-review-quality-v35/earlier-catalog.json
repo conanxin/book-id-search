@@ -1,0 +1,1136 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P36",
+  "scenarios": [
+    {
+      "minimum": 1,
+      "oneSpelling": false,
+      "books": 47,
+      "withheld_authentic": 12,
+      "withheld_synthetic": 24,
+      "rows": [
+        {
+          "task": "P19-B2",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4"
+          ]
+        },
+        {
+          "task": "P20-B2",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4"
+          ]
+        },
+        {
+          "task": "P20-B4",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4",
+            "W10"
+          ]
+        },
+        {
+          "task": "P20-B5",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P21-B1",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": false,
+          "withheld_authentic": [
+            "W7",
+            "W9",
+            "W10",
+            "W11"
+          ],
+          "withheld_synthetic": [
+            "W7",
+            "W9",
+            "W10",
+            "W11"
+          ]
+        },
+        {
+          "task": "P21-B6",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W8"
+          ]
+        },
+        {
+          "task": "P22-B1",
+          "distinct_works": 2,
+          "spellings": 2,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W1",
+            "W4"
+          ]
+        },
+        {
+          "task": "P22-B2",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P23-B1",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P23-B2",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P23-B3",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P23-B4",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W1",
+            "W2",
+            "W10"
+          ]
+        },
+        {
+          "task": "P24-B4",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W2"
+          ]
+        },
+        {
+          "task": "P25-B1",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P25-B2",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P25-B3",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W7"
+          ]
+        },
+        {
+          "task": "P25-B4",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P26-B1",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W8"
+          ]
+        },
+        {
+          "task": "P26-B2",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4",
+            "W6"
+          ]
+        },
+        {
+          "task": "P26-B3",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P26-B4",
+          "distinct_works": 6,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W5"
+          ]
+        },
+        {
+          "task": "P26-B6",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P27-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": false,
+          "withheld_authentic": [
+            "W9"
+          ],
+          "withheld_synthetic": [
+            "W9"
+          ]
+        },
+        {
+          "task": "P27-B2",
+          "distinct_works": 7,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W2"
+          ]
+        },
+        {
+          "task": "P27-B3",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P28-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P28-B2",
+          "distinct_works": 8,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P28-B4",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W3"
+          ]
+        },
+        {
+          "task": "P29-B1",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P29-B2",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P29-B3",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4"
+          ]
+        },
+        {
+          "task": "P30-B1",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P30-B2",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P30-B3",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P31-B1",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P31-B2",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P32-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P33-B1",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P33-B2",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": false,
+          "withheld_authentic": [
+            "W9"
+          ],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P33-B3",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P34-B1",
+          "distinct_works": 6,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P34-B2",
+          "distinct_works": 2,
+          "spellings": 2,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P34-B4",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": false,
+          "withheld_authentic": [
+            "W5",
+            "W6",
+            "W7",
+            "W8"
+          ],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P35-B1",
+          "distinct_works": 7,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P35-B2",
+          "distinct_works": 3,
+          "spellings": 2,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P35-B3",
+          "distinct_works": 1,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P35-B4",
+          "distinct_works": 2,
+          "spellings": 2,
+          "known": false,
+          "withheld_authentic": [
+            "W6",
+            "W9"
+          ],
+          "withheld_synthetic": []
+        }
+      ]
+    },
+    {
+      "minimum": 2,
+      "oneSpelling": false,
+      "books": 30,
+      "withheld_authentic": 3,
+      "withheld_synthetic": 15,
+      "rows": [
+        {
+          "task": "P20-B2",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4"
+          ]
+        },
+        {
+          "task": "P21-B6",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W8"
+          ]
+        },
+        {
+          "task": "P22-B1",
+          "distinct_works": 2,
+          "spellings": 2,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W1",
+            "W4"
+          ]
+        },
+        {
+          "task": "P23-B2",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P23-B4",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W1",
+            "W2",
+            "W10"
+          ]
+        },
+        {
+          "task": "P24-B4",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W2"
+          ]
+        },
+        {
+          "task": "P25-B4",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P26-B1",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W8"
+          ]
+        },
+        {
+          "task": "P26-B2",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4",
+            "W6"
+          ]
+        },
+        {
+          "task": "P26-B3",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P26-B4",
+          "distinct_works": 6,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W5"
+          ]
+        },
+        {
+          "task": "P26-B6",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P27-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": false,
+          "withheld_authentic": [
+            "W9"
+          ],
+          "withheld_synthetic": [
+            "W9"
+          ]
+        },
+        {
+          "task": "P27-B2",
+          "distinct_works": 7,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W2"
+          ]
+        },
+        {
+          "task": "P27-B3",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P28-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P28-B2",
+          "distinct_works": 8,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P29-B1",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P29-B3",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4"
+          ]
+        },
+        {
+          "task": "P30-B1",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P30-B2",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P31-B1",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P31-B2",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P32-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P33-B1",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P34-B1",
+          "distinct_works": 6,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P34-B2",
+          "distinct_works": 2,
+          "spellings": 2,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P35-B1",
+          "distinct_works": 7,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P35-B2",
+          "distinct_works": 3,
+          "spellings": 2,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P35-B4",
+          "distinct_works": 2,
+          "spellings": 2,
+          "known": false,
+          "withheld_authentic": [
+            "W6",
+            "W9"
+          ],
+          "withheld_synthetic": []
+        }
+      ]
+    },
+    {
+      "minimum": 2,
+      "oneSpelling": true,
+      "books": 26,
+      "withheld_authentic": 1,
+      "withheld_synthetic": 13,
+      "rows": [
+        {
+          "task": "P20-B2",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4"
+          ]
+        },
+        {
+          "task": "P21-B6",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W8"
+          ]
+        },
+        {
+          "task": "P23-B2",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P23-B4",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W1",
+            "W2",
+            "W10"
+          ]
+        },
+        {
+          "task": "P24-B4",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W2"
+          ]
+        },
+        {
+          "task": "P25-B4",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P26-B1",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W8"
+          ]
+        },
+        {
+          "task": "P26-B2",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4",
+            "W6"
+          ]
+        },
+        {
+          "task": "P26-B3",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P26-B4",
+          "distinct_works": 6,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W5"
+          ]
+        },
+        {
+          "task": "P26-B6",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P27-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": false,
+          "withheld_authentic": [
+            "W9"
+          ],
+          "withheld_synthetic": [
+            "W9"
+          ]
+        },
+        {
+          "task": "P27-B2",
+          "distinct_works": 7,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W2"
+          ]
+        },
+        {
+          "task": "P27-B3",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P28-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P28-B2",
+          "distinct_works": 8,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P29-B1",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P29-B3",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W4"
+          ]
+        },
+        {
+          "task": "P30-B1",
+          "distinct_works": 2,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P30-B2",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P31-B1",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P31-B2",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P32-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P33-B1",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P34-B1",
+          "distinct_works": 6,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P35-B1",
+          "distinct_works": 7,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        }
+      ]
+    },
+    {
+      "minimum": 3,
+      "oneSpelling": true,
+      "books": 18,
+      "withheld_authentic": 1,
+      "withheld_synthetic": 7,
+      "rows": [
+        {
+          "task": "P23-B4",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W1",
+            "W2",
+            "W10"
+          ]
+        },
+        {
+          "task": "P24-B4",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W2"
+          ]
+        },
+        {
+          "task": "P25-B4",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P26-B4",
+          "distinct_works": 6,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W5"
+          ]
+        },
+        {
+          "task": "P26-B6",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P27-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": false,
+          "withheld_authentic": [
+            "W9"
+          ],
+          "withheld_synthetic": [
+            "W9"
+          ]
+        },
+        {
+          "task": "P27-B2",
+          "distinct_works": 7,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": [
+            "W2"
+          ]
+        },
+        {
+          "task": "P27-B3",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P28-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P28-B2",
+          "distinct_works": 8,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P29-B1",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P30-B2",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P31-B1",
+          "distinct_works": 3,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P31-B2",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P32-B1",
+          "distinct_works": 4,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P33-B1",
+          "distinct_works": 5,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P34-B1",
+          "distinct_works": 6,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        },
+        {
+          "task": "P35-B1",
+          "distinct_works": 7,
+          "spellings": 1,
+          "known": true,
+          "withheld_authentic": [],
+          "withheld_synthetic": []
+        }
+      ]
+    }
+  ]
+}

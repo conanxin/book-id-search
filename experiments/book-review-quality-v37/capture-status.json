@@ -1,0 +1,114 @@
+[
+  {
+    "task": "P38-B1",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 0
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P38-B2",
+    "accepted": false,
+    "stage": "selector",
+    "status": "failed",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 1
+    },
+    "policy": "P38",
+    "exit_code": 1,
+    "code": "INCOMPLETE_SELECTOR"
+  },
+  {
+    "task": "P38-B3",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 0
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P38-B4",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 1
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P38-B5",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 0
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P38-B6",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 1
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P38-B7",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 1
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P38-B8",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 1
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  }
+]

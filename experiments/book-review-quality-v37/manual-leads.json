@@ -1,0 +1,94 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P38",
+  "scope": "Separate post-trial manual checks only",
+  "rows": [
+    {
+      "task": "P37-B5",
+      "id": "W4",
+      "url": "https://rmrb.online/read-htm-tid-459810-ordertype-asc-ds-1.html",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "c4b5b273419a759efed36756907ffeb965058190abba5979e95599644634f5a3",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P37-B5",
+      "id": "W5",
+      "url": "https://cn.govopendata.com/renminribao/1975/2/26/3",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "547495add326bebf55e8f9d5c97bdab17eb3fc8b01bd3236cc1296e99410f6e0",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P37-B4",
+      "id": "W1",
+      "url": "https://tidenews.com.cn/short_news.html?id=69a19a5d34ca0b0001ab9edc",
+      "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+      "card": "e84a2dd951fb5f62fe1e018c5caf2e40f9d90d8251692de0c64316ce44531306",
+      "state": "BOOK_SOURCE_UNREADABLE"
+    },
+    {
+      "task": "P37-B4",
+      "id": "W2",
+      "url": "https://wap.zhengguannews.cn/html/zgh/373576.html",
+      "receipt_sha256": "77f50272e41cc7f3261603f28a013cdf979a963b755ce288ca53d900331eec6b",
+      "card": "c6c6896b534d875b6021bff9e030fd3927b79688bfff87af86a5bb7a50217d63",
+      "state": "match",
+      "chars": 1874,
+      "digest": "5b7002fbf82b7db7ba7b5a05f93e646f092b7b7112286857b145418fd921cd1f"
+    },
+    {
+      "task": "P37-B4",
+      "id": "W3",
+      "url": "https://www.chinawriter.com.cn/n1/2020/0525/c404092-31722878.html",
+      "receipt_sha256": "d9a441ff3337ed30535359629a48180f0db837837810f3f39d4a3b2203ce2c63",
+      "card": "dde78f1f0742e436da9c9ad2183ecc19a2ec6781099c0cb0426a33286f3a8905",
+      "state": "match",
+      "chars": 2004,
+      "digest": "9bfb7f6256c797de980bb8af9eb4225663801cb338521445f2780ee30ff59ab9"
+    },
+    {
+      "task": "P37-B4",
+      "id": "W8",
+      "url": "https://zdushi.com/news/show_4148260.html",
+      "receipt_sha256": "dcb20479eba4069c6b9de375f1d4a16128af9c0a8da9c56b5d062ba583a96025",
+      "card": "c754beb114be6ebcc09ecfe6430062ea5dbf4c62b09d12feaafb8665dde38e83",
+      "state": "match",
+      "chars": 3458,
+      "digest": "e37656415e984afe5f735844ce7e7fcc439f8cc418f963e361d4b855f530c9c2"
+    },
+    {
+      "task": "P37-B4",
+      "id": "W11",
+      "url": "https://meiqhouse.pixnet.net/blog/posts/15341262713",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "807d5b801154f43c47ee0ad510a30ca08fb01121eb3fbb5c43b8b387bcd0c14f",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P37-B2",
+      "id": "W3",
+      "url": "https://baike.baidu.com/planet/issue?issueId=11217517",
+      "receipt_sha256": "ffa6bc6195214a98817f1dfbe75ff9f7b30b817fd958c961679173bf66eb21ef",
+      "card": "092976cbaf6dc7120f52f5a02e2e2cd2a2eedc9735a7768db29d4bdf0ee4abbd",
+      "state": "match",
+      "chars": 736,
+      "digest": "27e8ee16e2840406c511414ff9ceeed00650f23c4ae422134b4cb2326f9e54d5"
+    },
+    {
+      "task": "P37-B2",
+      "id": "W9",
+      "url": "https://m.toutiao.com/article/7666457471753437711",
+      "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+      "card": "b7c300a8b9ef2b5dd8f93a91164596bfff444d8fcb25ab6267168003e4fb6ae9",
+      "state": "BOOK_SOURCE_UNREADABLE"
+    },
+    {
+      "task": "P37-B2",
+      "id": "W10",
+      "url": "https://www.ptt.cc/bbs/book/M.1175120157.A.700.html",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "b700b258599bc000146e9a220e887465cea2a4bbbceda81b02f5c0f174d8bac3",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    }
+  ]
+}

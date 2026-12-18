@@ -106,3 +106,41 @@ describe("read-only book web source grants and extraction", () => {
     expect(fetchPage).toHaveBeenCalledTimes(calls);
   });
 });
+
+describe("static publication wrappers", () => {
+  it.each(['<div id="vsb_content">', '<div class="entry v_news_content">', '<div itemprop="articleBody">', '<article>'])("keeps only the marked article in %s", async tag => {
+    const close = tag === "<article>" ? "</article>" : "</div>";
+    const { reader, token, fetchPage } = setup(htmlPage(
+      '<form name="_newscontent_fromname">定位信息' + tag + '<p>文章第一段。</p><script>操作</script>' +
+      '<iframe src="/other"></iframe><span hidden>隐藏</span><p>文章第二段。</p>' + close + '下一篇</form>'));
+    const result = await reader.read(BOOK, {sourceToken:token});
+    expect(result.text.split(/\n+/)).toEqual(["文章第一段。","文章第二段。"]);
+    expect(fetchPage).toHaveBeenCalledOnce();
+  });
+  it.each([
+    '<form><article>隐私</article><input type="hidden"></form>',
+    '<form><textarea>隐私</textarea><div class="article-content">提示</div></form>',
+    '<form action="/submit"><article>隐私</article></form>',
+    '<form hidden><article>隐私</article></form>',
+    '<form><div aria-hidden="true"><article>隐私</article></div></form>',
+    '<form><div id="vsb_content"><span contenteditable>隐私</span></div></form>',
+    '<form><label>隐私</label><article>提示</article></form>',
+    '<form><div class="not-article-content">隐私</div></form>',
+    '<form><main>隐私</main></form>',
+    '<nav><article>导航</article></nav>',
+  ])("never promotes skipped markup %#", async html => {
+    const { reader, token } = setup(htmlPage("可见内容" + html));
+    expect((await reader.read(BOOK,{sourceToken:token})).text).toBe("可见内容");
+  });
+});
+
+it.each(["", "正在加载…", "Loading..."])("reads visible prose beyond an empty app shell %s", async shell => {
+  const story = "文章有独立可读的文字，须由读者判断与节选是否一致。".repeat(10);
+  const {reader, token} = setup(htmlPage('<main>'+shell+'</main><div hidden><article>隐藏</article></div><article>'+story+'</article><aside>其他</aside>'));
+  expect((await reader.read(BOOK,{sourceToken:token})).text).toBe(story);
+});
+
+it("does not replace a visible restriction notice with a different article", async () => {
+  const {reader, token} = setup(htmlPage("<main>登录后阅读全文</main><article>"+"其他文章".repeat(80)+"</article>"));
+  expect((await reader.read(BOOK,{sourceToken:token})).text).toBe("登录后阅读全文");
+});

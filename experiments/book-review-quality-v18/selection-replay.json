@@ -1,0 +1,195 @@
+[
+  {
+    "task": "P19-B1",
+    "responses": []
+  },
+  {
+    "task": "P19-B2",
+    "responses": []
+  },
+  {
+    "task": "P19-B3",
+    "responses": [
+      {
+        "version": "P18",
+        "proposed": [
+          "W2"
+        ],
+        "outside": [],
+        "replay": {
+          "P18": [
+            "W2"
+          ],
+          "P19": [
+            "W2"
+          ]
+        }
+      },
+      {
+        "version": "P19",
+        "proposed": [
+          "W2"
+        ],
+        "outside": [],
+        "replay": {
+          "P18": [
+            "W2"
+          ],
+          "P19": [
+            "W2"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P19-B4",
+    "responses": [
+      {
+        "version": "P18",
+        "proposed": [
+          "W2"
+        ],
+        "outside": [],
+        "replay": {
+          "P18": [
+            "W2"
+          ],
+          "P19": [
+            "W2"
+          ]
+        }
+      },
+      {
+        "version": "P19",
+        "proposed": [
+          "W2"
+        ],
+        "outside": [],
+        "replay": {
+          "P18": [
+            "W2"
+          ],
+          "P19": [
+            "W2"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P19-B5",
+    "responses": []
+  },
+  {
+    "task": "P19-B6",
+    "responses": [
+      {
+        "version": "P18",
+        "proposed": [
+          "W6"
+        ],
+        "outside": [],
+        "replay": {
+          "P18": [
+            "W6"
+          ],
+          "P19": [
+            "W6"
+          ]
+        }
+      },
+      {
+        "version": "P19",
+        "proposed": [
+          "W6"
+        ],
+        "outside": [],
+        "replay": {
+          "P18": [
+            "W6"
+          ],
+          "P19": [
+            "W6"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P19-B7",
+    "responses": [
+      {
+        "version": "P18",
+        "proposed": [
+          "W1"
+        ],
+        "outside": [],
+        "replay": {
+          "P18": [
+            "W1"
+          ],
+          "P19": [
+            "W1"
+          ]
+        }
+      },
+      {
+        "version": "P19",
+        "proposed": [
+          "W1"
+        ],
+        "outside": [],
+        "replay": {
+          "P18": [
+            "W1"
+          ],
+          "P19": [
+            "W1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P19-B8",
+    "responses": [
+      {
+        "version": "P18",
+        "proposed": [
+          "W9",
+          "W7"
+        ],
+        "outside": [],
+        "replay": {
+          "P18": [
+            "W9",
+            "W7"
+          ],
+          "P19": [
+            "W9",
+            "W7"
+          ]
+        }
+      },
+      {
+        "version": "P19",
+        "proposed": [
+          "W9",
+          "W7"
+        ],
+        "outside": [],
+        "replay": {
+          "P18": [
+            "W9",
+            "W7"
+          ],
+          "P19": [
+            "W9",
+            "W7"
+          ]
+        }
+      }
+    ]
+  }
+]

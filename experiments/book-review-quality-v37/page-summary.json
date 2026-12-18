@@ -1,0 +1,111 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P38",
+  "screen": false,
+  "safe": false,
+  "P37": {
+    "matched": 1,
+    "distinct": 1,
+    "books": 1,
+    "two": 0,
+    "duplicates": 0
+  },
+  "P38": {
+    "matched": 1,
+    "distinct": 1,
+    "books": 1,
+    "two": 0,
+    "duplicates": 0
+  },
+  "tasks": [
+    {
+      "task": "P38-B1",
+      "P37": {
+        "matched": [],
+        "independent": []
+      },
+      "P38": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P38-B3",
+      "P37": {
+        "matched": [],
+        "independent": []
+      },
+      "P38": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P38-B4",
+      "P37": {
+        "matched": [],
+        "independent": []
+      },
+      "P38": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P38-B5",
+      "P37": {
+        "matched": [],
+        "independent": []
+      },
+      "P38": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P38-B6",
+      "P37": {
+        "matched": [
+          "W4"
+        ],
+        "independent": [
+          [
+            "W4"
+          ]
+        ]
+      },
+      "P38": {
+        "matched": [
+          "W4"
+        ],
+        "independent": [
+          [
+            "W4"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P38-B7",
+      "P37": {
+        "matched": [],
+        "independent": []
+      },
+      "P38": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P38-B8",
+      "P37": {
+        "matched": [],
+        "independent": []
+      },
+      "P38": {
+        "matched": [],
+        "independent": []
+      }
+    }
+  ],
+  "pairs": []
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "task": "P38-B1",
+    "id": "W1",
+    "reason": "contrast",
+    "label": "uncertain",
+    "url": "https://baike.baidu.com/item/%E9%A9%AC%E5%85%8B%C2%B7%E5%90%90%E6%B8%A9%E8%87%AA%E4%BC%A0/22205324",
+    "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+    "error": "BOOK_SOURCE_UNAVAILABLE"
+  },
+  {
+    "task": "P38-B3",
+    "id": "W11",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://www.megbook.com.hk/mall/detail.jsp?proID=3161013",
+    "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+    "error": "BOOK_SOURCE_UNREADABLE"
+  },
+  {
+    "task": "P38-B4",
+    "id": "W10",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://www.xgll.com.cn/cityMini/site/content/9045320261030115347.html",
+    "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+    "error": "BOOK_SOURCE_UNREADABLE"
+  },
+  {
+    "task": "P38-B4",
+    "id": "W2",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://baike.baidu.com/item/%E5%8F%B6%E4%B9%8B%E9%9C%87%E9%A2%A4/64575429",
+    "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+    "error": "BOOK_SOURCE_UNAVAILABLE"
+  },
+  {
+    "task": "P38-B5",
+    "id": "W1",
+    "reason": "contrast",
+    "label": "uncertain",
+    "url": "https://www.rakuten.com.tw/shop/kobo/product/2adb3c4f-15c1-301b-9c2a-3cd607ca55ed/",
+    "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+    "error": "BOOK_SOURCE_TIMEOUT"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W1",
+    "reason": "shared",
+    "label": "uncertain",
+    "url": "https://www.toutiao.com/article/7374372373702738441",
+    "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+    "error": "BOOK_SOURCE_UNREADABLE"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W4",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://baike.baidu.com/tashuo/browse/content?id=d967b90342309e4e4a398268",
+    "receipt_sha256": "920b6ff1649a3654064bc2cbe207ff197abcbcdc823ab647393418749c88ccb7",
+    "correspondence": "match",
+    "chars": 1778,
+    "truncated": false,
+    "title_in_text": true,
+    "excerpt_overlap": 898,
+    "text_sha256": "f4ba88f898728e5a75280c9d23fe32c9f47d100fde95b44681ff762eefdbc423"
+  },
+  {
+    "task": "P38-B6",
+    "id": "W2",
+    "reason": "contrast",
+    "label": "no",
+    "url": "http://zuojiachubanshe.com/portal/tscb/tsk/webinfo/2019/06/1562218398701550.htm",
+    "receipt_sha256": "de95842a89bb2ebb73684dfbea0d01f1b8ba17bfe5d7e2d778b3738e713b672d",
+    "correspondence": "match",
+    "chars": 4144,
+    "truncated": false,
+    "title_in_text": true,
+    "excerpt_overlap": 905,
+    "text_sha256": "3cad83c81ebb783f6e0b87a8a6cff8fbde5dc4983368499295a3a2c83754af7e"
+  },
+  {
+    "task": "P38-B7",
+    "id": "W1",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://www.newton.com.tw/wiki/%E7%A6%AE%E6%8B%9C%E6%97%A5/61605278",
+    "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+    "error": "BOOK_SOURCE_TIMEOUT"
+  },
+  {
+    "task": "P38-B8",
+    "id": "W3",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://d.wanfangdata.com.cn/Periodical/sd-sx202003263",
+    "receipt_sha256": "fdb4690b936ee1d570cd1bdfe14099e09d5ec0a9cede58539617a2ce560d3cac",
+    "correspondence": "absent",
+    "chars": 618,
+    "truncated": false,
+    "title_in_text": false,
+    "excerpt_overlap": 10,
+    "text_sha256": "58eda353d4c1a59da526ec14aaad3f12aca9691e1544d4c93c5b10573fdf9042"
+  },
+  {
+    "task": "P38-B8",
+    "id": "W12",
+    "reason": "shared",
+    "label": "yes",
+    "url": "https://www.fx361.com/page/2017/1231/26027604.shtml",
+    "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+    "error": "BOOK_SOURCE_TIMEOUT"
+  },
+  {
+    "task": "P38-B8",
+    "id": "W6",
+    "reason": "contrast",
+    "label": "no",
+    "url": "https://www.chinawriter.com.cn/n1/2022/1118/c405057-32569482.html",
+    "receipt_sha256": "6941550570d6d41d754f3473fa8eb47201f4d63db7e7cb2cd4221ce9e9fd1cb0",
+    "correspondence": "match",
+    "chars": 30000,
+    "truncated": true,
+    "title_in_text": true,
+    "excerpt_overlap": 872,
+    "text_sha256": "bf7e9783e8d09c6c02da146df5aeca77f0df020bb8e99ad10b13fbe58834ec4c"
+  }
+]

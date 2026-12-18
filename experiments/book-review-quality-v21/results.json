@@ -1,0 +1,1685 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P22",
+  "unique_inputs": 84,
+  "summary": {
+    "batches": 7,
+    "sources": 84,
+    "returned": {
+      "yes": 51,
+      "no": 18,
+      "uncertain": 15
+    },
+    "P21": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P22": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [
+    {
+      "task": "P22-B6",
+      "stage": "capture",
+      "code": "NATIVE_CAPTURE_RECEIPT_MISSING"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P22-B1",
+      "capture_sha256": "a410eb81918b1dfdf8dc80ac6c8ebc081273f9d448cf72a5b80e1b9326264e7b",
+      "P21": {
+        "candidates": [
+          "W1",
+          "W4"
+        ],
+        "model": [
+          "W1",
+          "W4"
+        ],
+        "final": [
+          "W1",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P22": {
+        "candidates": [
+          "W1",
+          "W4"
+        ],
+        "model": [
+          "W1",
+          "W4"
+        ],
+        "final": [
+          "W1",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "9f557fbafebddcd9ff4d5fe6f30659cc8726ae387c243e4e1df7d3a7051c15be",
+          "title": "古典爱情故事:读屠格涅夫的《贵族之家》",
+          "url": "https://matters.town/a/fej7biipjg4j",
+          "P21": {
+            "eligible": true,
+            "selected": true
+          },
+          "P22": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "0501c9aae9ea890900e759d76fb7dfed618365523a9cb84a299db6f49c0ce613",
+          "title": "貴族之家(屠格涅夫創作的一部長篇小說)",
+          "url": "http://newton.com.tw/wiki/%E3%80%8A%E8%B2%B4%E6%97%8F%E4%B9%8B%E5%AE%B6%E3%80%8B/689420",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "5a7d64670b7efb9efb361bc1d9055473f72759a9c92995033694bd47689b7a78",
+          "title": "貴族之家",
+          "url": "https://twwiki.net/wiki/q2g0meexwqqr5w3.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "143de241df23dac1cb248e2c69a756c81b0db728e0d8b9aa364dba0be594ea64",
+          "title": "有一种美让人动容——读屠格涅夫的《贵族之家》有感",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=5822a6d1ba3b483c135acf16",
+          "P21": {
+            "eligible": true,
+            "selected": true
+          },
+          "P22": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "d75375b895b9642c0c87f1f7c73a3fa1252244711c56f414bcffb6e7d7335f07",
+          "title": "貴族之家(屠格涅夫創作的一部長篇小說)",
+          "url": "http://www.newton.com.tw/wiki/%E3%80%8A%E8%B2%B4%E6%97%8F%E4%B9%8B%E5%AE%B6%E3%80%8B/689420",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "2448b023bed923da7872fe5a6a1a648106e2c40c8c28e99bc2590ac37902a4d8",
+          "title": "屠格涅夫《贵族之家》:评断的能力",
+          "url": "https://www.chzlib.org.cn/inews/show/12203.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "61036fc640be8c7a1f4000cb58cc8752f254aab379c8649c4cb229738f2c1c44",
+          "title": "精緻優美的愛情小說讀屠格涅夫的《貴族之家》",
+          "url": "https://vocus.cc/article/60100933fd89780001327f57",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "69511252c12647dfc927ad1083d022013e1d44ee4585e746ad929efeafdd0002",
+          "title": "贵族之家",
+          "url": "https://baike.baidu.com/view/465421.htm",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "27c379f155fbf591995d9c0d70c5d7b99ee06da97feafd3d607f4c58b3de8aff",
+          "title": "小說精華: 貴族之家",
+          "url": "https://cchc-herald.org/categories/au/entry/au7791",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "3540000cf85b5636c7bb1e3eb89b61d55d3c8bd37e3c370247c214a2afaca13c",
+          "title": "貴族之家",
+          "url": "http://www.newton.com.tw/wiki/%E8%B2%B4%E6%97%8F%E4%B9%8B%E5%AE%B6",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "7a48ff061ffe6d38160dddc17f83219457dc2b1ce05430d7087c2c819ae91dc2",
+          "title": "《Дворянское гнездо (Dvoryanskoe gnezdo)》 - 免费有声读物",
+          "url": "https://audioaz.com/zh/audiobook/dvoryanskoegnezdo-by-ivan-turgenev",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "def5c23036fb8993adcffc31c3f867fbbb9dd6347dbb99d73dc91136cdccb0de",
+          "title": "The Tragedy of National History and Ways to Overcome it in Ivan Turgenev’s “A Ne",
+          "url": "https://journals.rcsi.science/1026-9479/article/view/281999/pt_BR",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P21": "selected",
+        "P22": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "屠格涅夫 贵族之家 书评 评析",
+        "Тургенев \"Дворянское гнездо\" критический разбор"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P22-B2",
+      "capture_sha256": "90d3cbf3cc697be215f6bd46e7912ebbdec01eec845d90637335c852300d279b",
+      "P21": {
+        "candidates": [
+          "W2",
+          "W5"
+        ],
+        "model": [
+          "W2",
+          "W5"
+        ],
+        "final": [
+          "W2",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P22": {
+        "candidates": [
+          "W2",
+          "W5"
+        ],
+        "model": [
+          "W2",
+          "W5"
+        ],
+        "final": [
+          "W2",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "7c5a47ed5270dba89312031008bb85f3cd49194a4ebb0081ee53cf1814fb7436",
+          "title": "Pride and Prejudice",
+          "url": "https://jasna.org/austen/works/pride-prejudice/",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "9b3cc80367af820054a4fe930dd1f141be9d6880cf880433ed709f58d904844e",
+          "title": "劝导(奥斯汀)",
+          "url": "https://zh-cn.litlovers.com/%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97/%E5%B0%8F%E8%AF%B4/%E5%A5%A5%E6%96%AF%E6%B1%80%E7%9A%84%E5%8A%9D%E8%AF%B4?showall=1",
+          "P21": {
+            "eligible": true,
+            "selected": true
+          },
+          "P22": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "0fc4d8fd17c1b23f39fd2fcea9b0c4a639e614d7a2ef4c6d4e443b3a3a3c07bc",
+          "title": "Jane Austen 勸導",
+          "url": "https://jessica0317.pixnet.net/blog/posts/7120846489",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "19bc085f1a094dcb8421160320b5cb0a6ae63cd35992dceb6c4ae2ac22548b47",
+          "title": "《劝导》读书个人心得体会范文",
+          "url": "https://m.5068.com/xinde/a201278.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c7cf6c6d7af01e739c56e4e682a8d52796f197969cd49f44cd028d062585113a",
+          "title": "《劝导》读后感 AI解读",
+          "url": "https://www.sina.cn/news/detail/5314350692962107.html",
+          "P21": {
+            "eligible": true,
+            "selected": true
+          },
+          "P22": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "f2861f74f73d9a3dc53721ef1356b332459fc99ad0067491d4b3a52a150950b7",
+          "title": "劝导",
+          "url": "https://www.dedao.cn/ebook/reviews?id=qPKdG1m9B8MaveyJdxRzNnKYlqgVZ3k21BWo5pL7E4m1r26kQjXDAPObGkYgJ4pN",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "ac578444170839067b46970d3d4ecf1bec114819b94dded5369060da4b66b979",
+          "title": "劝导 - Persuasion",
+          "url": "https://readingants.com/zh/books/persuasion.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "a687b19e588e72b38d6673a2ef39e0390d37f5a292f0bb75079cb293d2a4c677",
+          "title": "《劝导》读后感",
+          "url": "https://i.unistudy.top/reviewsController/detail/11066",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "f92481a6f2410aef008e2797fd102b207d9efd70256fe933d0299b59d316eb0d",
+          "title": "贵州省图书馆好书推荐《劝导》——简·奥斯丁",
+          "url": "https://movement.gzstv.com/news/detail/HYjLNq/",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "776b2919f93a8c0aad4fde602d23d268d3091503ab2f05af55d55179a111a02f",
+          "title": "劝导,读后感",
+          "url": "https://www.zybang.com/question/7fd6ca61a9c1b3326909a326cc6b6dfa.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "6459948bbf8858efde3561c5f551d700516843e239ca7dc1137e687e4a27e4df",
+          "title": "Persuasion by Jane Austen — Summary & Review",
+          "url": "https://stefanmotz.com/books/persuasion",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "93b551f618681a7a1fc7435bc1f92f65f4fc7c78cc10609c1c2341bc4b39bca8",
+          "title": "Persuasion Review",
+          "url": "https://utoread.com/reviews/persuasion-review",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P21": "selected",
+        "P22": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "简·奥斯汀《劝导》书评 读后感",
+        "Jane Austen Persuasion book review criticism",
+        "Persuasion Austen 学术 研究 论文 criticism narrative perspective Anne Elliot free indirect discourse",
+        "《劝导》 奥斯汀 书评 微信读书 豆瓣 短评 批评"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P22-B3",
+      "capture_sha256": "3d1c5f8a7c2ea2483e59c5d43d20094918213c524e4e248b2f7b9aafed3bf775",
+      "P21": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P22": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "beac484d0cdfbaafdd23ef1abef48a8e3ab634661cca9c3ef7c34395e9766af5",
+          "title": "海浪",
+          "url": "https://nlb.overdrive.com/media/10378438",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "216c22cd4a03fef6d53d15d616d8f076fa984179321feaed0bdfeac5e8534c8c",
+          "title": "花裏的麥香與月光",
+          "url": "https://big5.china.com.cn/gate/big5/read.china.com.cn/2025-11/03/content_43264879.htm",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "cca3fb89cab1a27cb262a3d81d58a79bd84dc591ba970dd2727f9122a4b96707",
+          "title": "弗吉尼亚·伍尔夫《海浪》:对抗那席卷而来的生命虚无感",
+          "url": "https://news.sina.com.cn/o/2026-10-30/doc-iniwywtv8244957.shtml",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "c557253358a1e6ad8af31a64137c81a807d7f20c32a2ffd0d90802fa1de421e4",
+          "title": "弗吉尼亚·伍尔夫《海浪》:对抗那席卷而来的生命虚无感",
+          "url": "https://www.bjnews.com.cn/detail/1793351167169875.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "637b16e1835b4fb3868cf0fb79bb13c9ed9a7ff5c70b8e0e40a355b41160fe51",
+          "title": "吳爾芙《海浪》小說導讀:唯有流動自由的記憶,可抵禦死亡的威脅",
+          "url": "https://www.thenewslens.com/article/250668?utm_campaign=friday&utm_medium=ref_link",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "c1116fa12de5e6b6a98accae244cef2b053aa7ae6fd1ec1cbc0a86178afc8e03",
+          "title": "【天天悦读】《海浪》:潮涨潮落看时间滴落",
+          "url": "https://www.peopleapp.com/rmharticle/30028318989",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "b2c7bcebdd769422adab218b247ca9789409872c5859e6f332cab5427e6d0073",
+          "title": "海浪 (弗吉尼亚·伍尔夫作品)",
+          "url": "https://www.wikiwand.com/zh-hk/articles/%E6%B5%B7%E6%B5%AA_(%E5%BC%97%E5%90%89%E5%B0%BC%E4%BA%9A%C2%B7%E4%BC%8D%E5%B0%94%E5%A4%AB%E4%BD%9C%E5%93%81)",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "94eda5ee6fbef57c89356baad3a4c160913e1b18df06fcf13eab7c822e886d60",
+          "title": "海浪",
+          "url": "https://www.book345.com/detail/9787532793006-%E6%B5%B7%E6%B5%AA",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "a63df1dfa78daa98be1a0a80291f05ccf4557e9cbf68619becd35f93df818740",
+          "title": "书荐丨《海浪》:伍尔夫创作力鼎盛时期的小说,以太阳和海浪的涨落与变迁对应生命的兴衰沉浮",
+          "url": "https://www.qlwb.com.cn/detail/21376371.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "2a7347f72596400c17a254912765a623c334a3ce36af7f14f554264422e0a80c",
+          "title": "谢雅卿她早已化作潮汐本身:弗吉尼亚·伍尔夫与《海浪》",
+          "url": "https://k.sina.com.cn/article_5044281310_12ca99fde02002le2k.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "9aa9d46139f1b9d6e8dcda4e8a5984d1d2a138b88ed17f606b84fc648197a1d6",
+          "title": "The Waves by Virginia Woolf",
+          "url": "https://lonesomereader.com/blog/2023/12/1/the-waves-by-virginia-woolf",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "134459135e60392b1c323e698bb4185510640b70ea6490a85536c653fb95913e",
+          "title": "The Waves",
+          "url": "https://www.editorsreads.com/books/the-waves",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P21": "no_candidates",
+        "P22": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "弗吉尼亚·吴尔夫《海浪》书评",
+        "Virginia Woolf The Waves 书评 评述",
+        "The Waves Virginia Woolf review New York Times Guardian 1931 critical reception",
+        "伍尔夫《海浪》书评 豆瓣 短评 导读"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P22-B4",
+      "capture_sha256": "7d02c2c0ae815c9d87acd13e2ad4866592e365b77b70c64e8fa18f07fd179245",
+      "P21": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P22": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "12a72de14849257e1657ed55a19e429ca98a1818b1d0aaea8f1a1b5f2e901635",
+          "title": "白牙(精)",
+          "url": "http://book.interlib.cn/sscr/1049/product/2186679.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "43365c576b884ec21e286051668edfa0e907b3a959e26d248a9ff2b1e8e24bc4",
+          "title": "传统,现实,记忆,虚构",
+          "url": "https://wyb.chinawriter.com.cn/content/202012/11/content57754.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "105d09969043bd0302cfb07679575ccbc394f4fb148f3cd969cd7da0b1e47cd1",
+          "title": "洁白的牙齿(史密斯)",
+          "url": "https://zh-cn.litlovers.com/%E9%98%85%E8%AF%BB%E6%8C%87%E5%8D%97/%E5%B0%8F%E8%AF%B4/%E7%99%BD%E7%89%99%E5%8F%B2%E5%AF%86%E6%96%AF?showall=1",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "08458694e65f6687d879309b07513121c6d84d76b8dfea4bee5a1f9194c89f68",
+          "title": "在城市的街角寻找归属感",
+          "url": "https://szb.ptxw.com/html/2026-01/28/content_141588_19258646.htm",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "ef994bdd1196fffc10e1be7b50bcf3ee2568a3f500b0a5cc7206b90dc9ca0f69",
+          "title": "白牙 — (英) 查蒂·史密斯著",
+          "url": "https://www.clcindex.com/book/view/49EEF04310CAA78C05A0A1546FF1B978/",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "347c59216246489c6e6d0e9c8c5356b8e28b3e05722fc36adfde8315b99f7f5a",
+          "title": "渴望充满理解的交流——读查蒂·史密斯《白牙》",
+          "url": "http://old.library.sh.cn/dzyd/spxc/list.asp?spid=3919",
+          "P21": {
+            "eligible": true,
+            "selected": true
+          },
+          "P22": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "2e17a911e3ae814112f315ff6f8a131ef517cae51b9a398a94ef0a424cfeefa2",
+          "title": "白牙 - White Teeth",
+          "url": "https://readingants.com/zh/books/white-teeth.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "bf69151215861c39eb8627e86987c453cce78b9300b14346100059f94e9073c5",
+          "title": "《白牙White Teeth》- - 敘事的閉環,以對仗與命運咬合",
+          "url": "https://matters.town/a/dq5j7k3q0mom",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "d0c1a8d4b263dd12acce37dfb6ff98fb3075a6d24b793e59a25169b938d89acd",
+          "title": "扎迪·史密斯:难以尽言的繁复之美",
+          "url": "https://ku.m.chinanews.com/wapapp/cns/null/zw/3984146.shtml?target=_self",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "38944bf2c7ee481c0d31d09202bb2127e594e04555fce694a7be9fc2c4ea4f9f",
+          "title": "白牙",
+          "url": "https://goodreads.com/book/show/37755156",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "404751300640d8acb44197356996734912f154e2bd42ff719829723d55f1cc53",
+          "title": "Zadie Smith – White Teeth",
+          "url": "https://petergreenwell.com/?p=431",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "b7621cb93715cd503e6b19993e401de379f0c8fe32ea7791117764d1c0a11600",
+          "title": "Who's English Now?",
+          "url": "https://www.enotes.com/topics/zadie-smith/criticism/criticism/mark-rozzo-review-date-7-may-2000",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P21": "selected",
+        "P22": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "查蒂·史密斯 白牙 书评",
+        "Chat Smith \"White Teeth\" review",
+        "White Teeth Zadie Smith scholarly analysis McMann \"British black box\" race science",
+        "詹姆斯·伍德 \"Human, All Too Inhuman\" 白牙 歇斯底里的现实主义 书评"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P22-B5",
+      "capture_sha256": "ff8f0e5f3b0318065d10df86832b6029b34d71acce67d1bf6f477d498659d85e",
+      "P21": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P22": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "0c890c6ab8a59492fa8e781b5ccfc2c41bb1d3c5295b7a5fb51f98a2707aa3f1",
+          "title": "心里错觉的谎言——读《嘉莉妹妹》与珍妮姑娘有感》",
+          "url": "https://wxy.ncnu.edu.cn/news-show-829.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "23a3e460b39971c52d74cc51f3ed202395ca3412d06b227e3fb910f75d0a59ae",
+          "title": "桂冠文學-嘉莉妹妹-德萊塞",
+          "url": "https://vocus.cc/post/692276dcfd8978000134e9bf",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "5c4f2fef7fad442288c5698d674354384f40e3a32aeb78fa5a56c436cd24151e",
+          "title": "直面生活和美,现实主义大师为何书写“美国梦”的悲剧",
+          "url": "https://tidenews.com.cn/news.html?id=2884355&source=qq",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "af95dc572bb0e636f912c542f6bea18f1fe5b7e027b5b25ed1b30ca7f6e09e89",
+          "title": "《嘉莉妹妹》与《珍妮姑娘》:欲望与剥夺之中的美国悲剧",
+          "url": "https://thepaper.cn/newsDetail_forward_25811807",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0e2545ca4050857bc338cf8a99fabda58f43e0a3d9c8885c12a66ed331a56725",
+          "title": "《嘉莉妹妹》的悲剧:戴着镣铐的鸟以及脱离牢笼的金丝雀",
+          "url": "https://www.toutiao.com/article/6810271375811412483/",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "bbaef7060118d6239c10bcbf4943d60a82cdfd43ab05cfeeaef46fae98a77632",
+          "title": "金钱与人性的较量,揭露黑暗的美国资本主义制度的一本书",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11266555",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "43758c8e5ff2746bfa973d998b9dffa23cad7c3e39bb4d0c257ec995ede3f081",
+          "title": "一部毁誉参半的世界名著,德莱塞《嘉莉妹妹》究竟是本怎样的书?",
+          "url": "https://www.toutiao.com/article/6776286957040304652/",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "2b5aca02fc376da00b619f81d6349a5247c374b881e96e0450fee8a5bdcc6970",
+          "title": "《嘉莉妹妹》与《珍妮姑娘》:欲望与剥夺之中的美国悲剧",
+          "url": "https://www.chinawriter.com.cn/n1/2023/1229/c404092-40149318.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "8e2d0b069807a8a7741fff9f08822338b585d5b75066cbc5d6650f80e0ed74ca",
+          "title": "嘉莉妹妹(译文精选)",
+          "url": "https://www.dedao.cn/ebook/reviews?id=jekM2z5Kexap9AKyJEz8DOYn6GNrV20KlEWdgbRXq1Qvlj7P5ZmoMkLB47y6ONAv",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "ffdaa06f8a44910f04225e9f564a4829d3a9b4de1fec236fc2c1b1ea86428952",
+          "title": "嘉莉妹妹",
+          "url": "https://www.tedala.teda.gov.cn/contents/199/3577.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "c85c6834ed6764eb0a68126b7f93a4ebf1ff507b6564f30a382d85e8288145e0",
+          "title": "女性主义翻译理论视角下《嘉莉妹妹》潘庆舲译本和徐菊译本的对比研究",
+          "url": "https://www.scholarmate.com/S/xSp3XZ",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "566a2b5e0e8f4e11ef9a9085a115db5a46934f0e584d5787cee6e289bc0faa30",
+          "title": "嘉莉妹妹 Sister Carrie",
+          "url": "https://iyc.unipus.cn/book/detail/3671",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P21": "no_candidates",
+        "P22": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "嘉莉妹妹 德莱塞 书评",
+        "西奥多·德莱塞 嘉莉妹妹 译本 导读 赏析",
+        "Sister Carrie Dreiser review criticism naturalism \"Sister Carrie\" reception banned",
+        "《嘉莉妹妹》 书评 豆瓣 短评 巴金 翻译家 曹靖华 序言"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P22-B7",
+      "capture_sha256": "e651cbb6e88b64185edfffd160134dc744a01004d26ba9c64269154a4e8d69ea",
+      "P21": {
+        "candidates": [
+          "W3",
+          "W9",
+          "W12"
+        ],
+        "model": [
+          "W3",
+          "W9",
+          "W12"
+        ],
+        "final": [
+          "W3",
+          "W9",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P22": {
+        "candidates": [
+          "W3",
+          "W9",
+          "W12"
+        ],
+        "model": [
+          "W3",
+          "W9",
+          "W12"
+        ],
+        "final": [
+          "W3",
+          "W9",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "6bf83eb600ecbcfe183af32ffadc26fa945e4dd2bc5826aad7066f895a82c925",
+          "title": "鲁迅的小说:《祝福》 ——冬至重读经典",
+          "url": "https://www.shlgbj.gov.cn/zt/blog/view.html?id=1817684",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "2f8c646a1c9c1978dc624497a5996ae5983cae1717895d2559df382ba99d5a01",
+          "title": "张莉:通往更高级的小说世界《小说风景》",
+          "url": "https://www.peopleapp.com/rmharticle/30027844802",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "536e1f0b26524d2b5d22c2e3f46003632f3156d5a49d55ac960726a810b05a31",
+          "title": "重读《祝福》:“第二次绝望”与鲁迅的文学行动",
+          "url": "https://www.chinawriter.com.cn/n1/2024/0821/c419384-40303040.html",
+          "P21": {
+            "eligible": true,
+            "selected": true
+          },
+          "P22": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "fc60c2cb1a7852d42ed458c8fef60efc0de72ce9137157a2ff7431948ec0ea8a",
+          "title": "名家讲经典文学经典新阐释——阎晶明解读鲁迅小说《祝福》",
+          "url": "https://share.app3.jyb.cn/news_d/a0b5c958a6cc6ca3ddf11bb50817f8a9",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "74c4c582d235429f9838e11286887059dbaefb44156ea959ee9bb682bf543d21",
+          "title": "论《祝福》思想的深刻性和艺术的独创性——鲁迅小说的分析和研究之一",
+          "url": "https://luxunlib.com/documents/21313",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "4b92f10d08289ac98378f7791e3b2cb49b617c6c328bb2f94f720bd4b3155414",
+          "title": "《小说评论》“张莉专栏:重读现代中国故事”所属专著获鲁迅文学奖",
+          "url": "https://www.sxzjw.org/index/news/show/id/14765.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "8ca0caadfbc5930242b88c81f40a86690dfc5aa3c7fe6b68fead2a8fa4fb4209",
+          "title": "艺品新春•一等奖鲁迅《祝福》中的反讽意味",
+          "url": "https://www.zgwypl.com/content/details106_49950.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "61cc24fbab38013d0a62e91e1933c57e8af87bd9298acffd1422d2cf0977bb91",
+          "title": "鲁迅《祝福》问世100年后,我们还能读出什么",
+          "url": "https://t.m.youth.cn/transfer/index/url/book.youth.cn/zx/202410/t20241017_15585760.htm",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "840a1ffe94e622c402ebe2dd2af61f997d010496ca6ef69ab7dd9929cff55e26",
+          "title": "重读《祝福》:“祥林嫂之问”与“鲁迅思想”的发生",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0517/c419384-32105277.html",
+          "P21": {
+            "eligible": true,
+            "selected": true
+          },
+          "P22": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "79743b97f15ca56158cacc042588f54ae2594b8c21f3b20ebeee5b0b4617cf52",
+          "title": "让我们的春节有“福”可“祝”",
+          "url": "https://tag.chinawriter.com.cn/member/bohewuyan/viewarchives_736045.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "6e796231be30bfba46ebafb04e29e5f880fbb9435a296a59fe24a387b16c3d3f",
+          "title": "“名家讲经典”活动走进高校 阎晶明解读鲁迅小说《祝福》",
+          "url": "https://bj.people.com.cn/n2/2024/1016/c82846-41009645.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "78b1866b51b66f3c14f636a2dacf1548d34e0be8b10800d375efb25f7b54df29",
+          "title": "重读《祝福》: “连自己也烧在这里面”",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0304/c419384-31616588.html",
+          "P21": {
+            "eligible": true,
+            "selected": true
+          },
+          "P22": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "outcomes": {
+        "P21": "selected",
+        "P22": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "鲁迅 祝福 小说 书评 研究",
+        "《祝福》鲁迅 赏析 评论 祥林嫂",
+        "《祝福》鲁迅研究 论文 知网 期刊 祥林嫂 原型 佛教",
+        "《祝福》许广平 教材 教学 名家 谈 祥林嫂 解读 论文"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P22-B8",
+      "capture_sha256": "84ff44e4b4700154a8158cdc364611b78c0d301c1043fed1e8b62f8fdb5cb1d5",
+      "P21": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P22": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "624a25f2f686d5b484d6a1670e98bd283dde8f4c10a94c72e9258eccba86d5e6",
+          "title": "巴金:为哥哥写作,不止《灭亡》",
+          "url": "https://image.chinawriter.com.cn/n1/2024/1114/c404063-40361259.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "4e00663264a89855d117fdad869fbee746fda5dfc9f743a2dc1288a8da132699",
+          "title": "灭亡",
+          "url": "https://baike.sogou.com/v8567648.htm",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "72f176188cdc5fc444d384569c68e47dca1331da6ee22e23b518ad623e9b0601",
+          "title": "巴金与俄罗斯的文学情结",
+          "url": "https://www.gmw.cn/01ds/2003-11/26/06-4D038512121D971048256DEA0008E811.htm",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "ab15a4942a4e26954dc9ce559a39d721d929e791815c0ef7119e2ddaa0a13bf8",
+          "title": "巴金投身“萨凡事件”(李树德)",
+          "url": "https://www.chinawriter.com.cn/wxpl/2013/2013-09-26/175713.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "97e7c146f45c778e804056fac074519de450cd4bea07d3fc211e001cc39b1f14",
+          "title": "阿记读书巴金的小说《灭亡》,是一场走向新生的救赎",
+          "url": "https://m.qlwb.com.cn/detail/23458848.html",
+          "P21": {
+            "eligible": true,
+            "selected": true
+          },
+          "P22": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "e216a547d7cea50ad788e09cebb48e27c797e9952562ff97618b5326a6ff3c9a",
+          "title": "理想的痛苦之旅——巴金《灭亡》",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1617280302&r=space/person/blog/view",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "fcf984a0e42e8d7b09c033687c9ddedf62b1cf0dc9c502ce758f4972ece1ae9f",
+          "title": "灭亡",
+          "url": "https://baike.baidu.com/item/%E7%81%AD%E4%BA%A1/9189386",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "dac98685b7db58729358fbb539c9c4d4ed96f5d54e5ae0d2e2d5903ac169a128",
+          "title": "灭亡",
+          "url": "https://baike.baidu.com/item/%E7%81%AD%E4%BA%A1/57479577",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "c288dcda60d6f74ce4b1197c69a04572ff32f74af3ba020b8c6894db11a9cff5",
+          "title": "巴金《灭亡》:最绝望的青春,依然藏着向光而生的勇气",
+          "url": "https://m.toutiao.com/article/7663322101150925331",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "bdc2442b4f81ee79cb144fe85a3b16c8263bedd5a4c8894bdcd29063c4f7aa37",
+          "title": "灭亡",
+          "url": "https://baike.com/wikiid/7226548310025404427",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "bd0ab29e11ac05008adc6b7a4314c6c00be6189c338d33cbf37ce13669b0d7a7",
+          "title": "灭亡",
+          "url": "https://baike.baidu.com/item/%E6%BB%85%E4%BA%A1/9189386",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "a04645f85109688e39f0fcf827fd36024c6b1e022a880d987f94b8500c066c55",
+          "title": "“我们有一天会做朋友”",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0519/c404064-32107291.html",
+          "P21": {
+            "eligible": false,
+            "selected": false
+          },
+          "P22": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P21": "selected",
+        "P22": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "巴金《灭亡》书评",
+        "巴金 灭亡 小说 评析 研究",
+        "《灭亡》 巴金 1932年 批评 \"无政府主义的狂热\" 评论文章",
+        "巴金 灭亡 论文 思想研究 杜大心 现代文学研究",
+        "巴金 灭亡 读后感 豆书评 豆瓣"
+      ],
+      "search_calls": 5
+    }
+  ]
+}

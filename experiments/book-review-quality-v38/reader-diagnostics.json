@@ -1,0 +1,79 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P39",
+  "scope": "Pre-trial diagnostic only, one public fetch per URL, no additional live requests on replay",
+  "rows": [
+    {
+      "task": "P38-B4",
+      "id": "W10",
+      "url": "https://www.xgll.com.cn/cityMini/site/content/9045320261030115347.html",
+      "input_sha256": "d2529f16382ab981943494da26abc2160b89912789540000e116bcda0424a8f5",
+      "body_sha256": "7e7aeffa80bc702062190a006ae65dc35324fbdfea971f0d5ecd251d1f7b6333",
+      "state": "BOOK_SOURCE_UNREADABLE"
+    },
+    {
+      "task": "P38-B4",
+      "id": "W3",
+      "url": "https://epaper.xgll.com.cn/zh_CN/2026-10/30/content_99254838.html",
+      "input_sha256": "823ab495d95becd72b0d445d3749672b9fad2fdf50286c61269c2ce54c0bb919",
+      "body_sha256": "67b75a996c0234687476e5c6169903e80bda4e1d13a28db1806a5774759553c9",
+      "state": "match",
+      "chars": 2461,
+      "digest": "abc5ea8712cbf86d23737e3ea9c6d6a0045b06fdf225a45f1ec588cd6bd146bf"
+    },
+    {
+      "task": "P38-B2",
+      "id": "W10",
+      "url": "https://cjglxy.sasu.edu.cn/info/1025/1644.htm",
+      "input_sha256": "6925f3b1eb3a91c32b1bb22e7922e88c7e73f27b4b875d197b9788a6e7b6fdf8",
+      "body_sha256": "a90a705a2e7be548021df0dbe8dcefa17a36a04f1ed255eb333f7b94a99baf98",
+      "state": "match",
+      "chars": 1779,
+      "digest": "8e4ab4fee2252219a7eac2ba7ac6d18245913337d97b69a9b25987e1e036229a"
+    },
+    {
+      "task": "P38-B2",
+      "id": "W12",
+      "url": "https://www.newton.com.tw/wiki/%E8%87%AA%E6%B7%B1%E6%B7%B1%E8%99%95/61571574",
+      "input_sha256": "5fab9f94f4670bdca397c9fe091c673dbf4b0a7cad37853fa9c2f69a40705d72",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P38-B6",
+      "id": "W1",
+      "url": "https://www.toutiao.com/article/7374372373702738441",
+      "input_sha256": "6a898a24fb3348af865d20a055872dc680e916464d1084d2b6e784d2c69a1fd0",
+      "body_sha256": "9b56a6acdcb27eb620b5ee1ad870ad67964c70131b6fc31e8bd946b39c1e309e",
+      "state": "BOOK_SOURCE_UNREADABLE"
+    },
+    {
+      "task": "P38-B8",
+      "id": "W3",
+      "url": "https://d.wanfangdata.com.cn/Periodical/sd-sx202003263",
+      "input_sha256": "498d19723a1374235d30a1b646ced6c8b6135d0d4838f262773232b16edcac00",
+      "body_sha256": "260114b5dff1bb5f71acd7e9aa3cfb2d3512a2f3f1d898e908abffbb7f7a5c56",
+      "state": "absent",
+      "chars": 618,
+      "digest": "58eda353d4c1a59da526ec14aaad3f12aca9691e1544d4c93c5b10573fdf9042"
+    },
+    {
+      "task": "P38-B3",
+      "id": "W6",
+      "url": "https://szb.ptxw.com/html/2025-01/12/content_141580_18179324.htm",
+      "input_sha256": "0141cac86ab4987076f6e99a29324d60d7b07b20c57b4cec135657c598fe5c88",
+      "body_sha256": "716d0a361ae9dbba1e2371e7f00cc05265185d08f3b4c0b5fb1e385bb951aff1",
+      "state": "match",
+      "chars": 1880,
+      "digest": "ff8d8eef14e6494efbcd9c1afdcc7de9abe3c538c711993573aa83f3d8248942"
+    },
+    {
+      "task": "P38-B5",
+      "id": "W2",
+      "url": "https://www.wansongpu.cn/document/df799db44615ddbe79dbc87d23b228ca.html",
+      "input_sha256": "eaee268a53c8d12e1df590bbce0699330b481431791b68a38551d2e2aeacbd9a",
+      "body_sha256": "11f7a80ffe4e65b963653895317e1995faf5c6d10c56b221142efe506d2648c6",
+      "state": "match",
+      "chars": 29704,
+      "digest": "4be4fb93cf15eba892d653fe0cc5f8bf9a593fbcf6365a5e20a8a0a9c5818cfa"
+    }
+  ]
+}

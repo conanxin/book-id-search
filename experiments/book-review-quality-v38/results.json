@@ -1,0 +1,2144 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P39",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 45,
+      "no": 24,
+      "uncertain": 27
+    },
+    "P38": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 2
+      },
+      "eligible": {
+        "yes": 12,
+        "no": 0,
+        "uncertain": 3
+      },
+      "requests": 6,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P39": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 2
+      },
+      "eligible": {
+        "yes": 12,
+        "no": 0,
+        "uncertain": 3
+      },
+      "requests": 6,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P39-B1",
+      "capture_sha256": "e46585bd9952bdc3121438dc489d3fd0386d2bc632010d2fca1c167fb6210fa9",
+      "P38": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "eac49234c52dfafafcde1190a5b96e9e538bcc833e00da46b5666781d558cec3",
+          "candidates": [
+            "W6"
+          ],
+          "model": [
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P39": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "eac49234c52dfafafcde1190a5b96e9e538bcc833e00da46b5666781d558cec3",
+          "candidates": [
+            "W6"
+          ],
+          "model": [
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "852021cdaf1c1b29a3cc52b1c58be7dd4b9f326fcca9a0e6834297a1a9e33074",
+          "title": "Svarte skjønnhet",
+          "url": "https://read.libraryofalexandria.com/nb/read/top3500-00188/1?with=zh-CN",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "9f78c9ed9852f36d200771510511841db55d6ce1cc5789ca01c09387a70f5018",
+          "title": "Black Beauty",
+          "url": "https://www.book345.com/detail/9780689842559-Black-Beauty",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "43034a785182765be60d7465ea88506c9454f24f7f8d12ec3815f5531113d585",
+          "title": "安娜·西韦尔与《黑骏马》",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2015-03/18/nw.D110000zhdsb_20150318_3-11.htm",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "729806230e2ac5162fe655ad4b61a7e68a2d932e9075285abd5c672fa63f351a",
+          "title": "Black Beauty",
+          "url": "https://read.libraryofalexandria.com/nl/read/top3500-00188/1?with=zh-CN",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "2671dd2d6f24d5829f8f611ceac6fafc3f449cfebb3bdf1a0fcd3e40a8f1d145",
+          "title": "讀黑駿馬有感1000字",
+          "url": "http://www.mingyanjiaju.org/qitafanwen/duhougan/3663013.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "f2be0b74023b7df7db2509de097a2dc95eafc84744a8918b254322d5d449d672",
+          "title": "读《黑骏马》有感",
+          "url": "https://m.diyifanwen.com/zuowen/sinianjiduhougan/2109055.html",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "89d50c8db64bc7ea11edf618eca660f275796552d885d7776753a7cc04df2ec5",
+          "title": "生活终将不会辜负你的善良和努力 ——读《黑骏马》有感",
+          "url": "http://www.219dm.com/index.php?ac=show&app=article&id=6474",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "16b3390d3aa95f5c6614e986e1729a2b79a2f35479de43cce63ca7d212a1b6e0",
+          "title": "[海外读书俱乐部] 【小某书评】《Black Beauty》By Anna Sewell——唯知善,才能向善",
+          "url": "https://m.paipai.fm/r7650900",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "67fcd6b94abec3b21d1bed2e5798107c685cd2ea03973b5ba6765166c719f135",
+          "title": "【小某书评】《Black Beauty》By Anna Sewell——唯知善,才能向善",
+          "url": "https://paipai.fm/r7650900",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "f5c5d869f701aa21d41c0cf7b09e0ae16fae4e8bdd7324734ad3ea32849926b7",
+          "title": "《黑骏马》:我是一匹马",
+          "url": "https://www.chinawriter.com.cn/bk/2012-12-24/66630.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "050ba091c1e89ebfba77d0b6822bfa56dba356426afc60c34d16a77a2ac29cc5",
+          "title": "黑骏马200字有感范文",
+          "url": "https://www.5068.com/guanhougan/c386174.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "fe28387bc483e5cfeb23f2800f9b414c2529a0df607d911c216c4c2e25d927de",
+          "title": "小学《黑骏马》的读后感",
+          "url": "https://m.diyifanwen.com/fanwen/xiaoxueshengduhougan/21650953.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P38": "selected",
+        "P39": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "黑骏马 安娜·休厄尔 书评",
+        "黑骏马 苏厄尔 读后感 小说 评论",
+        "Black Beauty Anna Sewell review criticism \"animal welfare\" study analysis",
+        "《黑骏马》 书评 评析 论文 主题 叙事 研究 西方文学"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P39-B2",
+      "capture_sha256": "679f47fea540b4e5c8f3d0931dc4a1d31a78eae5e4b48a87086a5aacab8a0153",
+      "P38": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W5",
+          "W8",
+          "W10"
+        ],
+        "model": [
+          "W1",
+          "W5",
+          "W8"
+        ],
+        "final": [
+          "W1",
+          "W5",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "3210085856a238d14df0f657ca695a32c7025a7024c08f50e889994cc57f5522",
+          "candidates": [
+            "W1",
+            "W3",
+            "W5",
+            "W8",
+            "W10"
+          ],
+          "model": [
+            "W1",
+            "W5",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P39": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W5",
+          "W8",
+          "W10"
+        ],
+        "model": [
+          "W1",
+          "W5",
+          "W8"
+        ],
+        "final": [
+          "W1",
+          "W5",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "3210085856a238d14df0f657ca695a32c7025a7024c08f50e889994cc57f5522",
+          "candidates": [
+            "W1",
+            "W3",
+            "W5",
+            "W8",
+            "W10"
+          ],
+          "model": [
+            "W1",
+            "W5",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "c4a97181a00421b00c905c93beee9014feb0e66d5f6fbf11964b40d3648021ea",
+          "title": "《简·爱》书评",
+          "url": "https://www.bjdclib.cn/shtt/dspd/sp/201703/t20170320_16429.html",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "ec713e5395dc7ce1346c6960042254dd4c09b3e303fd8d16b39802ecd7cdc3dd",
+          "title": "完美的瑕疵",
+          "url": "https://vip.chinawriter.com.cn/member/Deafwriter/viewarchives_93422.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "6c06742e5035ac6cf92da2b9c1933e1fe12606dad1a1fa0615f587b40492c4ac",
+          "title": "《简爱》读后感",
+          "url": "https://www.nnjn.gov.cn/zl/nnsjnqtsg/dzyd/dsxd/t4453421.html",
+          "P38": {
+            "eligible": true,
+            "selected": false
+          },
+          "P39": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "4d5cd8c379a4ded0b4830f2c5217bd3b7ca980e9f7348dcc3e4fa0e091834ad0",
+          "title": "爱与尊言的赞歌---评简爱",
+          "url": "https://vip.chinawriter.com.cn/member/weifeng168/viewarchives_673537.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "57fd2f7d7b33d9beb5c73ff45a83de9c76b6284a5380530c04a7dd993c89e8ab",
+          "title": "《简•爱》书评---",
+          "url": "https://szjggw.hangzhou.gov.cn/art/2012/11/13/art_811806_256023.html",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "4bbd4dd5d1c09c059dbc38d1fdb6219c95a56684b180f0c3d62bcdfe8402838c",
+          "title": "“美好少年”阅读计划 尊严与爱,方成简·爱 ——《简·爱》读后感",
+          "url": "https://share.app3.jyb.cn/news_d/eb5a7396a0f305d93a644ff32fb266e8",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "042ce82edd9d80687ef3562fae5a942f076b1f940d920945e2553af1e350cbc7",
+          "title": "尊严与爱,方成简·爱 ——《简·爱》读后感",
+          "url": "http://m.jyb.cn/rmtzcg/xwy/wzxw/202604/t20260427_2111472267_wap.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "fb0942d1ab9a3596414f7cd3d30e75647c3fd0ee319c0acd24a953084de6edc7",
+          "title": "章华文苑以爱之名,越过山川——读《简爱》有感",
+          "url": "https://news.hubeidaily.net/pc/c_4656531.html",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "cd5eb1966a943984cbdb1dc7d0ec4bfeab13e7a10784e3946a96ee2346fd2c12",
+          "title": "我们是平等的",
+          "url": "https://bjgy.bjcourt.gov.cn/article/detail/2003/02/id/818770.shtml",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "39503930426e6018eb96eaa101e7d4afc22d6ac1e748f668c80efbddeda0f943",
+          "title": "学生习作‖守自尊之心,赴纯粹人生 ——读《简·爱》有感",
+          "url": "https://news.hubeidaily.net/pc/c_5945742.html",
+          "P38": {
+            "eligible": true,
+            "selected": false
+          },
+          "P39": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "1f6de3ced8b6c7b55c3a80f1f0790bc160210a7e071fd7b95a36daf4b953174f",
+          "title": "Reading too much into a reading list",
+          "url": "https://www.chinadaily.com.cn/a/202609/17/WS6aabf1f0e4b06d4aa055ea4a.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "ed7c2554e7ff93552a755914455d4cd64ad61847ee87ee778e7030ff26509baf",
+          "title": "Jane Eyre",
+          "url": "https://www.buzzverdict.com/books/jane-eyre",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W3"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P38": "selected",
+        "P39": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《简·爱》书评 夏洛蒂·勃朗特 评论",
+        "Jane Eyre Charlotte Brontë review criticism"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P39-B3",
+      "capture_sha256": "f53c7d667369dafbd0399fc9d6a72bf12ff9498461cb852437ab93a640eb5114",
+      "P38": {
+        "candidates": [
+          "W10"
+        ],
+        "model": [
+          "W10"
+        ],
+        "final": [
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "d563b54d770670ee05b9ef5b49540ad3c2701b4ea39fba19827b39990658e7d8",
+          "candidates": [
+            "W10"
+          ],
+          "model": [
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P39": {
+        "candidates": [
+          "W10"
+        ],
+        "model": [
+          "W10"
+        ],
+        "final": [
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "d563b54d770670ee05b9ef5b49540ad3c2701b4ea39fba19827b39990658e7d8",
+          "candidates": [
+            "W10"
+          ],
+          "model": [
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "50e60c6066133a2f6f2b4fdd4b73667c197cb5ba4951308fa42995049aa01630",
+          "title": "【广乔学社•美文鉴赏】“共沐书香 阅见世界”主题读书月活动——《于热烈与荒芜间寻光》",
+          "url": "https://www.thepaper.cn/newsDetail_forward_30696192?ref=news.ricci.sg",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "30aa995c62f31d0f7a27e6a5375b7c50c29b7ca6c31bfee318eb106acdf28212",
+          "title": "黑塞:一个如同恩赐般从天而降的克林索尔的最后夏天",
+          "url": "https://ishare.ifeng.com/c/s/v0023p1ZD52Oiw1l--nUVZHy30kFIE2lQSE7P7xFg3Nzi77Y__",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "8aecc2019bf1c4292021c00d3985deebc5d9ed33a979a15f944edf01f1448bb9",
+          "title": "每个夏天 都值得成为 最后一个夏天",
+          "url": "https://www.lifeyk.com/html/2026-01/05/content_2587489.htm",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "47031e305618470dcad1bf33e009677a2d37c07500c20474142a0f5b1b49da74",
+          "title": "【世界读书日】四方台区人民检察院读书分享系列(二)",
+          "url": "https://syssft.hljjcy.gov.cn/jcwh/202604/t20260429_7708212.shtml",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "81840fcbad1fe1fd10bfb0508e0ba4c7e3c76d9f1d8a775def9e3da32b5e7827",
+          "title": "黑塞:一个如同恩赐般从天而降的克林索尔的最后夏天",
+          "url": "https://www.chinawriter.com.cn/n1/2025/0828/c404091-40551880.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "be146c5239cbbdcae539d31754a6bd1ac42cef6c00297ae4a9f006f2fdb07b2a",
+          "title": "好读丨最后的夏天,终于圆满——读《克林索尔的最后夏天》",
+          "url": "https://tzapp.taizhou.com.cn/webDetails/news?id=3615438&tenantId=64",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "ce7358b6470553424d5c098a203a5aad464db779b27e42f39030b5317e1e0d47",
+          "title": "黑塞:一个如同恩赐般从天而降的克林索尔的最后夏天",
+          "url": "https://thepaper.cn/newsDetail_forward_31471130",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "fa8fbe9328d4f932563a98f963a37c7ebc24d29d111fe6c16d8a45cba1d14ec7",
+          "title": "燃烧的夏天: 从画笔尖涌出的生命诗行",
+          "url": "https://epaper.gxbhxww.cn/bhrb/html/2025-08/16/content_7_162927.htm",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "482c0512ba1723da8a7923b51ced7b3d618725c4b7120ba79e4277dd890b7270",
+          "title": "以燃烧赴盛夏,以艺术向死生 —— 《克林索尔的最后夏天》读书分享",
+          "url": "https://www.cqaas.cn/agriculture/index/news_detail/id/1485.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "c501627b61361933f2f5fd3e643c94d063a82644902b043db5a68bb9e0bd1034",
+          "title": "【文韵】燃尽盛夏,向死而生——读《克林索尔的最后夏天》有感",
+          "url": "https://news.hubeidaily.net/pc/c_5909097.html",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "425c18324ca764e6075ef706d4243bab4b87af5c3b9ad59e848ae37ef75c334b",
+          "title": "夏尽有余温 山河终重逢",
+          "url": "https://hngc.powerchina.cn/col/col1969/art/2026/art_6e0c8fcae8ae4d5d9f75cb98dec47832.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "349029eb002976548d15d71e47883784bf33078936a5eb7c7c4f0db7008d7d56",
+          "title": "请热烈地活着",
+          "url": "http://paper.qntv.net/h5/html5/2026-06/07/content_52010_19600269.htm",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P38": "selected",
+        "P39": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "克林索尔的最后夏天 黑塞 书评",
+        "黑塞 《克林索尔的最后夏天》 读后感 评论",
+        "《克林索尔的最后夏天》 书评 果麦 易海舟 译本 评介",
+        "黑塞 Klingsors letzter Sommer 克林索尔 研究 论文 分析"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P39-B4",
+      "capture_sha256": "d5ef529f7090ac4417353344a051e21db7788d40620bc9704e6a79f28b79d0cd",
+      "P38": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P39": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "620dd765da150c1fa2df23f31cac3eca6f57cab9a32cd274802f37c111fc00ec",
+          "title": "生活的事实:毛姆短篇小说精选",
+          "url": "http://book.interlib.cn/sscr/1021/product/18580839.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "3bfd8a5e01ef7cf28be485b08b881bd22a2ac10866a97c5b5ef0cee8c96da9a8",
+          "title": "逃亡的结局:毛姆短篇小说精选",
+          "url": "https://www.bookmall.com.cn/shop/index.php?act=goods&op=index&goods_id=1280627",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "f59c90d2c21686d99ea9f3153f981dd9c7bdb9c1fbabd7f3d7ae806892a3ef4b",
+          "title": "｢好书推荐｣《毛姆短篇小说精选集》:生活的事实是什么",
+          "url": "https://www.peopleapp.com/rmharticle/30029825699",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "e0af6471fecd0f620e2ea49a638a956fad16dbf8f70161b66274217098980e6c",
+          "title": "毛姆短篇小说精选集",
+          "url": "https://pweb.d.ireader.com/index.php?ca=bookdetail.index&pca=bookdetail.index&bid=10876011",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "ff40a958365f8b109d7ff2789b215e19c61102946129dff56b78accf1331d027",
+          "title": "毛姆短篇小说精选",
+          "url": "https://www.book345.com/detail/9787538886832-%E6%AF%9B%E5%A7%86%E7%9F%AD%E7%AF%87%E5%B0%8F%E8%AF%B4%E7%B2%BE%E9%80%89",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "7e7b79690b172ba1788dce034b107a6238eb60307594dd38ffe25ba4607dab06",
+          "title": "《生活的事实:毛姆短篇小说精选》——詹森",
+          "url": "http://book.interlib.cn/sscr/1028/product/11343039.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "9b6110a377646b0ccbaa77ea99437394572afe6ef3cf5841eeacd36ea6d696ea",
+          "title": "【好书推荐】《毛姆短篇小说精选集》作者: (英)威廉·萨默塞特·毛姆",
+          "url": "https://www.toutiao.com/w/1659113977012235/?",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "148b4aba603635a05452cb38d175549aa961b696fd06ec12db2406095f928507",
+          "title": "《毛姆短篇小說選集》閱讀書評 入門毛姆文學的首選之書",
+          "url": "https://yourbookerl.com/?p=4523/",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "445161c6490c1cee0ddd2a031fea95028e00aba99a97247370053cd38e08af9c",
+          "title": "毛姆短篇小说选(I)",
+          "url": "https://comment.dangdang.com/comment/detail/1/24006859/328789103",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "b82f598e7ab2dd2ad4f0d2d25f1f84b7a032073f81637f51e307314ce22e3b78",
+          "title": "2026年读毛姆短篇小说精选,为何青年仍把这本梦想之书当作自我答案?",
+          "url": "https://bk.taobao.com/k/ertongshufayongpin_12682/ff6c86d497270c2419f3dc4753a265e9",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "68f00a2cfbffcb44421605d68f3e47bb3c8bc693f51163a82f08fdf8b24ed332",
+          "title": "毛姆短篇小说精选集",
+          "url": "https://www.dedao.cn/ebook/detail?id=ZykJDGjQ7AOLNa642rbP8dkEgemKDwdA2j0XoVRjpBxl95MJzqvYGynZ18MEl5Bo",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "c7228173ac8277e25458a7b158a3f9cc9fbc56855285ea8923a22fe70672ac93",
+          "title": "毛姆经典短篇集",
+          "url": "https://www.dedao.cn/ebook/detail?id=XOnaYG1qlM7amvGYerDZOy9JVnXL40Bo9k6WBkp1NKxoRdb86P2Q5AzgEj9vE5rD",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P38": "no_candidates",
+        "P39": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "毛姆短篇小说精选 书评",
+        "威廉·萨默塞特·毛姆 短篇小说集 评论 读后感",
+        "\"毛姆短篇小说精选\" 上海译文 冯亦代 陆谷孙 豆瓣 书评",
+        "毛姆 短篇小说 精选集 论文 研究 毛姆短篇叙事 研究"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P39-B5",
+      "capture_sha256": "2bbaa2c4f38c301717fcde095f8316de9c1b30f62f4fb4c36ae8b6e91511d711",
+      "P38": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "fae1f81ffd443cd2598c1e6a2ceeef7a5b1021292926745fff45ea2a66be5e2f",
+          "candidates": [
+            "W4"
+          ],
+          "model": [
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P39": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "fae1f81ffd443cd2598c1e6a2ceeef7a5b1021292926745fff45ea2a66be5e2f",
+          "candidates": [
+            "W4"
+          ],
+          "model": [
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "d91d8a5fc8c9373498a4803989d0128cfae29650274aec1ce1b07fb4a03b2091",
+          "title": "鲁迅的作品集",
+          "url": "https://baike.baidu.com/planet/issue?issueId=9994879",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "41fca087c5b8d67cc4afe94dc7704e4f6839c9175ad0ea2079de347b0dd75f0c",
+          "title": "集外集拾遗",
+          "url": "https://baike.baidu.com/item/%E3%80%8A%E9%9B%86%E5%A4%96%E9%9B%86%E6%8B%BE%E9%81%97%E3%80%8B/8701910",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "10d5e2c1ddcaa6e70e9e9a00685f74f362d1cac047c7279e993d04b3921fb668",
+          "title": "鲁迅《集外集拾遗》:文学战斗写手有多全能",
+          "url": "https://post.smzdm.com/p/ag54pdn3",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "6c1d31b2c8f445196aaa6d762b3b96d57fb4fc0aeafbe6bc653dce3e1368fd5e",
+          "title": "集外集拾遗",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/subject/34858967/",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "83adf56e05c416d50e44cf4d031537f6bc96fa1ed9cc5a250fc2c97ed4b6c9e1",
+          "title": "鲁迅集外集拾遗",
+          "url": "https://m.hongxiu.com/novelbaike/1pcbn19zs6pfy",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "9f1654f2ae2924079c8799c39bf83d1f5f35cf9bdf1c701582729afccb497487",
+          "title": "忆来唯把旧书谈:初读鲁迅(旧文AI新评)",
+          "url": "https://wap.sciencenet.cn/blog-220220-1530905.html?mobile=1",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "c36825c4164c7e5ada510ffe2939c5b065d20fa40b79473f97e0aad8b7119087",
+          "title": "魯迅雜文全集:《集外集拾遺補編》",
+          "url": "https://goodpublish.com.tw/?p=31674",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "f12a96541ad38ac6b4d540e4b5a9149ac687e6febc1ba39ffe08473a978b54f6",
+          "title": "推荐一本鲁迅杂文集",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11483963",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "b588f8f43dfe16ae03494c719c8f6393803ddd9df5f34ac2a9dae68c7f5b97c2",
+          "title": "科学网—忆来唯把旧书谈:初读鲁迅(旧文AI新评)",
+          "url": "https://bbs.sciencenet.cn/blog-3426423-1530905.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "bb7790917525086c2fd308824e35c2e64052cc0b7b1b5d09e6d81e91123b0320",
+          "title": "书名 鲁迅-集外集拾遗补编 作者 鲁迅 推荐理由 一种是希望着光明的将来,讴歌那簇新的复活,真如时雨灌在新苗上一般,可以兴起人无限清新的生意｡一种是絮絮叨叨叙述",
+          "url": "https://baike.baidu.com/planet/issue?issueId=6909904",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "7244b8b6c994f012e67e8ceae1323248f26874dd7c838258ed03936d37845423",
+          "title": "鲁迅集外文的收集整理及编辑断想——写在《鲁迅集外文全集》出版之际",
+          "url": "https://news.gmw.cn/2026-10/24/content_39063357.htm",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "c695adc7f1b3f5e288f36d3c55b7cca8c1e46c92303260c73231aaa6d122d3a4",
+          "title": "刘运峰:鲁迅集外文的收集整理及编辑断想——写在《鲁迅集外文全集》出版之际",
+          "url": "https://www.aisixiang.com/data/184613.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P38": "selected",
+        "P39": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "鲁迅 集外集拾遗 书评",
+        "\"集外集拾遗\" 研究 评论",
+        "豆瓣 集外集拾遗 短评 读后感",
+        "《集外集拾遗》 校勘 版本 研究 论文"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P39-B6",
+      "capture_sha256": "756b3b8cbfb0ad9eb4179a078f65c7e1b6cd544de1c97cbeb7a99d9a1a1573b6",
+      "P38": {
+        "candidates": [
+          "W7",
+          "W8",
+          "W10"
+        ],
+        "model": [
+          "W7",
+          "W10"
+        ],
+        "final": [
+          "W7",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "fc55e9f7ef26e47ac7c2d8282f901f6bb0c5028d758470b65e270d421e0cdee7",
+          "candidates": [
+            "W7",
+            "W8",
+            "W10"
+          ],
+          "model": [
+            "W7",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P39": {
+        "candidates": [
+          "W7",
+          "W8",
+          "W10"
+        ],
+        "model": [
+          "W7",
+          "W10"
+        ],
+        "final": [
+          "W7",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "fc55e9f7ef26e47ac7c2d8282f901f6bb0c5028d758470b65e270d421e0cdee7",
+          "candidates": [
+            "W7",
+            "W8",
+            "W10"
+          ],
+          "model": [
+            "W7",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "d7a33870aa0c26c8734cec0a20bb06424416e2a236f6e024cd65feb99d72a402",
+          "title": "#我的年度书单##好书推荐# 初读莫言的《欢乐》,一种难以言喻的压抑与震撼交织在心头｡这部作品宛如一幅冷峻的画卷,徐徐展开了那个特定时代下农村生活的百态图,让人",
+          "url": "https://post.m.smzdm.com/zz/p/a746v8g9/",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "fb5c71e3eedf3d0b582a9af7d256886dbb184c2db8dd3c465288e30faaceea0e",
+          "title": "数字经贸 “悦”读第一百一十六期",
+          "url": "https://mjx.hfu.edu.cn/2026/1029/c319a52395/page.htm",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "dcb26a0a05d742c67f3e3f488bec200641a6cdaacfdd9979ca92b83a05ebcc89",
+          "title": "欢乐",
+          "url": "https://www.bang.cn/article/143052.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "8390860efb857a86f213e8cc79959b4f0cb6022dbfe1efeba4a705e1c7120ba4",
+          "title": "欢乐",
+          "url": "https://www.book345.com/detail/9787533949235",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "abd0b158f1c8fcf4e863d3a586feb375fd7a79cea299636a9d44ef43b4ac7107",
+          "title": "《欢乐》读后感1000字",
+          "url": "http://www.hxsight.com/article-95-274005-0.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "240e05c3f82f32a65b12c36863a27968bbcbc332b3ab5fe39b596474098ad953",
+          "title": "《欢乐》:莫言,他的欢乐是什么,是告别了无法直视的黑暗",
+          "url": "https://feng.ifeng.com/c/7lelWTLK3fb",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "e81f9886626f513fedb06c1221f717ce51ea756f8414f3e1b6177237dfc82b14",
+          "title": "莫言《欢乐》读后感",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/review/15631188",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "95986576184a85c122a6598163ab43c2604e4b79b7d1f2e9afea7a722b0dc633",
+          "title": "莫言《欢乐》莫言用一把锋利的笔,剖开了底层少年永乐的生存困境",
+          "url": "https://m.ximalaya.com/sem/sound/908185437",
+          "P38": {
+            "eligible": true,
+            "selected": false
+          },
+          "P39": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "cfa711cee58852999993dd7c5becd34de96f4e78d4b397a11bb62fec5e489db9",
+          "title": "黑色的年月,残忍的高考",
+          "url": "https://yinheyuedu.com/article/detail/10739",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "059db18f2e62a0a9d36e3e141f17aba891f0ae4ee131ad26047686120b68d3db",
+          "title": "读后感:以“欢乐”之名,写农村的苦难——读莫言中篇《欢乐》",
+          "url": "https://www.toutiao.com/w/1863631895280708/",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "704b6f049bca0be05db486308323712944180999f98faca1c9a64cd1bca21a16",
+          "title": "莫 言",
+          "url": "http://www.gaomi.gov.cn/sq/gmgk/gmmr/201608/t20160826_4779714.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "3b3eb44687448930396174abdc0aa50f66e1c3862587600a6d5d36f7290b5391",
+          "title": "余华评莫言:谁是我们共同的母亲?",
+          "url": "https://www.chinawriter.com.cn/n1/2018/0524/c404030-30011455.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W6",
+        "W8"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P38": "selected",
+        "P39": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "莫言 《欢乐》 长篇小说 书评",
+        "莫言 欢乐 小说 批评 论文 意象",
+        "《欢乐》 莫言 人民文学 1987 资产阶级自由化 批判 王德威 莫言评传 学术",
+        "莫言中篇小说《欢乐》 论文 第二人称 意识流 齐文栋 母亲 解读",
+        "\"论莫言小说《欢乐》中的否定性意象\" 期刊 作者"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P39-B7",
+      "capture_sha256": "576ce3493a143b2f6f8e83b598b724b8d07e90a67201ff5f5d21264d6e617c2a",
+      "P38": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P39": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "33599a4795544656e2092f73735b18af8fa4c09acc992a1244cc01c045c2dbd6",
+          "title": "爱情问题我正在读的一本书",
+          "url": "https://thepaper.cn/newsDetail_forward_24917278",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "d31e9a1a3b1cef67d75d6b1b99e195deb1dba4d8ba8ea361d993d94283efec54",
+          "title": "史铁生《爱情问题》——爱与性最精辟的见解",
+          "url": "https://blog.zhixindaren.com/?p=97635",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "f64a5c9ac0a85efdb70d430934f4bd1c7ac2fe7e47c9437a032dabd5e9e2cd94",
+          "title": "史铁生:爱情问题性是爱的仪式",
+          "url": "https://www.northnews.cn/p/1454491",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "e9bfd2abdfe3cd823882dd7adfc977d808a9e07d88fbff0dad368ecd688527e2",
+          "title": "书香·航空 鼓舞我砥砺前行 读史铁生散文集《爱情问题》有感 2018-05-24",
+          "url": "https://ep.cannews.com.cn/index.php?c=PhonePaper&id=36143&m=showWen",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "05ba6d501ecb7c7082b2fbdcb54c0460162a193367825a76f049166ae4183536",
+          "title": "【名家之笔】史铁生:关于爱与性､孤独和爱情的观点悖论说",
+          "url": "https://www.thepaper.cn/newsDetail_forward_18532393",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "35d2679ae7ccc1a8e6ab33fd96166a822629d1b9670f3e0e29853c1b457922ba",
+          "title": "史铁生:理想主义者的爱情哲学——评史铁生《我的丁一之旅》",
+          "url": "http://www.cnpubg.com/book/2006/0127/12067.shtml",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "10df2f24e7ee4fb9e225889ddcb3bda11421b19e1f5bfc17938162adbc89525c",
+          "title": "语录铁生和诘问铁生",
+          "url": "https://zqb.cyol.com/html/2020-12/29/nw.D110000zgqnb_20201229_1-11.htm",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "d95bed200c502a9d7d730c0e9a2511a9eb173b567a40db130f622ec63d6e8262",
+          "title": "史铁生:爱情,就是友爱加性吸引?",
+          "url": "https://artsbj.cn/wenxue/309295.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "2a7db9a2b8a11b46860726651e66d7de19c22ba60989568ce930f89ee6e40fa0",
+          "title": "无奈的务虚——重读史铁生《务虚笔记》",
+          "url": "https://tag.chinawriter.com.cn/member/npwy/viewarchives_834470.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "878d6364af7e317e72e4ab97cb40ecf527d4ca4e27cc071895706bdfb25dc694",
+          "title": "一个人认真在爱的标志",
+          "url": "https://news.qq.com/rain/a/20240506A08WLI00",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "aebe21a241c2139ac91e74eed0286e3f01733ec623f70729b48c22f413a4196d",
+          "title": "【精选】《爱情问题》——史铁生",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--site---douban---com--wr--/widget/notes/91769/note/201216600",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "5f0842020ee9cc3dbc48982c8fc0b9f075db231daa495e2183bc32c98fd74afe",
+          "title": "爱情问题读后感",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11880152",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P38": "no_candidates",
+        "P39": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "史铁生 爱情问题 书评",
+        "《爱情问题》史铁生 评论 随笔集 读后感",
+        "史铁生 爱情问题 豆瓣 读书 短评 评分",
+        "\"爱情问题\" 史铁生 论文 研究 探微 思想 随笔集 论文集"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P39-B8",
+      "capture_sha256": "c2dfc4895af5d296679f9b98670540faef9c948c8d57ff41a35439b07fcd9a1b",
+      "P38": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W7",
+          "W11"
+        ],
+        "model": [
+          "W7",
+          "W6",
+          "W3"
+        ],
+        "final": [
+          "W7",
+          "W6",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "34daa0402815bc0f91ccc237525e413412702eb216b3520fc260b5ba966ab6ee",
+          "candidates": [
+            "W3",
+            "W6",
+            "W7",
+            "W11"
+          ],
+          "model": [
+            "W7",
+            "W6",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P39": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W7",
+          "W11"
+        ],
+        "model": [
+          "W7",
+          "W6",
+          "W3"
+        ],
+        "final": [
+          "W7",
+          "W6",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "34daa0402815bc0f91ccc237525e413412702eb216b3520fc260b5ba966ab6ee",
+          "candidates": [
+            "W3",
+            "W6",
+            "W7",
+            "W11"
+          ],
+          "model": [
+            "W7",
+            "W6",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "e8ad832e038c8b54fc6430b3629ac082f29ae7cad0840d0800cf54e097d671bd",
+          "title": "温情是穿透苦难的力量",
+          "url": "https://hbrb.hebnews.cn/pc/paper/c/202004/10/content_32653.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "ae113e049675aee3156619f7e6c606ba77f334635ec49ef58e87e422443f94fd",
+          "title": "灾难深处的纯净活力",
+          "url": "http://pc.cmrnn.com.cn/shtml/zggsb/20161012/89078.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "e433b039971957ca407e62436af1b0c813c5d5d2f9e6eb3a314dbff8ec750c09",
+          "title": "面对灾难,作家何为?新冠疫情下读《白雪乌鸦》",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0317/c404030-31635649.html",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "0af75f80fd5c3ab90fc7c3f61fa8753c52ac41d264de480ae7ea21b96188733b",
+          "title": "迟子建:白雪与乌鸦,微光与生机",
+          "url": "https://www.toutiao.com/article/6851421685829403144/",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "8585f10d91978771e1d6fc58755f57a302f78548ad73b904a52a864bcaf08181",
+          "title": "“流民图”与“安魂曲”——当代文学灾难书写的两种向度",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0525/c404030-32112377.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "b68bfeb60a1b03c6b5b1baeed311ac6368490de4e5f01be3d077755c94ffb16d",
+          "title": "《白雪乌鸦》与生死传奇",
+          "url": "https://m.gmw.cn/baijia/2020-03/10/33635368.html",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "f730692bc84c0c6b0f3c99a14cd390584ec0bcf436f4c492a07cbfe6bd69dddd",
+          "title": "抚慰伤痛的修辞艺术——读迟子建《白雪乌鸦》",
+          "url": "https://m.gmw.cn/baijia/2020-04/04/33714147.html",
+          "P38": {
+            "eligible": true,
+            "selected": true
+          },
+          "P39": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "bb8be35907474afd93e09b22e055a9f86acf0e6a4278a693cfe5b72fb3ea6fcb",
+          "title": "《白雪乌鸦》:灾难下的真实人生",
+          "url": "https://wenyi.gmw.cn/2020-03/19/content_33664956.htm",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "c420f286d1e2890a12a60ad553576e41f33d37187eb9b4e7e5fc1b701b36097b",
+          "title": "迟子建《白雪乌鸦》:抚慰伤痛的修辞艺术",
+          "url": "https://www.chinawriter.com.cn/GB/n1/2020/0404/c404030-31661636.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "d4e23d52e75cced38e35dcece40a00d9c21e744b785bf1474948eaca39ff633b",
+          "title": "温情是穿透灾难的力量",
+          "url": "https://wyb.chinawriter.com.cn/Pad/content/201010/25/content28228.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "026af9c419bc7b13af9012b0b1db7b104f019d2673f15a5703ec6682b9c05f34",
+          "title": "读《白雪乌鸦》有感:疫情之下,似曾相识的悲伤,提醒我们什么?",
+          "url": "https://www.toutiao.com/article/6820023602864194052/",
+          "P38": {
+            "eligible": true,
+            "selected": false
+          },
+          "P39": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "251c25c879278e6bc62b45b8d861bfc3febb149ca540c116198db41ec71de147",
+          "title": "粗读迟子建《白雪乌鸦》",
+          "url": "https://blog.sina.com.cn/s/blog_46e06be30100oluf.html",
+          "P38": {
+            "eligible": false,
+            "selected": false
+          },
+          "P39": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W11"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P38": "selected",
+        "P39": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "白雪鸦 迟子建 书评",
+        "迟子建《白雪鸦》读后感 评论",
+        "《白雪乌鸦》 迟子建 文学评论 论文 当代小说 研究",
+        "迟子建 白雪乌鸦 主题 意象 修辞 论文 硕士论文"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

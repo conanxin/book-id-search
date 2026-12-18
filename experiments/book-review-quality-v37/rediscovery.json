@@ -1,0 +1,265 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P38",
+  "rows": [
+    {
+      "task": "P37-B1",
+      "prior": "e4dcb46cfa45b96b2f4c12236f47ad8545b2541a4a0164faa0641618b6b9865e",
+      "prior_status": "ok",
+      "prior_request": "af00b747e638f47d3a3e57dbbd34c5abddd48a592d58620a6b9f8d6c9b7375f0",
+      "model_inputs": [],
+      "pages": [],
+      "request": "afd6a74e5aac719957d0028185829ec3e0302c600f0fa60a20db4d3442a28f09",
+      "status": "ok",
+      "queries": [
+        "马克·吐温短篇小说选 书评",
+        "马克·吐温短篇小说选 读后感 点评",
+        "\"马克·吐温短篇小说选\" 得到 电子书 目录 22篇",
+        "马克·吐温短篇小说选 豆瓣 短篇小说 评价"
+      ],
+      "source": "insufficient_sources",
+      "selected": [],
+      "different_selections": [
+        "W2",
+        "W3",
+        "W5",
+        "W6",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "cards": [
+        {
+          "id": "W1",
+          "url": "https://www.dedao.cn/eBook/OAdXprx6N41dm9BQkayr8z7OqLGoE3lZZz0YMlVAnxRZXK2Dg5pbevPJjjnQv2eb",
+          "input_sha256": "492d9bb46376407dd5d646e70951cc267e170af8759ead5722c089d71779b0ac"
+        },
+        {
+          "id": "W2",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11248340",
+          "input_sha256": "a82eeb8e0d064a44b9e745d725416db5107f94fe3628b7e0c5e5e047069febda"
+        },
+        {
+          "id": "W3",
+          "url": "https://lit.ebook.hyread.com.tw/bookDetail.jsp?id=39444&webpacLang=en_US",
+          "input_sha256": "97114f5e7057ee17573f7ed286a2e2fc8556caf0c995ecce0324641873fd7049"
+        },
+        {
+          "id": "W4",
+          "url": "https://www.hxxez.com/big5/xiaoshuo_974445",
+          "input_sha256": "b138a166385d2ae2b6a8d55df97718b065984b5bb681a09d39879cda0ec5aedf"
+        },
+        {
+          "id": "W5",
+          "url": "https://www.dedao.cn/ebook/detail?id=xGM6Evn5byxq2PnXBz71AjZaol6R8WJDmPwOKpGkd4gmMLEJrYNQe9VvD8P4jLkK",
+          "input_sha256": "325b073adfee2b6eddeec2ed4ab7c15830ea3374ba166bf3217efe3b7b528588"
+        },
+        {
+          "id": "W6",
+          "url": "https://www.book345.com/detail/9787020071074-%E9%A9%AC%E5%85%8B-%E5%90%90%E6%B8%A9%E4%B8%AD%E7%9F%AD%E7%AF%87%E5%B0%8F%E8%AF%B4%E9%80%89",
+          "input_sha256": "13c42a95a9610b293eb1e7bec0e7625ffab636b9a2a8779c500639de1626aa38"
+        },
+        {
+          "id": "W7",
+          "url": "https://eportfolio.tku.edu.tw/index_detail_share.cshtml?id=0B6D3FEA8B52E392",
+          "input_sha256": "377dec668e4d4a71757c634020afb635e4098fa73d1ebe370df02aea6bea013a"
+        },
+        {
+          "id": "W8",
+          "url": "https://www.zeelive.com.tw/duhougan/143651.html",
+          "input_sha256": "c5d6e5aa2e296589d41532fac6c3ff907361f8e92abd399ed274461875a32384"
+        },
+        {
+          "id": "W9",
+          "url": "https://www.163.com/dy/article/FFBG8UIF05439QO0.html",
+          "input_sha256": "25bdc2caff31a53c2afe6909f74e07de63e66f2f9624163b05f6b779fada6ab6"
+        },
+        {
+          "id": "W10",
+          "url": "https://www.hxxez.com/big5/xiaoshuo_370173",
+          "input_sha256": "ac3a2c8821b1a4820cf72935452a7268a2a9ce83e1b9ee77b3c2bcb112947ecf"
+        },
+        {
+          "id": "W11",
+          "url": "http://www.mingyanjiaju.org/qitafanwen/duhougan/8549915.html",
+          "input_sha256": "3bf9570bf963c7021c77fa1488122f9ab61d111e20cbf674119349fb66f7e380"
+        },
+        {
+          "id": "W12",
+          "url": "https://www.hxxez.com/big5/xiaoshuo_429020",
+          "input_sha256": "14e23237748c16efe3b18c6b2137de97dc07ca59016ed910db38e873ec649fd1"
+        }
+      ],
+      "searches": 1,
+      "selectors": 0,
+      "digest": "3a6ae1fd1102ac357ed4c6b8104edb1b5c4f470d81668a0a42d7c8c020d2fe49"
+    },
+    {
+      "task": "P37-B2",
+      "prior": "e42aa5d6c8d3541a3005eb531f87864f3be6badcf5a22147a49f1ef6543d2e8d",
+      "prior_status": 400,
+      "prior_request": "4b55953af62116dcc3acff4c476e7df14c313ecae0c384ed6a6329b4afc5f1d1",
+      "model_inputs": [],
+      "pages": [],
+      "request": "ee0f5bde8ab2938c43e2314ea5711e154d23c2eb895fdff71cc61b8755e13087",
+      "status": "ok",
+      "queries": [
+        "王尔德童话全集 书评",
+        "王尔德童话全集 读后感 评测",
+        "王尔德 童话 研究 唯美主义 论文 童话集 评论",
+        "奥斯卡·王尔德 童话全集 书评 douban 短评 快乐王子 石榴屋"
+      ],
+      "source": "insufficient_sources",
+      "selected": [],
+      "different_selections": [],
+      "cards": [
+        {
+          "id": "W1",
+          "url": "https://weread.qq.com/web/search/books?author=%E5%A5%A5%E6%96%AF%E5%8D%A1%C2%B7%E7%8E%8B%E5%B0%94%E5%BE%B7&ii=82d321a0811e3fef8g016e65",
+          "input_sha256": "601ea1924d5f15e5343a407201308b7b9e48dca18f1256d1324b679d363416a3"
+        },
+        {
+          "id": "W2",
+          "url": "http://taichunggov.ebook.hyread.com.tw/bookDetail.jsp?id=426908&webpacLang=ja_JP",
+          "input_sha256": "5cfe065b093e3c08524646d443e8a277bf3f03957f1f4841763790e63499af61"
+        },
+        {
+          "id": "W3",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11217517",
+          "input_sha256": "092976cbaf6dc7120f52f5a02e2e2cd2a2eedc9735a7768db29d4bdf0ee4abbd"
+        },
+        {
+          "id": "W4",
+          "url": "https://children.moc.gov.tw/book/217105",
+          "input_sha256": "04909bb892f82e6d9afd14b383f887dd8615039945bd685e63090a5c1434e47c"
+        },
+        {
+          "id": "W5",
+          "url": "https://www.book345.com/detail/9787515909332-%E5%A4%9C%E8%8E%BA%E4%B8%8E%E7%8E%AB%E7%91%B0",
+          "input_sha256": "6a2614576492612613bf823b23d77fa392404197597858ef2d37254b248d8dea"
+        },
+        {
+          "id": "W6",
+          "url": "https://m.binzhouw.com/detail/151749",
+          "input_sha256": "ccaeefc58d6032472035cdf9d5ee1a380cc276c994cebfb53d4a2a16879a0a9f"
+        },
+        {
+          "id": "W7",
+          "url": "https://www.book345.com/detail/9787544788588-%E5%A4%9C%E8%8E%BA%E4%B8%8E%E7%8E%AB%E7%91%B0-%E7%8E%8B%E5%B0%94%E5%BE%B7%E7%AB%A5%E8%AF%9D%E5%85%A8%E9%9B%86",
+          "input_sha256": "9492e9d9e12d5079ba4234a8628033b8f4dfbd304e8a888a39466bbf87912bc6"
+        },
+        {
+          "id": "W8",
+          "url": "https://yd.qq.com/web/search/books?author=%E7%8E%8B%E5%B0%94%E5%BE%B7&ii=c2732010811e343aeg018f8a",
+          "input_sha256": "ed4ffd4f2379ba52a341cea5c441aa5989b3581ee096606725e166edd8324bbb"
+        },
+        {
+          "id": "W9",
+          "url": "https://m.toutiao.com/article/7666457471753437711",
+          "input_sha256": "b7c300a8b9ef2b5dd8f93a91164596bfff444d8fcb25ab6267168003e4fb6ae9"
+        },
+        {
+          "id": "W10",
+          "url": "https://www.ptt.cc/bbs/book/M.1175120157.A.700.html",
+          "input_sha256": "b700b258599bc000146e9a220e887465cea2a4bbbceda81b02f5c0f174d8bac3"
+        },
+        {
+          "id": "W11",
+          "url": "https://m.diyifanwen.com/fanwen/xiaoxueshengduhougan/19331327.html",
+          "input_sha256": "8a752e8158c4347a4149309572580d92f18c0c3c3c86c0c12cf98961272c8af0"
+        },
+        {
+          "id": "W12",
+          "url": "https://www.yuwenmi.com/duhougan/954834.html",
+          "input_sha256": "c254bbfd2778d51527761c8df4df79a96a843434ced01ca4da86c1371ae2c11d"
+        }
+      ],
+      "searches": 1,
+      "selectors": 0,
+      "digest": "d3d3b47a5c298b788fc5d74ae7c78e238f3580e531ccb7d9701c0317238f2256"
+    },
+    {
+      "task": "P37-B4",
+      "prior": "6c7ae79360d3a55c796b5151c16d352499fb8791d607f601118cd23d69de6ffa",
+      "prior_status": "ok",
+      "prior_request": "bb9a94867304c81055633bd471df5b2cb10e8be95eb460b98fbc8e2bdc2c8346",
+      "model_inputs": [],
+      "pages": [],
+      "request": "87772bbdcb0047260c27b52c1a051290393c5779425d396f2690f3a090cc2167",
+      "status": "ok",
+      "queries": [
+        "毛姆 寻欢作乐 书评",
+        "毛姆《寻欢作乐》读后感 小说评论",
+        "\"Cakes and Ale\" Maugham critical reception review \"structure\" novel commentary",
+        "毛姆 寻欢作乐 论文 研究 叙事 毛姆 小说研究 中国作家网"
+      ],
+      "source": "insufficient_sources",
+      "selected": [],
+      "different_selections": [],
+      "cards": [
+        {
+          "id": "W1",
+          "url": "https://tidenews.com.cn/short_news.html?id=69a19a5d34ca0b0001ab9edc",
+          "input_sha256": "e84a2dd951fb5f62fe1e018c5caf2e40f9d90d8251692de0c64316ce44531306"
+        },
+        {
+          "id": "W2",
+          "url": "https://wap.zhengguannews.cn/html/zgh/373576.html",
+          "input_sha256": "c6c6896b534d875b6021bff9e030fd3927b79688bfff87af86a5bb7a50217d63"
+        },
+        {
+          "id": "W3",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0525/c404092-31722878.html",
+          "input_sha256": "dde78f1f0742e436da9c9ad2183ecc19a2ec6781099c0cb0426a33286f3a8905"
+        },
+        {
+          "id": "W4",
+          "url": "https://ksml.airitibooks.com/Publication/Details?publicationID=P20240108310",
+          "input_sha256": "5013ba3d8bfa4ebb18d509ffa4fd0a06d47339e69664995e342b8afde97ee759"
+        },
+        {
+          "id": "W5",
+          "url": "https://m.toutiao.com/article/7604715743829033526",
+          "input_sha256": "98e62e7ad5e332cea5d2ebd9bf166ec2a531f8759fa32e70d69492783294b108"
+        },
+        {
+          "id": "W6",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11498629",
+          "input_sha256": "a14bbc8b2f5a8983726ae59838e66b0b9293d5c3b979b6eb3be0e597bd492708"
+        },
+        {
+          "id": "W7",
+          "url": "https://duozhuayu.com/books/72465130817847520",
+          "input_sha256": "225d74db36e856b696b7925c9a36fd3150ae33cb88574a2ab6e5cf57012a9ef9"
+        },
+        {
+          "id": "W8",
+          "url": "https://zdushi.com/news/show_4148260.html",
+          "input_sha256": "c754beb114be6ebcc09ecfe6430062ea5dbf4c62b09d12feaafb8665dde38e83"
+        },
+        {
+          "id": "W9",
+          "url": "https://www.book345.com/detail/9787538760170-%E5%AF%BB%E6%AC%A2%E4%BD%9C%E4%B9%90",
+          "input_sha256": "d99472f9e6b98c4ebf3e82a21dc25022d3e58a82a8519dc46dca9d353a3ef84f"
+        },
+        {
+          "id": "W10",
+          "url": "https://www.book345.com/detail/9787222198081-%E5%AF%BB%E6%AC%A2%E4%BD%9C%E4%B9%90",
+          "input_sha256": "969ab96ffa69c44911503c4857d33a0ac35a206691fc553d4c13a2a197b17603"
+        },
+        {
+          "id": "W11",
+          "url": "https://meiqhouse.pixnet.net/blog/posts/15341262713",
+          "input_sha256": "807d5b801154f43c47ee0ad510a30ca08fb01121eb3fbb5c43b8b387bcd0c14f"
+        },
+        {
+          "id": "W12",
+          "url": "https://edu.sina.com.cn/zl/edu/2015-01-08/15042326.shtml",
+          "input_sha256": "09e05d47c1d0d8725706f8f90656450a0911de20c5b812bd7a9bc614248b83da"
+        }
+      ],
+      "searches": 1,
+      "selectors": 0,
+      "digest": "aeabaf180af33c03e0edafea64676b9ac54eccbc68b3dcfbacefcf53a9552ee2"
+    }
+  ]
+}

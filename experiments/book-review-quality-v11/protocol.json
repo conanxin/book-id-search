@@ -1,0 +1,278 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P12",
+  "parent_commit": "ebf3cc524449c56016b1dcea3df42f148edda253",
+  "scope": "direct_book_review",
+  "question": "查找直接评论这本书的书评或研究，并提供可核对的网页来源。",
+  "budgets": {
+    "search_requests": 6,
+    "selection_requests_max": 16,
+    "page_read_attempts_max": 22,
+    "automatic_retries": 0
+  },
+  "selection": "First of up to 20 exact results per ordered query with an 8_12 numeric ID. First responsibility segment must end in 著, excluding 等著/编著/改著/译著/述著/绘著/校著/注著. First three groups require a country-tagged dotted translated name, last three a 2–4 Han name. No substitutions by search or selection outcome.",
+  "comparison": "One real search per title. Alternate selector order. Reuse identical selector messages. Replay all 460 historical positions against archived answers, marking newly nonempty batches without answers separately. Positions are not unique articles.",
+  "rubric": {
+    "yes": "Visible independent analysis or evaluation focused on this work, including a distinct substantial section of a comparative essay.",
+    "no": "Other work, copied description, shopping/catalog/ratings collection, interview, list or course recommendation without distinct independent criticism.",
+    "uncertain": "Insufficient text, uncertain focus, mixed evidence or page type not resolved. Exclude from confusion matrices and retain for review. Mixed compilations of multiple reader essays count as uncertain. Explicit shopping, catalog and rating panels count as no."
+  },
+  "labels": "Developer-assistant annotation of catalog/title/excerpt without viewing model or gate outputs. Frozen labels. Not independently verified. Label the pooled, shuffled visible title/excerpt pairs once per exact SHA-256. Source and article counts differ. Use the catalog author as well as the title. Exclude a different book with the same title. No page reads.",
+  "screen": "Provisional selected yes must increase overall with no decrease by title, no total increase in selected negatives or uncertain and no incomplete arms. Report historical losses, negative challenges and page disagreements separately. No tuning on fresh outcomes, no release inference.",
+  "groups": [
+    [
+      "远大前程",
+      "双城记",
+      "雾都孤儿",
+      "大卫·科波菲尔",
+      "艰难时世"
+    ],
+    [
+      "悲惨世界",
+      "巴黎圣母院",
+      "九三年",
+      "基督山伯爵",
+      "茶花女"
+    ],
+    [
+      "战争与和平",
+      "复活",
+      "安娜·卡列尼娜",
+      "罪与罚",
+      "卡拉马佐夫兄弟",
+      "少年维特的烦恼"
+    ],
+    [
+      "子夜",
+      "家",
+      "四世同堂",
+      "京华烟云"
+    ],
+    [
+      "平凡的世界",
+      "人生",
+      "尘埃落定",
+      "长恨歌"
+    ],
+    [
+      "许三观卖血记",
+      "丰乳肥臀",
+      "蛙",
+      "檀香刑",
+      "生死疲劳",
+      "兄弟"
+    ]
+  ],
+  "attempts": [
+    {
+      "query": "远大前程",
+      "count": 20,
+      "position": 2
+    },
+    {
+      "query": "悲惨世界",
+      "count": 20,
+      "position": 2
+    },
+    {
+      "query": "战争与和平",
+      "count": 20,
+      "position": 1
+    },
+    {
+      "query": "子夜",
+      "count": 20,
+      "position": 1
+    },
+    {
+      "query": "平凡的世界",
+      "count": 20,
+      "position": 1
+    },
+    {
+      "query": "许三观卖血记",
+      "count": 20,
+      "position": 1
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P12-B1",
+      "query": "远大前程",
+      "book_id": "13031553_000006933953",
+      "expected_catalog": {
+        "id": "13031553_000006933953",
+        "title": "远大前程",
+        "author": "（英）查尔斯·狄更斯原著；王蓓编译",
+        "publisher": "南昌：二十一世纪出版社",
+        "year": 2009,
+        "pages": 219,
+        "isbn": "9787539148670"
+      },
+      "order": [
+        "P11",
+        "P12"
+      ]
+    },
+    {
+      "task": "P12-B2",
+      "query": "悲惨世界",
+      "book_id": "13101982_000006712894",
+      "expected_catalog": {
+        "id": "13101982_000006712894",
+        "title": "悲惨世界",
+        "author": "（法）维克多·雨果著；奇异堡改写；詹翀绘画",
+        "publisher": "成都：四川少年儿童出版社",
+        "year": 2009,
+        "pages": 195,
+        "isbn": "9787536546035"
+      },
+      "order": [
+        "P12",
+        "P11"
+      ]
+    },
+    {
+      "task": "P12-B3",
+      "query": "战争与和平",
+      "book_id": "13740172_000006989333",
+      "expected_catalog": {
+        "id": "13740172_000006989333",
+        "title": "战争与和平",
+        "author": "（俄）列夫·托尔斯泰著；刘文飞译",
+        "publisher": "北京：光明日报出版社",
+        "year": 2010,
+        "pages": 388,
+        "isbn": "9787511208026"
+      },
+      "order": [
+        "P11",
+        "P12"
+      ]
+    },
+    {
+      "task": "P12-B4",
+      "query": "子夜",
+      "book_id": "13415235_000012778722",
+      "expected_catalog": {
+        "id": "13415235_000012778722",
+        "title": "子夜",
+        "author": "茅盾著",
+        "publisher": "北京：中国青年出版社",
+        "year": 2013,
+        "pages": 499,
+        "isbn": "9787515318264"
+      },
+      "order": [
+        "P12",
+        "P11"
+      ]
+    },
+    {
+      "task": "P12-B5",
+      "query": "平凡的世界",
+      "book_id": "13056259_000007828968",
+      "expected_catalog": {
+        "id": "13056259_000007828968",
+        "title": "平凡的世界",
+        "author": "路遥著",
+        "publisher": "北京：作家出版社",
+        "year": 2005,
+        "pages": 572,
+        "isbn": "7020041418"
+      },
+      "order": [
+        "P11",
+        "P12"
+      ]
+    },
+    {
+      "task": "P12-B6",
+      "query": "许三观卖血记",
+      "book_id": "13568852_000015159239",
+      "expected_catalog": {
+        "id": "13568852_000015159239",
+        "title": "许三观卖血记",
+        "author": "余华著",
+        "publisher": "北京：作家出版社",
+        "year": 2014,
+        "pages": 264,
+        "isbn": "9787506371049"
+      },
+      "order": [
+        "P12",
+        "P11"
+      ]
+    }
+  ],
+  "baseline_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "8bbf7c747d06b1eab8c6f9f83257a4cf45f8ff753d1e130c1b66b87d2e9f8c7c",
+    "apps/api/src/ai/book-web-review-candidate.ts": "1b252406d26164d37589a1bc903f607726e08cd3815d3c62f15a030500779664",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358",
+    "apps/api/src/ai/book-web-review-duplicates.ts": "7458ec34a9dca1564cf4688f63529ada0a74e219cbf31ef0191d750eccf67958"
+  },
+  "frozen_at": "2026-12-17T03:32:28Z",
+  "pages": "After freezing shuffled excerpt labels, use the existing local application reader. Per fresh book take in source order the first new P12 selection, first shared selection and first no (else uncertain, else first unselected by both). The three strata are disjoint, skip previously sampled rows. Also check four specified historical examples covering alternate writers, English, catalog and republication. One attempt per URL. Keep failures. Check exact visible title text and longest excerpt overlap in normalized extracted text. Independently report developer review of readable page text, never change labels or a selection based on a page audit.",
+  "diagnostic": {
+    "tasks": [
+      "P11-B1",
+      "P11-B2",
+      "P11-B3",
+      "P11-B5"
+    ],
+    "description": "At most four additional selector requests on archived searches with changed nonempty candidates. No repeat searches, report separately from fixed-answer replay."
+  },
+  "historical_pages": [
+    [
+      "P11-B2",
+      "W1"
+    ],
+    [
+      "P11-B2",
+      "W11"
+    ],
+    [
+      "P11-B3",
+      "W7"
+    ],
+    [
+      "P11-B6",
+      "W5"
+    ]
+  ],
+  "frozen_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "8bbf7c747d06b1eab8c6f9f83257a4cf45f8ff753d1e130c1b66b87d2e9f8c7c",
+    "apps/api/src/ai/book-web-review-candidate.ts": "f6b65ed012a87ff7d74646179610c5496864b7b060ab1ba70318f6ac40dd1707",
+    "apps/api/src/ai/book-web-research.test.ts": "4c4dc670bf7dbd862540025681442daaa2d398fdb586b9836a829b4e6248e2e9",
+    "apps/api/src/ai/book-web-review-candidate.test.ts": "3f1eb45bbc1044068301e687ba49c73f2031884b312782450a7550c3aee8f4d9",
+    "apps/api/src/ai/book-web-source-clues.ts": "fb2f55e494457c8211306cf4fea3a7acfda7c05348652262ed0d09108fe28aa4",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358",
+    "apps/api/src/ai/minimax-web-search.ts": "da57fbc0991c38793f0b53fe95252331de0e0a23e0c3ec746679502976272cc0",
+    "experiments/book-review-quality-v11/baseline.ts": "cdcc223b0e676894cc91caa078503892cd688d7e0166076d2da0bb3689250b8b",
+    "experiments/book-review-quality-v11/capture.ts": "d806d2444311650e31e773cc1068fec125babaf5a4d04255a8ad88f440e28918",
+    "experiments/book-review-quality-v11/evaluate.ts": "a007dc6c06756cbfc1cbbeeec56063a15bfa8680a9d92f2e467de1fb13adcbb2",
+    "experiments/book-review-quality-v6/results.json": "e1ca08832aee7b9180e5ae82d81fe533b9ce60988d769ec2a01728c6f5ef90c4",
+    "apps/api/src/ai/book-web-source-text-context.ts": "533f811159e4febb4156385915e7940ebea9dd53dc2b56c4179b63863d529ad0",
+    "apps/api/src/ai/minimax.ts": "02a58c0727a98d0473b6accc32c9562dba0f4530a0a53f4bd5d3660940a88b06",
+    "experiments/book-review-quality-v7/results.json": "6f27f07c1433aee22e91a2d67c3a6a917e9df2e03220b82b7bf7d2874ea2529c",
+    "apps/api/src/ai/book-web-review-duplicates.ts": "f904b5831fdfffef54940ea0f9f4ca06e5f3d811a32aad041fd2e8dcdce41cbb",
+    "experiments/book-review-quality-v8/results.json": "b14911a1aa02c2702bd9ab22476f01c0ae1823660dfe090376e117d83dee4071",
+    "experiments/book-review-quality-v8/replay.json": "83c2d7ef10a5dbf8513e3b1cdffd01ec7908b4f23f957b1dae10dd9dec0d712c",
+    "experiments/book-review-quality-v9/results.json": "f04047dd39fd3c3e2bf1b4a0a6673791473eef36166de91ac5e9a55d4418f596",
+    "experiments/book-review-quality-v9/replay.json": "52cbc9378233167a6ce1991e7c26b292254b5e6107a1d19eb5ecdae75e96f37d",
+    "apps/api/src/ai/book-web-source.ts": "e97aa0546e6cd2083f1a7d19d07233d20ad76813526f52740fbad282d3af6a62",
+    "apps/api/src/ai/web-source-fetch.ts": "c6e556e88f11586c5bd67eb9f196757b71566a7160d3b6cb40c59895ec966cd0",
+    "experiments/book-review-quality-v10/replay.json": "e01018847bdc2b6a0f51df4170083bbb49019402674f7dd39223a850213a11bd",
+    "experiments/book-review-quality-v10/results.json": "5826c4bfdda0f91e018acc2f9c31f3c45b9f401960b72e9e8c64a220dbcc8325",
+    "experiments/book-review-quality-v11/archived-selection.ts": "57208e6c17a1d03f43145cda9b6c842ab8742e7b2512961080e4f4483bb18dd0",
+    "experiments/book-review-quality-v11/check-pages.ts": "f7e52468bd088b8b5b665a8c1be8ad7816ecb74006fb7b1e51a226bc66ef1c84",
+    "experiments/book-review-quality-v11/verify.mjs": "6831ca5c48c3772bb890ee502fada153f58456b5fe8101335116de0c647cfbcf",
+    "apps/api/src/ai/book-web-review-identity.ts": "de6d79cfc07b79dd7dbdaa72cef8148154d687bfe82ad65cef45b9d109e95010",
+    "apps/api/src/ai/book-web-review-argument.ts": "954705b26c8010211fade3d18228ece2d49ffcacda2a6a35825f110ca6eb2d77",
+    "apps/api/src/ai/book-web-review-duplicates.test.ts": "73b287ff0c0ec6c6c2b66c62d75f240b98218b5938d7db6a0eaad1ef7f04f6f6",
+    "apps/web/src/library/BookWebSourceReader.tsx": "46ef80a591027792d36aee49a0d79aa886f9838549f54e446f1d1ead9dc01596",
+    "apps/web/src/library/BookWebResearch.tsx": "7150b7f152b9f699c90e46f2ded5adc18d7cc7ede569cbbadde92fec5a7de73e",
+    "apps/web/src/library/bookWebSourceOverlap.ts": "0352d4a55d37972780d16f664b661fd069541a5963ce9355720d644ca7dd2a06",
+    "apps/web/src/library/BookWebSourceReader.test.tsx": "37ce702b43749ac7e4333d9144e7f2a9d3fc35961443618463c2de65980f6a86",
+    "apps/web/src/library/bookWebSourceReader.test.ts": "cd07083a33be6407213a05c423b0f447ae8a47c8f50a6c2a108b66024662df6c"
+  }
+}
