@@ -137,7 +137,24 @@ function consecutive(x: string, y: string) {
   return false;
 }
 
+// A numeric suffix alone may denote a different article. Require a matching
+// page marker in the headline and a distinctive work-specific subtitle.
+function articlePage(source: Source) {
+  const url = new URL(source.url);
+  if (!/^https?:$/u.test(url.protocol) || url.search || url.hash) return;
+  const path = /^(.*\/\d{5,})(?:_([2-9]|[1-9]\d))?(\.html?)$/iu.exec(url.pathname);
+  if (!path) return;
+  const title = compact(source.title);
+  const marker = /\((\d+)\)$/u.exec(title);
+  if (marker?.[1] !== path[2]) return;
+  const heading = marker ? title.slice(0,-marker[0].length) : title;
+  if (!syndicationKey(heading)) return;
+  return { article:url.origin+path[1]+path[3], heading, page:path[2] ?? "1" };
+}
+
 function likelySameArticle(a: Source, b: Source): boolean {
+  const left = articlePage(a), right = articlePage(b);
+  if (left && right && left.article===right.article && left.heading===right.heading && left.page!==right.page) return true;
   if (parallelEssay(a,b)) return true;
   const title = compact(a.title);
   const other = compact(b.title);

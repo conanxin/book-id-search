@@ -431,7 +431,7 @@ function researchEssay(heading: string, excerpt: string): boolean {
 // Some critics analyse a technique without calling the article a review.
 // The caller has already established the full title and the credited writer.
 // Require a complete claim tied to that work, independent of any references.
-function literaryStudy(heading: string, excerpt: string): boolean {
+function literaryStudy(heading: string, excerpt: string, writer?: string): boolean {
   const h = heading.trim();
   if (excerpt.length < 220 || /《[^》]+》|[。!?]|采访|演出|教学|试题|教案|读书会|荐书|范文|摘要|片段|摘录|目录|合集|书单|征文/u.test(h)
       || /百科|教学目标|内容简介|书籍介绍|编辑推荐|精彩摘录|原文摘录|推荐语|思考题|参考答案|图书目录|考点|课件|论文题目|电影|电视剧|改编剧|舞台剧|编者按|新书发布/u.test(excerpt)) return false;
@@ -449,6 +449,12 @@ function literaryStudy(heading: string, excerpt: string): boolean {
       && /(?:打乱|突破|颠覆|重构)[^。!?]{0,18}(?:叙事结构|叙事顺序|叙述顺序)[^。!?]*。/u.test(lead)
       && /(?:初读|细读|重读|再读)[^。!?]{0,16}我(?:认为|惊讶|感叹|意识到|感到)[^。!?]+。/u.test(lead);
   }
+  // A titled study needs a claim about this work outside the repeated
+  // headline and bibliography, not merely the critic's name.
+  if (writer && /^\p{Script=Han}{2,4}$/u.test(writer) && h.startsWith(writer+"《》:")
+      && /主义|语境|叙事|美学|修辞|象征|隐喻/u.test(h) && body.includes(writer)
+      && /《》(?:中|所|提供|对)[^。!?《》]{2,48}(?:寓言|反讽|审美|隐喻|象征|叙事|虚构|相对立|折射)[^。!?《》]*。/u.test(body)
+      && !/译者|编译|书评人|引文|转引|作者[是为:]|并非.{0,5}作者/u.test(body)) return true;
   const framed = /^(?:试论|论|浅论|析|浅析|试析|细读|解读|重读|重审|从)《》|《》(?:[里中]的|的.{0,16}(?:叙事|修辞|象征|隐喻|意象|视角|结构|美学)|赏析|探析|:.{5,})/u.test(h);
   if (!framed) return false;
   const focus = body.includes("《》") && !/《[^》]+》/u.test(body);
@@ -677,7 +683,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
     && (authorTextSeen || (title.titleForm === "full" && isbnText === "matched"));
   if (!(identityCue && genre.reviewTextSeen) && !cuts.title && !title.titleAmbiguous
       && !genre.nonReviewTextSeen && isbnText !== "mixed" && originalTitle === catalog.trim()) {
-    if (identityCue && authorTextSeen && title.titleForm === "full" && !cuts.excerpt && literaryStudy(heading, excerpt)) {
+    if (identityCue && authorTextSeen && title.titleForm === "full" && !cuts.excerpt && literaryStudy(heading, excerpt, credits.length===1 && !credits[0].fromMetadata ? credits[0].text : undefined)) {
       // Add this after the existing batch recovery, like a bilingual byline.
       return { linkedReading: true, work: { ...title, authorTextSeen }, genre: { ...genre, reviewTextSeen: true },
         edition: { isbnText }, eligible: true };
