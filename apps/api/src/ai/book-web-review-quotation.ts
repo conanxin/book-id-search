@@ -8,6 +8,10 @@ export function quotedCommentator(text: string, name: string): boolean {
   // survives, including an author explicitly introduced as the speaker.
   for (let i = 1; i < parts.length; i++) {
     const before = parts[i - 1], after = parts[i];
+    // A comparison credits neither the model nor the figure of speech.
+    // Consume only that occurrence. A separate writer credit still counts.
+    if (/(?:比作|比成|比为|比喻为) *[“「『"‘']? *(?:(?:现在|当代|今天|当今|现代|中国)的|另一个)? *[“「『"‘']? *$/u.test(before)
+      && /^(?:先生|女士)?(?:$|[\s,。:;!?、”」』"’'])/u.test(after)) continue;
     // A quotation can follow the verb, or the cited person can be the
     // agent in a passive construction. Never join fields across the newline.
     // An independent writing credit in the other field still defeats this veto.

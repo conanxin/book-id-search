@@ -5,7 +5,9 @@ import { comparisonText } from "./book-web-review-forms.js";
 export function publicationPanel(heading:string, excerpt:string):boolean {
   const text=comparisonText((heading+" "+excerpt).normalize("NFKC")).replace(/\s+/gu,"");
   return /(?:百度百科|搜狗百科|互动百科|百科词条)/u.test(text)
-      && /播报编辑|编辑播报|参考资料|收录.{1,24}的书籍|词条目录|出版信息|词条统计/u.test(text)
+      && (/播报编辑|编辑播报|参考资料|收录.{1,24}的书籍|词条目录|出版信息|词条统计/u.test(text)
+        || /词条摘要.{0,160}基本介绍/u.test(text) && /书名:/.test(text)
+          && /作者:/.test(text) && /出版社:/.test(text) && /出版年:|页数:|装帧:/.test(text))
     || /(?:图书来源|图书馆配书|U书快借|馆藏地|借阅服务)/u.test(text)
       && /(?:配送范围|借阅期限|借阅次数|可借数量|图书配送|预约借书)/u.test(text);
 }
@@ -25,6 +27,15 @@ function authorIdentity(credit:Credit) {
   if (!/^(?:英|英国)$/u.test(credit.country)) return;
   if (/^(?:威廉·)?萨[默姆][塞赛]特·毛姆$/u.test(name)) return "毛姆";
   if (/^戴维·(?:赫伯特·)?劳伦斯$/u.test(name)) return "劳伦斯";
+}
+
+// A work with a known short byline needs a compatible catalog identity.
+// Never let an unrelated first name inherit that surname through a fallback.
+export function ambiguousByline(title:string, credits:Credit[], heading:string, excerpt:string) {
+  if (credits.length!==1 || credits[0].fromMetadata) return false;
+  const person=credits[0], name=fold(person.text);
+  if (!/^西西弗(?:的)?神话$/u.test(fold(title)) || !name.endsWith("·加缪") || authorIdentity(person)==="加缪") return false;
+  return !fold(heading).includes(name) && !fold(excerpt).includes(name);
 }
 
 const pageNoise=/书单|书讯|推荐理由|好书推荐|导读版|教案|课程简介|读后感精选|读后感大全|读后感[（(]?\d|篇[一二三四五六七八九十]|合集|汇编|简介|书摘|作者介绍|词条|评分|图书来源|当当网|出版日期|推荐语|定价|百科|在线阅读|购买|书评人|译者|采访|访谈|对谈|剧评|影评|改编|电影版|电视剧|舞台剧|关键词|摘要[: ]|参考文献|主编|编著|译本|[★☆]|\b(?:isbn|abstract|film|movie|reviewed by)\b/iu;

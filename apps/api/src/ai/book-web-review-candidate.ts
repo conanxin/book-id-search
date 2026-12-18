@@ -1,4 +1,5 @@
-import { publicationPanel, foreignReading } from "./book-web-review-foreign.js";
+import { essayReading } from "./book-web-review-essay.js";
+import { publicationPanel, foreignReading, ambiguousByline } from "./book-web-review-foreign.js";
 import { twainReading } from "./book-web-review-twain.js";
 import { attributedStudy } from "./book-web-review-studies.js";
 import { scopedReview } from "./book-web-review-titles.js";
@@ -617,7 +618,8 @@ export function singleReviewWriter(book: Book, source: Source) {
   const credits = authors(nameDots(comparisonText(book.author.normalize("NFKC"))), true);
   if (credits.length !== 1 || credits[0].fromMetadata) return;
   const mask = (s: string) => withoutTargetTitle(comparisonText(s), comparisonText(book.title));
-  if (competingCredit(mask(source.title), mask(source.excerpt), credits)) return;
+  if (ambiguousByline(book.title, credits, source.title, source.excerpt)
+    || competingCredit(mask(source.title), mask(source.excerpt), credits)) return;
   return credits[0];
 }
 
@@ -699,22 +701,25 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
       || /(?:馆藏|借阅)(?:状态|信息|索书号)|索书号\s*[:：]|(?:累计|全部|用户)评分\s*[:\d]|评分及书评\s*\d|给这本书评了\s*\d|(?:条|个)短评\s*(?:热门|最新)|图书定价\s*:|加入书架.{0,24}立即|立即下单|购书链接|馆藏地点|课程讲义|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };
   // Main-title compatibility always needs an author cue. Even an exact ISBN
   // cannot bypass a missing/wrong headline, or certify a mixed-ISBN page.
-  const identityCue = !competingCredit(heading, excerpt, credits)
+  const creditConflict = competingCredit(heading, excerpt, credits)
+    || ambiguousByline(originalTitle, credits, source.title, source.excerpt);
+  const identityCue = !creditConflict
     && title.titleForm !== "not_seen" && !title.titleAmbiguous
     && (authorTextSeen || (title.titleForm === "full" && isbnText === "matched"));
-  if (!(identityCue && genre.reviewTextSeen) && !cuts.title && !title.titleAmbiguous
+  if (!creditConflict && !(identityCue && genre.reviewTextSeen) && !cuts.title && !title.titleAmbiguous
       && !genre.nonReviewTextSeen && isbnText !== "mixed" && originalTitle === catalog.trim()) {
     if (identityCue && authorTextSeen && title.titleForm === "full" && !cuts.excerpt && literaryStudy(heading, excerpt, credits.length===1 && !credits[0].fromMetadata ? credits[0].text : undefined)) {
       // Add this after the existing batch recovery, like a bilingual byline.
       return { linkedReading: true, work: { ...title, authorTextSeen }, genre: { ...genre, reviewTextSeen: true },
         edition: { isbnText }, eligible: true };
     }
-    if (!cuts.excerpt && !competingCredit(heading, excerpt, credits)) {
+    if (!cuts.excerpt) {
       const relation = relatedReview(originalTitle, credits, source.title, source.excerpt, authorTextSeen)
         ?? scopedReview(originalTitle, credits, source.title, source.excerpt)
         ?? attributedStudy(originalTitle, credits, source.title, source.excerpt)
         ?? foreignReading(originalTitle, credits, source.title, source.excerpt)
-        ?? (twainReading(book.title, book.author, original.title, original.excerpt) ? "alias" as const : undefined);
+        ?? (twainReading(book.title, book.author, original.title, original.excerpt) ? "alias" as const : undefined)
+        ?? (essayReading(book.title, book.author, original.title, original.excerpt) ? "full" as const : undefined);
       if (relation) return { linkedReading: true, work: { titleForm: relation, authorTextSeen: true, titleAmbiguous: false },
         genre: { ...genre, reviewTextSeen: true }, edition: { isbnText }, eligible: true };
     }

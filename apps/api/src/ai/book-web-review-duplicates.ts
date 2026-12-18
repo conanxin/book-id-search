@@ -259,7 +259,64 @@ function columnReprint(a: Source, b: Source): boolean {
 const reprintPairs = "這这為为書书畫画張张學学腳脚誕诞話话僅仅論论徵征與与詩诗語语結结並并個个體体現现寫写戰战時时歐欧爭争虛虚無无價价毀毁類类對对種种籲吁淪沦義义處处問问題题喚唤於于雖虽討讨倫伦廣广闊阔領领筆笔風风簡简練练鋒锋鍵键達达讀读須须説说著着溫温輝辉閱阅眾众經经迴回響响實实會会複复雜杂發发濟济讓让復复費费許许勞劳繼继續续長长構构愛爱執执陰阴籠笼絕绝擁拥頭头遠远滾滚過过認认間间樣样說说後后頂顶窮穷動动慘惨諸诸順顺樂乐罷罢屬属識识懲惩導导貧贫盡尽穫获";
 const reprintMap = new Map([...columnMap, ...reprintPairs.match(/../gu)!.map(p => [p[0],p[1]] as const)]);
 
+// Match only whole, aligned script variants. Keep the extra conversions local
+// to this check so they cannot change search, ranking or the displayed text.
+const alignedPairs = "記记馬马劉刘譯译國国緩缓繪绘脈脉礦矿綿绵邊边盜盗紛纷煢茕數数歷历險险節节聯联舉举輕轻羅罗鬆松錯错暢畅難难歸归傳传統统徑径裡里訶诃鏡镜緣缘艱艰獷犷蠻蛮華华驚惊郵邮車车羈羁噓嘘離离譫谵調调彈弹憶忆覓觅見见聞闻紹绍敘叙觀观詼诙諧谐錄录猶犹斕斓萬万潔洁內内則则橫横韌韧荊荆聲声嘩哗鑽钻營营師师門门財财揮挥滅灭攢攒黃黄夢梦劇剧標标靈灵潑泼漢汉藝艺觸触圖图組组員员瀆渎專专僑侨飽饱贊赞揚扬聰聪優优質质壞坏殘残責责評评計计奧奥驛驿講讲採采刪删";
+const alignedMap = new Map([...reprintMap, ...alignedPairs.match(/../gu)!.map(p => [p[0],p[1]] as const)]);
+
+function alignedReprint(a: Source, b: Source): boolean {
+  const h = compact(a.title), k = compact(b.title);
+  const body = (s: Source) => {
+    const title = compact(s.title);
+    const raw = compact(s.excerpt).replace(/[|丨]/gu,"");
+    const text = raw.startsWith(title) ? raw.slice(title.length).replace(/^\p{Script=Han}{2,16}。/u,"") : raw;
+    return (text.startsWith(title) ? text.slice(title.length) : text)
+      .replace(/\((?:[来來]源:\p{Script=Han}{2,16}|[记記]者\p{Script=Han}{2,4})\)$/u,"");
+  };
+  if (h === k) {
+    // A signed article may be sampled on opposite sides of a page break.
+    // The overlap must cross two quotations AND their intervening heading,
+    // with adjacent numbered sections on either side of the seam.
+    if (!syndicationKey(h) || !/作者:?\p{Script=Han}{2,4}$/u.test(h) || !/[“「][^”」]{4,16}[”」]/u.test(h)) return false;
+    const joins = (x: string, y: string) => {
+      const at = x.lastIndexOf(y.slice(0,60));
+      const shared = x.slice(at);
+      if (at < 180 || shared.length < 240 || y.length-shared.length < 180
+          || !y.startsWith(shared) || new Set(shared).size < 100) return false;
+      return /一是[\p{Script=Han},、]{6,24}:[“「]/u.test(x.slice(0,at))
+        && /[”」]二是[\p{Script=Han},、]{6,24}:[“「]/u.test(shared)
+        && /[”」]三是[\p{Script=Han},、]{6,24}:[“「]/u.test(y.slice(shared.length));
+    };
+    const x = body(a), y = body(b);
+    return joins(x,y) || joins(y,x);
+  }
+  const prose = (s: Source) => body(s).replace(/[“「『"][^”」』"]{24,}(?:[”」』"]|$)/gu,"")
+    .replace(/[^\p{L}\p{N}]/gu,"");
+  const fold = (s: string) => s.replace(/\p{Script=Han}/gu,ch => alignedMap.get(ch) ?? ch);
+  if (syndicationKey(h) && fold(h) === fold(k)) {
+    const x = prose(a), y = prose(b);
+    if (x.length < 480 || new Set(x).size < 120 || fold(x) !== fold(y)) return false;
+    for (let part=0; part<3; part++) {
+      let changes = 0;
+      for (let i=Math.floor(part*x.length/3); i<Math.floor((part+1)*x.length/3); i++) {
+        if (x[i] !== y[i]) changes++;
+      }
+      if (changes < 10) return false;
+    }
+    return true;
+  }
+  // The extended headline must preserve the whole short headline and name
+  // the work that opens both articles. Require identical unquoted prose.
+  const [short, full] = h.length < k.length ? [h,k] : [k,h];
+  const extended = /^(\p{Script=Han}{8,32})(?:--|——)(《[^《》]{2,24}》)读后感$/u.exec(full);
+  if (!extended || short.replace(/[,、]/gu,"") !== extended[1] || new Set(extended[1]).size < 6
+      || !body(a).startsWith(extended[2]) || !body(b).startsWith(extended[2])) return false;
+  const x = prose(a);
+  return x.length >= 480 && new Set(x).size >= 120 && x === prose(b);
+}
+
 function variantReprint(a: Source, b: Source): boolean {
+  if (alignedReprint(a,b)) return true;
   const h = compact(a.title), k = compact(b.title);
   if (h === k) return false;
   const prose = (s: Source) => {
