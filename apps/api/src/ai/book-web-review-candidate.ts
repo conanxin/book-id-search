@@ -1,3 +1,4 @@
+import { columnReading } from "./book-web-review-column.js";
 import { focusedSection } from "./book-web-review-focus.js";
 import { foreignEssay } from "./book-web-review-foreign-essay.js";
 import { periodicalReading } from "./book-web-review-periodical.js";
@@ -721,6 +722,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
         ?? scopedReview(originalTitle, credits, source.title, source.excerpt)
         ?? attributedStudy(originalTitle, credits, source.title, source.excerpt)
         ?? (focusedSection(originalTitle, credits, source.title, source.excerpt) ? "full" as const : undefined)
+        ?? columnReading(originalTitle, credits, source.title, source.excerpt)
         ?? foreignReading(originalTitle, credits, source.title, source.excerpt)
         ?? (twainReading(book.title, book.author, original.title, original.excerpt) ? "alias" as const : undefined)
         ?? foreignEssay(book.title, book.author, original.title, original.excerpt)

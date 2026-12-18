@@ -1,5 +1,22 @@
 import { comparisonText } from "./book-web-review-forms.js";
 
+// A fresh opening after a complete ending, or several independently
+// dated users, is stronger evidence than the word 范文 or 有用 alone.
+function feedbackList(heading: string, excerpt: string): boolean {
+  const body = comparisonText(excerpt.normalize("NFKC")).replace(/\s+/gu, " ");
+  const votes = body.match(/\d+ 有用 [^。!?]{1,32} 20\d\d-\d\d-\d\d \d\d:\d\d(?::\d\d)?/gu);
+  if (votes && votes.length >= 2) return true;
+  const parts = body.match(/(?:读后感|读书心得|阅读感想) *(?:范文|篇) *[一二三四五六七八九十\d]+/gu);
+  if (parts && new Set(parts).size >= 2) return true;
+  const work = comparisonText(heading).match(/《[\p{Script=Han}·]{2,18}》/u)?.[0];
+  if (!work || !/有感|读后感|读书心得/u.test(heading)) return false;
+  const start = new RegExp("[。!?] +(?:今天|昨天|最近)[, ]*(?:当)?我(?:又)?(?:看|读)完了?"+work+"(?:这本书)?(?:时|后|,)", "u").exec(body);
+  if (!start || start.index<180) return false;
+  const first = body.slice(0,start.index), next = body.slice(start.index);
+  return first.includes(work) && /值得|回味|推荐|亲切|启发|感动|难忘/u.test(first.slice(-80))
+    && /这本书是|本书是|作者是|这本书讲/u.test(next.slice(0,140)) && next.length>=180;
+}
+
 // A single content veto applies before strict, recovered and manual options.
 // "出版" or "百科" in critical prose alone does not make a listing.
 export function publicationPanel(heading:string, excerpt:string):boolean {
@@ -9,7 +26,7 @@ export function publicationPanel(heading:string, excerpt:string):boolean {
   const usedBook = /旧书|二手书|旧版书|旧书店|绝版书|二手图书/u.test(text)
     && /自然旧|品相[:为]|内页(?:干净|整洁|完好|无)|无涂画|无笔迹|无划线|无缺页|几成新|[一二三四五六七八九0-9]成新/u.test(text)
     && /淘宝百科|商品详情|库存|售价|包邮|收藏这本|出版社.{0,24}开本|[0-9]+开本|现货|下单|入手价|拍下/u.test(text);
-  return usedBook || /(?:百度百科|搜狗百科|互动百科|百科词条)/u.test(text)
+  return feedbackList(heading,excerpt) || usedBook || /(?:百度百科|搜狗百科|互动百科|百科词条)/u.test(text)
       && (/播报编辑|编辑播报|参考资料|收录.{1,24}的书籍|词条目录|出版信息|词条统计/u.test(text)
         || /词条摘要.{0,160}基本介绍/u.test(text) && /书名:/.test(text)
           && /作者:/.test(text) && /出版社:/.test(text) && /出版年:|页数:|装帧:/.test(text))

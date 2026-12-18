@@ -445,8 +445,45 @@ function restoredSubtitle(a: Source, b: Source): boolean {
   });
 }
 
+// A newspaper may move the writer and book to the other side of a
+// distinctive subtitle. Require the entire credit and matching prose.
+function reframedColumn(a: Source, b: Source): boolean {
+  const clean = (s: string) => compact(s).replace(/[|丨]/gu, "");
+  const x = clean(a.title), y = clean(b.title);
+  if (x === y) return false;
+  const column = /^([^《》:]{8,32})——(?:读|评)(\p{Script=Han}{2,4})《([^《》]{2,18})》$/u.exec(x);
+  const label = /^“[^“”《》]{2,12}”阅读计划([^《》]{8,32}——《[^《》]{2,18}》读后感)$/u.exec(x);
+  if (!(column && y === column[2]+"《"+column[3]+"》:"+column[1]) && label?.[1] !== y) return false;
+  const body = (s: Source) => {
+    const raw = clean(s.excerpt), h = clean(s.title);
+    return raw.startsWith(h) ? raw.slice(h.length).replace(/^\p{Script=Han}{2,12}。/u, "") : "";
+  };
+  return syndicated(body(a), body(b));
+}
+
+// An author can revise an essay years later. Keep both source cards, but
+// don't count them as independent readings or promise interchangeable text.
+function revisedCollection(a: Source, b: Source): boolean {
+  const one = compact(a.title), two = compact(b.title);
+  const label = /^(\p{Script=Han}{2,12})\|?我正在读的一本书$/u.exec(one);
+  if (!label || !two.includes("散文集《"+label[1]+"》")) return false;
+  const match = /(?:^|[·|])(\p{Script=Han}{2,4}?)(\p{Script=Han}{6,16})读(\p{Script=Han}{2,4})散文集《/u.exec(two);
+  if (!match) return false;
+  const left = compact(a.excerpt), right = compact(b.excerpt);
+  if (!left.includes(match[2]) || !left.includes(match[3]) || !left.includes("散文集《"+label[1]+"》")) return false;
+  const windows = (s: string) => {
+    const t = s.replace(/[“「『"][^”」』"]{18,}[”」』"]/gu, "").replace(/[^\p{L}\p{N}]/gu, "");
+    const grams = new Set<string>();
+    for (let i=0; i+12<=t.length; i++) grams.add(t.slice(i,i+12));
+    return grams;
+  };
+  const p=windows(left), q=windows(right);
+  return p.size>=500 && q.size>=500 && [...p].filter(x=>q.has(x)).length>=200;
+}
+
 function sameReviewCopy(a: Source, b: Source) {
-  return restoredSubtitle(a,b) || restoredSubtitle(b,a) || variantReprint(a,b)
+  return reframedColumn(a,b) || reframedColumn(b,a)
+    || restoredSubtitle(a,b) || restoredSubtitle(b,a) || variantReprint(a,b)
     || columnReprint(a,b) || sharedEssay(a,b);
 }
 
@@ -473,7 +510,7 @@ export function reviewCopies(selected: string[], sources: Source[]) {
 }
 
 function likelySameArticle(a: Source, b: Source): boolean {
-  if (sameReviewCopy(a,b)) return true;
+  if (sameReviewCopy(a,b) || revisedCollection(a,b) || revisedCollection(b,a)) return true;
   const left = articlePage(a), right = articlePage(b);
   if (left && right && left.article===right.article && left.heading===right.heading && left.page!==right.page) return true;
   if (renamedReview(a,b) || parallelEssay(a,b)) return true;
