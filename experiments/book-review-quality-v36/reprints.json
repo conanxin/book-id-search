@@ -1,0 +1,84 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P37",
+  "added": 1,
+  "total_reads": 31,
+  "rows": [
+    {
+      "task": "P36-B4",
+      "id": "W1",
+      "host": "wap.xinmin.cn",
+      "status": "match",
+      "reused": true,
+      "receipt_sha256": "95f4dfde735d5dbd4978708da1ec48c452fa591cfc24d454579af9508909ee70"
+    },
+    {
+      "task": "P36-B4",
+      "id": "W10",
+      "host": "www.toutiao.com",
+      "status": "BOOK_SOURCE_UNREADABLE",
+      "reused": false,
+      "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce"
+    },
+    {
+      "task": "P36-B5",
+      "id": "W1",
+      "host": "news.nankai.edu.cn",
+      "status": "match",
+      "reused": true,
+      "receipt_sha256": "441482f3b7996c3d133936aea8eeeac0344359e7af04ede9b99b6dad6eaa1efc"
+    },
+    {
+      "task": "P36-B5",
+      "id": "W3",
+      "host": "news.gmw.cn",
+      "status": "BOOK_SOURCE_UNSUPPORTED",
+      "reused": true,
+      "receipt_sha256": "71587593416366d6d79013416242acf280175b4365a73ec19dea2c48d82d066f"
+    },
+    {
+      "task": "P36-B5",
+      "id": "W4",
+      "host": "www.81.cn",
+      "status": "match",
+      "reused": true,
+      "receipt_sha256": "9f5aed1574369d5b13891b836e96121bb0ccb3427dbd15e1fd535b501262f795"
+    },
+    {
+      "task": "P36-B5",
+      "id": "W9",
+      "host": "www.aisixiang.com",
+      "status": "match",
+      "reused": true,
+      "receipt_sha256": "b4aff28e434b47f7e6c34cfdde20034d7cef1b07c040eacf588b804cc6aefabb"
+    }
+  ],
+  "groups": [
+    {
+      "task": "P36-B5",
+      "a": "W1",
+      "b": "W4",
+      "left": 3024,
+      "right": 3367,
+      "common": 2612,
+      "strong": true
+    },
+    {
+      "task": "P36-B5",
+      "a": "W1",
+      "b": "W9",
+      "left": 3024,
+      "right": 3596,
+      "common": 2612,
+      "strong": true
+    },
+    {
+      "task": "P36-B5",
+      "a": "W4",
+      "b": "W9",
+      "left": 3367,
+      "right": 3596,
+      "common": 2623,
+      "strong": false
+    }
+  ]
+}
