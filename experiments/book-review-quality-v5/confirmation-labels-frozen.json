@@ -1,0 +1,140 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P6B",
+  "layer": "snippet",
+  "status": "assistant-provisional / human-review-pending",
+  "annotator": "Same assistant as developer. No decisions shown during excerpt annotation. No independent human review.",
+  "input_sha256": "73da3bb28fc42fee37b81afd679995b2f10e903285678bda15f52f6839c6828c",
+  "tasks": [
+    {
+      "task": "P6B-B1",
+      "labels": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "reason": "读者推荐卡有个人评价，但短评、精校版介绍与推荐字段混杂，独立性不清。"
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "reason": "荐书栏目中有完整个人阅读经历，并以史家能否表述观点讨论吕氏通史的特点。"
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "reason": "按章分析刑罚、宗法和经济组织，直接质疑与发挥书中论证。"
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "reason": "数据平台的下载收藏次数、分类、主题和内容简介构成书目条目。"
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "reason": "具名纪念文章结合王安石变法史料等具体例子评论吕氏史观与考证。"
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "reason": "章节提要、评分控件和多用户留言构成的聚合资料，未见完整独立评论。"
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "reason": "同名合编书的百科义项与作者资料，未见针对目标作品的独立文章。"
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "reason": "历史读物清单中仅有一句对目标作品的简评，未形成独立论述。"
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "reason": "书目、AI 导读、读者共识和摘录的组合，未见可区分的独立书评。"
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "reason": "与 W5 对同一篇纪念文章的转载高度重合，仍按来源计数，不能算另一篇独立作品。"
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "reason": "出版说明、内容简介和参考条目的百科资料。"
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "reason": "书籍详情、内容简介及作者生平组成的目录页。"
+        }
+      ]
+    },
+    {
+      "task": "P6B-B2",
+      "labels": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "reason": "报刊页面中有独立的目标书段落，评价结构、证据和结语中的审美问题。"
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "reason": "书籍介绍中有概念争议的讨论，与目录和作者资料混合，独立撰评情况不清。"
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "reason": "百科的作品特点段落有较详尽的方法解读，但评论归属和独立性不清。"
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "reason": "有分类、装订、价格等字段的题录及简介，未见独立书评。"
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "reason": "馆藏荐书资料，含索书号、简介及他人推荐语，缺少单独评论。"
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "reason": "具名重读文章比较两次阅读，讨论宏观叙述与主观局限，附购买入口未改变主体。"
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "reason": "引用推荐语之后有署名读书心得，直接解释文字和审美体验之间的关系。"
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "reason": "推荐语、内容简介、作者介绍与引用书评构成荐书页，未见单独评论。"
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "reason": "书目介绍对西方框架有简短评价，但与格式信息、作者简介和摘录混合。"
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "reason": "在推荐开头之后具体讨论艺术发展的规律，以引文评价语言和概括能力。"
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "reason": "作品导读兼内容梗概，含方法概括和推介，难判能否独立作为评论。"
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "reason": "以盛唐文学和诗歌赏析为例，评价李泽厚的论述、语言和个人阅读感受。"
+        }
+      ]
+    }
+  ],
+  "frozen_at": "2026-12-17T00:57:52.898101+00:00"
+}

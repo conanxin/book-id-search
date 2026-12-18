@@ -66,6 +66,16 @@ jobs:
           apps/api/src/ai/minimax.test.ts
           apps/api/src/ai/minimax-web-search.test.ts
           apps/api/src/ai/book-web-research.test.ts
+          apps/api/src/ai/book-web-review-candidate.test.ts
+          apps/api/src/ai/book-web-review-recovery.test.ts
+          apps/api/src/ai/book-web-review-supplement.test.ts
+          apps/api/src/ai/book-web-review-concordance.test.ts
+          apps/api/src/ai/book-web-review-precision.test.ts
+          apps/api/src/ai/book-web-review-literature.test.ts
+          apps/api/src/ai/book-web-review-study.test.ts
+          apps/api/src/ai/book-web-review-attribution.test.ts
+          experiments/book-review-quality-v1/evaluate.test.ts
+          experiments/book-review-quality-v2/evaluate.test.ts
           apps/api/src/ai/book-web-source-clues.test.ts
           apps/api/src/ai/book-web-source-text-context.test.ts
           apps/api/src/ai/book-web-research-routes.test.ts

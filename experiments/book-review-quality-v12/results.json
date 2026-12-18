@@ -1,0 +1,1466 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P13",
+  "unique_inputs": 72,
+  "summary": {
+    "batches": 6,
+    "sources": 72,
+    "returned": {
+      "yes": 67,
+      "no": 3,
+      "uncertain": 2
+    },
+    "P12": {
+      "selected": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 14,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P13": {
+      "selected": {
+        "yes": 14,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 17,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 6,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 3,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 4,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "tasks": [
+    {
+      "task": "P13-B1",
+      "capture_sha256": "4290dc4eb4957663f1f773dcff6b2bd3895e78017749e10aa624f1e4e145ca88",
+      "P12": {
+        "candidates": [
+          "W10"
+        ],
+        "model": [
+          "W10",
+          "W9",
+          "W11"
+        ],
+        "final": [
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P13": {
+        "candidates": [
+          "W10"
+        ],
+        "model": [
+          "W10",
+          "W9",
+          "W11"
+        ],
+        "final": [
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "0a1226456b1e6f986eff58be318c181c287affdbe3c23071d9c35d526a2805f8",
+          "title": "读书会回顾 卡夫卡的异变世界",
+          "url": "https://lib.scnu.edu.cn/a/20201015/907.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "217c272debe76455beddd97f46be72833d6f400c210417d79b046da0f115d16d",
+          "title": "书香中南丨《变形记》读后感——一场亘古不变的有关孤独的刀俎_腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20251020A05INL00",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "ae83560df000d7fee24d696cc4b85a8c2101b317bee60f46b282c66246aca584",
+          "title": "变形记",
+          "url": "https://baike.baidu.com/view/7217965.htm",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "625f67522d4aa29f8b0aae82a6bea27735a532ac378726dbbadb88f36652e65a",
+          "title": "卡夫卡与当代中国的邂逅",
+          "url": "https://www.chinawriter.com.cn/n1/2024/0604/c404091-40249615.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "b340c42a1cb8f694fe703fcf2f4cf08ee35d5e76839121fe9657112a64ab43f8",
+          "title": "《变形记》:一场荒诞的寓言,照见现代人的灵魂困境",
+          "url": "https://app.upc.edu.cn/wap/material?id=29275",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "6d11e522d352334386fccadf29f78d63f60738ddc6e1fe7b7f63dc90bd480ebe",
+          "title": "卡夫卡《变形记》:看似荒诞的寓言,却是照看现实的一面镜子",
+          "url": "https://news.qq.com/rain/a/20221007A01JW700?suid=&media_id=",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "7f2ea1e486ff0974c4573bcd905572946e9db0f3a86b343a672c6c02ca12e2cc",
+          "title": "听书 太图网上读书会·第870期——《变形记》1",
+          "url": "https://www.tylib.org.cn/web/information/6668",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "7fbdedfc56bcc9a46f9765f48c6909fd52464d36de11e669700eb0a87ab9cfbf",
+          "title": "变形记",
+          "url": "http://www.cnenc.net/b271491.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "33fb26a764c1c3ed67542284b1bfd9ac27e9062e27ff6d2e16708035910234aa",
+          "title": "卡夫卡《变形记》中国译介的四个转型及其得失研判",
+          "url": "https://www.cssn.cn/skgz/202209/t20220916_5514025.shtml",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "e95c16a413a5ce7b038fdda86379393d42845808963e1f3d2c49ed0849a9ca74",
+          "title": "卡夫卡《变形记》的文本细读及价值",
+          "url": "https://tag.chinawriter.com.cn/member/sunqing/viewarchives_491346.html",
+          "P12": {
+            "eligible": true,
+            "selected": true
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "7f29d30ac77401af5ab11751b06188f419a273a4b0fb1f24638f165a1cad28ea",
+          "title": "REVIEW: The Metamorphosis by F. Kafka",
+          "url": "https://www.linkedin.com/pulse/review-metamorphosis-f-kafka-richard-croxford",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "81a3d40aa1d641dc8f5fdff3fae0c66450427bfbd481d1d0a66f3c99156f64e2",
+          "title": "The Metamorphosis",
+          "url": "https://www.buzzverdict.com/books/the-metamorphosis",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "卡夫卡 变形记 书评 研究 评论",
+        "Kafka The Metamorphosis book review criticism"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P13-B2",
+      "capture_sha256": "ed9a355a6dcb7fae8df1ca93a892aecc71b463a6fdc3b8cbf501682ee3180289",
+      "P12": {
+        "candidates": [
+          "W5",
+          "W6"
+        ],
+        "model": [
+          "W5",
+          "W6"
+        ],
+        "final": [
+          "W5",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P13": {
+        "candidates": [
+          "W5",
+          "W6"
+        ],
+        "model": [
+          "W5",
+          "W6"
+        ],
+        "final": [
+          "W5",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "c4a97181a00421b00c905c93beee9014feb0e66d5f6fbf11964b40d3648021ea",
+          "title": "《简·爱》书评",
+          "url": "https://www.bjdclib.cn/shtt/dspd/sp/201703/t20170320_16429.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "4d5cd8c379a4ded0b4830f2c5217bd3b7ca980e9f7348dcc3e4fa0e091834ad0",
+          "title": "爱与尊言的赞歌---评简爱",
+          "url": "https://vip.chinawriter.com.cn/member/weifeng168/viewarchives_673537.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "042ce82edd9d80687ef3562fae5a942f076b1f940d920945e2553af1e350cbc7",
+          "title": "尊严与爱,方成简·爱 ——《简·爱》读后感",
+          "url": "http://m.jyb.cn/rmtzcg/xwy/wzxw/202604/t20260427_2111472267_wap.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "57fd2f7d7b33d9beb5c73ff45a83de9c76b6284a5380530c04a7dd993c89e8ab",
+          "title": "《简•爱》书评---",
+          "url": "https://szjggw.hangzhou.gov.cn/art/2012/11/13/art_811806_256023.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "fb0942d1ab9a3596414f7cd3d30e75647c3fd0ee319c0acd24a953084de6edc7",
+          "title": "章华文苑以爱之名,越过山川——读《简爱》有感",
+          "url": "https://news.hubeidaily.net/pc/c_4656531.html",
+          "P12": {
+            "eligible": true,
+            "selected": true
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "6c06742e5035ac6cf92da2b9c1933e1fe12606dad1a1fa0615f587b40492c4ac",
+          "title": "《简爱》读后感",
+          "url": "https://www.nnjn.gov.cn/zl/nnsjnqtsg/dzyd/dsxd/t4453421.html",
+          "P12": {
+            "eligible": true,
+            "selected": true
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "39503930426e6018eb96eaa101e7d4afc22d6ac1e748f668c80efbddeda0f943",
+          "title": "学生习作‖守自尊之心,赴纯粹人生 ——读《简·爱》有感",
+          "url": "https://news.hubeidaily.net/pc/c_5945742.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "ec713e5395dc7ce1346c6960042254dd4c09b3e303fd8d16b39802ecd7cdc3dd",
+          "title": "完美的瑕疵",
+          "url": "https://vip.chinawriter.com.cn/member/Deafwriter/viewarchives_93422.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "cd5eb1966a943984cbdb1dc7d0ec4bfeab13e7a10784e3946a96ee2346fd2c12",
+          "title": "我们是平等的",
+          "url": "https://bjgy.bjcourt.gov.cn/article/detail/2003/02/id/818770.shtml",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "4bbd4dd5d1c09c059dbc38d1fdb6219c95a56684b180f0c3d62bcdfe8402838c",
+          "title": "“美好少年”阅读计划 尊严与爱,方成简·爱 ——《简·爱》读后感",
+          "url": "https://share.app3.jyb.cn/news_d/eb5a7396a0f305d93a644ff32fb266e8",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "5d3f9f630557b1276f7188ccca947d39fd8377fc33276525db16a3e229ca8ae4",
+          "title": "Book Review: Jane Eyre by Charlotte Brontë",
+          "url": "https://fulloflit.com/?p=2569",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "428a95fc5698b0651f81ee7b1d63fac621676bfa7de5cd2be3834e080f4235f9",
+          "title": "Jane Eyre by Charlotte Brontë Review",
+          "url": "https://eiknaromance.com/reviews/jane-eyre",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "简爱 夏洛蒂·勃朗特 书评",
+        "Jane Eyre Charlotte Brontë review criticism",
+        "《简爱》 女性主义 后殖民主义 阁楼上的疯女人 批评 研究",
+        "Jane Eyre scholarly criticism Gothic feminist postcolonial JSTOR Daily Bertha Mason"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P13-B3",
+      "capture_sha256": "b76356bb5b3e0332b3b4765d693f0aa0baee28f52d4f5935da75f3d6605d1168",
+      "P12": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P13": {
+        "candidates": [
+          "W3"
+        ],
+        "model": [
+          "W3"
+        ],
+        "final": [
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "c3980114dfed007cbd83cb3a90a0208c6ef0ad667ac7b26fa25098fb8a0ac7de",
+          "title": "卡拉马佐夫兄弟",
+          "url": "https://www.dedao.cn/ebook/reviews?id=VEDA2bKO27MKbRardAGJ1N4ln9BLVwgd7m08ZQyXmYqg5PpkEjxovze6DB84dpj6",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "ded689ef17d310f75caeafd2c77f25d8b19beb8b132695ec3e659023e64f48dc",
+          "title": "信仰破碎之后,人靠什么活下去?——《卡拉马佐夫兄弟》",
+          "url": "https://zsjp.jpntv.cn/a/202610/26/s6adeb065e4b01fb9004a1f78.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "e72381354999a7932231474090d94d6788cbfaa1b10b352895be06f374e61f5d",
+          "title": "上帝与魔鬼的战争——读陀思妥耶夫斯基《卡拉马佐夫兄弟》",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=5c9384dc3f76b52f53359fc9",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "fbadb57f374da8e882018cb46e29add1f607cea4a17d96fbd68e521f542330fa",
+          "title": "陀思妥耶夫斯基 Фёдор Достоевский – 卡拉马佐夫兄弟 Братья Карамазовы",
+          "url": "https://eurasiabaike.ro/?p=18363",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "7209442d6c3804ed3e4074ffd07f58b7344be9e65a11d9d993a401b7363a76f1",
+          "title": "140年后,《卡拉马佐夫兄弟》仍在拷问我们的灵魂",
+          "url": "https://m.toutiao.com/article/7586525144114381364",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "b1dee800059517bae1be7eb9d8ee268e6151b97bd02b171b23284fef716c6f1a",
+          "title": "人生万里 始于阅读丨《卡拉马佐夫兄弟》:灵魂的拷问者陀思妥耶夫斯基",
+          "url": "https://shpt.gov.cn/wljd-jiedaozhen/sqdt-wljd/20220726/848040.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "86862a7cf811a8f7663af1fce1bebd0ff6e7eeedf4c411d810151ff3156b4952",
+          "title": "卡拉马佐夫兄弟(上 陀思妥耶夫斯基文集2015)",
+          "url": "https://www.dedao.cn/ebook/reviews?id=xGM6Evn5byxq2PnXBz71AjZaol6R8WJKK93OKpGkd4gmMLEJrYNQe9VvD8P4jLkK",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "ead815affa844a991e9acd8daa34960631f524ec31e64a9df645605020aef2f8",
+          "title": "卡拉马佐夫兄弟",
+          "url": "https://www.dedao.cn/ebook/reviews?id=VEDA2bKO27MKbRardAGJ1N4ln9BLVwg4ak08ZQyXmYqg5PpkEjxovze6DB84dpj6",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "618be34a79739c71fad27edc836c0ad13002f08c75a9bc9c3474255951a0196b",
+          "title": "博雅悦读西乡书馆读书推荐57:《卡拉马佐夫兄弟》——为何如此晦涩又如此吸引人",
+          "url": "https://gxhhs.net/nd.jsp?id=1744",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "4c8750da5335364bd308c4ec6fecec9e0e464d31c30ccf6a804fa293bcbdd940",
+          "title": "【书人茶话】道德零点上的《卡拉马佐夫兄弟》",
+          "url": "https://whb.cn/zhuzhan/dushu/20150601/31230.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "5c19c3d1154679163656cfb9db1ff1324d0fb13587a5cc7c92152441a1eb6926",
+          "title": "“The Brothers Karamazov” by Fyodor Dostoevsky",
+          "url": "https://nemoslibrary.com/2016/10/23/the-brothers-karamazov-by-fyodor-dostoevsky",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "e38122283fd6aa440409932f34b614f65c3578fc33daef7c4bf7b8eb7b13de59",
+          "title": "The Brothers Karamazov by Fyodor Dostoevsky: An Honest Review",
+          "url": "https://thalira.com/blogs/quantum-codex/brothers-karamazov-dostoevsky",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "卡拉马佐夫兄弟 陀思妥耶夫斯基 书评",
+        "Brothers Karamazov Dostoevsky review criticism"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P13-B4",
+      "capture_sha256": "428ec65805c892e66a07fcc884f21cbd8dce689d254119dccad4b70fdae57535",
+      "P12": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W3",
+          "W1",
+          "W11",
+          "W12"
+        ],
+        "final": [
+          "W3",
+          "W1",
+          "W11",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P13": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W3",
+          "W1",
+          "W11",
+          "W12"
+        ],
+        "final": [
+          "W3",
+          "W1",
+          "W11",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "c1124877cc324527b287d8cb83b5024c666d8adc351f35fbc467d0d6634c18d8",
+          "title": "北平舊巷裏的民族脊梁——讀《四世同堂》有感",
+          "url": "https://big5.cctv.com/gate/big5/book.cctv.cn/2026/07/08/ARTIbHCctYD4uTKR9gIyib9r260708.shtml",
+          "P12": {
+            "eligible": true,
+            "selected": true
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "094319573c3f4482a22b4d05b91f1060015974470dd8f1fc624645abb33b95a2",
+          "title": "老舍笔下《四世同堂》的时代与家国",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0727/c404064-31259189.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "d0c7203abdd7e7c86bb58b376ba2107484f0179d06b49860b20df7ba9add90ba",
+          "title": "重读《四世同堂》:在抗日战争中重新认识传统中国",
+          "url": "https://www.chinawriter.com.cn/n1/2025/1118/c419384-40606267.html",
+          "P12": {
+            "eligible": true,
+            "selected": true
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "ac3cae9ac1f763e9ed029e5957737dc4eceb2e9459a76ae4be3d599f0bdd213c",
+          "title": "老舍笔下《四世同堂》的时代与家国",
+          "url": "https://m.toutiao.com/i6718086940467413508/",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0c6b0cc67f674a4c106f153d4b4c368862890fac0a2de2ee08e482ad3a2676f1",
+          "title": "【光明日报 光明讲坛】老舍笔下《四世同堂》的时代与家国",
+          "url": "https://www.scdfz.org.cn/whzh/whpl/content_22600",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "fb61c694eb36b57ec4745cdf8552ec46c56a170e221d4162e0dd87b6872bb788",
+          "title": "一面永远不朽的历史明镜——重温老舍长篇小说《四世同堂》",
+          "url": "https://www.chinawriter.com.cn/n1/2025/0910/c404030-40560871.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "d15f64ded27c425fa4db76091747ddbfd66c21119aa0143c9990a9f5a7e2e97d",
+          "title": "一部民族不屈精神的悲壮史诗——老舍先生《四世同堂》读后",
+          "url": "https://vip.chinawriter.com.cn/member/CWX8013/viewarchives_570953.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "0a9c9a5942ae1b27e0866418d8aaf397eaae84e14d118fe87f77f1930f592f6d",
+          "title": "《四世同堂》—老舍的“神曲”",
+          "url": "https://epaper.gmw.cn/blqs/html/2017-02/01/nw.D110000blqs_20170201_2-01.htm",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "012d9a7cb83cdfaaeb39344df7874ab3d8aebe4e797f6f4d4d2def03af2f9519",
+          "title": "岁月里的《四世同堂》——“东方本”与“人文本”回译比较",
+          "url": "https://news.gmw.cn/2019-02/02/content_32456470.htm",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "d2b6d1f5c9d087a772b54e53df4b263a3f7173eedbc9b1d21217e2f83aeb3142",
+          "title": "抗日战争如何影响了《四世同堂》的写作",
+          "url": "https://www.chinawriter.com.cn/n1/2023/0905/c404063-40070512.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "2b5a6e830e51b4a8a1471776004703e535e48f0e018fe57f3ad801b32751d7ae",
+          "title": "覆巢之下 安有完卵——读《四世同堂》有感",
+          "url": "https://www.81.cn/yd_208600/16270733.html",
+          "P12": {
+            "eligible": true,
+            "selected": true
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "11fa61103c3509b4004e7f0e8b370cd8e6d7ca189ea0db3aba2ba1c3051a156f",
+          "title": "书香中南丨《四世同堂》读后感——时代阴霾下的中国精神之炬",
+          "url": "https://moment.rednet.cn/content/646045/65/15634085.html",
+          "P12": {
+            "eligible": true,
+            "selected": true
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "四世同堂 老舍 书评 研究评论",
+        "四世同堂 老舍 读后感 赏析",
+        "四世同堂 赵武平 浦爱德 回译 完整版 研究 评价",
+        "老舍 四世同堂 学术论文 人物形象 国民性 学术研究"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P13-B5",
+      "capture_sha256": "0abbc85ac7fea6f982fb2647dbc04d512e42b936606f38d26bc5630f20832f7a",
+      "P12": {
+        "candidates": [
+          "W11"
+        ],
+        "model": [
+          "W3",
+          "W6",
+          "W12",
+          "W8"
+        ],
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P13": {
+        "candidates": [
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W11",
+          "W9"
+        ],
+        "final": [
+          "W11",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "736300627d26f41defb1e74221d9f81022214eab835e55e9a068fe6b2fe78f85",
+          "title": "人生万里 始于阅读丨《长恨歌》:从上海弄堂里走出来的命运",
+          "url": "https://shpt.gov.cn/wljd-jiedaozhen/sqdt-wljd/20220921/858868.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "f42783e46890929c3f46ab662df662a5b388b2e9590a52ec8ab66fc0054ff619",
+          "title": "长恨歌 人间自是有情痴,此恨不关风与月",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=35fbbd5372f6870ada7ea3d6",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "b1ebc3148bc2b8eac22e731ba3969e7c16d08b1bd72243ad1a72dc00ecb61558",
+          "title": "王安忆《长恨歌》:梨花带雨,长恨悲歌",
+          "url": "https://www.chinawriter.com.cn/n1/2024/1107/c404030-40356003.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "368410b6a37a3bb27979f2768e9b4554b769ee68c662b544d979291f12ca1045",
+          "title": "朱宜尧:王安忆《长恨歌》梨花带雨,长恨悲歌",
+          "url": "https://sczjw.net.cn/read/detail/871640658473304064.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0883b34ec8560fdc3c08749df3aad7e8b68573654291f70b756f4a45670f6dd6",
+          "title": "王安忆《长恨歌》",
+          "url": "https://m.ruiwen.com/wenxue/changhenge/266290.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "7d9ce56a52090fefff41023fe2eea2e9657ffbee9644e0092cb452381947a2af",
+          "title": "王安忆《长恨歌》:浮生一记,长歌当恨",
+          "url": "https://www.chinawriter.com.cn/n1/2020/1208/c404030-31958720.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "59e60f9e706d6e366091e473c51d652c77c78095e72259204b251109a956a1be",
+          "title": "《长恨歌》:一篇长恨,万种风情",
+          "url": "https://www.chinawriter.com.cn/n1/2018/0309/c404014-29858782.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "5814baffc6385cbdcd173a8c65f9452b59395b2cf1bd02510d56b62461fd724f",
+          "title": "六省共读一本书(第22期) 《长恨歌》(解读篇)",
+          "url": "https://www.peopleapp.com/rmharticle/30027915673",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "9cf03012ffa65c01a128e326c375e9b37820e4d0ff2e0dee844ea9428e1cf796",
+          "title": "六省共读一本书(第21期)《长恨歌》(导读篇)",
+          "url": "https://www.peopleapp.com/rmharticle/30027837734",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "20f9f47477a975f7de8a31f36b59e4adcbff7ee18fce04a669687df4bbcdb5e6",
+          "title": "《长恨歌》:琐屑时光里的爱恨流动",
+          "url": "https://www.peopleapp.com/rmharticle/30013838888",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "e182a8f4123ac75e207c295470c3a29b4954c0709e5716b33dc02f621283982f",
+          "title": "王安忆《长恨歌》都市市井叙事的美学建构与现代性思辨研究",
+          "url": "https://m.toutiao.com/article/7665280815042986537",
+          "P12": {
+            "eligible": true,
+            "selected": false
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "11db0026f4c7b1d7e16f63e71ea10400503625914a6e438efda6ee341c4652e0",
+          "title": "《长恨歌》:传统女性性别身份的消解与重构",
+          "url": "https://journal.ujn.edu.cn/zh/article/21390224/",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "王安忆 长恨歌 书评 评论",
+        "王安忆《长恨歌》研究 评论 论文 审美"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P13-B6",
+      "capture_sha256": "e8b6b8a7da606266cee5bec344fbb9378a09699dc3c1f60adaf65345147a84d6",
+      "P12": {
+        "candidates": [
+          "W2",
+          "W4",
+          "W6",
+          "W7",
+          "W10",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W2",
+          "W4",
+          "W10"
+        ],
+        "final": [
+          "W2",
+          "W4",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P13": {
+        "candidates": [
+          "W2",
+          "W4",
+          "W5",
+          "W6",
+          "W7",
+          "W10",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W2",
+          "W5",
+          "W4",
+          "W10"
+        ],
+        "final": [
+          "W2",
+          "W5",
+          "W4",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "249700b2a726dcfd4d38947d539c81c504341e1394da807ed94a8aa528fbd1f5",
+          "title": "文学评论 迟子建《额尔古纳河右岸》:给历史以同情,予未来以敬畏",
+          "url": "https://new.qq.com/rain/a/20230801A03WWY00",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "bd4e2da375dc8bd48ba8053e349322ad79700ef3d98c6ad6bb055c4b41f83720",
+          "title": "现代性变革中的多维文化姿态——再读《额尔古纳河右岸》",
+          "url": "https://www.chinawriter.com.cn/n1/2022/0415/c404031-32399909.html",
+          "P12": {
+            "eligible": true,
+            "selected": true
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "d02daab68fddfde9d883d586cb1fef80600e8fbefa1c1c5c159bc5af67dbc463",
+          "title": "文学评论迟子建《额尔古纳河右岸》:在文字的故乡中沉思",
+          "url": "https://new.qq.com/rain/a/20230620A03TM200",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "8af1f63f164f1f32fa10f3d40dd680b63502642b95d66910d162573b44b3378f",
+          "title": "族群叙事中的女性光芒——重读迟子建的《额尔古纳河右岸》",
+          "url": "https://www.cnwomen.com.cn/2025/09/25/99744482.html",
+          "P12": {
+            "eligible": true,
+            "selected": true
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "78ecbeef22b723b5d9b01643f3da166015dbf86ef699f7b97765303ff1d93281",
+          "title": "文苑诗意的讲述 深情的回望《额尔古纳河右岸》评析",
+          "url": "https://www.163.com/dy/article/HPHNBR3N0550RPYF.html",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "790b0fd4c9301c891f16c6aede6aee609750e5a415c4f1ab5c074326977f2f9a",
+          "title": "在现代化浪潮中寻找失落的根 ——评《额尔古纳河右岸》",
+          "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=604588&business_type=100",
+          "P12": {
+            "eligible": true,
+            "selected": false
+          },
+          "P13": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "723bb437d5b0966718b0c8c5b3bd5fee7d4e4a73ac3a796c4ac574ccf068d962",
+          "title": "在现代化浪潮中寻找失落的根 ——评《额尔古纳河右岸》",
+          "url": "https://cloud.kepuchina.cn/newSearch/imgText?id=7327422833696157696",
+          "P12": {
+            "eligible": true,
+            "selected": false
+          },
+          "P13": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "5676a2f90b763be6d1f1ebc0535f826f4305bdbbfa40da1a485ebacefa5ebb56",
+          "title": "迟子建《额尔古纳河右岸》:给历史以同情,予未来以敬畏",
+          "url": "https://qnzj.cyol.com/html/2023-08/01/nw.D110000qnzjb_20230801_2-03.htm",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "59ad371a219cae7706e73c3050ebfda507b9846158026d53154e9ede2087daa7",
+          "title": "迟子建《额尔古纳河右岸》:在文字的故乡中沉思",
+          "url": "https://qnzj.cyol.com/html/2023-06/20/nw.D110000qnzjb_20230620_5-01.htm",
+          "P12": {
+            "eligible": false,
+            "selected": false
+          },
+          "P13": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "9416d94739ad9e443ab1237f5f57cb30691eae9f476d0ed72b22c111e8f6b125",
+          "title": "被诗意浪漫穿透的生存本相——读《额尔古纳河右岸》",
+          "url": "http://www.ydwmw.gov.cn/content-6836-12333-1.html",
+          "P12": {
+            "eligible": true,
+            "selected": true
+          },
+          "P13": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "b6084b6f914600b5d2f9d18afb3ef37622d0d1eb1ef2371ff6d866110ad96843",
+          "title": "《额尔古纳河右岸》读后感",
+          "url": "https://www.yxfanwen.com/zuowen/duhougan/933049.html",
+          "P12": {
+            "eligible": true,
+            "selected": false
+          },
+          "P13": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "c04a375640252509028d448b19f29f9576ae3c24ad4f9e4bf1e62b01651a8d45",
+          "title": "给心灵一个栖息地 —— 读迟子建《额尔古纳河右岸》有感",
+          "url": "https://sjt.hubei.gov.cn/sjzx/sjwh/sjwy/202403/t20240329_5140064.shtml",
+          "P12": {
+            "eligible": true,
+            "selected": false
+          },
+          "P13": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "《额尔古纳河右岸》迟子建 书评",
+        "额尔古纳河右岸 迟子建 评论 读后感",
+        "额尔古纳河右岸 迟子建 论文 生态批评 茅盾文学奖 评奖",
+        "额尔古纳河右岸 书评 迟子建 知识分子 澎湃 三联 中国青年报"
+      ],
+      "search_calls": 4
+    }
+  ]
+}
