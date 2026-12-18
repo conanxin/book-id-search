@@ -1,0 +1,120 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P32",
+  "task": "P32-B3",
+  "id": "W9",
+  "url": "https://www.gmw.cn/01ds/1998-04/15/GB/194^DS1107.htm",
+  "cases": [
+    {
+      "version": "P31",
+      "author": "（法）阿尔贝·加缪著；李玉民译",
+      "mask": false,
+      "ids": []
+    },
+    {
+      "version": "P31",
+      "author": "鲁迅著",
+      "mask": false,
+      "ids": [
+        "W9"
+      ]
+    },
+    {
+      "version": "P31",
+      "author": "鲁迅著",
+      "mask": true,
+      "ids": []
+    },
+    {
+      "version": "P32",
+      "author": "（法）阿尔贝·加缪著；李玉民译",
+      "mask": false,
+      "ids": []
+    },
+    {
+      "version": "P32",
+      "author": "鲁迅著",
+      "mask": false,
+      "ids": [
+        "W9"
+      ]
+    },
+    {
+      "version": "P32",
+      "author": "鲁迅著",
+      "mask": true,
+      "ids": []
+    }
+  ],
+  "pairs": [
+    {
+      "task": "P32-B3",
+      "left": "W2",
+      "right": "W4",
+      "common": 704,
+      "smaller": 841
+    },
+    {
+      "task": "P32-B3",
+      "left": "W2",
+      "right": "W8",
+      "common": 697,
+      "smaller": 841
+    },
+    {
+      "task": "P32-B3",
+      "left": "W4",
+      "right": "W8",
+      "common": 834,
+      "smaller": 841
+    },
+    {
+      "task": "P32-B4",
+      "left": "W4",
+      "right": "W7",
+      "common": 185,
+      "smaller": 590
+    },
+    {
+      "task": "P32-B4",
+      "left": "W4",
+      "right": "W8",
+      "common": 547,
+      "smaller": 552
+    },
+    {
+      "task": "P32-B4",
+      "left": "W7",
+      "right": "W8",
+      "common": 147,
+      "smaller": 552
+    },
+    {
+      "task": "P32-B5",
+      "left": "W5",
+      "right": "W10",
+      "common": 0,
+      "smaller": 798
+    },
+    {
+      "task": "P32-B8",
+      "left": "W3",
+      "right": "W8",
+      "common": 24,
+      "smaller": 433
+    },
+    {
+      "task": "P32-B8",
+      "left": "W3",
+      "right": "W9",
+      "common": 47,
+      "smaller": 433
+    },
+    {
+      "task": "P32-B8",
+      "left": "W8",
+      "right": "W9",
+      "common": 870,
+      "smaller": 896
+    }
+  ]
+}

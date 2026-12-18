@@ -1,0 +1,229 @@
+[
+  {
+    "task": "P17-B1",
+    "responses": [
+      {
+        "version": "P17",
+        "proposed": [
+          "W5",
+          "W10",
+          "W11"
+        ],
+        "outside": [],
+        "replay": {
+          "P16": [],
+          "P17": [
+            "W5",
+            "W10",
+            "W11"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P17-B2",
+    "responses": []
+  },
+  {
+    "task": "P17-B3",
+    "responses": [
+      {
+        "version": "P17",
+        "proposed": [
+          "W9"
+        ],
+        "outside": [],
+        "replay": {
+          "P16": [],
+          "P17": [
+            "W9"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P17-B4",
+    "responses": [
+      {
+        "version": "P17",
+        "proposed": [
+          "W1"
+        ],
+        "outside": [],
+        "replay": {
+          "P16": [],
+          "P17": [
+            "W1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P17-B5",
+    "responses": [
+      {
+        "version": "P17",
+        "proposed": [
+          "W9",
+          "W2",
+          "W6",
+          "W12"
+        ],
+        "outside": [],
+        "replay": {
+          "P16": [],
+          "P17": [
+            "W9",
+            "W2",
+            "W6",
+            "W12"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P17-B6",
+    "responses": [
+      {
+        "version": "P16",
+        "proposed": [
+          "W2",
+          "W5"
+        ],
+        "outside": [],
+        "replay": {
+          "P16": [
+            "W2",
+            "W5"
+          ],
+          "P17": [
+            "W2",
+            "W5"
+          ]
+        }
+      },
+      {
+        "version": "P17",
+        "proposed": [
+          "W2",
+          "W5"
+        ],
+        "outside": [],
+        "replay": {
+          "P16": [
+            "W2",
+            "W5"
+          ],
+          "P17": [
+            "W2",
+            "W5"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P17-B7",
+    "responses": [
+      {
+        "version": "P16",
+        "proposed": [
+          "W4",
+          "W1",
+          "W11",
+          "W5"
+        ],
+        "outside": [],
+        "replay": {
+          "P16": [
+            "W4",
+            "W1",
+            "W11",
+            "W5"
+          ],
+          "P17": [
+            "W4",
+            "W1",
+            "W11",
+            "W5"
+          ]
+        }
+      },
+      {
+        "version": "P17",
+        "proposed": [
+          "W4",
+          "W1",
+          "W11",
+          "W5"
+        ],
+        "outside": [],
+        "replay": {
+          "P16": [
+            "W4",
+            "W1",
+            "W11",
+            "W5"
+          ],
+          "P17": [
+            "W4",
+            "W1",
+            "W11",
+            "W5"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P17-B8",
+    "responses": [
+      {
+        "version": "P16",
+        "proposed": [
+          "W5",
+          "W2",
+          "W7"
+        ],
+        "outside": [],
+        "replay": {
+          "P16": [
+            "W5",
+            "W2",
+            "W7"
+          ],
+          "P17": [
+            "W5",
+            "W2",
+            "W7"
+          ]
+        }
+      },
+      {
+        "version": "P17",
+        "proposed": [
+          "W5",
+          "W2",
+          "W7"
+        ],
+        "outside": [],
+        "replay": {
+          "P16": [
+            "W5",
+            "W2",
+            "W7"
+          ],
+          "P17": [
+            "W5",
+            "W2",
+            "W7"
+          ]
+        }
+      }
+    ]
+  }
+]

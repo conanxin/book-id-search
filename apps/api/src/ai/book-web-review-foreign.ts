@@ -1,0 +1,95 @@
+import { comparisonText } from "./book-web-review-forms.js";
+
+// A single content veto applies before strict, recovered and manual options.
+// "出版" or "百科" in critical prose alone does not make a listing.
+export function publicationPanel(heading:string, excerpt:string):boolean {
+  const text=comparisonText((heading+" "+excerpt).normalize("NFKC")).replace(/\s+/gu,"");
+  return /(?:百度百科|搜狗百科|互动百科|百科词条)/u.test(text)
+      && (/播报编辑|编辑播报|参考资料|收录.{1,24}的书籍|词条目录|出版信息|词条统计/u.test(text)
+        || /词条摘要.{0,160}基本介绍/u.test(text) && /书名:/.test(text)
+          && /作者:/.test(text) && /出版社:/.test(text) && /出版年:|页数:|装帧:/.test(text))
+    || /(?:图书来源|图书馆配书|U书快借|馆藏地|借阅服务)/u.test(text)
+      && /(?:配送范围|借阅期限|借阅次数|可借数量|图书配送|预约借书)/u.test(text);
+}
+type Credit={text:string;country?:string;fromMetadata:boolean};
+const fold=(s:string)=>comparisonText(s.normalize("NFKC")).replace(/[‧•・]/gu,"·")
+  .replace(/話/gu,"话").replace(/繆/gu,"缪").replace(/誕/gu,"诞").replace(/結/gu,"结")
+  .replace(/紗/gu,"纱").replace(/過/gu,"过").replace(/後/gu,"后").replace(/倫/gu,"伦")
+  .replace(/顯/gu,"显").replace(/爭/gu,"争").replace(/徵/gu,"征").replace(/壓/gu,"压")
+  .replace(/強/gu,"强").replace(/\s+/gu," ").trim();
+
+// Treat the short form as local evidence only for the identified writer.
+// Never substitute a family name into public text or discovery queries.
+function authorIdentity(credit:Credit) {
+  if (!credit.country || credit.fromMetadata) return;
+  const name=fold(credit.text);
+  if (/^(?:法国|法)$/u.test(credit.country) && name==="阿尔贝·加缪") return "加缪";
+  if (!/^(?:英|英国)$/u.test(credit.country)) return;
+  if (/^(?:威廉·)?萨[默姆][塞赛]特·毛姆$/u.test(name)) return "毛姆";
+  if (/^戴维·(?:赫伯特·)?劳伦斯$/u.test(name)) return "劳伦斯";
+}
+
+// A work with a known short byline needs a compatible catalog identity.
+// Never let an unrelated first name inherit that surname through a fallback.
+export function ambiguousByline(title:string, credits:Credit[], heading:string, excerpt:string) {
+  if (credits.length!==1 || credits[0].fromMetadata) return false;
+  const person=credits[0], name=fold(person.text);
+  if (!/^西西弗(?:的)?神话$/u.test(fold(title)) || !name.endsWith("·加缪") || authorIdentity(person)==="加缪") return false;
+  return !fold(heading).includes(name) && !fold(excerpt).includes(name);
+}
+
+const pageNoise=/书单|书讯|推荐理由|好书推荐|导读版|教案|课程简介|读后感精选|读后感大全|读后感[（(]?\d|篇[一二三四五六七八九十]|合集|汇编|简介|书摘|作者介绍|词条|评分|图书来源|当当网|出版日期|推荐语|定价|百科|在线阅读|购买|书评人|译者|采访|访谈|对谈|剧评|影评|改编|电影版|电视剧|舞台剧|关键词|摘要[: ]|参考文献|主编|编著|译本|[★☆]|\b(?:isbn|abstract|film|movie|reviewed by)\b/iu;
+const conflict=/并非|不是.{0,8}(?:所著|写的|创作的)|同名|误署|转述|另有其人|书评作者|评论者[: ]|翻译者|改写本|续集|续篇|前传|冒名|外传/u;
+const analysis=/叙事|叙述|语言|结构|形象|人物|意象|主人公|荒诞|笔法|写法|表现|手法|象征|描写|思想|命运|隐喻|寓意|刻画|主题|精神|情节|风格|人性|反抗|哲学|写作|表达|故事|读者/u;
+const appraisal=/读完|我认为|在我看来|感受|意味|令人|体现|揭示|探讨|深刻|细腻|独特|其实|然而|意义|荒诞|价值|赞同|隐喻|象征|反映|表现|批判|反思|读者|看似|用力过猛|巧妙|读懂|启示|探寻|觉得/u;
+
+export function foreignReading(title:string,credits:Credit[],heading:string,excerpt:string) {
+  if (!credits.length || !/^\p{Script=Han}{1,18}$/u.test(title)) return;
+  const primary=credits[0], full=fold(primary.text);
+  const known=authorIdentity(primary);
+  // For any other surname require the complete catalog name in the discussion
+  // as well as a syntactic work attribution. Do not infer names from suffixes.
+  const allowFull=credits.length===1 && !!primary.country && !primary.fromMetadata
+    && /^\p{Script=Han}{1,8}(?:·\p{Script=Han}{2,8}){1,3}$/u.test(full);
+  const family=known ?? (allowFull ? full.split("·").at(-1) : undefined);
+  if (!family) return;
+  const target=fold(title), h=fold(heading);
+  let b=fold(excerpt);
+  // A trailing group marked 著 is ambiguous. It is not dropped generally.
+  // Only recognize an explicit first-writer/work relation, never alter the catalog.
+  if (credits.length>1 && !(credits.length===2 && family==="加缪" && target==="西西弗神话"
+      && !credits[1].fromMetadata && /^\p{Script=Han}{2,4}(?:,\p{Script=Han}{2,4}){1,3}$/u.test(fold(credits[1].text))
+      && !fold(credits[1].text).split(",").some(n=>(h+b).includes(n)))) return;
+  const alias=known==="加缪" && target==="西西弗神话" && h.includes("《西西弗的神话》");
+  const work="《"+(alias?"西西弗的神话":target)+"》";
+  if (!h.includes(work) || /[《》]/u.test(h.replace(work,"")) || pageNoise.test(h+" "+b)
+      || conflict.test(h+" "+b) || /电影|导演|主演|剧照|银幕/u.test(h+" "+b.replace(/像是?看了(?:一部)?电影/gu,""))) return;
+  if (b.startsWith(h)) b=b.slice(h.length);
+  b=b.replace(/[“「『"][^”」』"]{18,}[”」』"]/gu,"…");
+  if (b.length<280 || new Set(b).size<90 || !appraisal.test(b)
+      || b.split(/[。!?]/u).filter(s=>s.length>=16 && analysis.test(s)).length<2) return;
+  if (!known && (/(?:引用|引自|译者|译自|评论家|编者|翻译|援引)[: ]*$/u.test(b.split(full)[0]) || !b.includes(full) || !h.includes(work) || target.length<2 || !b.includes(work))) return;
+  if (known==="加缪" && target==="西西弗神话" && !alias)
+    b=b.replace(/《西西弗的神话》(?=是阿尔贝·加缪的哲学随笔)/gu,work);
+  const writer=!known ? full : family==="劳伦斯"? /(?:戴维·(?:赫伯特·)?|D[.·] *H[.·] *)劳伦斯/giu
+    : family==="毛姆" ? /(?:威廉·)?萨[默姆][塞赛]特·毛姆/gu : /阿尔贝·加缪/gu;
+  const text=typeof writer==="string" ? (h+"。"+b).replaceAll(writer,family) : (h+"。"+b).replace(writer,family);
+  if (new RegExp("(?:作者|作家|小说家)[: ]*(?!"+family+")\\p{Script=Han}{2,6}的?"+work,"u").test(text) || text.split(family).length<3 || new RegExp("[·•・]"+family+"|"+family+"(?:[·•・]|译|编|评论|评介)|(?:援引|引用|引自|译者|编者|评论家|评论者|借用)"+family,"u").test(text)
+      || new RegExp("《"+target+"[^》]","u").test(text)) return;
+  const before="(?:^|[ ,。—:;!?|])";
+  const named=new RegExp(before+"(?:精读|试论|解读|重读|再读|品读|读完|读|评|论)?"+family+"(?:的|的小说|小说|散文|的散文|的作品)?"+work,"u");
+  const isWork=new RegExp(work+"(?:是|为)"+family+"(?:创作的|的(?:长篇|小说|哲学随笔|代表作|作品))","u");
+  const relation=named.test(text)||isWork.test(text);
+  if (!known && !relation) return;
+  if (target.length===1) {
+    if (family!=="劳伦斯" || !/D[.·] *H[.·] *劳伦斯/iu.test(b) || !h.includes(work+"人物")
+        || !b.includes(work+"的结尾") || !/探讨|剖析/u.test(h+b) || !/人物/u.test(b) || !/赞同|象征|思想/u.test(b)) return;
+  } else if (!relation) {
+    const question=!!known && h.includes(work+":") && h.endsWith(family)
+      && b.includes(family+"的安排") && /人物/u.test(b) && /作者|主人公/u.test(b);
+    const interpretation=known==="加缪" && target==="西西弗神话" && h.includes("读"+work)
+      && /加缪[^。]{0,10}(?:把|将)西西弗斯写成/u.test(b) && /加缪的描写/u.test(b);
+    if (!question && !interpretation) return;
+  }
+  return alias?"alias" as const:"full" as const;
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "task": "P14-B2",
+    "previous": [
+      "W11",
+      "W12"
+    ],
+    "previous_final": [],
+    "proposed": [
+      "W1"
+    ],
+    "outside": [],
+    "search_capture_sha256": "8226aefd511f64350cb0f910b23e35295bb2c108f3fdaf640b91a4b513b56902",
+    "selector_input_sha256": "61d18919ec4f1eef3326e9d58021daba110d783f13b4c274e1afc17f46707823",
+    "response_sha256": "da8f280e6b0ac6e96ccc6623a24a6476c8f1c2f5a0ac497744583b1cdd5b3083",
+    "candidates": [
+      "W1"
+    ],
+    "selected": [
+      {
+        "id": "W1",
+        "label": "uncertain"
+      }
+    ]
+  },
+  {
+    "task": "P14-B3",
+    "previous": [
+      "W1",
+      "W7"
+    ],
+    "previous_final": [
+      "W1",
+      "W7"
+    ],
+    "proposed": [
+      "W1"
+    ],
+    "outside": [],
+    "search_capture_sha256": "d4f598eda2418c51e364fb52684eed3788010feebba620bb1da0f70c4762ceee",
+    "selector_input_sha256": "9506ed84766fa2c4f9e02ce675e6876a2318f112e5faa447d0b008b2b20d3d21",
+    "response_sha256": "da8f280e6b0ac6e96ccc6623a24a6476c8f1c2f5a0ac497744583b1cdd5b3083",
+    "candidates": [
+      "W1",
+      "W7"
+    ],
+    "selected": [
+      {
+        "id": "W1",
+        "label": "yes"
+      }
+    ]
+  },
+  {
+    "task": "P14-B6",
+    "previous": [
+      "W4",
+      "W3",
+      "W12",
+      "W9"
+    ],
+    "previous_final": [
+      "W3",
+      "W9"
+    ],
+    "proposed": [
+      "W2",
+      "W9",
+      "W10",
+      "W7"
+    ],
+    "outside": [],
+    "search_capture_sha256": "980f26c518113f46587351b3ef86e6b641561309e8afacb1fc9b096efa0e7eb0",
+    "selector_input_sha256": "ed04e3400c6e7139b85d70cd91d8d1cc28b734efe69eac61fbd75d466c23fc17",
+    "response_sha256": "f9dd7bbaf2776a599851c074d45d172157d7ffa4f787451a7011c6a66dd1c2f9",
+    "candidates": [
+      "W1",
+      "W2",
+      "W3",
+      "W6",
+      "W7",
+      "W8",
+      "W9",
+      "W10",
+      "W11"
+    ],
+    "selected": [
+      {
+        "id": "W2",
+        "label": "yes"
+      },
+      {
+        "id": "W9",
+        "label": "yes"
+      },
+      {
+        "id": "W10",
+        "label": "yes"
+      },
+      {
+        "id": "W7",
+        "label": "yes"
+      }
+    ]
+  }
+]

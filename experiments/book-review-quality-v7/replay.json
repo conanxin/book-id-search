@@ -1,0 +1,1528 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P8",
+  "summary": {
+    "sources": 160,
+    "before": {
+      "yes": 15,
+      "no": 0,
+      "uncertain": 2
+    },
+    "after": {
+      "yes": 15,
+      "no": 0,
+      "uncertain": 2
+    },
+    "offered": {
+      "yes": 30,
+      "no": 0,
+      "uncertain": 2
+    },
+    "not_selected_but_eligible": {
+      "yes": 15,
+      "no": 0,
+      "uncertain": 0
+    },
+    "changes": []
+  },
+  "tasks": [
+    {
+      "task": "P4-B1",
+      "capture_sha256": "d8ba849be90a9e29510c77ab242b7af6da2c49a4b3492ee73f159e72fa03ada7",
+      "candidates": [],
+      "before": [],
+      "after": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P4-B3-CATALOG",
+      "capture_sha256": "6f40324fd75f79f12741230bf6a1f4020a2385b7a8646a91b7044f242ed489d6",
+      "candidates": [
+        "W4",
+        "W6"
+      ],
+      "before": [
+        "W4",
+        "W6"
+      ],
+      "after": [
+        "W4",
+        "W6"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P4-B5-CATALOG",
+      "capture_sha256": "c627c2d56b403521f0cb10418c3f6374e568f8d1f448ea2919e825eea67e3731",
+      "candidates": [
+        "W4",
+        "W5",
+        "W10"
+      ],
+      "before": [
+        "W5",
+        "W10"
+      ],
+      "after": [
+        "W5",
+        "W10"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P5-B1",
+      "capture_sha256": "b0e22e073e9dc5e368839561cdac0cc2295a579912e8a3879472c13bcf2367fa",
+      "candidates": [
+        "W7",
+        "W10"
+      ],
+      "before": [
+        "W10",
+        "W7"
+      ],
+      "after": [
+        "W10",
+        "W7"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P5-B2",
+      "capture_sha256": "899d96b2226824850feabb412c2c06237242dcc01c116dc67fad77849e8c3964",
+      "candidates": [],
+      "before": [],
+      "after": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P5-B3",
+      "capture_sha256": "236ef15b1763b29d28370e603b0387bedb70598c312daae2fa6af1a34881040d",
+      "candidates": [],
+      "before": [],
+      "after": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P6-B1",
+      "capture_sha256": "88209a4c8404ae000fa9654d61e3b2a7b26ee40622185882cb6205e9005a38db",
+      "candidates": [
+        "W1",
+        "W3",
+        "W4",
+        "W6",
+        "W8"
+      ],
+      "before": [
+        "W1"
+      ],
+      "after": [
+        "W1"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P6-B2",
+      "capture_sha256": "edb2788d6fcafd276141f27452afd49931957ca320d7dea14dd7cb4483e53fb2",
+      "candidates": [
+        "W1",
+        "W2",
+        "W5",
+        "W6",
+        "W7",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "before": [
+        "W1",
+        "W5",
+        "W7",
+        "W11"
+      ],
+      "after": [
+        "W1",
+        "W5",
+        "W7",
+        "W11"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P6-B3",
+      "capture_sha256": "2c74cb8d9227a66986e4be19e4d5c1e951e433c0df03cab574d3c98bb81ed7c2",
+      "candidates": [
+        "W5"
+      ],
+      "before": [
+        "W5"
+      ],
+      "after": [
+        "W5"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P6B-B1",
+      "capture_sha256": "69027ce456dfada2ec720572d56bfe40ed2b5c3d9e38eb45a816df16f6c1c918",
+      "candidates": [],
+      "before": [],
+      "after": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P6B-B2",
+      "capture_sha256": "abc32477bd8408419c1827040f3a1048079e64cc14f80155c3f81b74fcdb210c",
+      "candidates": [
+        "W12"
+      ],
+      "before": [
+        "W12"
+      ],
+      "after": [
+        "W12"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        }
+      ]
+    },
+    {
+      "task": "P7-B1",
+      "capture_sha256": "859a185f7428302a2806815a2210ce2450b061ebfe93cef6ebfade3923d525a5",
+      "candidates": [
+        "W1",
+        "W2",
+        "W4",
+        "W8",
+        "W9"
+      ],
+      "before": [
+        "W9",
+        "W4"
+      ],
+      "after": [
+        "W9",
+        "W4"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P7-B2",
+      "capture_sha256": "1b04b3b81474880621eaa6139dddf7ee972465d05f4ef78cadb15e36c58cdee7",
+      "candidates": [
+        "W2",
+        "W3",
+        "W4",
+        "W9",
+        "W10"
+      ],
+      "before": [
+        "W10",
+        "W4"
+      ],
+      "after": [
+        "W10",
+        "W4"
+      ],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "model": false,
+          "eligible": true,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "model": true,
+          "eligible": true,
+          "old": true,
+          "next": true
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    },
+    {
+      "task": "P7-B3",
+      "capture_sha256": "e22c296838afe4cad07a494945c11587cc616a4ec6086bca885573aba2a0a30c",
+      "candidates": [],
+      "before": [],
+      "after": [],
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "model": true,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "model": false,
+          "eligible": false,
+          "old": false,
+          "next": false
+        }
+      ]
+    }
+  ]
+}

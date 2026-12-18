@@ -1,0 +1,232 @@
+[
+  {
+    "id": "image",
+    "task": "P22-B3",
+    "reply": [
+      "W3"
+    ],
+    "before": [],
+    "expected": [
+      "W3"
+    ],
+    "capture_sha256": "3d1c5f8a7c2ea2483e59c5d43d20094918213c524e4e248b2f7b9aafed3bf775",
+    "P22": {
+      "candidates": [],
+      "final": []
+    },
+    "P23": {
+      "candidates": [
+        "W3",
+        "W4",
+        "W5"
+      ],
+      "final": [
+        "W3"
+      ]
+    }
+  },
+  {
+    "id": "memory",
+    "task": "P22-B3",
+    "reply": [
+      "W5"
+    ],
+    "before": [],
+    "expected": [
+      "W5"
+    ],
+    "capture_sha256": "3d1c5f8a7c2ea2483e59c5d43d20094918213c524e4e248b2f7b9aafed3bf775",
+    "P22": {
+      "candidates": [],
+      "final": []
+    },
+    "P23": {
+      "candidates": [
+        "W3",
+        "W4",
+        "W5"
+      ],
+      "final": [
+        "W5"
+      ]
+    }
+  },
+  {
+    "id": "naturalism",
+    "task": "P22-B5",
+    "reply": [
+      "W7"
+    ],
+    "before": [],
+    "expected": [
+      "W7"
+    ],
+    "capture_sha256": "ff8f0e5f3b0318065d10df86832b6029b34d71acce67d1bf6f477d498659d85e",
+    "P22": {
+      "candidates": [],
+      "final": []
+    },
+    "P23": {
+      "candidates": [
+        "W4",
+        "W7",
+        "W8"
+      ],
+      "final": [
+        "W7"
+      ]
+    }
+  },
+  {
+    "id": "comparison",
+    "task": "P22-B5",
+    "reply": [
+      "W4"
+    ],
+    "before": [],
+    "expected": [
+      "W4"
+    ],
+    "capture_sha256": "ff8f0e5f3b0318065d10df86832b6029b34d71acce67d1bf6f477d498659d85e",
+    "P22": {
+      "candidates": [],
+      "final": []
+    },
+    "P23": {
+      "candidates": [
+        "W4",
+        "W7",
+        "W8"
+      ],
+      "final": [
+        "W4"
+      ]
+    }
+  },
+  {
+    "id": "undotted",
+    "task": "P22-B2",
+    "reply": [
+      "W8"
+    ],
+    "before": [],
+    "expected": [
+      "W8"
+    ],
+    "capture_sha256": "90d3cbf3cc697be215f6bd46e7912ebbdec01eec845d90637335c852300d279b",
+    "P22": {
+      "candidates": [
+        "W2",
+        "W5"
+      ],
+      "final": []
+    },
+    "P23": {
+      "candidates": [
+        "W2",
+        "W5",
+        "W8"
+      ],
+      "final": [
+        "W8"
+      ]
+    }
+  },
+  {
+    "id": "byline",
+    "task": "P22-B4",
+    "reply": [
+      "W4"
+    ],
+    "before": [],
+    "expected": [
+      "W4"
+    ],
+    "capture_sha256": "7d02c2c0ae815c9d87acd13e2ad4866592e365b77b70c64e8fa18f07fd179245",
+    "P22": {
+      "candidates": [
+        "W6"
+      ],
+      "final": []
+    },
+    "P23": {
+      "candidates": [
+        "W4",
+        "W6"
+      ],
+      "final": [
+        "W4"
+      ]
+    }
+  },
+  {
+    "id": "library",
+    "task": "P22-B3",
+    "reply": [
+      "W1"
+    ],
+    "before": [],
+    "expected": [],
+    "capture_sha256": "3d1c5f8a7c2ea2483e59c5d43d20094918213c524e4e248b2f7b9aafed3bf775",
+    "P22": {
+      "candidates": [],
+      "final": []
+    },
+    "P23": {
+      "candidates": [
+        "W3",
+        "W4",
+        "W5"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "ratings",
+    "task": "P22-B5",
+    "reply": [
+      "W9"
+    ],
+    "before": [],
+    "expected": [],
+    "capture_sha256": "ff8f0e5f3b0318065d10df86832b6029b34d71acce67d1bf6f477d498659d85e",
+    "P22": {
+      "candidates": [],
+      "final": []
+    },
+    "P23": {
+      "candidates": [
+        "W4",
+        "W7",
+        "W8"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "reported-speech",
+    "task": "P22-B1",
+    "reply": [
+      "W4"
+    ],
+    "author_from": "P22-B7",
+    "author": "鲁迅著",
+    "before": [
+      "W4"
+    ],
+    "expected": [],
+    "capture_sha256": "a410eb81918b1dfdf8dc80ac6c8ebc081273f9d448cf72a5b80e1b9326264e7b",
+    "P22": {
+      "candidates": [
+        "W4"
+      ],
+      "final": [
+        "W4"
+      ]
+    },
+    "P23": {
+      "candidates": [],
+      "final": []
+    }
+  }
+]

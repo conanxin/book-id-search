@@ -1,0 +1,281 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P26",
+  "screen": true,
+  "safe": true,
+  "P25": {
+    "matched": 10,
+    "distinct": 8,
+    "books": 4,
+    "two": 3,
+    "duplicates": 0
+  },
+  "P26": {
+    "matched": 11,
+    "distinct": 9,
+    "books": 4,
+    "two": 3,
+    "duplicates": 0
+  },
+  "tasks": [
+    {
+      "task": "P26-B1",
+      "P25": {
+        "matched": [
+          "W2",
+          "W8"
+        ],
+        "independent": [
+          [
+            "W2"
+          ],
+          [
+            "W8"
+          ]
+        ]
+      },
+      "P26": {
+        "matched": [
+          "W2",
+          "W8"
+        ],
+        "independent": [
+          [
+            "W2"
+          ],
+          [
+            "W8"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P26-B2",
+      "P25": {
+        "matched": [
+          "W3",
+          "W4",
+          "W6"
+        ],
+        "independent": [
+          [
+            "W4"
+          ],
+          [
+            "W3"
+          ]
+        ]
+      },
+      "P26": {
+        "matched": [
+          "W3",
+          "W4",
+          "W6",
+          "W12"
+        ],
+        "independent": [
+          [
+            "W12"
+          ],
+          [
+            "W4"
+          ],
+          [
+            "W3"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P26-B3",
+      "P25": {
+        "matched": [
+          "W3"
+        ],
+        "independent": []
+      },
+      "P26": {
+        "matched": [
+          "W3"
+        ],
+        "independent": []
+      }
+    },
+    {
+      "task": "P26-B4",
+      "P25": {
+        "matched": [],
+        "independent": []
+      },
+      "P26": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P26-B5",
+      "P25": {
+        "matched": [
+          "W7"
+        ],
+        "independent": [
+          [
+            "W7"
+          ]
+        ]
+      },
+      "P26": {
+        "matched": [
+          "W7"
+        ],
+        "independent": [
+          [
+            "W7"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P26-B6",
+      "P25": {
+        "matched": [],
+        "independent": []
+      },
+      "P26": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P26-B7",
+      "P25": {
+        "matched": [],
+        "independent": []
+      },
+      "P26": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P26-B8",
+      "P25": {
+        "matched": [
+          "W3",
+          "W11",
+          "W12"
+        ],
+        "independent": [
+          [
+            "W11"
+          ],
+          [
+            "W12"
+          ],
+          [
+            "W3"
+          ]
+        ]
+      },
+      "P26": {
+        "matched": [
+          "W3",
+          "W11",
+          "W12"
+        ],
+        "independent": [
+          [
+            "W11"
+          ],
+          [
+            "W12"
+          ],
+          [
+            "W3"
+          ]
+        ]
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "task": "P26-B1",
+      "a": "W2",
+      "b": "W8",
+      "left": 1873,
+      "right": 1828,
+      "common": 0
+    },
+    {
+      "task": "P26-B2",
+      "a": "W3",
+      "b": "W4",
+      "left": 1644,
+      "right": 1934,
+      "common": 0
+    },
+    {
+      "task": "P26-B2",
+      "a": "W3",
+      "b": "W6",
+      "left": 1644,
+      "right": 1522,
+      "common": 0
+    },
+    {
+      "task": "P26-B2",
+      "a": "W4",
+      "b": "W6",
+      "left": 1934,
+      "right": 1522,
+      "common": 0
+    },
+    {
+      "task": "P26-B2",
+      "a": "W3",
+      "b": "W12",
+      "left": 1644,
+      "right": 3508,
+      "common": 0
+    },
+    {
+      "task": "P26-B2",
+      "a": "W4",
+      "b": "W12",
+      "left": 1934,
+      "right": 3508,
+      "common": 0
+    },
+    {
+      "task": "P26-B2",
+      "a": "W6",
+      "b": "W12",
+      "left": 1522,
+      "right": 3508,
+      "common": 0
+    },
+    {
+      "task": "P26-B8",
+      "a": "W3",
+      "b": "W11",
+      "left": 1594,
+      "right": 1963,
+      "common": 0
+    },
+    {
+      "task": "P26-B8",
+      "a": "W3",
+      "b": "W12",
+      "left": 1594,
+      "right": 1606,
+      "common": 0
+    },
+    {
+      "task": "P26-B8",
+      "a": "W11",
+      "b": "W12",
+      "left": 1963,
+      "right": 1606,
+      "common": 0
+    }
+  ]
+}

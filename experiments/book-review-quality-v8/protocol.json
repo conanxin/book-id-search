@@ -1,0 +1,208 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P9",
+  "parent_commit": "c1aa83b9a8f12d7851be0570e999788541cc3f7a",
+  "scope": "direct_book_review",
+  "question": "查找直接评论这本书的书评或研究，并提供可核对的网页来源。",
+  "budgets": {
+    "search_requests": 5,
+    "selection_requests_max": 10,
+    "page_read_attempts": 0,
+    "automatic_retries": 0
+  },
+  "selection": "In each ordered group take the first exact title among the first 20 public results with an 8_12 numeric ID and an explicit dotted transliterated writer ending in 著. Last group is a Chinese writer control. No substitutions based on provider outcomes. 人类简史 is the Van Loon record, not the Harari book.",
+  "comparison": "One fresh search per title. Alternate selector order by title. Reuse the exact response for identical selector messages. Compare server-selected IDs and eligibility, keep bypassed requests separate from reuse. Replay 160 historical and 96 P8 source positions with fixed saved model outputs as development only.",
+  "rubric": {
+    "yes": "Visible independent analysis or evaluation focused on this work, including a distinct substantial section of a comparative essay.",
+    "no": "Other work, copied description, shopping/catalog/ratings collection, interview, list or course recommendation without distinct independent criticism.",
+    "uncertain": "Insufficient text, uncertain focus, mixed evidence or page type not resolved. Exclude from confusion matrices and retain for review."
+  },
+  "labels": "Developer-assistant annotation of catalog/title/excerpt without viewing model or gate outputs. Frozen labels. Not independently verified. Label the pooled, shuffled visible title/excerpt pairs once per exact SHA-256. Source and article counts differ. Use the catalog author as well as the title. Exclude a different book with the same title. No page reads.",
+  "screen": "New titles only. A positive final result requires more selected yes, no title losing yes, no more no or uncertain selections, all 5 searches and both evaluations per title complete, no historical yes lost. Report eligibility and selector calls separately even if this screen fails. No tuning on fresh results. No release inference.",
+  "groups": [
+    [
+      "月亮与六便士",
+      "老人与海",
+      "了不起的盖茨比",
+      "傲慢与偏见"
+    ],
+    [
+      "动物农场",
+      "百年孤独",
+      "不能承受的生命之轻",
+      "追风筝的人"
+    ],
+    [
+      "规训与惩罚",
+      "逃避自由",
+      "论美国的民主",
+      "乌合之众"
+    ],
+    [
+      "枪炮、病菌与钢铁",
+      "想象的共同体",
+      "人类简史",
+      "新教伦理与资本主义精神"
+    ],
+    [
+      "边城",
+      "骆驼祥子",
+      "呼兰河传"
+    ]
+  ],
+  "attempts": [
+    {
+      "query": "月亮与六便士",
+      "count": 20,
+      "position": 2
+    },
+    {
+      "query": "动物农场",
+      "count": 20,
+      "position": 5
+    },
+    {
+      "query": "规训与惩罚",
+      "count": 20,
+      "position": null
+    },
+    {
+      "query": "逃避自由",
+      "count": 20,
+      "position": 1
+    },
+    {
+      "query": "枪炮、病菌与钢铁",
+      "count": 20,
+      "position": null
+    },
+    {
+      "query": "想象的共同体",
+      "count": 20,
+      "position": null
+    },
+    {
+      "query": "人类简史",
+      "count": 20,
+      "position": 2
+    },
+    {
+      "query": "边城",
+      "count": 20,
+      "position": 1
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P9-B1",
+      "query": "月亮与六便士",
+      "book_id": "13994386_000016062795",
+      "expected_catalog": {
+        "id": "13994386_000016062795",
+        "title": "月亮与六便士",
+        "author": "（英）威廉·萨默塞特·毛姆著；乐乐译",
+        "publisher": "北京：群众出版社",
+        "year": 2016,
+        "pages": 257,
+        "isbn": "9787501454945"
+      },
+      "order": [
+        "P8",
+        "P9"
+      ]
+    },
+    {
+      "task": "P9-B2",
+      "query": "动物农场",
+      "book_id": "13765797_000015528331",
+      "expected_catalog": {
+        "id": "13765797_000015528331",
+        "title": "动物农场",
+        "author": "（英）乔治·奥威尔著；姜希颖译",
+        "publisher": "北京：北京理工大学出版社",
+        "year": 2015,
+        "pages": 195,
+        "isbn": "9787568203821"
+      },
+      "order": [
+        "P9",
+        "P8"
+      ]
+    },
+    {
+      "task": "P9-B3",
+      "query": "逃避自由",
+      "book_id": "13889863_000015460906",
+      "expected_catalog": {
+        "id": "13889863_000015460906",
+        "title": "逃避自由",
+        "author": "（美）艾里希·弗洛姆著；刘林海译",
+        "publisher": "上海：上海译文出版社",
+        "year": 2015,
+        "pages": 200,
+        "isbn": "9787532769186"
+      },
+      "order": [
+        "P8",
+        "P9"
+      ]
+    },
+    {
+      "task": "P9-B4",
+      "query": "人类简史",
+      "book_id": "14409126_000017372365",
+      "expected_catalog": {
+        "id": "14409126_000017372365",
+        "title": "人类简史",
+        "author": "（美）亨德里克·威廉·房龙著；沈性仁译",
+        "publisher": "沈阳：万卷出版公司",
+        "year": 2018,
+        "pages": 385,
+        "isbn": "9787547048528"
+      },
+      "order": [
+        "P9",
+        "P8"
+      ]
+    },
+    {
+      "task": "P9-B5",
+      "query": "边城",
+      "book_id": "13026396_000006843609",
+      "expected_catalog": {
+        "id": "13026396_000006843609",
+        "title": "边城",
+        "author": "沈从文著",
+        "publisher": "长春：吉林大学出版社",
+        "year": 2011,
+        "pages": 180,
+        "isbn": "9787560149035"
+      },
+      "order": [
+        "P8",
+        "P9"
+      ]
+    }
+  ],
+  "baseline_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "9f33cd69a6d2d3221eb87951ed42c39791faaa1fd1ae96a66bed57ec58f0104e",
+    "apps/api/src/ai/book-web-review-candidate.ts": "38c6dbab351769bed9680b9b53120a5a3501467911a4250b7e4ec98987a28524",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358"
+  },
+  "frozen_at": "2026-12-17T02:15:53Z",
+  "frozen_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "050b8899b04bfc443976107c786abe9e9a8f97c0f0ced313b0384fc6b31937b3",
+    "apps/api/src/ai/book-web-review-candidate.ts": "dfcb2863cf4d0e221cb0e738c0db375acdabdf679c2e29825574536ac7d213d7",
+    "apps/api/src/ai/book-web-research.test.ts": "d94eaa97010b3f92ae7d8eaacf954daa392d5acceedaf8dd7ce59fdb71cdfa78",
+    "apps/api/src/ai/book-web-review-candidate.test.ts": "d13a937e3f4bada6e3ca44400fa09ce55c4b010b49c1cb699fbfb08559687d70",
+    "apps/api/src/ai/book-web-source-clues.ts": "fb2f55e494457c8211306cf4fea3a7acfda7c05348652262ed0d09108fe28aa4",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358",
+    "apps/api/src/ai/minimax-web-search.ts": "da57fbc0991c38793f0b53fe95252331de0e0a23e0c3ec746679502976272cc0",
+    "experiments/book-review-quality-v8/baseline.ts": "17c05ba08131cdc93c4e24476d4bca08c2987e29ba724a7a5ad4a1b538c8fbf4",
+    "experiments/book-review-quality-v8/capture.ts": "7ebefd40722eb1fa7b0c45803ad21aba234e5244a84e892ac15317f97c43ad83",
+    "experiments/book-review-quality-v8/evaluate.ts": "0ac714812ed8c40ea4c38249575eab8087e8ca4f7a30706f84c29422d50e3365",
+    "experiments/book-review-quality-v6/results.json": "e1ca08832aee7b9180e5ae82d81fe533b9ce60988d769ec2a01728c6f5ef90c4",
+    "apps/api/src/ai/book-web-source-text-context.ts": "533f811159e4febb4156385915e7940ebea9dd53dc2b56c4179b63863d529ad0",
+    "apps/api/src/ai/minimax.ts": "02a58c0727a98d0473b6accc32c9562dba0f4530a0a53f4bd5d3660940a88b06",
+    "experiments/book-review-quality-v7/results.json": "6f27f07c1433aee22e91a2d67c3a6a917e9df2e03220b82b7bf7d2874ea2529c"
+  }
+}

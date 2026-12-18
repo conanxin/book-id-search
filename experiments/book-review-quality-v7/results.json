@@ -1,0 +1,1292 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P8",
+  "unique_inputs": 92,
+  "summary": [
+    {
+      "sample": "development",
+      "discovery": "P7",
+      "sources": 12,
+      "returned": {
+        "yes": 0,
+        "no": 12,
+        "uncertain": 0
+      },
+      "P7": {
+        "yes": 0,
+        "no": 0,
+        "uncertain": 0
+      },
+      "P8": {
+        "yes": 0,
+        "no": 0,
+        "uncertain": 0
+      },
+      "invalid": 0
+    },
+    {
+      "sample": "development",
+      "discovery": "P8",
+      "sources": 12,
+      "returned": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 1
+      },
+      "P7": {
+        "yes": 1,
+        "no": 0,
+        "uncertain": 0
+      },
+      "P8": {
+        "yes": 4,
+        "no": 0,
+        "uncertain": 0
+      },
+      "invalid": 0
+    },
+    {
+      "sample": "fresh",
+      "discovery": "P7",
+      "sources": 36,
+      "returned": {
+        "yes": 19,
+        "no": 16,
+        "uncertain": 1
+      },
+      "P7": {
+        "yes": 1,
+        "no": 0,
+        "uncertain": 0
+      },
+      "P8": {
+        "yes": 1,
+        "no": 0,
+        "uncertain": 0
+      },
+      "invalid": 0
+    },
+    {
+      "sample": "fresh",
+      "discovery": "P8",
+      "sources": 36,
+      "returned": {
+        "yes": 29,
+        "no": 3,
+        "uncertain": 4
+      },
+      "P7": {
+        "yes": 4,
+        "no": 0,
+        "uncertain": 0
+      },
+      "P8": {
+        "yes": 5,
+        "no": 0,
+        "uncertain": 0
+      },
+      "invalid": 0
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P8-B1",
+      "sample": "development",
+      "counts": {
+        "catalog": 1,
+        "search": 2,
+        "selector": 4
+      },
+      "capture_sha256": "3d043fd57488da8ec9c4a9a9ad46c832a36a84f23ce17c1153555e6bbedf3915",
+      "arms": [
+        {
+          "discovery": "P7",
+          "searchBook": {
+            "title": "人间词话",
+            "author": "王国维著；孙晓云书",
+            "publisher": "南京：南京出版社",
+            "year": 1993,
+            "pages": 45,
+            "isbn": "7805608881"
+          },
+          "queries": [
+            "人间词话 王国维 孙晓云 南京出版社 7805608881",
+            "\"人间词话\" 孙晓云 书法 评介 读后",
+            "孙晓云书 人间词话 字帖 1993 南京出版社 读后 评价 版本",
+            "\"孙晓云\" \"人间词话\" 书评 印章 封面 图书馆 馆藏",
+            "\"人间词话\" 孙晓云 1993 图书馆 馆藏 索书号 字帖 收藏"
+          ],
+          "calls": 5,
+          "returned": {
+            "yes": 0,
+            "no": 12,
+            "uncertain": 0
+          },
+          "candidates": [],
+          "decisions": {
+            "P7": {
+              "valid": true,
+              "model": [
+                "W9",
+                "W10"
+              ],
+              "final": [],
+              "selected": {
+                "yes": 0,
+                "no": 0,
+                "uncertain": 0
+              }
+            },
+            "P8": {
+              "valid": true,
+              "model": [
+                "W7",
+                "W9",
+                "W10"
+              ],
+              "final": [],
+              "selected": {
+                "yes": 0,
+                "no": 0,
+                "uncertain": 0
+              }
+            }
+          },
+          "rows": [
+            {
+              "id": "W1",
+              "title": "人间词话 附王国维小传 精装读书会",
+              "url": "http://www.wsgph.com/bookshow.asp?id=1501430",
+              "input_sha256": "9b80ea06d1471016b809c1167642c8613512c08f7771cf145561a13b14a22b7f",
+              "label": "no"
+            },
+            {
+              "id": "W2",
+              "title": "人间词话",
+              "url": "https://reader.hnlib.com/Book/Detail/462989",
+              "input_sha256": "9f32d9d4df4f25199d80b4f223a04f1e67f95475356fdfbd00c1817e8f63e6d4",
+              "label": "no"
+            },
+            {
+              "id": "W3",
+              "title": "人间词话",
+              "url": "https://book.cppinfo.cn/Encyclopedias/home/index?id=3437934",
+              "input_sha256": "1fc687db56f292703d2a2bbca38d109e4146da6dd9f1310aa4ea3df1ce2fb441",
+              "label": "no"
+            },
+            {
+              "id": "W4",
+              "title": "人间词话(国学巨匠的世纪绝唱 经久不衰的传世经典)",
+              "url": "https://m.bookschina.com/7818528.htm",
+              "input_sha256": "3b139656708a8bebe597d12d0c32f60c4fa733b5b637fda6cfff8caa09e418e4",
+              "label": "no"
+            },
+            {
+              "id": "W5",
+              "title": "人间词话",
+              "url": "https://baike.baidu.com/item/%E4%BA%BA%E9%97%B4%E8%AF%8D%E8%AF%9D/61438040",
+              "input_sha256": "2180764bb0440d87a1247c128ff0eadfcb0cf2be33adc2ba2708d10796c8e963",
+              "label": "no"
+            },
+            {
+              "id": "W6",
+              "title": "『簡體書』人间词话 附王国维小传 精装读书会",
+              "url": "https://www.megbook.com.hk/mall/detail.jsp?proID=3196751",
+              "input_sha256": "b417d748c7dec1e52081b36356d0e6d413edc5f5b2551370ea13cf6ddf55db42",
+              "label": "no"
+            },
+            {
+              "id": "W7",
+              "title": "《人间词话》书录",
+              "url": "https://blog.sina.com.cn/s/blog_56de3a6f0100ch11.html",
+              "input_sha256": "de01984917bf4580a8a6f1847ab2dfb30e34f49f0657b1c7af6f4fa4955fda27",
+              "label": "no"
+            },
+            {
+              "id": "W8",
+              "title": "王国维:人间词话",
+              "url": "https://www.aisixiang.com/data/3206.html",
+              "input_sha256": "8271710b3295d74f22a8606fe33c24de9fb4a5f71e6906dfa121c5edee4df583",
+              "label": "no"
+            },
+            {
+              "id": "W9",
+              "title": "如何评价孙晓云的书法",
+              "url": "https://www.toutiao.com/article/7582410758101697060",
+              "input_sha256": "5b388b200afa0eac5e5e24f9d07c17569a533aa9da95383b83351b8bc5dab9e0",
+              "label": "no"
+            },
+            {
+              "id": "W10",
+              "title": "沈 鹏‖也说孙晓云的书法",
+              "url": "https://c.m.163.com/news/a/JD7GQVSE0534ATHL.html",
+              "input_sha256": "2c794aaf951676f93895bb9484e4ebe20b7432910c6e3f07675f4d0f8de2ac5c",
+              "label": "no"
+            },
+            {
+              "id": "W11",
+              "title": "【艺术节巡礼·书法(1)】第四届扬子晚报艺术节之孙晓云",
+              "url": "https://m.10100.com/article/104832950",
+              "input_sha256": "7a0e2e4af37ffdb11072e5fc8cbdbdcf891c75256fc1b6c6c0d10e24f7b0bed8",
+              "label": "no"
+            },
+            {
+              "id": "W12",
+              "title": "孙晓云书法如何 深度解析欣赏孙晓云书法",
+              "url": "https://fyzku.com/news/yspl/2022-04-06/14329.html",
+              "input_sha256": "57936b94e513399c8186048416533d7f126a96b2f29e76f63c62809058a86397",
+              "label": "no"
+            }
+          ]
+        },
+        {
+          "discovery": "P8",
+          "searchBook": {
+            "title": "人间词话",
+            "author": "王国维"
+          },
+          "queries": [
+            "人间词话 王国维 书评 研究评论",
+            "《人间词话》 导读 评析 王国维 词学 学术评价"
+          ],
+          "calls": 2,
+          "returned": {
+            "yes": 11,
+            "no": 0,
+            "uncertain": 1
+          },
+          "candidates": [
+            "W1",
+            "W4",
+            "W9",
+            "W10"
+          ],
+          "decisions": {
+            "P7": {
+              "valid": true,
+              "model": [
+                "W11",
+                "W6",
+                "W1",
+                "W2"
+              ],
+              "final": [
+                "W1"
+              ],
+              "selected": {
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0
+              }
+            },
+            "P8": {
+              "valid": true,
+              "model": [
+                "W1",
+                "W10",
+                "W4",
+                "W9"
+              ],
+              "final": [
+                "W1",
+                "W10",
+                "W4",
+                "W9"
+              ],
+              "selected": {
+                "yes": 4,
+                "no": 0,
+                "uncertain": 0
+              }
+            }
+          },
+          "rows": [
+            {
+              "id": "W1",
+              "title": "刘涵书评王国维《人间词话》:传统与现代交汇的词学瑰宝",
+              "url": "http://rw.hzcu.edu.cn/art/2025/10/14/art_10322_319568.html",
+              "input_sha256": "30ec0406277843bd03f3fc3317aaeb1fd92a75238b78f73eb7c88c2257df1ea5",
+              "label": "yes"
+            },
+            {
+              "id": "W2",
+              "title": "【读书】王国维先生的《人间词话》",
+              "url": "https://news.ucas.edu.cn/qcsb/096d618f6223423bb508049ec4317457.htm",
+              "input_sha256": "d5694269780fde84f71b062032b524bb5979cfb27f3c19143dc44cd996e0faff",
+              "label": "uncertain"
+            },
+            {
+              "id": "W3",
+              "title": "《人间词话》与现代派词学",
+              "url": "https://www.peopleapp.com/rmharticle/30022627591",
+              "input_sha256": "e02383d523b13b27f9a1e3801b677feee99a221d5f3484761de947d3a5107098",
+              "label": "yes"
+            },
+            {
+              "id": "W4",
+              "title": "超越时空的“美学”境界——评王国维《人间词话》",
+              "url": "https://szb.snkjb.com/sxkjb/20241025/html/page_07_content_001.htm",
+              "input_sha256": "8e30eaef84e08197bc0de4c9832a836097369294ab086301b9d7250e85df2bcc",
+              "label": "yes"
+            },
+            {
+              "id": "W5",
+              "title": "《人间词话》话“人间”",
+              "url": "https://www.rmlt.com.cn/2025/0811/737440.shtml",
+              "input_sha256": "56963d75614dde28e5f86f306a67f7ffd712eb140b0abc4bd2269a71a5cb7c13",
+              "label": "yes"
+            },
+            {
+              "id": "W6",
+              "title": "《人间词话》:中国词学批评从传统走向现代的标志",
+              "url": "https://www.chinawriter.com.cn/n1/2017/0313/c405171-29140497.html",
+              "input_sha256": "6d1c8723d7ea48c9de566e45fde394bf662760c0df7af74fa3ce5b325550f1ee",
+              "label": "yes"
+            },
+            {
+              "id": "W7",
+              "title": "谢洁茹:《人间词话》——穿越时空的美学探寻与心灵共鸣",
+              "url": "http://whbltzx.cn/wlbltzx/ylfc/202511/831928a2f61d47dd9fdbfbade1330531.shtml",
+              "input_sha256": "f705fa62193bbe6c35cd7d3711fbbc8b64b7f30dbaf2b7258baaf2b77d24539b",
+              "label": "yes"
+            },
+            {
+              "id": "W8",
+              "title": "从《人间词话》与《人间词》看王国维的理论矛盾",
+              "url": "https://www.gmw.cn/02blqs/2006-01/07/content_391421.htm",
+              "input_sha256": "febf4c3ee88eba68024e07ab025710b3a17c53ba22d3aff99626b28cc678616d",
+              "label": "yes"
+            },
+            {
+              "id": "W9",
+              "title": "细说诗词,漫话人间,读《人间词话》有感",
+              "url": "http://www.liuzhou.jcy.gov.cn/jcdt/202010/t20201012_2983013.shtml",
+              "input_sha256": "07a9931fd4d6761d7358f865e7abeb0d5de7a11ddfacccd7dcf503985c2e72b8",
+              "label": "yes"
+            },
+            {
+              "id": "W10",
+              "title": "校园文学 评词话 品人生——《人间词话》书评",
+              "url": "https://www.tcsrm.cn/2024/0808/311661.html",
+              "input_sha256": "a2249822ef87bb909b9bb76b9be01fb1a3ac25e536a676a6f20f251c0c09ae80",
+              "label": "yes"
+            },
+            {
+              "id": "W11",
+              "title": "光明日报:《人间词话》与现代派词学",
+              "url": "https://news.nankai.edu.cn/mtnk/system/2021/06/03/030046479.shtml",
+              "input_sha256": "5118601fcc4e0af74c516edba453993f93d05b7611cf3326989ecfdd04745322",
+              "label": "yes"
+            },
+            {
+              "id": "W12",
+              "title": "《人间词话》话“人间”",
+              "url": "https://news.gmw.cn/2025-08/11/content_38209795.htm",
+              "input_sha256": "430d904146a99448b24ab23cfb1935391fc22866d67b2ce3d89ae28a1083a025",
+              "label": "yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P8-B2",
+      "sample": "fresh",
+      "counts": {
+        "catalog": 1,
+        "search": 2,
+        "selector": 4
+      },
+      "capture_sha256": "33b8e2f6974ae1840685035e01ae4401d32b39d719558252a04500da97131e98",
+      "arms": [
+        {
+          "discovery": "P8",
+          "searchBook": {
+            "title": "呐喊",
+            "author": "鲁迅"
+          },
+          "queries": [
+            "鲁迅 呐喊 书评 研究评论",
+            "《呐喊》 鲁迅 导读 赏析 文学评论",
+            "《呐喊》 研究论文 主题思想 艺术特色 学术论文",
+            "呐喊 鲁迅 百年 纪念 研讨 论文集 学术"
+          ],
+          "calls": 4,
+          "returned": {
+            "yes": 10,
+            "no": 1,
+            "uncertain": 1
+          },
+          "candidates": [
+            "W1",
+            "W3",
+            "W8"
+          ],
+          "decisions": {
+            "P7": {
+              "valid": true,
+              "model": [
+                "W1",
+                "W12",
+                "W7",
+                "W8"
+              ],
+              "final": [
+                "W1",
+                "W8"
+              ],
+              "selected": {
+                "yes": 2,
+                "no": 0,
+                "uncertain": 0
+              }
+            },
+            "P8": {
+              "valid": true,
+              "model": [
+                "W1",
+                "W8"
+              ],
+              "final": [
+                "W1",
+                "W8"
+              ],
+              "selected": {
+                "yes": 2,
+                "no": 0,
+                "uncertain": 0
+              }
+            }
+          },
+          "rows": [
+            {
+              "id": "W1",
+              "title": "重读《呐喊》:经典的诞生及辐射",
+              "url": "https://www.chinawriter.com.cn/n1/2023/1013/c419384-40094384.html",
+              "input_sha256": "94efbb5e42670d0a8831ae9fa923c5a24abb5240620e2f4682a9bb326c37585f",
+              "label": "yes"
+            },
+            {
+              "id": "W2",
+              "title": "文艺:烛照鲁迅一生的灯火",
+              "url": "https://www.chinawriter.com.cn/n1/2022/0328/c404064-32385358.html",
+              "input_sha256": "1909c863194b4193647bf9e14e733099ac40f1407337c4ffa1cc17565ca0d26e",
+              "label": "yes"
+            },
+            {
+              "id": "W3",
+              "title": "读鲁迅《呐喊》有感",
+              "url": "https://www.nationalreading.gov.cn/wzzt/sxbjqydyjc/zpzs/jzrmkskdh/202604/t20260403_981695.html",
+              "input_sha256": "68f57c3327af272ae3f97fcff4dfe6d3bc761819660fb56d47ac966bcbbd267d",
+              "label": "yes"
+            },
+            {
+              "id": "W4",
+              "title": "鲁迅的注释观与《呐喊》评注",
+              "url": "https://www.chinawriter.com.cn/n1/2024/0705/c404063-40271158.html",
+              "input_sha256": "48b94f4c523b6032be127536f8192cf7584a2bdb85fe12202837f1287fa0d1af",
+              "label": "yes"
+            },
+            {
+              "id": "W5",
+              "title": "呐喊",
+              "url": "https://wiki5.baike.com/wikiid/7202069478631882755",
+              "input_sha256": "02892d642285951b1686dc78bc6ad55e03d659f8757a65b8956679751789bf7e",
+              "label": "no"
+            },
+            {
+              "id": "W6",
+              "title": "鲁迅《呐喊》与现代人文经典阅读",
+              "url": "https://epaper.gmw.cn/zhdsb/html/2024-03/20/nw.D110000zhdsb_20240320_1-17.htm?div=-1",
+              "input_sha256": "c17162402e87e20564df29340286046b048fb9f15187b2f6dc2b19914a583542",
+              "label": "yes"
+            },
+            {
+              "id": "W7",
+              "title": "鲁迅的《呐喊》,百年后是否还能激荡起应有的回响? 社会科学报",
+              "url": "https://new.qq.com/rain/a/20240226A05ZNW00",
+              "input_sha256": "e785b5c188e6dcccbf7865185848a086bc25bacd9d606b12c083778533f76011",
+              "label": "yes"
+            },
+            {
+              "id": "W8",
+              "title": "重读《呐喊》:灵魂四位与“受撄”的文学",
+              "url": "https://www.chinawriter.com.cn/n1/2025/0304/c419384-40430541.html",
+              "input_sha256": "ecf90eb00d200967fdea73648dc8156a816de9919baeebdc6037a9538a0bca8e",
+              "label": "yes"
+            },
+            {
+              "id": "W9",
+              "title": "“呐喊”与“彷徨” ——鲁迅文学中的精神病态",
+              "url": "https://tag.chinawriter.com.cn/member/Ganyihan/viewarchives_168009.html",
+              "input_sha256": "84f78623257d91cda520a9d5d0137378196e90212a284bcd64669d802b918a72",
+              "label": "yes"
+            },
+            {
+              "id": "W10",
+              "title": "走的人多了,也便成了路 鲁迅《呐喊》出版一百周年",
+              "url": "https://www.globalpeople.com.cn/channel/128/89796.html",
+              "input_sha256": "2fc496a6819e94b2de7e7cdaeb7f253d8de7850ad71d721a4c2080bb817386f9",
+              "label": "uncertain"
+            },
+            {
+              "id": "W11",
+              "title": "读书 一个最富鲁迅气味的单行本:品读黄乔生评注插图本《呐喊》",
+              "url": "https://m.whb.cn/commonDetail/932446",
+              "input_sha256": "46c1817f543157055fceeb08340af015bc1e66a4cc72bd72fe7b1d40d90551d2",
+              "label": "yes"
+            },
+            {
+              "id": "W12",
+              "title": "中国反封建思想革命的一面旗帜——《呐喊》导读",
+              "url": "https://zgywjy.yzu.edu.cn/info/1024/1664.htm",
+              "input_sha256": "3e93e5c811de34419e5227fee5073bc51d4cf5a12e0002c1d291994430556409",
+              "label": "yes"
+            }
+          ]
+        },
+        {
+          "discovery": "P7",
+          "searchBook": {
+            "title": "呐喊",
+            "author": "鲁迅著；陈漱渝校勘",
+            "publisher": "桂林：漓江出版社",
+            "year": 2003,
+            "pages": 191,
+            "isbn": "7540730242"
+          },
+          "queries": [
+            "漓江出版社 2003 呐喊 鲁迅 陈漱渝校勘 书评",
+            "\"呐喊\" 漓江出版社 7540730242",
+            "\"呐喊\" 陈漱渝 校勘 漓江出版社 2003 豆瓣读书",
+            "鲁迅 陈漱渝 校勘 呐喊 漓江出版社 2003年 书评 读后感 版本",
+            "\"7540730242\" 呐喊",
+            "呐喊 漓江出版社 2003年 鲁迅 陈漱渝校勘 \"鲁迅作品集\" 图书馆 馆藏"
+          ],
+          "calls": 6,
+          "returned": {
+            "yes": 4,
+            "no": 7,
+            "uncertain": 1
+          },
+          "candidates": [],
+          "decisions": {
+            "P7": {
+              "valid": true,
+              "model": [
+                "W2",
+                "W4",
+                "W6"
+              ],
+              "final": [],
+              "selected": {
+                "yes": 0,
+                "no": 0,
+                "uncertain": 0
+              }
+            },
+            "P8": {
+              "valid": true,
+              "model": [
+                "W2",
+                "W7",
+                "W4",
+                "W6"
+              ],
+              "final": [],
+              "selected": {
+                "yes": 0,
+                "no": 0,
+                "uncertain": 0
+              }
+            }
+          },
+          "rows": [
+            {
+              "id": "W1",
+              "title": "鲁迅小说:呐喊",
+              "url": "https://baike.baidu.com/item/%E9%B2%81%E8%BF%85%E5%B0%8F%E8%AF%B4%EF%BC%9A%E5%91%90%E5%96%8A",
+              "input_sha256": "33994a7749952f09949fa40211098de91f686d75bd46ba94c16fae85dbcb9a02",
+              "label": "no"
+            },
+            {
+              "id": "W2",
+              "title": "鲁迅《呐喊》出版95周年:阿Q精神､孔乙己式迂腐离我们而去了吗?",
+              "url": "https://k.sina.com.cn/article_1047467705_3e6f16b902000a8wk.html",
+              "input_sha256": "0c7b115976a0a3bf858a2ea021e1127dcb4b50556de16364dbd7d0e8880a1081",
+              "label": "uncertain"
+            },
+            {
+              "id": "W3",
+              "title": "呐喊",
+              "url": "https://baike.baidu.com/item/%E5%91%90%E5%96%8A/2647540",
+              "input_sha256": "37e588d7c6284a7d06ccd1a8ed6bed4a2c020c5514b43d4a1bce75bbbd5934cd",
+              "label": "no"
+            },
+            {
+              "id": "W4",
+              "title": "陈漱渝:版本,作品研究的基石——关于鲁迅著作版本的断想",
+              "url": "https://www.aisixiang.com/data/145688.html?_x_tr_sch=http",
+              "input_sha256": "3d8963fef592405041549e9bb4397f4accdffc79aac8ab15685f407f83bf0f59",
+              "label": "yes"
+            },
+            {
+              "id": "W5",
+              "title": "呐喊",
+              "url": "https://baike.baidu.com/item/%E5%91%90%E5%96%8A%E5%B0%8F%E8%AF%B4/8138514",
+              "input_sha256": "9bef2b3434eb615bb8f52ee47f79d49f7296b9cad94ba594c1c84cb209c83937",
+              "label": "no"
+            },
+            {
+              "id": "W6",
+              "title": "陈漱渝:校勘·鲁迅校勘·校勘鲁迅",
+              "url": "https://www.chinawriter.com.cn/n1/2020/0114/c404064-31547253.html",
+              "input_sha256": "6a0fab241dfa98e084dcc040333e1bad9953a8e9f59ed54d7f127c20c6794a5e",
+              "label": "yes"
+            },
+            {
+              "id": "W7",
+              "title": "活在當下 把握現在讀《吶喊》\\鐘聲慈善社胡陳金枝中學\\3C\\張晉",
+              "url": "http://www.tkww.hk/epaper/view/newsDetail/1371719364826501120.html",
+              "input_sha256": "fb3825a1773a11947e5c2a133696b5df27c846d78aa64d92623d22e6e9d76aaf",
+              "label": "yes"
+            },
+            {
+              "id": "W8",
+              "title": "鲁迅小说:呐喊",
+              "url": "https://baike.baidu.com/view/6034878.htm",
+              "input_sha256": "b2045c2d64b12b5c2fe1a8443dcee09f112b607888624a329ded04781ac30b2c",
+              "label": "no"
+            },
+            {
+              "id": "W9",
+              "title": "陈漱渝 关于鲁迅著作版本研究的断想",
+              "url": "https://www.163.com/dy/article/IBQ1NMON0511C3KH.html",
+              "input_sha256": "8992639efa854c37353c5d672d8869a36edeace7369c051ec546832ef483d3f0",
+              "label": "yes"
+            },
+            {
+              "id": "W10",
+              "title": "呐喊-全部作品在线阅读-微信读书",
+              "url": "https://weread.qq.com/web/search/books?keyword=%E5%91%90%E5%96%8A",
+              "input_sha256": "04014aa50ad47e1871eb9fcfd35227ca7e36c35d2d4f466ba87522f234168f22",
+              "label": "no"
+            },
+            {
+              "id": "W11",
+              "title": "呐喊",
+              "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/subject/1001605/",
+              "input_sha256": "e33ed109ae930b2d14f96fe3844c1c79e0a0d93b2ab98ace010b23f2d79ddc2e",
+              "label": "no"
+            },
+            {
+              "id": "W12",
+              "title": "鲁迅小说:呐喊",
+              "url": "https://baike.so.com/doc/1107129.html",
+              "input_sha256": "fcf6036eebcf2b1b26986a04cb7b1165ce4fd07139dad0ab699bfd30173bdb04",
+              "label": "no"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P8-B3",
+      "sample": "fresh",
+      "counts": {
+        "catalog": 1,
+        "search": 2,
+        "selector": 4
+      },
+      "capture_sha256": "fa1fb8aa9036acf6aa3a2eff2bfb5e7e1836e33651a0c5d5de6861e5287d1cbd",
+      "arms": [
+        {
+          "discovery": "P7",
+          "searchBook": {
+            "title": "中国历代政治得失",
+            "author": "钱穆著",
+            "publisher": "北京：九州出版社",
+            "year": 2012,
+            "pages": 180,
+            "isbn": "9787510812675"
+          },
+          "queries": [
+            "《中国历代政治得失》钱穆 书评 九州出版社 2012 ISBN 9787510812675",
+            "钱穆 中国历代政治得失 评价 读后感 学者 评论",
+            "豆瓣 中国历代政治得失 钱穆 新校本 评分 短评",
+            "钱穆《中国历代政治得失》 学术评论 批评 制度史 论文 引用"
+          ],
+          "calls": 4,
+          "returned": {
+            "yes": 7,
+            "no": 5,
+            "uncertain": 0
+          },
+          "candidates": [
+            "W8"
+          ],
+          "decisions": {
+            "P7": {
+              "valid": true,
+              "model": [
+                "W1",
+                "W8",
+                "W11",
+                "W12"
+              ],
+              "final": [
+                "W8"
+              ],
+              "selected": {
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0
+              }
+            },
+            "P8": {
+              "valid": true,
+              "model": [
+                "W8",
+                "W12"
+              ],
+              "final": [
+                "W8"
+              ],
+              "selected": {
+                "yes": 1,
+                "no": 0,
+                "uncertain": 0
+              }
+            }
+          },
+          "rows": [
+            {
+              "id": "W1",
+              "title": "如何评价《中国历代政治得失》",
+              "url": "https://wen.baidu.com/question/586852398188918645.html",
+              "input_sha256": "a3e4efafd1bf59d8b7d111ca087f3b76cd419972156e7249c8b4056b7158875b",
+              "label": "yes"
+            },
+            {
+              "id": "W2",
+              "title": "中国历代政治得失钱穆版怎么选?2026年读史入门该盯哪个版本?",
+              "url": "https://bk.taobao.com/k/zhongguogushici_6710/5e9f4026a4f39a636d9158ed6eafe7ef",
+              "input_sha256": "4e4f600a386c598693022a1b40f9542c3041c6f76c9b85441403392ead74fdd9",
+              "label": "no"
+            },
+            {
+              "id": "W3",
+              "title": "中国历代政治得失",
+              "url": "http://opac.peihua.cn/bookInfo_01h0045977.html",
+              "input_sha256": "53a510399b1f4db33c8c6af0c81b6c85b4cc25f67a6be56044f07430f0e059db",
+              "label": "no"
+            },
+            {
+              "id": "W4",
+              "title": "中国历代政治得失",
+              "url": "https://www.zhihailib.com/book/347623",
+              "input_sha256": "1eeefc1d4d8b583e9dea954ca0a27e7e32f819f40930f92299065851eb59c81e",
+              "label": "no"
+            },
+            {
+              "id": "W5",
+              "title": "中国历代政治得失(新校本)",
+              "url": "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%8E%86%E4%BB%A3%E6%94%BF%E6%B2%BB%E5%BE%97%E5%A4%B1(%E6%96%B0%E6%A0%A1%E6%9C%AC)/6105427",
+              "input_sha256": "03025dd2825c35a44c240144fcb3f95146f4f8fd8f3e6d7fa0b6e5dcc103bdfd",
+              "label": "no"
+            },
+            {
+              "id": "W6",
+              "title": "中国历代政治得失",
+              "url": "https://www.book345.com/detail/9787510812675-%E4%B8%AD%E5%9B%BD%E5%8E%86%E4%BB%A3%E6%94%BF%E6%B2%BB%E5%BE%97%E5%A4%B1",
+              "input_sha256": "8169225c872d7bfff6585ccfe3be0b6f3a2a387eaa7bb45cb569407b0f920e5f",
+              "label": "no"
+            },
+            {
+              "id": "W7",
+              "title": "识历代政治得失 明文化自信自知(3)",
+              "url": "https://news.china.com/domesticgd/10000159/20180912/33880798_2.html",
+              "input_sha256": "587f45881b7e8e9276e301eb41e7b66b1d58c1a89cc9566cbc3a9d42b0313831",
+              "label": "yes"
+            },
+            {
+              "id": "W8",
+              "title": "读《中国历代政治得失》",
+              "url": "https://blog.sina.com.cn/s/blog_6da05bde0101iubh.html",
+              "input_sha256": "4cadf122efea12c67d63f0ca6d53963bb580d92ac34e84f3ef6bcfcd89d41341",
+              "label": "yes"
+            },
+            {
+              "id": "W9",
+              "title": "识历代政治得失 明文化自信自知",
+              "url": "https://news.youth.cn/gn/201809/t20180912_11725672.htm",
+              "input_sha256": "8112588bba6d2c6e0819ee7f108ed725f83039f9d8fb54a59d8323a4de3f67b4",
+              "label": "yes"
+            },
+            {
+              "id": "W10",
+              "title": "识历代政治得失 明文化自信自知(2)",
+              "url": "https://news.china.com/domesticgd/10000159/20180912/33880798_1.html",
+              "input_sha256": "e47eaf1982b954ae5984c23efe9f69c26db20506370ccbda7bdad7ad1e75dc85",
+              "label": "yes"
+            },
+            {
+              "id": "W11",
+              "title": "悦享荐读:《中国历代政治得失》",
+              "url": "https://www.hncourt.gov.cn/public/detail.php?id=195149",
+              "input_sha256": "5f1835f7417ce78c8f8def3262998487936f7277fd7c8b957c162a2a8ae5d852",
+              "label": "yes"
+            },
+            {
+              "id": "W12",
+              "title": "《中国历代政治得失》读书心得",
+              "url": "https://www.yuwenmi.com/duhougan/4277984.html",
+              "input_sha256": "bde5cab0065fe7738aaff7823f016ecd0d19d93761ad09d2382103b8809bb285",
+              "label": "yes"
+            }
+          ]
+        },
+        {
+          "discovery": "P8",
+          "searchBook": {
+            "title": "中国历代政治得失",
+            "author": "钱穆"
+          },
+          "queries": [
+            "钱穆 中国历代政治得失 书评",
+            "《中国历代政治得失》读后感 评价 钱穆",
+            "《中国历代政治得失》 学术评论 批判 质疑 学者 评介",
+            "钱穆 中国历代政治得失 review 豆瓣 短评 评价 争议"
+          ],
+          "calls": 4,
+          "returned": {
+            "yes": 12,
+            "no": 0,
+            "uncertain": 0
+          },
+          "candidates": [
+            "W5",
+            "W6",
+            "W8",
+            "W10",
+            "W11"
+          ],
+          "decisions": {
+            "P7": {
+              "valid": true,
+              "model": [
+                "W1",
+                "W4",
+                "W5",
+                "W10"
+              ],
+              "final": [
+                "W5",
+                "W10"
+              ],
+              "selected": {
+                "yes": 2,
+                "no": 0,
+                "uncertain": 0
+              }
+            },
+            "P8": {
+              "valid": true,
+              "model": [
+                "W5",
+                "W10",
+                "W11"
+              ],
+              "final": [
+                "W5",
+                "W10",
+                "W11"
+              ],
+              "selected": {
+                "yes": 3,
+                "no": 0,
+                "uncertain": 0
+              }
+            }
+          },
+          "rows": [
+            {
+              "id": "W1",
+              "title": "任锋:“历代政治得失”的微言隐义",
+              "url": "https://www.cssn.cn/skgz/bwyc/202208/t20220803_5463020.shtml",
+              "input_sha256": "0a5c8557a75c3c0cbabca0e3be4e25e8f1eda563781841d37acb0f62e3e330b4",
+              "label": "yes"
+            },
+            {
+              "id": "W2",
+              "title": "悦享荐读:《中国历代政治得失》",
+              "url": "https://www.hncourt.gov.cn/public/detail.php?id=195149",
+              "input_sha256": "5f1835f7417ce78c8f8def3262998487936f7277fd7c8b957c162a2a8ae5d852",
+              "label": "yes"
+            },
+            {
+              "id": "W3",
+              "title": "识历代政治得失 明文化自信自知",
+              "url": "https://news.youth.cn/gn/201809/t20180912_11725672.htm",
+              "input_sha256": "8112588bba6d2c6e0819ee7f108ed725f83039f9d8fb54a59d8323a4de3f67b4",
+              "label": "yes"
+            },
+            {
+              "id": "W4",
+              "title": "提要钩玄,指路通幽——荐钱穆《中国历代政治得失》",
+              "url": "https://hunanbb.gov.cn/hunanbb/bbjgjs/ztzl3/sxbb/202206/t20220628_26528280.html",
+              "input_sha256": "260167ea94aa4e785309f7a4c0526e38c247f418acefe17fd8526ba2eeb284f7",
+              "label": "yes"
+            },
+            {
+              "id": "W5",
+              "title": "对历史的一种温情与敬意———读钱穆《中国历代政治得失》",
+              "url": "https://www.longquan.gov.cn/art/2020/9/2/art_1229359063_59035349.html",
+              "input_sha256": "214e98a5e571d4c55a37354ffdf88dcd3d59236f06240702fdbe66765ba8ef4f",
+              "label": "yes"
+            },
+            {
+              "id": "W6",
+              "title": "读《中国历代政治得失》有感——历史的启示与当下的思考",
+              "url": "http://cdzgd.cn/zgyy/content_3161308",
+              "input_sha256": "8625773d8d5884e72cf3d5908568377b71a8e8280824b6a0260c68412094bfe3",
+              "label": "yes"
+            },
+            {
+              "id": "W7",
+              "title": "悦享书萃(二十八)湘潭市司法局局长钟晋与你分享《中国历代政治得失》",
+              "url": "https://xtsf.xiangtan.gov.cn/15771/19169/content_1296434.html",
+              "input_sha256": "75773c97fde37e1418beaa92e926e47f3f11d3edc58d5f2b4e77bd4ac56901b1",
+              "label": "yes"
+            },
+            {
+              "id": "W8",
+              "title": "读钱穆《中国历代政治得失》有感",
+              "url": "https://www.scjgdx.gov.cn/szyw/10176.jhtml",
+              "input_sha256": "77aa7131fce86de151c2cb2c437dfdde7cd364aaab9c2c69f5276afaf83a9b4b",
+              "label": "yes"
+            },
+            {
+              "id": "W9",
+              "title": "书香周法 乐享悦读 荐书:《中国历代政治得失》",
+              "url": "https://zkzy.hncourt.gov.cn/public/detail.php?id=21539",
+              "input_sha256": "1278ee00d62cce4abeb64fbd0feba90cfde3f2da75ead6e6a6768d12c8b9de9c",
+              "label": "yes"
+            },
+            {
+              "id": "W10",
+              "title": "｢好书推荐｣叩开传统中国制度之门——读《中国历代政治得失》有感",
+              "url": "https://www.peopleapp.com/rmharticle/30017273159",
+              "input_sha256": "41ecdd0079cec23a1354bcebbc25dc16f406d8c372e8fe0d9e16a60af1fc2362",
+              "label": "yes"
+            },
+            {
+              "id": "W11",
+              "title": "【金法文苑】“品经典”读书分享之136——读《中国历代政治得失》有感",
+              "url": "https://chinagscourt.gov.cn/Show/89456",
+              "input_sha256": "3a21f9dfb0676db9d60b574f89e803b886f9d959e4e4fe716185ab6fa94a7a10",
+              "label": "yes"
+            },
+            {
+              "id": "W12",
+              "title": "制度的自信 ——于新时代读钱穆《中国历代政治得失》有感",
+              "url": "https://yurenhao.sizhengwang.cn/a/sdsyzyjsxymkszyxydzb/210118/688115.shtml",
+              "input_sha256": "8e5db8a721c18b1d69daeebb850c3903f13d763687b2a0e65c2829cff517c7fd",
+              "label": "yes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P8-B4",
+      "sample": "fresh",
+      "counts": {
+        "catalog": 1,
+        "search": 2,
+        "selector": 4
+      },
+      "capture_sha256": "5a85fba8ba1cea955831cb20f7be46ed23ff88434dce0c536486c779c88d7384",
+      "arms": [
+        {
+          "discovery": "P8",
+          "searchBook": {
+            "title": "菊与刀",
+            "author": "鲁思·本尼迪克特"
+          },
+          "queries": [
+            "菊与刀 鲁思·本尼迪克特 书评",
+            "The Chrysanthemum and the Sword Ruth Benedict book review",
+            "菊与刀 本尼迪克特 评论 学术 批评 耻感文化 争议",
+            "Ian Buruma \"Chrysanthemum and the Sword\" review Benedict criticism"
+          ],
+          "calls": 4,
+          "returned": {
+            "yes": 7,
+            "no": 2,
+            "uncertain": 3
+          },
+          "candidates": [],
+          "decisions": {
+            "P7": {
+              "valid": true,
+              "model": [
+                "W3",
+                "W9",
+                "W2",
+                "W12"
+              ],
+              "final": [],
+              "selected": {
+                "yes": 0,
+                "no": 0,
+                "uncertain": 0
+              }
+            },
+            "P8": {
+              "valid": true,
+              "model": [
+                "W3",
+                "W2",
+                "W9",
+                "W5"
+              ],
+              "final": [],
+              "selected": {
+                "yes": 0,
+                "no": 0,
+                "uncertain": 0
+              }
+            }
+          },
+          "rows": [
+            {
+              "id": "W1",
+              "title": "《菊与刀》70周年纪念版问世",
+              "url": "https://t.m.youth.cn/transfer/index/url/news.youth.cn/jsxw/201704/t20170426_9583981.htm",
+              "input_sha256": "230a41d9bd1f85ffd0f4f5c0f43af976eaac477566e56765349d06052f1b42e0",
+              "label": "uncertain"
+            },
+            {
+              "id": "W2",
+              "title": "我读《菊与刀》",
+              "url": "http://www.cnpubg.com/book/2005/0513/12768.shtml",
+              "input_sha256": "a0d2b06594d79c67eb86690b1d4f2309b789dec9345410b69c52345045c24fe6",
+              "label": "yes"
+            },
+            {
+              "id": "W3",
+              "title": "《菊与刀》书评:日本人的双重性格",
+              "url": "https://www.chinanews.com.cn/cul/2011/12-31/3576257.shtml",
+              "input_sha256": "6beec0e3e1b284a440207026919d210cb1dcb41fc14b79d1da6c984ed255c2d6",
+              "label": "yes"
+            },
+            {
+              "id": "W4",
+              "title": "第53期:《菊与刀》",
+              "url": "https://lib.haut.edu.cn/info/1309/3116.htm",
+              "input_sha256": "a3b9dd3af439d344a3144a4414f97874cf6a97d341d4b353aeeb1d5b324f8c12",
+              "label": "yes"
+            },
+            {
+              "id": "W5",
+              "title": "微书评:《菊与刀》",
+              "url": "https://news.sdust.edu.cn/info/1009/17683.htm",
+              "input_sha256": "f1eca4d5439cfb3966e48c7814b3db1831507b795d0588232e5a5efc84698736",
+              "label": "yes"
+            },
+            {
+              "id": "W6",
+              "title": "《菊与刀》有感",
+              "url": "https://fsqfy.bjcourt.gov.cn/article/detail/2019/01/id/3712717.shtml",
+              "input_sha256": "82bb5ea6ecb59bca970546cb964cd85e0093f35ac1bd3b1774c3c47f5f9c2d4f",
+              "label": "yes"
+            },
+            {
+              "id": "W7",
+              "title": "《菊与刀》的读后感",
+              "url": "https://glzy.gxcourt.gov.cn/article/detail/2016/05/id/2388452.shtml",
+              "input_sha256": "cd9d5155151db623fa067afd2ee81631f1bca7ba80990f8abc7f1492d5be2afd",
+              "label": "yes"
+            },
+            {
+              "id": "W8",
+              "title": "《菊与刀》 鲁思·本尼迪克特 解读日本人矛民性格的经典读物",
+              "url": "https://www.dogbook.cc/3443.html",
+              "input_sha256": "f74863a357e260fe4e1db6c49f83bbf1ea66fc90eff6711fbd97cbf604c9a4cd",
+              "label": "no"
+            },
+            {
+              "id": "W9",
+              "title": "“外国人写日本最杰出的一本”,《菊与刀》说了些什么",
+              "url": "https://www.shobserver.cn/wx/detail.do?from=groupmessage&id=13620",
+              "input_sha256": "347a57aac49b0190968a26d34938a3f8662b59abbf2ffe9bb33b75f02e4d1f1c",
+              "label": "uncertain"
+            },
+            {
+              "id": "W10",
+              "title": "《菊与刀》书评",
+              "url": "https://uscnews.usc.edu.cn/info/1043/8222.htm",
+              "input_sha256": "53de9e01829a76bf3ee529221db9fbcd287eff92f16416718a71df690326ed31",
+              "label": "yes"
+            },
+            {
+              "id": "W11",
+              "title": "Chrysanthemum and sword",
+              "url": "https://goodreads.com/book/show/61965590/reviews",
+              "input_sha256": "95c0ae25fc4f225ec2e13619a1e05f12f890120ef731fbd2ba3c85e5c62b34ed",
+              "label": "uncertain"
+            },
+            {
+              "id": "W12",
+              "title": "The Chrysanthemum and the Sword",
+              "url": "https://wikipedia.com/w/index.php?action=edit&section=2&title=The_Chrysanthemum_and_the_Sword",
+              "input_sha256": "bcf72ef946f626feba20bc94ea75f96481117967db14ab9e244564d50b977a7e",
+              "label": "no"
+            }
+          ]
+        },
+        {
+          "discovery": "P7",
+          "searchBook": {
+            "title": "菊与刀",
+            "author": "（美）鲁思·本尼迪克特著；潘星汉译",
+            "publisher": "北京：新世界出版社",
+            "year": 2011,
+            "pages": 275,
+            "isbn": "9787510422188"
+          },
+          "queries": [
+            "菊与刀 鲁思·本尼迪克特 潘星汉 新世界出版社 书评",
+            "\"菊与刀\" 潘星汉 译本 读后感 豆瓣 9787510422188",
+            "\"9787510422188\" 菊与刀 潘星汉 评价 评论",
+            "菊与刀 新世界出版社 潘星汉 译本 豆瓣评分 版本 比较"
+          ],
+          "calls": 4,
+          "returned": {
+            "yes": 8,
+            "no": 4,
+            "uncertain": 0
+          },
+          "candidates": [],
+          "decisions": {
+            "P7": {
+              "valid": true,
+              "model": [
+                "W2",
+                "W4",
+                "W10",
+                "W1"
+              ],
+              "final": [],
+              "selected": {
+                "yes": 0,
+                "no": 0,
+                "uncertain": 0
+              }
+            },
+            "P8": {
+              "valid": true,
+              "model": [
+                "W2",
+                "W1",
+                "W4"
+              ],
+              "final": [],
+              "selected": {
+                "yes": 0,
+                "no": 0,
+                "uncertain": 0
+              }
+            }
+          },
+          "rows": [
+            {
+              "id": "W1",
+              "title": "微书评:《菊与刀》",
+              "url": "https://news.sdust.edu.cn/info/1009/17683.htm",
+              "input_sha256": "f1eca4d5439cfb3966e48c7814b3db1831507b795d0588232e5a5efc84698736",
+              "label": "yes"
+            },
+            {
+              "id": "W2",
+              "title": "《菊与刀》书评:日本人的双重性格",
+              "url": "https://www.chinanews.com.cn/cul/2011/12-31/3576257.shtml",
+              "input_sha256": "6beec0e3e1b284a440207026919d210cb1dcb41fc14b79d1da6c984ed255c2d6",
+              "label": "yes"
+            },
+            {
+              "id": "W3",
+              "title": "菊与刀",
+              "url": "https://baike.baidu.com/view/457892.htm",
+              "input_sha256": "fb4fc4e76f4bed09478c100218016c827e01a2f9d5779efab6c87ac5d0042089",
+              "label": "no"
+            },
+            {
+              "id": "W4",
+              "title": "2018/8/23(231)｢原创微文｣关于读《菊与刀》的一些思考",
+              "url": "https://www.toutiao.com/article/6592859124352942605/",
+              "input_sha256": "ec4f3ab2af5db043032c274737b9aae8dfbcf0e66af3f67da1335df5aae672c0",
+              "label": "yes"
+            },
+            {
+              "id": "W5",
+              "title": "菊与刀(经典全译本) - Softcover",
+              "url": "https://www.abebooks.de/products/isbn/9787510454738",
+              "input_sha256": "45d56f745a0f2bf22c0b7207774a239ddab4b499332211f6ecb9831d2b4ffe6d",
+              "label": "no"
+            },
+            {
+              "id": "W6",
+              "title": "《菊与刀》是鲁思·本尼迪克特在二战期间受美国政府委托撰写,用来理解战时日本国民心理,为战后占领治理提供参考,作者从未到访日本,依靠战俘访谈､侨民资料､文献影视完",
+              "url": "https://www.toutiao.com/w/1873272870660104/",
+              "input_sha256": "ab3981e1c2ad4d39ce944d1e2ce65743d9824aa3a1c8ac3c5ffa5c76753055e6",
+              "label": "yes"
+            },
+            {
+              "id": "W7",
+              "title": "菊与刀",
+              "url": "https://detail.dangdang.com/22549354.html",
+              "input_sha256": "82b9b278cb2e04b2ba74ddcc80ac1029526415b26bfa93935d9bb4f436c626ab",
+              "label": "no"
+            },
+            {
+              "id": "W8",
+              "title": "《菊与刀》",
+              "url": "https://www.dushuguan.com/book/15897001",
+              "input_sha256": "1fce76472e98cb7b94899f5b6d034194a5d2184159b36c420ff4f419bee2599a",
+              "label": "no"
+            },
+            {
+              "id": "W9",
+              "title": "趣书难释卷——《菊与刀》",
+              "url": "https://blog.sina.com.cn/s/blog_709c0ebe0100lvbq.html",
+              "input_sha256": "e983a45362f1e5c9a4497db12c7e5a2e6fdb91a517c0f978a33cf6d9cb6b0807",
+              "label": "yes"
+            },
+            {
+              "id": "W10",
+              "title": "书评:《菊与刀》",
+              "url": "https://thuer.cn/2023-02/%E4%B9%A6%E8%AF%84-%E8%8F%8A%E4%B8%8E%E5%88%80/",
+              "input_sha256": "9104a6bdcfc4ca719c74be675a9deea3a06f4811b0537bce453910f193e4ca6a",
+              "label": "yes"
+            },
+            {
+              "id": "W11",
+              "title": "《菊与刀》读后感",
+              "url": "https://www.cdsrd.gov.cn/rdwy/sw/content_55835",
+              "input_sha256": "c2300817c72ec45a16dd47eb8edeac76aeea565fc8de4e28475bbc4fb5ec1ebb",
+              "label": "yes"
+            },
+            {
+              "id": "W12",
+              "title": "《菊与刀》读后感",
+              "url": "https://www.wenshubang.com/duhougan/1074940.html",
+              "input_sha256": "5b68ddd7ff48843b018828f558a0f52b0f8af94291194b5737cd661c31cb6494",
+              "label": "yes"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

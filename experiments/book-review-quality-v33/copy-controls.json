@@ -1,0 +1,333 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P34",
+  "pairs": [
+    {
+      "task": "P33-B3",
+      "ids": [
+        "W1",
+        "W4"
+      ],
+      "prior": [
+        "W1",
+        "W4"
+      ],
+      "kept": [
+        "W1"
+      ],
+      "hints": [
+        {
+          "sourceId": "W1",
+          "copyId": "W4"
+        }
+      ]
+    },
+    {
+      "task": "P33-B3",
+      "ids": [
+        "W4",
+        "W1"
+      ],
+      "prior": [
+        "W4",
+        "W1"
+      ],
+      "kept": [
+        "W4"
+      ],
+      "hints": [
+        {
+          "sourceId": "W4",
+          "copyId": "W1"
+        }
+      ]
+    },
+    {
+      "task": "P33-B3",
+      "ids": [
+        "W11",
+        "W12"
+      ],
+      "prior": [
+        "W11",
+        "W12"
+      ],
+      "kept": [
+        "W11"
+      ],
+      "hints": [
+        {
+          "sourceId": "W11",
+          "copyId": "W12"
+        }
+      ]
+    },
+    {
+      "task": "P33-B3",
+      "ids": [
+        "W12",
+        "W11"
+      ],
+      "prior": [
+        "W12",
+        "W11"
+      ],
+      "kept": [
+        "W12"
+      ],
+      "hints": [
+        {
+          "sourceId": "W12",
+          "copyId": "W11"
+        }
+      ]
+    },
+    {
+      "task": "P33-B4",
+      "ids": [
+        "W7",
+        "W10"
+      ],
+      "prior": [
+        "W7",
+        "W10"
+      ],
+      "kept": [
+        "W7"
+      ],
+      "hints": [
+        {
+          "sourceId": "W7",
+          "copyId": "W10"
+        }
+      ]
+    },
+    {
+      "task": "P33-B4",
+      "ids": [
+        "W10",
+        "W7"
+      ],
+      "prior": [
+        "W10",
+        "W7"
+      ],
+      "kept": [
+        "W10"
+      ],
+      "hints": [
+        {
+          "sourceId": "W10",
+          "copyId": "W7"
+        }
+      ]
+    },
+    {
+      "task": "P33-B5",
+      "ids": [
+        "W6",
+        "W12"
+      ],
+      "prior": [
+        "W6",
+        "W12"
+      ],
+      "kept": [
+        "W6"
+      ],
+      "hints": [
+        {
+          "sourceId": "W6",
+          "copyId": "W12"
+        }
+      ]
+    },
+    {
+      "task": "P33-B5",
+      "ids": [
+        "W12",
+        "W6"
+      ],
+      "prior": [
+        "W12",
+        "W6"
+      ],
+      "kept": [
+        "W12"
+      ],
+      "hints": [
+        {
+          "sourceId": "W12",
+          "copyId": "W6"
+        }
+      ]
+    },
+    {
+      "task": "P33-B7",
+      "ids": [
+        "W1",
+        "W5"
+      ],
+      "prior": [
+        "W1",
+        "W5"
+      ],
+      "kept": [
+        "W1"
+      ],
+      "hints": [
+        {
+          "sourceId": "W1",
+          "copyId": "W5"
+        }
+      ]
+    },
+    {
+      "task": "P33-B7",
+      "ids": [
+        "W5",
+        "W1"
+      ],
+      "prior": [
+        "W5",
+        "W1"
+      ],
+      "kept": [
+        "W5"
+      ],
+      "hints": [
+        {
+          "sourceId": "W5",
+          "copyId": "W1"
+        }
+      ]
+    },
+    {
+      "task": "P33-B3",
+      "ids": [
+        "W4",
+        "W10"
+      ],
+      "prior": [
+        "W4",
+        "W10"
+      ],
+      "kept": [
+        "W4",
+        "W10"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P33-B3",
+      "ids": [
+        "W10",
+        "W4"
+      ],
+      "prior": [
+        "W10",
+        "W4"
+      ],
+      "kept": [
+        "W10",
+        "W4"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P33-B4",
+      "ids": [
+        "W1",
+        "W3"
+      ],
+      "prior": [
+        "W1",
+        "W3"
+      ],
+      "kept": [
+        "W1",
+        "W3"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P33-B4",
+      "ids": [
+        "W3",
+        "W1"
+      ],
+      "prior": [
+        "W3",
+        "W1"
+      ],
+      "kept": [
+        "W3",
+        "W1"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P33-B7",
+      "ids": [
+        "W1",
+        "W3"
+      ],
+      "prior": [
+        "W1",
+        "W3"
+      ],
+      "kept": [
+        "W1",
+        "W3"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P33-B7",
+      "ids": [
+        "W3",
+        "W1"
+      ],
+      "prior": [
+        "W3",
+        "W1"
+      ],
+      "kept": [
+        "W3",
+        "W1"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P33-B8",
+      "ids": [
+        "W4",
+        "W10"
+      ],
+      "prior": [
+        "W4",
+        "W10"
+      ],
+      "kept": [
+        "W4",
+        "W10"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P33-B8",
+      "ids": [
+        "W10",
+        "W4"
+      ],
+      "prior": [
+        "W10",
+        "W4"
+      ],
+      "kept": [
+        "W10",
+        "W4"
+      ],
+      "hints": []
+    }
+  ]
+}
