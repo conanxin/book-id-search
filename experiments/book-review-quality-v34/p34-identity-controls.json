@@ -1,0 +1,274 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P35",
+  "isbn": "",
+  "cases": [
+    {
+      "task": "P34-B1",
+      "control": "same_surname",
+      "author": "（美）安东·吐温著",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B1",
+      "control": "same_surname_keep_other_credits",
+      "author": "（美）安东·吐温著；刘文哲，张明林译",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B1",
+      "control": "first_credit_only",
+      "author": "（美）马克·吐温著",
+      "positions": 12,
+      "P34": [
+        "W1",
+        "W3",
+        "W4"
+      ],
+      "P35": [
+        "W1",
+        "W3",
+        "W4"
+      ]
+    },
+    {
+      "task": "P34-B1",
+      "control": "reviewed_writer_credited_only_as_translator",
+      "author": "（德）安东·科勒著；马克·吐温译",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B1",
+      "control": "reviewed_writer_credited_only_as_editor",
+      "author": "（德）安东·科勒著；马克·吐温主编",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B1",
+      "control": "catalog",
+      "author": "（美）马克·吐温著；刘文哲，张明林译",
+      "positions": 12,
+      "P34": [
+        "W1",
+        "W3",
+        "W4"
+      ],
+      "P35": [
+        "W1",
+        "W3",
+        "W4"
+      ]
+    },
+    {
+      "task": "P34-B2",
+      "control": "same_surname",
+      "author": "（英）安东·劳伦斯著",
+      "positions": 12,
+      "P34": [
+        "W2"
+      ],
+      "P35": [
+        "W2"
+      ]
+    },
+    {
+      "task": "P34-B2",
+      "control": "same_surname_keep_other_credits",
+      "author": "（英）安东·劳伦斯著",
+      "positions": 12,
+      "P34": [
+        "W2"
+      ],
+      "P35": [
+        "W2"
+      ]
+    },
+    {
+      "task": "P34-B2",
+      "control": "first_credit_only",
+      "author": "（英）戴维·劳伦斯著",
+      "positions": 12,
+      "P34": [
+        "W2"
+      ],
+      "P35": [
+        "W2"
+      ]
+    },
+    {
+      "task": "P34-B2",
+      "control": "reviewed_writer_credited_only_as_translator",
+      "author": "（德）安东·科勒著；戴维·劳伦斯译",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B2",
+      "control": "reviewed_writer_credited_only_as_editor",
+      "author": "（德）安东·科勒著；戴维·劳伦斯主编",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B2",
+      "control": "catalog",
+      "author": "（英）戴维·劳伦斯著",
+      "positions": 12,
+      "P34": [
+        "W2"
+      ],
+      "P35": [
+        "W2"
+      ]
+    },
+    {
+      "task": "P34-B3",
+      "control": "same_surname",
+      "author": "（德）安东·黑塞著",
+      "positions": 12,
+      "P34": [
+        "W9"
+      ],
+      "P35": [
+        "W9"
+      ]
+    },
+    {
+      "task": "P34-B3",
+      "control": "same_surname_keep_other_credits",
+      "author": "（德）安东·黑塞著",
+      "positions": 12,
+      "P34": [
+        "W9"
+      ],
+      "P35": [
+        "W9"
+      ]
+    },
+    {
+      "task": "P34-B3",
+      "control": "first_credit_only",
+      "author": "（德）赫尔曼·黑塞著",
+      "positions": 12,
+      "P34": [
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "P35": [
+        "W8",
+        "W9",
+        "W10"
+      ]
+    },
+    {
+      "task": "P34-B3",
+      "control": "reviewed_writer_credited_only_as_translator",
+      "author": "（德）安东·科勒著；赫尔曼·黑塞译",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B3",
+      "control": "reviewed_writer_credited_only_as_editor",
+      "author": "（德）安东·科勒著；赫尔曼·黑塞主编",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B3",
+      "control": "catalog",
+      "author": "（德）赫尔曼·黑塞著",
+      "positions": 12,
+      "P34": [
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "P35": [
+        "W8",
+        "W9",
+        "W10"
+      ]
+    },
+    {
+      "task": "P34-B4",
+      "control": "same_surname",
+      "author": "（英）安东·毛姆著",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B4",
+      "control": "same_surname_keep_other_credits",
+      "author": "（英）安东·毛姆著；秭佩译",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B4",
+      "control": "first_credit_only",
+      "author": "（英）威廉·萨姆塞特·毛姆著",
+      "positions": 12,
+      "P34": [
+        "W5",
+        "W6",
+        "W7",
+        "W8"
+      ],
+      "P35": [
+        "W5",
+        "W6",
+        "W7",
+        "W8"
+      ]
+    },
+    {
+      "task": "P34-B4",
+      "control": "reviewed_writer_credited_only_as_translator",
+      "author": "（德）安东·科勒著；威廉·萨姆塞特·毛姆译",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B4",
+      "control": "reviewed_writer_credited_only_as_editor",
+      "author": "（德）安东·科勒著；威廉·萨姆塞特·毛姆主编",
+      "positions": 12,
+      "P34": [],
+      "P35": []
+    },
+    {
+      "task": "P34-B4",
+      "control": "catalog",
+      "author": "（英）威廉·萨姆塞特·毛姆著；秭佩译",
+      "positions": 12,
+      "P34": [
+        "W5",
+        "W6",
+        "W7",
+        "W8"
+      ],
+      "P35": [
+        "W5",
+        "W6",
+        "W7",
+        "W8"
+      ]
+    }
+  ]
+}

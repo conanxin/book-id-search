@@ -1,0 +1,2089 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P35",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 59,
+      "no": 20,
+      "uncertain": 17
+    },
+    "P34": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 11,
+        "no": 1,
+        "uncertain": 0
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P35": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 11,
+        "no": 1,
+        "uncertain": 0
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P35-B1",
+      "capture_sha256": "406a2184b8855787aa20e0792edbeaeefcfcabcd3fa9c13e579b65eea386b4b4",
+      "P34": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P35": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "b352d637817c776c1fd4818199ff46d54b7eb19db6b596355cb10e1e67f2aa66",
+          "title": "《Life on the Mississippi》:密西西比河上的生活",
+          "url": "https://baike.baidu.com/planet/issue?issueId=6726867",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "658c0a83e9bad12404d02350e504a32ab49b4e4464761dfe8f0a7b5b9dc04b32",
+          "title": "Livet på Mississippi",
+          "url": "https://read.libraryofalexandria.com/nb/read/top3500-00725/1?with=zh-CN",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "d3f04a6d28dfc61451f39a16ceaf998ac1d40d7ef02f02a4cd26a332c23ecb40",
+          "title": "密西西比河上的生活",
+          "url": "http://science.newton.com.tw/wiki/%E5%AF%86%E8%A5%BF%E8%A5%BF%E6%AF%94%E6%B2%B3%E4%B8%8A%E7%9A%84%E7%94%9F%E6%B4%BB",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "f7d0f0a0f2c1dcf7ae6b21b9d802832dd725042b70ae790186420898186404b2",
+          "title": "天津图书馆外国文学撷珍(Classics Reading) 第8期发布时间:2022-05-10",
+          "url": "https://www.tjl.tj.cn/ArticleContent.aspx?ChannelId=240&ID=23023",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "e48d990bf11b02697852b07b05ec735e867dccde132c14e30bcb8830cdb077fc",
+          "title": "密西西比河上的生活",
+          "url": "https://baike.baidu.com/view/6864286.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "10ee79f30f5ffba9d94126c3d4676ca7e027da4621714e22c482f621138de4d3",
+          "title": "密西西比河上",
+          "url": "https://www.book345.com/detail/9787805792446-%E5%AF%86%E8%A5%BF%E8%A5%BF%E6%AF%94%E6%B2%B3%E4%B8%8A",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "411b7159aad5155955eab839ea4fa221c3fc80b0359bb52c91df9ee8155b4236",
+          "title": "Leben am Mississippi",
+          "url": "https://read.libraryofalexandria.com/de/read/top3500-00725/1?with=zh-CN",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "2484fa8c783f4e41e265b682b129d531035cdeb0e5132fca99ea1f7af39ca40b",
+          "title": "读《密西西比河上》札记",
+          "url": "https://www.gmw.cn/02sz/2002-12/10/11-21EA2572570DF64A48256CFE00285DD0.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "df5872ef2da6213bafe700bd2cdf20654dc0d494b92ed6ddd5caaf49235d298f",
+          "title": "《哈克贝利·芬恩历险记》:密西西比河上,那双清澈的眼睛",
+          "url": "https://www.163.com/dy/article/J48O66DF05521F93.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "0948bb12cda71a11086ed5611370cb1dab6f053c7041b6be8764bc836c470ca5",
+          "title": "密西西比河上的乡土文学 (评论: 汤姆·索亚历险记)",
+          "url": "https://blog.sina.com.cn/s/blog_b29f258d0102wbz1.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "debbdcdb02c1aeac89534c175b30d3cb307ea18f2fb33f93246c226f3a6cba94",
+          "title": "Mississippi Writings",
+          "url": "https://www.goodreads.com/book/show/307933.Feng_Shui",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "15f73d08725547a6bb7a054490d6b97df38a37c2c9d5ce56631f103867452109",
+          "title": "The Use of Mississippi River to Illustrate The Dichotomy of Civilization and Fre",
+          "url": "https://gradesfixer.com/free-essay-examples/the-mississippi-river-revealing-the-dichotomy-between-civilization-and-freedom",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P34": "no_candidates",
+        "P35": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "密西西比河上 马克·吐温 书评",
+        "\"Mississippi River\" Mark Twain book review criticism",
+        "\"Life on the Mississippi\" Mark Twain 1883 analysis memoir critique \"steamboat\" scholarly",
+        "Life on the Mississippi 读书笔记 评析 吐温 密西西比河上 研究"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P35-B2",
+      "capture_sha256": "9b009e0aa39ee8374ace4b093f2960b1ca19a9c8c81322fabb35f08a45fdf28f",
+      "P34": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P35": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "2864f9a93226b8367ea0a03ee018e570ea0d9a3b17e80a6a483f81780c163598",
+          "title": "白孔雀",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/subject/4729542/",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "7bbd6a308bcb3d7bf7fed3d3d62ae091f3fb107eb4102548e73ee6924cd6c260",
+          "title": "白孔雀",
+          "url": "https://wikis.tw/%E7%99%BD%E5%AD%94%E9%9B%80",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "a02266bcc3c22084212860d86e29e399499657d3f404d39e640b1da341a7b40c",
+          "title": "劳伦斯的精神人格映照与《白孔雀》的创作",
+          "url": "https://m.toutiao.com/article/6802462196514161155/",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "7c807fc1d210c5f4270ababb3d18a52ecb0241956003117103d4a121aff80aa2",
+          "title": "儿子与情人情色文学之外劳伦斯的原生家庭自我救赎",
+          "url": "https://m.toutiao.com/article/6831535482761904652/",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "ee18b6dcb807866886dfb6a59a07ed55d586d07e3ce3fce8b9a38ca82e97027d",
+          "title": "《白孔雀-D·H·劳伦斯长篇小说全集》的评论",
+          "url": "https://m.bookschina.com/review/5883368",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "f5cd3f763da437e8f455b2af82c8903135fd6d4b7aa210aa72d00c2e0b9904ec",
+          "title": "白孔雀(勞倫斯創作小說)",
+          "url": "https://www.newton.com.tw/wiki/%E7%99%BD%E5%AD%94%E9%9B%80/4336447",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "9b9760b5bf933438363d44c523935f6920892a86bfbcd491f943193823f94088",
+          "title": "白孔雀",
+          "url": "https://ipfs.io/ipfs/bafybeichypzjch6uuo5pe6btkctcusdwvp77xidgbh5kc2ipowvuaexhiq/wiki/%E7%99%BD%E5%AD%94%E9%9B%80",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "4eff2810ac549416464cdcd19599d6e89529468dee542de1c3988b280076c689",
+          "title": "The White Peacock",
+          "url": "https://goodreads.com/book/show/73682794",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "55da4f2f1b192718f67192bf74db7d4162a022d680c99a843e1fce995d1626c0",
+          "title": "D. H. Lawrence’s White Peacock",
+          "url": "https://glreview.org/?p=65114",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "567eb1793733ff588e6c020ae7ee7477a6a1b5036bffb6bbd869ff93ec0c53aa",
+          "title": "2026世界杯导航",
+          "url": "https://www.gmw.cn/02blqs/2008-11/07/content_898264.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "efddc4e0b0ff8612a38af73653317ed5c3999660780d899020980c94da145ec4",
+          "title": "White Peacock",
+          "url": "https://openlibrary.org/books/OL9300362M/White_Peacock",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "2f73d1619a62b24c6483b76648cdd15ded6c8aacdb8ea81375a86c72d2b9a0c7",
+          "title": "The white peacock",
+          "url": "https://openlibrary.org/books/OL3501872M/The_white_peacock",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P34": "no_candidates",
+        "P35": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "白 Peacock 劳伦斯 小说 书评",
+        "白孔雀 戴维·赫伯特·劳伦斯 读后感 评论",
+        "\"The White Peacock\" Lawrence review analysis novel 1911 criticism",
+        "白孔雀 劳伦斯 学术论文 生态 叔本华 尼采 解读"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P35-B3",
+      "capture_sha256": "8ab66d8c69346930221a841f05ea3fc0351fffaf63c7f9d56fa7889fecc8ef57",
+      "P34": {
+        "candidates": [
+          "W3",
+          "W4",
+          "W8"
+        ],
+        "model": [
+          "W3",
+          "W8"
+        ],
+        "final": [
+          "W3",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "dad10e50008ef99bc19dadfafd18bef3ff24957974f852881b1707f59a9eb24e",
+          "candidates": [
+            "W3",
+            "W4",
+            "W8"
+          ],
+          "model": [
+            "W3",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P35": {
+        "candidates": [
+          "W3",
+          "W4",
+          "W8"
+        ],
+        "model": [
+          "W3",
+          "W8"
+        ],
+        "final": [
+          "W3",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "dad10e50008ef99bc19dadfafd18bef3ff24957974f852881b1707f59a9eb24e",
+          "candidates": [
+            "W3",
+            "W4",
+            "W8"
+          ],
+          "model": [
+            "W3",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "43f318deed5fb5fe27e5d6fd191175fc25139b87cf44d11e6f8c5986c872d4c0",
+          "title": "镇图有声《荒原狼》:生活的荒原上,每只“狼”都在等自己的剧院",
+          "url": "https://www.zbxtsg.com/index.php?c=show&id=181361",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "c3478a9e949262f71d5d601280d4e9eee2c37133879584125ff6b55122e6512a",
+          "title": "黑塞的笔感",
+          "url": "https://vip.chinawriter.com.cn/member/Deafwriter/viewarchives_117928.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "f1d0d42ebb3a7c5bafe27a614455bbfce3488dc40773d5e81c42df4ca73cf73a",
+          "title": "《荒原狼》:如何摆脱“时代病”",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2015-06/24/nw.D110000zhdsb_20150624_3-23.htm",
+          "P34": {
+            "eligible": true,
+            "selected": true
+          },
+          "P35": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "65eb7c9d300a2ee5dd7d7881fd9019571c1d88fcd6f6c7f2c98be6793955c472",
+          "title": "读书日推荐一本《荒原狼》",
+          "url": "https://www.shlgbj.gov.cn/zt/blog/view.html?id=1827567",
+          "P34": {
+            "eligible": true,
+            "selected": false
+          },
+          "P35": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "87c0e2e13f856ceec005ceab1f58ea715395b0195cac6d2d802b624a4a3f88d2",
+          "title": "重温经典:黑塞小说的精神探索性",
+          "url": "https://m.gmw.cn/baijia/2022-11/01/36124336.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "47084553ac4a129c6b65b31a4758d498fb86dea2bb3d45d0e47d2b6ee372288d",
+          "title": "黑塞逝世六十周年走进黑塞的文学世界",
+          "url": "https://www.chinawriter.com.cn/n1/2022/0809/c404091-32498320.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "4c207b221c410909bdb8a1980875deba85c6ec96fa5aaa99612475b8260c3b5f",
+          "title": "如果你正迷茫,不妨读读黑塞的《荒原狼》",
+          "url": "https://article.xuexi.cn/articles/index.html?art_id=1202883094242058073",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "01c465cd83a6ac903bc4a88cd71acdde5c536dbe18e599782823a307bb25ec1d",
+          "title": "人狼共舞心理特征的文学表达 ——读黑塞的《荒原狼》",
+          "url": "https://vip.chinawriter.com.cn/member/Zhuye2208/viewarchives_521703.html",
+          "P34": {
+            "eligible": true,
+            "selected": true
+          },
+          "P35": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "3bc535aa89701ceccd2c2fa487e2dd67d513c71fc6d0b087ecddfa9611444a35",
+          "title": "《荒原狼》",
+          "url": "https://lib.huse.edu.cn/engine2/general/34490173/detail?engineInstanceId=7282807&pageId=1235625&typeId=14803252",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "cead3800fc1eae757cb616d4fa81b6b4ac1aafbbe9fa4e16e6faf94433c6809b",
+          "title": "书评 荒原狼的啸声",
+          "url": "https://www.toutiao.com/article/6748935870893523460/",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "129387f715d4e580fb2963cbdb214b0a657697b63e0de9f5567efa501bd23ad9",
+          "title": "Steppenwolf by Hermann Hesse – review",
+          "url": "https://www.theguardian.com/books/2013/feb/24/hermann-hesse-steppenwolf-review",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "63d2a5230a60f27e179a1c235d4b1532aa1556cb780ca36d315a3a6c342e3513",
+          "title": "Steppenwolf",
+          "url": "https://vwulf.github.io/ettuge/Books/read/steppenwolf",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W4"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P34": "selected",
+        "P35": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "荒原狼 黑塞 书评",
+        "Steppenwolf Hermann Hesse review criticism analysis"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P35-B4",
+      "capture_sha256": "859f13237f2f9a98addbd48efdc60b66faeae1256dd3aaf6fbb0d00c7faa2c59",
+      "P34": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P35": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "97c5d6017d6d698cbf8e84320a7b35d3e2e1d7e7c3608b46e32c5920c0102bcf",
+          "title": "图书推荐《人性的枷锁》",
+          "url": "https://jyj.shandong.gov.cn/ytjy/articles/ch00795/202404/807db05a-2ea2-4d99-9377-1e1714015bdf.shtml",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "9a17dcf4c5263723d9962b9f5a053da5a8fd2e97bef1233af7d7e84d3dabba5d",
+          "title": "毛姆的《人性的枷锁》",
+          "url": "https://paper.zbnews.net/zbwb/pc/content/202110/21/content_33343.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "ca49591c05d910b71b15e275f49de758a7eb579d4056032fd04e7d65d18b4f00",
+          "title": "书香致远•荐文悦读 人生的枷锁",
+          "url": "http://www.xtsfy.hbfy.gov.cn/DocManage/ViewDoc?docId=b7a2f095-34d9-424a-b3ae-959e5c0519de",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "54bc837b8f8066d85d94663279947fcdcc0387dad7e4401ec47713f156fb7d90",
+          "title": "這般精美的人生毯子,交織著一輩子的磨難與喜悅——評毛姆《人性枷鎖》",
+          "url": "https://www.thenewslens.com/article/85126",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "473a4751be6f85d5b568faeabf9b33e26c88e48fb78a6eba8eda2179b0ee4716",
+          "title": "图书馆好书推荐《人性的枷锁》:挣脱内心的枷锁,于痛苦中寻得灵魂的自由",
+          "url": "https://www.aycc.edu.cn/tsg/contents/204/23432.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "c2110fd0e38d19e4a00e52002cef78467ed79ccdef1285507d592b809ec76ab1",
+          "title": "【散文】开卷有得读《人性的枷锁》有感",
+          "url": "https://shaanxi.chinatax.gov.cn/art/2023/11/8/art_9104_520478.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "f54ce60007aff287a6a929e3abc0d09b2fbeb9b648d405149c69060648912c91",
+          "title": "毛姆:这世间最罕见的就是所谓“正常”",
+          "url": "https://thepaper.cn/newsDetail_forward_26152471",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "68b71b32a6674e4a879a29758b3219116027813259816d2d33a65b34dc778140",
+          "title": "毛姆逝世60周年在人生的地毯上编织图案",
+          "url": "https://thepaper.cn/newsDetail_forward_32182088",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "de8f051049bc3e7b4ab4d549367ebfb10dbd10b39f92fbd8823048e72e4ee8e4",
+          "title": "《人性的枷鎖》寫實自己",
+          "url": "http://www.tkww.hk/epaper/view/newsDetail/1362667457084526592.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "919bb1fd75c6800e43d9898eba76177a74de535a61af28920f2de348099fe64d",
+          "title": "好书推荐第122期——《人性的枷锁》作者:威廉·萨默塞特·毛姆",
+          "url": "https://lib.hbesxy.edu.cn/info/1090/3553.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "57699c4865b714f5e2e43029f3de5435a12f51d75915a90b6d29f35d1f6f59f9",
+          "title": "Of Human Bondage – book review",
+          "url": "https://www.goodreads.com/author_blog_posts/2495335-of-human-bondage-book-review",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "19b4cea448b0ee421d00562e81cb08a698bbe02f1a39ff866e64d34c66c622d6",
+          "title": "Book Review: William Somerset Maugham - Of Human Bondage (1915)",
+          "url": "https://www.writerwilleaton.com/post/book-review-william-somerset-maugham-of-human-bondage-1915",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P34": "no_candidates",
+        "P35": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "人性的枷锁 毛姆 书评",
+        "Of Human Bondage Maugham review criticism",
+        "《人性的枷锁》 毛姆 论文 研究 主题 斯宾诺莎 自由 解读",
+        "《人性的枷锁》 上海译文出版社 傅惟慈 译本 书评 评价"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P35-B5",
+      "capture_sha256": "361af38c08cfda52ea5a8bd9d64c8358a5696b67a86ea7e728ab5914a79c27e1",
+      "P34": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "3abafefe41eaa800244ef8b56484f6333b9104aae6664983ad890ce1c31ae26c",
+          "candidates": [
+            "W6"
+          ],
+          "model": [
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P35": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "3abafefe41eaa800244ef8b56484f6333b9104aae6664983ad890ce1c31ae26c",
+          "candidates": [
+            "W6"
+          ],
+          "model": [
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "64ab614ea924720a330517fbbcdaf22ae8c2dfd1e1c851659d4c03725dc2c364",
+          "title": "花边文学",
+          "url": "https://baike.baidu.com/item/%E8%8A%B1%E8%BE%B9%E6%96%87%E5%AD%A6/61419485",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "8f7449c75fed0592510164c1c270752e7d9bf36497cfd1020a473342d0b84e3e",
+          "title": "“花边文学”事件与两种民族主义",
+          "url": "https://www5.zzu.edu.cn/arts/info/1059/2547.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "0c351e44678ea12ede3ccb0f02ffa5730dd66e52968f68803f61b4927b5351cb",
+          "title": "花边文学",
+          "url": "https://baike.baidu.com/item/%E8%8A%B1%E8%BE%B9%E6%96%87%E5%AD%A6/61392975",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "e932544b03b6de77dbfef71b745e8f68e1288c4a6a61f612f27f4e165dd6bb2b",
+          "title": "鲁迅的创作足迹(16):把大词拽进河里——《花边文学》的……",
+          "url": "https://m.topnews.cn/news/1451D6E240B14C79",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "010b1fc1b37d3acf375737213e51a40bdaa7d9669784ab6fe5ca4d7566c9e524",
+          "title": "从《而乙集》到《花边文学》(4)",
+          "url": "http://www.xuoba.com/xdwx/wxs/096.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "9e4826e26bfefdb553ed63f8cda6e50ecec770c06a399624962282df5e0c6709",
+          "title": "《花边文学》(书评)",
+          "url": "https://luxunlib.com/documents/13080",
+          "P34": {
+            "eligible": true,
+            "selected": true
+          },
+          "P35": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "bcffb8dd9f35b5cec92caaaa34b3a68e2dafca1a1c8df0c6f59672df2980873a",
+          "title": "花边文学",
+          "url": "https://baike.baidu.com/item/%E8%8A%B1%E8%BE%B9%E6%96%87%E5%AD%A6/62646358",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "9754a3cedd247414ea2eab76aa2edc380766e61d2fba610b70061643f211e17d",
+          "title": "《花边文学》〔批评与介绍〕",
+          "url": "https://luxunlib.com/documents/12981",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "cca48b0b7b79ab3f0e242897f18c2b67a11759703253e3cd4b2726ec7e965b62",
+          "title": "花边文学",
+          "url": "https://www.hongxiu.com/novelbaike/1pcbn19zs6nyd",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "50147e252d3ea5bd23b1c08746fdd3fe5e1d04009aebde8db5eceab1cc85acd3",
+          "title": "花邊文學:匠心獨運, 文學花邊",
+          "url": "https://mch.ebook.hyread.com.tw/bookDetail.jsp?id=340018",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "8169608c4661ae1b6a54ed859c43d08ca5896e4e92b4f3667094dfa45ab1597c",
+          "title": "花边文学",
+          "url": "https://baike.baidu.com/item/%E8%8A%B1%E8%BE%B9%E6%96%87%E5%AD%A6/64998921",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "f469aa80e15d3af13df9d15ec4753ac4f6c205068373ad17a24a2ee0dc4b9a0b",
+          "title": "花边文学",
+          "url": "https://baike.baidu.com/view/552959",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P34": "selected",
+        "P35": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "花边文学 鲁迅 书评 研究",
+        "《花边文学》 评论 杂文集 1934 论证",
+        "鲁迅图书馆 luxunlib 花边文学 批评与介绍 书评 宗珏",
+        "《花边文学》 读后感 短评 \"花边文学\" 杂文 研究 论文",
+        "鲁迅《花边文学》\"短评\" 体裁 研究 《鲁迅研究月刊》 选集 短评集之八"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P35-B6",
+      "capture_sha256": "d45d01f31d67e1541a2d16eb2f381e982b57058447e0aa14fce43c0e6eacd24f",
+      "P34": {
+        "candidates": [
+          "W4",
+          "W7",
+          "W12"
+        ],
+        "model": [
+          "W7",
+          "W4"
+        ],
+        "final": [
+          "W7",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "8f74064523ad91ff06f426bf90d2186f49a6c0a2e42479d3768c45330e13097e",
+          "candidates": [
+            "W4",
+            "W7",
+            "W12"
+          ],
+          "model": [
+            "W7",
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P35": {
+        "candidates": [
+          "W4",
+          "W7",
+          "W12"
+        ],
+        "model": [
+          "W7",
+          "W4"
+        ],
+        "final": [
+          "W7",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "8f74064523ad91ff06f426bf90d2186f49a6c0a2e42479d3768c45330e13097e",
+          "candidates": [
+            "W4",
+            "W7",
+            "W12"
+          ],
+          "model": [
+            "W7",
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "7fe5cf5f192190d429a47d02e7a70da83c3cc4035ff2a2df81d7d8c4793388c4",
+          "title": "莫言,用黑色幽默对抗残酷现实",
+          "url": "https://cn.nytimes.com/china/20121012/c12appraisal/dual",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "d60fd1564eaea24500c208010c03f77b13919487060dddbb98ec6a7fa2b8a8df",
+          "title": "《师傅越来越幽默》:莫言,礼崩乐坏时,忠厚才是一种笑话",
+          "url": "https://m.163.com/dy/article/EBGT64VD054413XV.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "a246fcbb8b4888346508b310e64d608f78c1b6c64602afb521a63472262d9dbd",
+          "title": "莫言《师傅越来越幽默》",
+          "url": "https://apad.qq.com/read/1025058874/9",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "5a91f9c6862079f1ad6f5400d62429b7adc24a5c2b20a5e068d7658542a55b38",
+          "title": "莫言的非典型写作——— 描写下岗工人的故事《师傅越来越幽默》",
+          "url": "https://www.toutiao.com/a1865407008413708?channel=",
+          "P34": {
+            "eligible": true,
+            "selected": true
+          },
+          "P35": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0035e63040c23b6674979939895e7415d7f3199b26c55fe79bf6c549d369a068",
+          "title": "西方倾倒于莫言说故事天分",
+          "url": "https://www.gmw.cn/01ds/2004-06/23/content_47265.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "1e2f0af172c62d63cd2e15a9d0a3f44f6ffafb92318def98ff2a728869ecce1b",
+          "title": "师傅越来越幽默",
+          "url": "https://www.book345.com/detail/9787533949068-%E5%B8%88%E5%82%85%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%B9%BD%E9%BB%98",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "a44e71d71a0d950988547faf8e7f5f2be876d2d8a575a67ed901f0c29c802665",
+          "title": "无法共通的幽默(莫言《师傅越来越幽默》读后感)",
+          "url": "https://blog.sina.com.cn/s/blog_9186d4af01016vjt.html",
+          "P34": {
+            "eligible": true,
+            "selected": true
+          },
+          "P35": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "32a50935bc1cb2fa2fd845b13fcd5b89d57d4c0eb2ae0d7b2f3a433ba6da1c83",
+          "title": "曹风菏韵:莫言有篇小说,名曰《我的师傅越来越幽默》｡ 主人公丁师傅是一个工厂省级劳模,马上退休,但工厂破产,他成了领导树立的深明大义的有觉悟的下岗工人｡下岗之后",
+          "url": "https://www.toutiao.com/w/1735740453610504/",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "1297c0f09e8913d13082283670d6bbabbc55c566652a904e79b310003fd25dac",
+          "title": "莫言《师傅越来越幽默》介绍",
+          "url": "https://m.jsbzg.net/wenxue/1158120.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "18f7e115956a5ad59aaaeba518c8d51df5bfd9e773368be827c40f71ab1e803c",
+          "title": "师傅越来越幽默",
+          "url": "https://baike.baidu.com/view/5615966.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "b212b3d1ada2c0b78bf269fd5e52c6866298c9c40e05c38726543a905137bc3a",
+          "title": "师傅越来越幽默读后感",
+          "url": "https://wk.baidu.com/view/31ae136786868762caaedd3383c4bb4cf6ecb797",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "47941ef492564bcbcd104c99a7fc260a70b57efdc3907a2666e28d65639dcdc4",
+          "title": "读《师傅越来越幽默》:时代浪潮下的荒诞与沉思",
+          "url": "https://www.toutiao.com/w/1830836661544960/",
+          "P34": {
+            "eligible": true,
+            "selected": false
+          },
+          "P35": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P34": "selected",
+        "P35": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "莫言 师傅越来越幽默 书评",
+        "《师傅越来越幽默》 莫言 评论 读后感",
+        "莫言 短篇小说集《师傅越来越幽默》 收录《藏宝图》《铁孩》 评论 评介",
+        "\"师傅越来越幽默\" 莫言 论文 研究 短篇集 出版 评论 张艺谋 幸福时光"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P35-B7",
+      "capture_sha256": "3e072627d2fb2dd0a7d4c350571cd93302368321433d1be1a703dad295a256b6",
+      "P34": {
+        "candidates": [
+          "W5",
+          "W12"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "0d17f558d7d7ee755ab9a17aae5d16d4e48ee43ddd6c5ca7303b733f9c11d24d",
+          "candidates": [
+            "W5",
+            "W12"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P35": {
+        "candidates": [
+          "W5",
+          "W12"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "0d17f558d7d7ee755ab9a17aae5d16d4e48ee43ddd6c5ca7303b733f9c11d24d",
+          "candidates": [
+            "W5",
+            "W12"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "e28308e893d6b7ee969d74111c05466a99185de77881efee226dcf61a412d1e1",
+          "title": "原罪·宿命",
+          "url": "https://www.book345.com/detail/9787508011127-%E5%8E%9F%E7%BD%AA-%E5%AE%BF%E5%91%BD",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "72a4767d3392ea3c54c5d340b5481e8690e8a877277fa1c279fb4eabfc9bf2ca",
+          "title": "原罪·宿命",
+          "url": "https://steemit.com/writting/@clark125/6l5169",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "a9efef8790014b94b6ab6cd495f50ffa320f2b146d00bb6cf0b555b6bb848740",
+          "title": "《原罪.宿命》——非得有目的,不然怎么拉紧生命的琴弦",
+          "url": "https://www.toutiao.com/article/7246025506804924984/",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "97627fd7722af83f5d8ebbf0492e1e1e9e7b9b79f9b10329f07d9881c94a060f",
+          "title": "好书推荐《原罪》——接纳残缺,向生而行",
+          "url": "https://www.meipian.cn/5ni5th3l",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "70ea37953b81cf6a036f8b77008db1cc540a53c67ce7f1be56783e1f3e34ca19",
+          "title": "《原罪·宿命》书评",
+          "url": "https://zuowen.chazidian.com/zuowen20364127/",
+          "P34": {
+            "eligible": true,
+            "selected": true
+          },
+          "P35": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "141d307d5ea273b073837445e8ba5ed63a9e198aa85f0f75b8b67a84fbf54447",
+          "title": "神性的證明:面對史鐵生",
+          "url": "https://iscs.org.hk/Common/Reader/News/ShowNews.jsp?Charset=big5_hkscs&Cid=25&Nid=1340&Pid=3",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "4ead8215aff65a9aaea80448ffd1f0ca6058d0c668b207e5e7a85bb5f75ded05",
+          "title": "【书名】原罪·宿命 【作者】史铁生 【出版社】上海文艺出版社 【文字评价】某人说“命若琴弦”是他最喜欢的,我只觉得这是个最像故事的故事,但终归是把道理说的太明白",
+          "url": "https://baike.baidu.com/planet/issue?issueId=8996295",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "626570498d956e758fad55562fd248457159f0489078add8c8d71a656f2c9bee",
+          "title": "神性的证明:面对史铁生",
+          "url": "https://iscs.org.hk/Common/Reader/News/ShowNews.jsp?Charset=gb2312&Cid=25&Nid=1340&Pid=3",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "adc13c1e4408627a59ec0c59db722296de94539cf2690a7cca9426675ef97b87",
+          "title": "编辑 删除 重读《宿命》:那万恶的一秒钟",
+          "url": "https://www.mtime.com/my/751199/blog/2222837/",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "16fc9d0d30ab31c81391e66ef8e695244cb7a4f9bd00d71a52270e0b9954dd3f",
+          "title": "【书名】:《原罪·宿命》",
+          "url": "https://baike.baidu.com/planet/issue?issueId=7367038",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "2eb00c5d4fb1476b2b2d122a32afd22e672df7d9c5ff88156122e27d5268b681",
+          "title": "《原罪.宿命》的评论",
+          "url": "https://m.bookschina.com/review/7970448",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "49536c7e4bca431328ddb767a1be4094b1e93e3e53c2f2b5b6870fac833074d9",
+          "title": "《原罪_宿命》书评",
+          "url": "https://m.renrendoc.com/d-181742876.html",
+          "P34": {
+            "eligible": true,
+            "selected": false
+          },
+          "P35": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P34": "selected",
+        "P35": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "史铁生 原罪·宿命 书评",
+        "《原罪·宿命》史铁生 读后感 评论",
+        "史铁生 小说 研究 评论 论文 《宿命》《原罪》 1980年代 存在主义",
+        "\"原罪\" 史铁生 十叔 镜子 评论 书评 豆瓣"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P35-B8",
+      "capture_sha256": "a1feb759d1ceb84157d1b63b6689e951bf058526fec0c881da7d5b5cdcba81e4",
+      "P34": {
+        "candidates": [
+          "W1",
+          "W4",
+          "W8"
+        ],
+        "model": [
+          "W4",
+          "W8"
+        ],
+        "final": [
+          "W4",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a692d15a15a37f24841de39bee44c9a85ee0ec5b3bd4cb7cc14bd361f922b6be",
+          "candidates": [
+            "W1",
+            "W4",
+            "W8"
+          ],
+          "model": [
+            "W4",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P35": {
+        "candidates": [
+          "W1",
+          "W4",
+          "W8"
+        ],
+        "model": [
+          "W4",
+          "W8"
+        ],
+        "final": [
+          "W4",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a692d15a15a37f24841de39bee44c9a85ee0ec5b3bd4cb7cc14bd361f922b6be",
+          "candidates": [
+            "W1",
+            "W4",
+            "W8"
+          ],
+          "model": [
+            "W4",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "87f6afd4b6c8850b6fe49567c5c550f233db73a5dbfaff8d9a814a92bbd90627",
+          "title": "《一腔废话》刘震云:一本让人笑中带泪的文学巨著,你读过吗?",
+          "url": "https://bk.taobao.com/k/xiaoshuo_12844/16a7fadb2728fedb2efec822862403a7.html",
+          "P34": {
+            "eligible": true,
+            "selected": false
+          },
+          "P35": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "9e8f64c9edcbda50bab1d106ab9e07e1eb4671aec8eecd786c7b2fd47db08b26",
+          "title": "《一腔废话》:刘震云,你若能看懂我的一腔废话,算你厉害",
+          "url": "https://ishare.ifeng.com/c/s/v002MkVXsa2OUe-_DZs1dLzh9KIZ4TWml5RctmGT4UjpKOy8__",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "abd4c20b63e2bbd836d78e55d8dc254063eb66a1370c23ba00ede9a98058a410",
+          "title": "“废话”背后的历史真相",
+          "url": "http://literature.cass.cn/ztzl/xsyjzt/lzpj/202305/t20230509_5633002.shtml",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "6a394f565976573d0d899e271d6a1a497d014d54df730ac1bf919323356b4454",
+          "title": "李建军:一些结得很坏的果子——评《一腔废话》",
+          "url": "https://www.toutiao.com/article/7379620281721143859/",
+          "P34": {
+            "eligible": true,
+            "selected": true
+          },
+          "P35": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "fbbba97e83a61dffd27f7f0e11a04560abc929b93a6d1f939f6955cc202a91c9",
+          "title": "一次没有收获的阅读—评刘震云新作《一腔废话》",
+          "url": "https://old.library.sh.cn/dzyd/spxc/list.asp?spid=549",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "3e93bb28b3f96e2c233e452ded83a2f2738a3ef5c3c6558eff07d3c2213998fc",
+          "title": "刘震云说《一腔废话》开始“新写实”创作",
+          "url": "https://www.gmw.cn/01ds/2001-12/12/02-3B1A59ECDBED804948256B20000348FD.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "ccd89d275e69920975a0fbc3326da53759f23d323b84ba447b8929a1e9bba6ca",
+          "title": "“不出声,我就不知道自己还在”—刘震云《一腔废话》心惊的真相",
+          "url": "https://m.toutiao.com/article/7619283329380172328",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "a5250abaf8b3977576ecaef3c14aa95e0cb3fa3baebaa5dc81215cf50ddbf743",
+          "title": "废话中的箴言 ——评刘震云《一腔废话》",
+          "url": "https://www.beijiaoedu.com/disp_1_259_1718.shtml",
+          "P34": {
+            "eligible": true,
+            "selected": true
+          },
+          "P35": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "126f6ef5002f73a00966d8a2496fcb5fcf885655a51cff93b501f9a20d052133",
+          "title": "《一腔废话》:刘震云,端着作协的饭碗,写着底层的悲欢",
+          "url": "https://m.toutiao.com/article/6822506571935777294/",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "e7ce0756cd656c7187bcca76168b10ee6cd0c83bef29221ec7a41f0227d6cd7d",
+          "title": "一腔废话",
+          "url": "https://baike.baidu.com/view/4987896.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "e50b03c6f9a8d1d670486a42dbc96bdfdf0babe5ffbb602bab0920a1d2fe3ed9",
+          "title": "一腔废话",
+          "url": "https://baike.sogou.com/v68609525.htm",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "728b1342adee24bcfecc13647257fecb4456979b718f65452e4368de12291564",
+          "title": "先锋姿态､批判精神､创新追求",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0716/c429370-32159387.html",
+          "P34": {
+            "eligible": false,
+            "selected": false
+          },
+          "P35": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W1"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P34": "selected",
+        "P35": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "刘震云 一腔废话 书评",
+        "《一腔废话》 评论 读后感 刘震云",
+        "一腔废话 刘震云 中国社会科学院 文学评论 寓言化写作 研究",
+        "《一腔废话》 书评 王晓明 张新颖 刘震云 谐谑狂欢体 小说 评论"
+      ],
+      "search_calls": 4
+    }
+  ]
+}
