@@ -1,0 +1,37 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P36",
+  "rows": [
+    {
+      "host": "m.dingxinwen.cn",
+      "prior": {},
+      "current": {
+        "BOOK_SOURCE_UNREADABLE": 1
+      }
+    },
+    {
+      "host": "www.aodingsy.com",
+      "prior": {},
+      "current": {
+        "BOOK_SOURCE_UNAVAILABLE": 1
+      }
+    },
+    {
+      "host": "www.fx361.com",
+      "prior": {
+        "BOOK_SOURCE_TIMEOUT": 1
+      },
+      "current": {
+        "BOOK_SOURCE_TIMEOUT": 2
+      }
+    },
+    {
+      "host": "www.toutiao.com",
+      "prior": {
+        "BOOK_SOURCE_UNREADABLE": 6
+      },
+      "current": {
+        "BOOK_SOURCE_UNREADABLE": 3
+      }
+    }
+  ]
+}
