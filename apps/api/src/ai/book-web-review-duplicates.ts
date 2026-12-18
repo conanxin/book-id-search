@@ -108,6 +108,21 @@ function parallelEssay(a: Source, b: Source): boolean {
 }
 
 
+// Syndicators sometimes serve a consecutive slice. Match the end to the
+// beginning, excluding a shared epigraph or a quote as the only overlap.
+function consecutive(x: string, y: string) {
+  if (Math.min(x.length,y.length)<450) return false;
+  for (let offset=0;offset<=32;offset++) {
+    const start=y.slice(offset,offset+80);
+    const index=x.lastIndexOf(start);
+    if (index<160 || y.length-offset-(x.length-index)<160 || !y.startsWith(x.slice(index),offset)) continue;
+    const clean = x.slice(index).replace(/^[^“「『”」』]*[”」』]|[“「『"][^”」』"]*[”」』"]|[“「『][^”」』]*$/gu,"")
+      .replace(/[^\p{L}\p{N}]/gu,"");
+    if (clean.length>=40 && new Set(clean).size>=30) return true;
+  }
+  return false;
+}
+
 function likelySameArticle(a: Source, b: Source): boolean {
   if (parallelEssay(a,b)) return true;
   const title = compact(a.title);
@@ -115,6 +130,7 @@ function likelySameArticle(a: Source, b: Source): boolean {
   const body = (s: Source) => compact(s.excerpt).replace(compact(s.title), "");
   const common = syndicationKey(title);
   if (common && common === syndicationKey(other) && syndicated(body(a), body(b))) return true;
+  if (title === other && common && (consecutive(body(a),body(b)) || consecutive(body(b),body(a)))) return true;
   if (title !== other) {
     const key = readingTitle(title);
     if (!key || key !== readingTitle(other)) return false;

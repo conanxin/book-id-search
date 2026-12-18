@@ -1,3 +1,4 @@
+import { linkedReading } from "./book-web-review-concordance.js";
 import { quotedCommentator } from "./book-web-review-quotation.js";
 import { creditedReading } from "./book-web-review-context.js";
 import { alignedWorkTitle, comparisonText } from "./book-web-review-forms.js";
@@ -10,6 +11,7 @@ type Source = { title: string; excerpt: string; truncated?: boolean };
 type Cut = { title?: boolean; excerpt?: boolean };
 
 export interface BookReviewCandidateEvidence {
+  linkedReading?: true;
   work: {
     titleForm: "full" | "alias" | "main_title" | "not_seen";
     authorTextSeen: boolean;
@@ -424,6 +426,9 @@ function compiledReviews(heading: string, excerpt: string): boolean {
   // Two different numbered sections. A repeated heading or a single
   // installment of a series is not enough to identify a compilation.
   const numbers = new Set<string>();
+  for (const m of excerpt.matchAll(/(?:^|[\s。!?])(?:书评|读后感|读书心得|读书笔记|阅读感想)\s*(\d{1,2}|[一二三四五六七八九十])\s*[:、.]/gu)) numbers.add(m[1]);
+  if (numbers.size > 1) return true;
+  numbers.clear();
   // Some collections put the ordinal before a repeated work title. Do not
   // reject an isolated series installment, a chapter or another book.
   if (/读后感|读书心得|心得体会|读书笔记|书评/u.test(heading)) {
@@ -595,8 +600,10 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
       || criticalReading(heading, excerpt)
       || literaryReading(heading, excerpt, credits.map(c => c.text))
       || interpretedWork(heading, excerpt, credits.map(c => c.text), short));
+  const launchReport = /推(?:出)?(?:散文集|新作|小说|新书|诗集)?《》.{0,16}新书(?:获赞|首发|发布|上市)/u.test(heading)
+    && /(?:记者[/: ]|月出版后|多位.{0,8}(?:推崇|盛赞|推荐))/u.test(excerpt);
   const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading || discussion,
-    nonReviewTextSeen: nonReviewHeading || nonReviewExcerpt || performanceReview(heading, excerpt) || collectionLayout(excerpt)
+    nonReviewTextSeen: launchReport || nonReviewHeading || nonReviewExcerpt || performanceReview(heading, excerpt) || collectionLayout(excerpt)
       || editionListing(heading, excerpt) || compiledReviews(heading, excerpt)
       || /电影解说|剧评|话剧版|电影赏析|电影解析|电影《》|《》电影|剧集|改编剧|影视剧|影片赏析|观后感|书评汇总|全部书评及评分|课程讲义|音乐剧|改编版|电影版|电影评论|电影影评|影视改编|影评|电视剧|观影|舞台剧|\b(?:film|movie|tv series|screen adaptation)\b/u.test(heading)
       || /(?:馆藏|借阅)(?:状态|信息|索书号)|索书号\s*[:：]|(?:累计|全部|用户)评分\s*[:\d]|评分及书评\s*\d|给这本书评了\s*\d|(?:条|个)短评\s*(?:热门|最新)|图书定价\s*:|加入书架.{0,24}立即|立即下单|购书链接|馆藏地点|课程讲义|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };
@@ -605,6 +612,12 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const identityCue = !competingCredit(heading, excerpt, credits)
     && title.titleForm !== "not_seen" && !title.titleAmbiguous
     && (authorTextSeen || (title.titleForm === "full" && isbnText === "matched"));
+  if (!(identityCue && genre.reviewTextSeen) && !cuts.title && !title.titleAmbiguous
+      && !genre.nonReviewTextSeen && isbnText !== "mixed" && originalTitle === catalog.trim()) {
+    const linked = linkedReading(originalTitle, credits, source.title, source.excerpt, !!cuts.excerpt);
+    if (linked) return { linkedReading: true, work: { titleForm: linked, authorTextSeen: true, titleAmbiguous: false },
+      genre: { ...genre, reviewTextSeen: true }, edition: { isbnText }, eligible: true };
+  }
   return { work: { ...title, titleForm: alternate ? "alias" : title.titleForm, authorTextSeen }, genre, edition: { isbnText },
     eligible: identityCue && genre.reviewTextSeen && !genre.nonReviewTextSeen };
 }

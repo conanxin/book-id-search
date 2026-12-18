@@ -131,6 +131,7 @@ function safeUrl(value: unknown): string | null {
 function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnapshot, "title" | "author" | "isbn">, scope?: BookWebResearchScope) {
   const sources: BookWebResearchSource[] = [], seen = new Set<string>(), reviewCandidates = new Set<string>();
   const reserve: BookWebResearchSource[] = [];
+  const linkedIds: string[] = [];
   let remaining = BOOK_WEB_RESEARCH_LIMITS.TOTAL_SOURCE_CHARS as number;
   for (const result of results) {
     if (sources.length >= BOOK_WEB_RESEARCH_LIMITS.SOURCES || remaining <= 0) break;
@@ -152,7 +153,8 @@ function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnap
       const source = sources[sources.length - 1];
       const cut = { title: title.length < rawTitle.length, excerpt: excerpt.length < text.length };
       const evidence = assessBookReviewCandidate(source, book, cut);
-      if (evidence.eligible) reviewCandidates.add(source.id);
+      if (evidence.linkedReading) linkedIds.push(source.id);
+      if (evidence.eligible && !evidence.linkedReading) reviewCandidates.add(source.id);
       else if (!cut.title && !evidence.genre.nonReviewTextSeen && evidence.edition.isbnText !== "mixed") reserve.push(source);
       const passage = findReviewPassage(source, book, evidence, cut.title);
       if (passage) source.reviewPassage = passage;
@@ -162,10 +164,14 @@ function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnap
   }
   // Only after the complete visible batch has been assessed. A late
   // strict hit takes precedence over every earlier fallback possibility.
-  const singleStrict = reviewCandidates.size === 1;
+  const hasStrict = reviewCandidates.size > 0 || linkedIds.length > 0;
   if (!reviewCandidates.size && reserve.length) {
     for (const id of recoverReviewIds(reserve, book)) reviewCandidates.add(id);
   }
+  // Resolve the original empty-batch path first. A newly recognized byline
+  // must not silently remove the other eligible readings from that batch.
+  for (const id of linkedIds) reviewCandidates.add(id);
+  const singleStrict = hasStrict && reviewCandidates.size === 1;
   return { sources, reviewCandidates, singleStrict, reserve };
 }
 
