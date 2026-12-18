@@ -1,0 +1,422 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P32",
+  "calls": 3,
+  "pages": 7,
+  "rows": [
+    {
+      "task": "P31-B1",
+      "original": "cb3d1bce3323ffcd6ce339e1940434f18ade3282457f157cd7a189f44f3c6de9",
+      "previous": [
+        "W7"
+      ],
+      "selected": [
+        "W7"
+      ],
+      "alternatives": [
+        "W3"
+      ],
+      "candidates": [
+        "W3",
+        "W7"
+      ],
+      "model": [
+        {
+          "digest": "d40c635fac74295278d12fb18d921be519c1fd766fd7648a3b09180164961c06",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W7"
+          ],
+          "ids": [
+            "W3",
+            "W7"
+          ],
+          "reused": true,
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "audit": [
+        {
+          "id": "W7",
+          "url": "http://epaper.myrb.net/html/2020-11/22/content_70519.htm",
+          "reused": true,
+          "receipt_sha256": "e9dc76d4bf9596b67506c28384a801ef9daa52507edcf5d3ee2c851a2c707a12",
+          "label": "yes",
+          "correspondence": "match",
+          "chars": 1791,
+          "text_sha256": "894c7c268105f9a94d7cef431081b6d63cbba2aef5be44ac177e773b1dbd707e"
+        }
+      ]
+    },
+    {
+      "task": "P31-B2",
+      "original": "38250ee8ed7263dedc2d77fd4ef3b73f149c557ffcc98a7dd3b08cb503d6e32f",
+      "previous": [],
+      "selected": [
+        "W5",
+        "W1"
+      ],
+      "alternatives": [],
+      "candidates": [
+        "W1",
+        "W5"
+      ],
+      "model": [
+        {
+          "digest": "256307eda8c608f0c0ca6ac9a509c6a3dacced1a2e822f25fd46bf1926f3bf64",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W5",
+            "W1"
+          ],
+          "ids": [
+            "W1",
+            "W5"
+          ],
+          "reused": false,
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "audit": [
+        {
+          "id": "W5",
+          "url": "https://www.aisixiang.com/data/135708.html?_x_tr_sch=http",
+          "reused": false,
+          "receipt_sha256": "6bbfbf31bfd19a92d256e8185e8352695b487809733a64dd10f4e30b27dcaa82",
+          "label": "yes",
+          "correspondence": "match",
+          "chars": 4841,
+          "text_sha256": "a78dad5e6324af3d1097879d2b520d1461c122c65a93dfeea60d85bb2b2a3eb4"
+        },
+        {
+          "id": "W1",
+          "url": "https://medium.com/@epansbookclub/an-ideal-husband-%E7%90%86%E6%83%B3%E4%B8%88%E5%A4%AB-%E6%83%85%E4%BA%BA%E6%90%AD%E9%8C%AF%E7%B7%9A-e13bc42e0f64",
+          "reused": false,
+          "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+          "label": "yes",
+          "error": "BOOK_SOURCE_TIMEOUT"
+        }
+      ]
+    },
+    {
+      "task": "P31-B4",
+      "original": "f10e2d04e8f069fa23e3f11594ca070aaad67b821abde2d51dcbce297b2870c1",
+      "previous": [],
+      "selected": [
+        "W5",
+        "W7"
+      ],
+      "alternatives": [],
+      "candidates": [
+        "W5",
+        "W7"
+      ],
+      "model": [
+        {
+          "digest": "f48a66af6781f895179985a5ef83b8fdd43349896a641fb28d7b2af641e37006",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W5",
+            "W7"
+          ],
+          "ids": [
+            "W5",
+            "W7"
+          ],
+          "reused": false,
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "audit": [
+        {
+          "id": "W5",
+          "url": "https://barb.sznews.com/PC/content/201909/01/content_720899.html",
+          "reused": false,
+          "receipt_sha256": "17b112d20936999a86198cdae11d8ed6b46f7364e6ae16ff97440111ecbe3e51",
+          "label": "yes",
+          "correspondence": "match",
+          "chars": 2508,
+          "text_sha256": "ac8d611ff5c99553807284eb93b8df215c33da906bdef52cc075b55d30e1d74c"
+        },
+        {
+          "id": "W7",
+          "url": "https://www.gytoday.cn/jy/xs/2018-12-12/3169.html",
+          "reused": false,
+          "receipt_sha256": "5311233fa65f9dbb5cdf82084b513d1375bf65a2cbd63f93fb1f27ce4eb24be1",
+          "label": "yes",
+          "correspondence": "match",
+          "chars": 976,
+          "text_sha256": "f0eb7a185958cfa81b1170518e169e08aa18ec15f84f112cf597bcb58c40f2a5"
+        }
+      ]
+    },
+    {
+      "task": "P31-B5",
+      "original": "0c0be2bc93bd0cbb06137eea66d52cfc689dc5c22df5966c5df6da6789de759d",
+      "previous": [],
+      "selected": [
+        "W3",
+        "W9",
+        "W1"
+      ],
+      "alternatives": [],
+      "candidates": [
+        "W1",
+        "W3",
+        "W9"
+      ],
+      "model": [
+        {
+          "digest": "3c981bf4e8e592a035140b9d2345da4255f14f805b17eed44b6d9943ae4103ad",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W3",
+            "W9",
+            "W1"
+          ],
+          "ids": [
+            "W1",
+            "W3",
+            "W9"
+          ],
+          "reused": false,
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "audit": [
+        {
+          "id": "W3",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0115/c404064-32000639.html",
+          "reused": false,
+          "receipt_sha256": "9b37b9d1eb5a7f20c1e418352c794bbaf6ee7ea7b4a3efe1d3e60408a1fa2641",
+          "label": "yes",
+          "correspondence": "match",
+          "chars": 15737,
+          "text_sha256": "76785a150709693997437615acc947f22d491e1ea169b8d1e057773b96219bf2"
+        },
+        {
+          "id": "W9",
+          "url": "http://literature-house.blogspot.com/2017/07/1918-8-1925-1927-1918-1927-1925-1926-3.html",
+          "reused": false,
+          "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+          "label": "yes",
+          "error": "BOOK_SOURCE_TIMEOUT"
+        },
+        {
+          "id": "W1",
+          "url": "http://www.millionbook.net/lszl/y/yiming/zgxd/028.htm",
+          "reused": false,
+          "receipt_sha256": "6b74c1ea588965d3e9b43c42bbc77d3519d010eabee43783c9f068145c0a9c48",
+          "label": "yes",
+          "correspondence": "match",
+          "chars": 10483,
+          "text_sha256": "9a820200381e8b9c5411dbb2a0526b97b2134445013e203f2d6a366e5ac75beb"
+        }
+      ]
+    },
+    {
+      "task": "P31-B6",
+      "original": "67b4a424c08fdcc2e8efb6fbe4d1491dfd5ed280d22e8bc529d54fc78622b40f",
+      "previous": [
+        "W2",
+        "W5"
+      ],
+      "selected": [
+        "W2",
+        "W5"
+      ],
+      "alternatives": [
+        "W8"
+      ],
+      "candidates": [
+        "W2",
+        "W5",
+        "W8"
+      ],
+      "model": [
+        {
+          "digest": "a60d1261357a6b40e51554d09ec0af3b0ab5c425a0ea961453dd8d1695be5d57",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W2",
+            "W5"
+          ],
+          "ids": [
+            "W2",
+            "W5",
+            "W8"
+          ],
+          "reused": true,
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "audit": [
+        {
+          "id": "W2",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2013-01/23/nw.D110000zhdsb_20130123_2-04.htm",
+          "reused": true,
+          "receipt_sha256": "a6bbdcc33a97a99899a35fa6a44758af7483f201189b0627f0504bb5c95e04a7",
+          "label": "uncertain",
+          "correspondence": "match",
+          "chars": 1318,
+          "text_sha256": "4413aa1db99e389602e5cf82b748490b53c22971d5491b3e139314ec2500a92b"
+        },
+        {
+          "id": "W5",
+          "url": "https://www.sina.cn/news/detail/5333774808126707.html",
+          "reused": true,
+          "receipt_sha256": "c63d172952002cc6ec6d2ac514d35870b4363daae016c03d7949ef5f4172a82f",
+          "label": "yes",
+          "correspondence": "match",
+          "chars": 754,
+          "text_sha256": "56df00e2c2479373eb6704e50da152fad15a16020112b9c5ad05669045d9748a"
+        }
+      ]
+    },
+    {
+      "task": "P31-B7",
+      "original": "3e700d346f708c8f4d27be89f3afb070e7322ddd472526d33c7641c907d593e8",
+      "previous": [
+        "W6",
+        "W2"
+      ],
+      "selected": [
+        "W6",
+        "W2"
+      ],
+      "alternatives": [],
+      "candidates": [
+        "W6",
+        "W2"
+      ],
+      "model": [
+        {
+          "digest": "c731db46e77e05e269cd2f0618319969a28c3a6a840b148818f07eddfb1170c5",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W6"
+          ],
+          "ids": [
+            "W6"
+          ],
+          "reused": true,
+          "ok": true
+        },
+        {
+          "digest": "d6aa0e9f636c0adcd11c0bc4ee38346b833ff028b41c41d3e93add989f326500",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W2"
+          ],
+          "ids": [
+            "W2"
+          ],
+          "reused": true,
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "audit": [
+        {
+          "id": "W6",
+          "url": "https://khnews.zjol.com.cn/khnews/system/2015/10/19/019833943.shtml",
+          "reused": true,
+          "receipt_sha256": "8f2c4c72acb994078ae0c43627b9bbc65c6f7764e4c4144d3a545c7126a5f70c",
+          "label": "yes",
+          "correspondence": "match",
+          "chars": 873,
+          "text_sha256": "87a3efbc8803c078326adedc3135bb3b7073fabf5937a132c4c55c06efe81683"
+        },
+        {
+          "id": "W2",
+          "url": "https://wap.ycwb.com/ikinvkntjj/content_53403353.htm",
+          "reused": true,
+          "receipt_sha256": "d6070debe2d78de86c001133bc0159cfe685a1eb0e18b37b7e7e58fbc2c0ce5c",
+          "label": "yes",
+          "correspondence": "match",
+          "chars": 2862,
+          "text_sha256": "8e6aaa2b57aa7783372cf1b447c35a4ef87840ff6f8757ad1daf9c9ade6dde2e"
+        }
+      ]
+    },
+    {
+      "task": "P31-B8",
+      "original": "faca674b6ec144cb14ce933af96b2c9850533013151eb9354f94d7815cdc829e",
+      "previous": [
+        "W1",
+        "W5",
+        "W3"
+      ],
+      "selected": [
+        "W1",
+        "W5",
+        "W3"
+      ],
+      "alternatives": [
+        "W8"
+      ],
+      "candidates": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W8"
+      ],
+      "model": [
+        {
+          "digest": "6c9e8151a97465a22cc1df676de9bdb1562922dbcdebe6d74e56b294d99c0ff7",
+          "model": "MiniMax-M3",
+          "proposed": [
+            "W1",
+            "W5",
+            "W3"
+          ],
+          "ids": [
+            "W1",
+            "W3",
+            "W4",
+            "W5",
+            "W8"
+          ],
+          "reused": true,
+          "ok": true
+        }
+      ],
+      "status": "web_research",
+      "audit": [
+        {
+          "id": "W1",
+          "url": "https://www.gwng.edu.cn/library/2024/1112/c1757a93771/page.htm",
+          "reused": true,
+          "receipt_sha256": "641ae848ae040cecf65591b6cd3a03e4b4199df10eb61b711756c22533fbe663",
+          "label": "yes",
+          "correspondence": "match",
+          "chars": 2514,
+          "text_sha256": "c4d9c50b6c65d6a076ac9255b226a6a1a552acb0b3605dd60665d5b8930d3ce6"
+        },
+        {
+          "id": "W5",
+          "url": "https://yun.scjsyx.cn/studio/index.php?r=studio/post/view&sid=300425&id=6733",
+          "reused": true,
+          "receipt_sha256": "e4fdbdca66f0c992beacfb2357e4424ac039f106a2c0c1be770cbdbffc8c457a",
+          "label": "yes",
+          "error": "BOOK_SOURCE_BLOCKED"
+        },
+        {
+          "id": "W3",
+          "url": "https://m.diyifanwen.com/qitafanwen/duhougan/3663214.html",
+          "reused": true,
+          "receipt_sha256": "ba25cd088ad58ce9d06bf1a8649bc1fa59522874d1dfbcf0fd3c093398c55985",
+          "label": "uncertain",
+          "correspondence": "match",
+          "chars": 5863,
+          "text_sha256": "60663b7421c56e264c7f6ccd1b79d52c89936303314cb5cf5fac010a7dc81bc3"
+        }
+      ]
+    }
+  ]
+}

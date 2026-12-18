@@ -1,0 +1,1853 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P31",
+  "unique_inputs": 84,
+  "summary": {
+    "batches": 7,
+    "sources": 84,
+    "returned": {
+      "yes": 45,
+      "no": 18,
+      "uncertain": 21
+    },
+    "P30": {
+      "proposed_outside": 0,
+      "supplemental_calls": 1,
+      "selected": {
+        "yes": 6,
+        "no": 0,
+        "uncertain": 2
+      },
+      "eligible": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 4
+      },
+      "requests": 4,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P31": {
+      "proposed_outside": 0,
+      "supplemental_calls": 1,
+      "selected": {
+        "yes": 6,
+        "no": 0,
+        "uncertain": 2
+      },
+      "eligible": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 4
+      },
+      "requests": 4,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [
+    {
+      "task": "P31-B3",
+      "stage": "search",
+      "code": "INCOMPLETE_SEARCH",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P31-B1",
+      "capture_sha256": "cb3d1bce3323ffcd6ce339e1940434f18ade3282457f157cd7a189f44f3c6de9",
+      "P30": {
+        "candidates": [
+          "W3",
+          "W7"
+        ],
+        "model": [
+          "W7"
+        ],
+        "final": [
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "d40c635fac74295278d12fb18d921be519c1fd766fd7648a3b09180164961c06",
+          "candidates": [
+            "W3",
+            "W7"
+          ],
+          "model": [
+            "W7"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P31": {
+        "candidates": [
+          "W3",
+          "W7"
+        ],
+        "model": [
+          "W7"
+        ],
+        "final": [
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "d40c635fac74295278d12fb18d921be519c1fd766fd7648a3b09180164961c06",
+          "candidates": [
+            "W3",
+            "W7"
+          ],
+          "model": [
+            "W7"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "6acef8121a6d6743a0fce35b012939a454f19451e5c49f42696f1876e814bf7a",
+          "title": "竞选州长",
+          "url": "https://www.book345.com/detail/9787542934727-%E7%AB%9E%E9%80%89%E5%B7%9E%E9%95%BF",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "0c9a32f7d001bc5c2e667372fc3094513a626cc1adcb4f78e3cc4812f2f6a914",
+          "title": "《竞选州长》:现实题材文艺创作应发时代先声",
+          "url": "https://news.gmw.cn/2017-12/10/content_27058152.htm",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "5c2534930b8b7f97652406a65fcca8f4e3a31dbe8d1ab8c3956589e386146d13",
+          "title": "读《竞选州长》有感",
+          "url": "https://m.diyifanwen.com/zuowen/chuerduhougan/1997387.html",
+          "P30": {
+            "eligible": true,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "1c1dfacd4b533a7174b0aa9ea3509f7fc143fd759046887b7f5fa3cba0317f8b",
+          "title": "竞选州长",
+          "url": "https://baike.baidu.com/view/579073.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "d2254ef3e7c5489b43f4a620d8ed394b9fe0c87181bac1b630dba14ab13cb41a",
+          "title": "競選州長",
+          "url": "https://twwiki.net/wiki/3y3jyvwjx8qoq6l.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "f96d347b634a4db7cd6f7b9e263f422a142e562017a3e9458c160e508146993e",
+          "title": "现实题材文艺创作应发时代先声",
+          "url": "https://epaper.gmw.cn/gmrb/html/2017-12/10/nw.D110000gmrb_20171210_1-02.htm",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "7ae4c243d2d528bf07b7cad36f20ef308229822ae6cb47dc5042571807bef946",
+          "title": "重读《竞选州长》",
+          "url": "http://epaper.myrb.net/html/2020-11/22/content_70519.htm",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "a615db7d17919a2ec3b3d996b698036d2c765b310e3de9d919e2ce4ddb9ef39c",
+          "title": "喜剧色彩､悲剧内涵——再读马克吐温《竞选州长》",
+          "url": "https://www.qikanchina.com/thesis/view/3876966",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "92a06f8b3f8db3cfd054872bf3aee87a9761d253cc330c30a4a0e906e5000587",
+          "title": "竞选州长",
+          "url": "https://www.book345.com/detail/9787539623634-%E7%AB%9E%E9%80%89%E5%B7%9E%E9%95%BF",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "5102ff9ddaab7db70aff7336089e7d1d3b575219c4cfce6a4ef116727f5a2924",
+          "title": "来自密西西比河的跨文化回响",
+          "url": "https://m.gmw.cn/gmsogh/202511/26/38438249.html?s_from=sgh_recom",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "b18e1dc282279d6715d3e8dad44db3d8990a7510e56a37da196c556b8b6d5add",
+          "title": "Mark Twain - The Jumping Frog",
+          "url": "http://goodreads.com/book/show/32564480-science-education-in-the-early-roman-empire",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "950e8fe3616e99d4a93bf063965ded37e8748051c06b26ac55871c226e065681",
+          "title": "Mark Twain's \"The Celebrated Jumping Frog of Calaveras County\" and American Soci",
+          "url": "http://typelish.com/b/mark-twains-the-celebrated-jumping-frog-of-calaveras-county-and-american-society-106889",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P30": "selected",
+        "P31": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "马克·吐温 竞选州长 书评",
+        "Mark Twain \"The Celebrated Jumping Frog of Calaveras County\" \"Running for Governor\" review essay",
+        "\"竞选州长\" 马克·吐温 论文 教学 文本分析 期刊",
+        "Running for Governor Mark Twain analysis satire campaign newspaper \"Running for Governor\" literary criticism"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P31-B2",
+      "capture_sha256": "38250ee8ed7263dedc2d77fd4ef3b73f149c557ffcc98a7dd3b08cb503d6e32f",
+      "P30": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P31": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "ca11f7efb2377fa724de6c9eafd9ad6c6ace5a540b49e463d54886267dc3d244",
+          "title": "An Ideal Husband理想丈夫-情人搭錯線",
+          "url": "https://medium.com/@epansbookclub/an-ideal-husband-%E7%90%86%E6%83%B3%E4%B8%88%E5%A4%AB-%E6%83%85%E4%BA%BA%E6%90%AD%E9%8C%AF%E7%B7%9A-e13bc42e0f64",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "113f1f9e338997cbf79bb5d49be3c513c2c3dbcfa947d2863d47f46454f3b31f",
+          "title": "理想丈夫",
+          "url": "https://books.google.md/books?id=gShaEAAAQBAJ",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "de982af14b40f353e48930ecd9791a9a709f50a2831b9eaa304f20ed9efacc07",
+          "title": "理想丈夫",
+          "url": "https://www.book345.com/detail/9787100206112",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "54be28dd5774a6b7099b66971a2404e47b54b7130366f05acec615353ea47dea",
+          "title": "理想丈夫",
+          "url": "https://webpac.ntcu.edu.tw/WebpacMobile/bookdetail.do?action=view_1&id=356327",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "2f89fc7c1cf0bef8ec59cf99fddf68d951055939d1dd52a35907f6860645138e",
+          "title": "孙惠柱:“理想丈夫”理想吗?——王尔德的社会讽刺喜剧《理想丈夫》",
+          "url": "https://www.aisixiang.com/data/135708.html?_x_tr_sch=http",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "37b3cb9d0bc9a3cff0bbf394810890b372bf4991e97d555efbd7f2f98c8f2eea",
+          "title": "理想丈夫 (余光中作品集)",
+          "url": "https://goodreads.com/book/show/210402957",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "2c21a502fbc7484b5765fbc2b060fd3a0ed43c2a26f2242101d0b22e4ee6c4d1",
+          "title": "理想丈夫",
+          "url": "https://www.book345.com/detail/9787020035595-%E7%90%86%E6%83%B3%E4%B8%88%E5%A4%AB",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "d3c0f22bbb4741fe34eedc53b5dc83842fbcc66772628436f8d548fe94525869",
+          "title": "Un mari idéal",
+          "url": "https://read.libraryofalexandria.com/fr/read/top3500-01451/1?with=zh-CN",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "c93cabfd52a6c823c749ecfcda96974c1ce572d39c5a3aa6fe1f2bdb746a1f90",
+          "title": "An Ideal Husband经典读后感有感",
+          "url": "https://www.wenzhangba.com/jingdianjingxuan/202012/1041362.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "563708f7576e3f85e6f1a2c051b4db96b68259ab0b74cdb98121089848ed1ded",
+          "title": "理想丈夫",
+          "url": "https://books.google.co.kr/books/edition/_/gShaEAAAQBAJ",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "63ede1db097d539895873eaaddf471495d97a508f1d2e0c1878939fa95e390eb",
+          "title": "An Ideal Husband - review",
+          "url": "https://www.theguardian.com/stage/2010/nov/11/an-ideal-husband-review",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "78a5b4f05cf2d02235b1624a51a96612be33c034211b0e2a5e5ea7c3da83977f",
+          "title": "An Ideal Husband review",
+          "url": "https://www.gamesradar.com/au/an-ideal-husband-review/",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P30": "no_candidates",
+        "P31": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "理想丈夫 王尔德 书评",
+        "\"An Ideal Husband\" Oscar Wilde review criticism",
+        "王尔德 理想丈夫 论文 研究 喜剧 研究 荒诞",
+        "\"理想丈夫\" 王尔德 读书笔记 评析 谢幕后 评价",
+        "理想丈夫 王尔德 导读 许渊冲 商务印书馆 评论",
+        "\"An Ideal Husband\" Wilde review \"Saturday Review\" 1895 Shaw criticism comedy"
+      ],
+      "search_calls": 6
+    },
+    {
+      "task": "P31-B4",
+      "capture_sha256": "f10e2d04e8f069fa23e3f11594ca070aaad67b821abde2d51dcbce297b2870c1",
+      "P30": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P31": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "c55631d641ec53f5062221b5612891a00cfcfe8392173491b17d8f898e02f310",
+          "title": "小飛俠",
+          "url": "https://area51.ebook.hyread.com.tw/bookDetail.jsp?id=375199&webpacLang=zh_TW",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "6f727ba18a6e377de0999b3a255d57b6975c3bd0f8ca7b5e3292c010105b0aef",
+          "title": "小飞侠",
+          "url": "https://www.book345.com/detail/9787115056023-%E5%B0%8F%E9%A3%9E%E4%BE%A0",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "577069d8a4e850cdd581a6822ba16a4ff76a1206f74562dcc5b7aa3966015c10",
+          "title": "读《小飞侠彼得·潘》有感",
+          "url": "https://m.ruiwen.com/duhougan/1301225.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "472f402c80e00e584844581e917760d2ef7673702fa02c3e6c97aa6c5fb61753",
+          "title": "小飞侠彼得·潘",
+          "url": "https://www.book345.com/detail/9787511702142-%E5%B0%8F%E9%A3%9E%E4%BE%A0%E5%BD%BC%E5%BE%97-%E6%BD%98",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "e8bc077bf1ebf8672c4cf2e4f7b481feac2460106f69828878414f70dc1b1be0",
+          "title": "让游戏精神留住童年",
+          "url": "https://barb.sznews.com/PC/content/201909/01/content_720899.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "28c15719964631a13e54fbc0d9ad81f20573a67a0b9acc5ce6c68bc150945565",
+          "title": "世界最美儿童文学:小飞侠",
+          "url": "https://baike.baidu.com/planet/issue?issueId=10053820",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "4c25dee82fc77df67c5bb22210aad99a68b5906713c1d396e629070716cbb993",
+          "title": "长不大真好",
+          "url": "https://www.gytoday.cn/jy/xs/2018-12-12/3169.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "3f673bcf915cd83d964f40cbeee6a78e392ec0d90b0ddee4a2173c9c909f7427",
+          "title": "象征着永恒的童年",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11666230",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "6ac3b7e5d9386df33353884f7b976dc6ff605f92273b7551b6eeb18576d6750e",
+          "title": "讀後感-《小飛俠彼得潘》讀后感精選",
+          "url": "https://www.chinesewords.org/bookreport/8552-539.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "0fae1f722e06d0477b516cdce23ec3df803f328ac8c0ef8f46feab4017ff9ff7",
+          "title": "《小飛俠》讀後感(通用30篇)精選 - 校園百科知識 - 筆墨谷",
+          "url": "https://bimogu.com/fanben/xiaoyuan/87gyl1.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "6f3c8e8e9ea763a5a53cfaeafbdd1e163aa992bfb392bb9729debc1ffee1a749",
+          "title": "REVIEW: Peter Pan by J. M. Barrie",
+          "url": "http://melissas-bookshelf.blogspot.com/2009/02/review-peter-pan.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "c0ea41338d0c5f5745d6c82b9899edad1dd273d82ab5abdc97c12a3ecb9494e3",
+          "title": "Peter Pan",
+          "url": "https://www.fable.co/book/peter-pan-by-jm-barrie-9780553904789",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P30": "no_candidates",
+        "P31": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "小飞侠 詹姆斯·巴里 书评",
+        "彼得潘 Peter Pan 詹姆斯·巴里 原作 读后感 评介",
+        "《彼得·潘》 巴里 学术 论文 研究 拒斥长大 母爱 解读",
+        "小飞侠 读后感 好词好句 五年级 老师 点评"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P31-B5",
+      "capture_sha256": "0c0be2bc93bd0cbb06137eea66d52cfc689dc5c22df5966c5df6da6789de759d",
+      "P30": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P31": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "23855bae5df03cde785e34465b575c6c3bebc2bbcc1687cddf0427a3bd144717",
+          "title": "第二節:且介亭雜文及魯迅雜文的藝術特色",
+          "url": "http://www.millionbook.net/lszl/y/yiming/zgxd/028.htm",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "76500002073b16ce80d00bdf3542000178a550d329ecc209012a08d0cac68a0c",
+          "title": "且介亭杂文",
+          "url": "https://baike.baidu.com/item/%E4%B8%94%E4%BB%8B%E4%BA%AD%E6%9D%82%E6%96%87/3407802",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "d4ca6107c22a75a1e618b20562b4f2a3484ddf3e879d86d2eed995e6b494ba19",
+          "title": "张梦阳:鲁迅晚年杂文欣赏",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0115/c404064-32000639.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "3dd4381d9997e20e816cc4e3856e2ad95b8b90c5dae6dfb5d4b7e83de9d5ac1b",
+          "title": "且介亭赏析",
+          "url": "https://www.cooboys.com/zhzs/202212/767802.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "c1efa4005460298beee8fb26c04bd6acbad3e8dcfd7d441aadac6d1d27b1a32e",
+          "title": "问 有间文库:且介亭杂文",
+          "url": "https://m.tt44.com/yxwd/202601/1015596210506.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "a4c5f5ca147388f41da0afe8ccf150e65f774c2e2062387c3381893b1c1f7273",
+          "title": "论杂文不杂",
+          "url": "https://baike.baidu.com/planet/issue?issueId=9742047",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "ff453226091d6614c7bc4a2e15b33840b5558047d99d9a35e33c0308d6672734",
+          "title": "且介亭杂文读后感",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11878960",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "f479483f47725c6db46e2acc25b14a23c0d42871b967f3135fd83afa5421a33d",
+          "title": "且介亭杂文",
+          "url": "http://neodb.fyi/book/5aLE0jPMncC9DUAuz1AqkQ",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "cec9d318890cbcf1bdec21930151944212d498a1eafaae508c1e72d10af77efa",
+          "title": "評魯迅的雜文",
+          "url": "http://literature-house.blogspot.com/2017/07/1918-8-1925-1927-1918-1927-1925-1926-3.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "10e4476fcb1f455b2e2992659a5a740785fb8006573751458831a9758143f8b8",
+          "title": "读书志第二千一百四十八部•《且介亭杂文附集》",
+          "url": "https://blog.sina.com.cn/s/blog_495ced290102uxyy.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "f7e86e0d2116270cd5d15b03fcc35795081db88b4991c22d0a30e2555cbbd453",
+          "title": "Marching in Shackles: The Creation and Artistic Characteristics of Qiejieting Za",
+          "url": "https://www.wsp-publishing.com/en/article/58935716",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "df2f42f47b0bcfbd76d7093b8ae1e8f5cf5f6c44fb81e809fd38e148be3c1120",
+          "title": "且介亭杂文",
+          "url": "https://www.suinian.com/book/1761/1176642.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P30": "no_candidates",
+        "P31": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "鲁迅 且介亭杂文 书评",
+        "《且介亭杂文》研究 评析",
+        "且介亭杂文 论文 \"且介亭杂文\" 杂文研究 思想 评述",
+        "《且介亭杂文》 论文 导读 单篇赏析 \"拿来主义\" 评析"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P31-B6",
+      "capture_sha256": "67b4a424c08fdcc2e8efb6fbe4d1491dfd5ed280d22e8bc529d54fc78622b40f",
+      "P30": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W8"
+        ],
+        "model": [
+          "W2",
+          "W5"
+        ],
+        "final": [
+          "W2",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a60d1261357a6b40e51554d09ec0af3b0ab5c425a0ea961453dd8d1695be5d57",
+          "candidates": [
+            "W2",
+            "W5",
+            "W8"
+          ],
+          "model": [
+            "W2",
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P31": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W8"
+        ],
+        "model": [
+          "W2",
+          "W5"
+        ],
+        "final": [
+          "W2",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a60d1261357a6b40e51554d09ec0af3b0ab5c425a0ea961453dd8d1695be5d57",
+          "candidates": [
+            "W2",
+            "W5",
+            "W8"
+          ],
+          "model": [
+            "W2",
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "e3eb7119707a24cdddb71a6b653a079af6752dcf739f6892a10dc8c48c65f197",
+          "title": "他们说我是撒谎精,却不知……",
+          "url": "https://thepaper.cn/newsDetail_forward_30261521",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "814d7ab03a33eef552824c696fda0fa7553a643a0588d4f3e4ec7df70cd1798e",
+          "title": "李翊云向《四十一炮》开炮",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2013-01/23/nw.D110000zhdsb_20130123_2-04.htm",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "33a8e100ff89a0dc0178115aaed407496c009624f68796ad83ed968aabd05af3",
+          "title": "叙事狂欢与价值迷失",
+          "url": "https://wap.ipub.exuezhe.com/Wz/Wz_main/50217",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "1a10b235582c30db4d8947954aed8276814ca30e33235d952a6d29eb7aee3865",
+          "title": "說不盡的故事——莫言《四十一炮》",
+          "url": "https://matters.town/a/1tgev94bn8kk",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "94a1ad806c03627f64d27ecc406f666c3e951994e74bd9ca2f53eb79b6212ee0",
+          "title": "莫言《四十一炮》书评_新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5333774808126707.html",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "2803b1c4297df51f9c2f4255d5c8377866d16683437f2a2c4eb2384a1aa5f89d",
+          "title": "《四十一炮》的得与失",
+          "url": "https://news.sina.cn/sa/2003-08-18/detail-ikkntiak7859279.d.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "f198dd988858368fccc8ab5a364d73412356331f09e8ca9217d25caf6cdf5b27",
+          "title": "《四十一炮》新书推荐",
+          "url": "http://www.shkxx.tn.czedu.cn/html/article30969.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "b4516977ff5999629ab4134923ca15984a39b464d51c97aa57db1a7320034dfe",
+          "title": "莫言小说《四十一炮》:肉食时代的欲望叙事与文学价值深度指南",
+          "url": "http://www.100yyw.cn/readnews/29786",
+          "P30": {
+            "eligible": true,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "36bd1aa0e32c83a33892065df1a0c86feaade8a9e8878cf1d3d5ce694857c68b",
+          "title": "四十一炮",
+          "url": "https://baike.baidu.com/view/575598.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "ecf92b10230bcf98a0cbb6f5807495baed4ac8093564eaaa3479216dc08dbecf",
+          "title": "论《四十一炮》的“肉”的表征及其本体意义",
+          "url": "https://www.chinawriter.com.cn/n1/2021/1204/c441527-32299524.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "eb1b893d60fa217184d2b989d2fbe4b13774045887ba1efc6eb5862e844335a0",
+          "title": "评莫言的长篇小说《四十一炮》",
+          "url": "https://zhidao.baidu.com/question/766606128304727724.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "e835c86dcf045b7daa697c0a96bb40a543af04ad1db8f711a4a60ae0cbf87993",
+          "title": "解读莫言之九:《四十一炮》——美好的向往与失控的欲望//李恒昌",
+          "url": "https://m.booea.com/news/show_2697169.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P30": "selected",
+        "P31": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "莫言 四十一炮 书评",
+        "《四十一炮》 评论 莫言 长篇小说 评析",
+        "管笑笑 当时间化为肉身 关于《四十一炮》的解读 小说评论",
+        "《四十一炮》 论文 叙事 研究 童视角 狂欢化 学术"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P31-B7",
+      "capture_sha256": "3e700d346f708c8f4d27be89f3afb070e7322ddd472526d33c7641c907d593e8",
+      "P30": {
+        "candidates": [
+          "W2",
+          "W6"
+        ],
+        "model": [
+          "W6",
+          "W2"
+        ],
+        "final": [
+          "W6",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "c731db46e77e05e269cd2f0618319969a28c3a6a840b148818f07eddfb1170c5",
+          "candidates": [
+            "W6"
+          ],
+          "model": [
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": {
+          "digest": "d6aa0e9f636c0adcd11c0bc4ee38346b833ff028b41c41d3e93add989f326500",
+          "candidates": [
+            "W2"
+          ],
+          "model": [
+            "W2"
+          ],
+          "valid": true,
+          "outside": []
+        }
+      },
+      "P31": {
+        "candidates": [
+          "W2",
+          "W6"
+        ],
+        "model": [
+          "W6",
+          "W2"
+        ],
+        "final": [
+          "W6",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "c731db46e77e05e269cd2f0618319969a28c3a6a840b148818f07eddfb1170c5",
+          "candidates": [
+            "W6"
+          ],
+          "model": [
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": {
+          "digest": "d6aa0e9f636c0adcd11c0bc4ee38346b833ff028b41c41d3e93add989f326500",
+          "candidates": [
+            "W2"
+          ],
+          "model": [
+            "W2"
+          ],
+          "valid": true,
+          "outside": []
+        }
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "a3e17e8445c70d9668a3728392c0cebb73f30f3588764845c5b4d9ba58f24541",
+          "title": "寸寸思量 寸寸断肠",
+          "url": "https://vip.chinawriter.com.cn/member/lingmaoyumeidie/viewarchives_613032.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "83aeb29c2ed3edb72ffb0aee85278442aad556313538f8683b94c1a5796f5935",
+          "title": "母亲节,再读史铁生《秋天的怀念》",
+          "url": "https://wap.ycwb.com/ikinvkntjj/content_53403353.htm",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "491c0c14ee71453d26504bc0035aa83552b3431fc769901adf9d6a9b91fd21ec",
+          "title": "对于母爱,不止秋天的怀念",
+          "url": "https://cbgc.scol.com.cn/news/6294850",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "6101c87ca601b594c16c3e883c8b428ded09b283e92e079baaff70a3e0301d06",
+          "title": "文溯之声·一刻静听丨这个秋天,你会想念谁?",
+          "url": "https://www.gslib.com.cn/gtdt/content_16295",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "f7e9b88973425ebce238e80c80745f42be9428a3e9620b8e927aaf72dc57f51e",
+          "title": "【我阅读我推荐】《秋天的怀念》",
+          "url": "https://www.peopleapp.com/rmharticle/30043072147",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "45e34be3fb38079fefb83287a1f73f35cee2726feadb29fc01020b73357b38c4",
+          "title": "母爱如秋——读史铁生《秋天的怀念》",
+          "url": "https://khnews.zjol.com.cn/khnews/system/2015/10/19/019833943.shtml",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "87b0a907e0def9220688a1134edac3cd3a477a1b4229ff25a1f70a711513ee04",
+          "title": "浙江宣传 不止秋天的怀念",
+          "url": "https://zjnews.zjol.com.cn/zjxc/202505/t20250511_30987817.shtml",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "6399f4d27ee807de95c26103e261a9d32f9afcd1becf1a4882c9cfe783f17bc4",
+          "title": "浙江宣传丨不止秋天的怀念",
+          "url": "https://www.cztv.com/newsDetail/786966",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "5a2ac3d8c5eed84ca679153dcc281fcef6fb1b32938538b422dbaf549dffac48",
+          "title": "不止秋天的怀念",
+          "url": "https://tidenews.com.cn/news.html?id=3121295&cnl=TOUTIAOHAO&source=000040",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "fc601ef49754579e2b2f1b85fb82803d3be54082e4443d387a2e8011b6350c97",
+          "title": "转载丨不止秋天的怀念",
+          "url": "https://www5.zzu.edu.cn/mkszy/info/1047/5937.htm",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "92f6f616b47a60e844a6964fb45b3375cc6487b56ae04715c0f8d9d4ea7bfb53",
+          "title": "[转] 《秋天的怀念》案例分析",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1613379724&r=space/person/post/view",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "f3bb66ccfada4625821b28eddf69e87efd73eb83e0b06ba12c9de957ed6fa5af",
+          "title": "《秋天的怀念》的深入解读:困境解决情节结构",
+          "url": "https://www.daowen.com/lilun/1490469.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P30": "selected",
+        "P31": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "史铁生 秋天的怀念 书评",
+        "《秋天的怀念》史铁生 赏析 语文课本 分析",
+        "《秋天的怀念》史铁生 散文集 书评 评价 出版社 读后感",
+        "史铁生 秋天的怀念 论文 研究 母爱 苦难 生命意识 知网"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P31-B8",
+      "capture_sha256": "faca674b6ec144cb14ce933af96b2c9850533013151eb9354f94d7815cdc829e",
+      "P30": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W4",
+          "W5",
+          "W8"
+        ],
+        "model": [
+          "W1",
+          "W5",
+          "W3"
+        ],
+        "final": [
+          "W1",
+          "W5",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "6c9e8151a97465a22cc1df676de9bdb1562922dbcdebe6d74e56b294d99c0ff7",
+          "candidates": [
+            "W1",
+            "W3",
+            "W4",
+            "W5",
+            "W8"
+          ],
+          "model": [
+            "W1",
+            "W5",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P31": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W4",
+          "W5",
+          "W8"
+        ],
+        "model": [
+          "W1",
+          "W5",
+          "W3"
+        ],
+        "final": [
+          "W1",
+          "W5",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "6c9e8151a97465a22cc1df676de9bdb1562922dbcdebe6d74e56b294d99c0ff7",
+          "candidates": [
+            "W1",
+            "W3",
+            "W4",
+            "W5",
+            "W8"
+          ],
+          "model": [
+            "W1",
+            "W5",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "4244087df234971fd95d4de40b5d8159678c82412661e9c10057b43bd7a88000",
+          "title": "第卅六期 共读一本书《十八岁出门远行》",
+          "url": "https://www.gwng.edu.cn/library/2024/1112/c1757a93771/page.htm",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "97a4439ffab5c00379baca124bce21e02c86a4403915339e3aa09bc070e991e7",
+          "title": "读十八岁出门远行读后感3篇",
+          "url": "https://m.diyifanwen.com/zuowen/yingyongwen/dhg/2329608.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "6f3af08a0fb92862de2b2a8ae09debe3c515d505f308c30b4fd8f4c4e33622de",
+          "title": "余华《十八岁出门远行》读后感800字",
+          "url": "https://m.diyifanwen.com/qitafanwen/duhougan/3663214.html",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "3575c7128b89464457d3a4079b5ab21680be1ae3235fdbc87b597e4b05d65a46",
+          "title": "暑假读书《十八岁出门远行》读后感:面对青涩",
+          "url": "https://www.yuwenmi.com/duhougan/32765.html",
+          "P30": {
+            "eligible": true,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "ea253b3f7eb1264e866d6cae7de53878c0401e63b07f403b366cab384664f6b7",
+          "title": "读《十八岁出门远行》有感",
+          "url": "https://yun.scjsyx.cn/studio/index.php?r=studio/post/view&sid=300425&id=6733",
+          "P30": {
+            "eligible": true,
+            "selected": true
+          },
+          "P31": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "54d688adca7b4a8581bb22e19d010bd5f7d0659ee10b19d79460d631d97e0f8e",
+          "title": "《十八岁出门远行》:一场审计人的精神远行与自我叩问 ——从荒诞叙事看审计职业的真相追寻与信仰坚守",
+          "url": "https://sj.linyi.gov.cn/info/1201/13715.htm",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "40d62ed37a297f14cd1b2ed434d4a462c95d444b03feabb56bebc340210df42e",
+          "title": "余华十八岁出门远行读后感_十八岁出门远行余华读后感",
+          "url": "https://m.diyifanwen.com/zuowen/yingyongwen/dhg/2328861.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "7c73b4da774e75eebac881b8570bc69b45c42581d293165801822e64ba4c42d8",
+          "title": "余华《十八岁出门远行》读后感",
+          "url": "https://www.yuwenmi.com/duhougan/25936.html",
+          "P30": {
+            "eligible": true,
+            "selected": false
+          },
+          "P31": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "5fc7e0148d259be5395c132135ff4e1d712b6d99735e80dcd6b9debedb2999c4",
+          "title": "余華十八歲出門遠行讀後感_十八歲出門遠行余華讀後感",
+          "url": "https://www.mingyanjiaju.org/zuowen/yingyongwen/dhg/2328861.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "8aaabca87ecd26fe5ecf85631ce8792c0b98de9faa7c42b8a8ea975102773ae0",
+          "title": "十八岁出门远行读后感",
+          "url": "https://m.diyifanwen.com/zuowen/yingyongwen/dhg/2345245.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "7605e49435ab5ea84af28620e207cf94944a05fb869cef12f8e8c29e80205156",
+          "title": "唐小兵:残存的现代主义,关于自我的叙事",
+          "url": "https://www.chinawriter.com.cn/n1/2017/0406/c404033-29191023.html",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "b3726af45456d0eb21913b15c21518a2a4199c383fecabd34fa31f2a56d3d7fb",
+          "title": "十八岁出门远行",
+          "url": "https://www.dedao.cn/ebook/reviews?id=poVrgXBZpKrJvLmo89Q4bD7O1de2aWAqg1NWYgXGPxBMVzqlRNk5j6yEnAa9E576",
+          "P30": {
+            "eligible": false,
+            "selected": false
+          },
+          "P31": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P30": "selected",
+        "P31": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "余华《十八岁出门远行》书评 读后感",
+        "《十八岁出门远行》评论 研究 余华短篇小说集",
+        "金理 《\"自我\"诞生的寓言》 余华 十八岁出门远行 文艺争鸣",
+        "余华 十八岁出门远行 李陀 序 一九八七年 北京文学 先锋小说 书评"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

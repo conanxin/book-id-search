@@ -1,0 +1,2191 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P26",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 55,
+      "no": 30,
+      "uncertain": 11
+    },
+    "P25": {
+      "proposed_outside": 0,
+      "supplemental_calls": 1,
+      "selected": {
+        "yes": 10,
+        "no": 2,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 17,
+        "no": 3,
+        "uncertain": 1
+      },
+      "requests": 7,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P26": {
+      "proposed_outside": 0,
+      "supplemental_calls": 1,
+      "selected": {
+        "yes": 11,
+        "no": 2,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 19,
+        "no": 3,
+        "uncertain": 1
+      },
+      "requests": 7,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 2,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 1,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P26-B1",
+      "capture_sha256": "3d273e42e2b058b9b2b60188e69ec9fefbecbdf25eac934964081b7c2c24096a",
+      "P25": {
+        "candidates": [
+          "W2",
+          "W8"
+        ],
+        "model": [
+          "W2",
+          "W8"
+        ],
+        "final": [
+          "W2",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a9ba0b69cfc062dc59b63b6ad79466fda7e3f22382a22f1f4b083fb8240c79bd",
+          "candidates": [
+            "W2"
+          ],
+          "model": [
+            "W2"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": {
+          "digest": "0b368def1ee1b64942d7aa51558ab93a7a2b77583a2401a758cf070350bd45a2",
+          "candidates": [
+            "W8"
+          ],
+          "model": [
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        }
+      },
+      "P26": {
+        "candidates": [
+          "W2",
+          "W8"
+        ],
+        "model": [
+          "W2",
+          "W8"
+        ],
+        "final": [
+          "W2",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a9ba0b69cfc062dc59b63b6ad79466fda7e3f22382a22f1f4b083fb8240c79bd",
+          "candidates": [
+            "W2"
+          ],
+          "model": [
+            "W2"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": {
+          "digest": "0b368def1ee1b64942d7aa51558ab93a7a2b77583a2401a758cf070350bd45a2",
+          "candidates": [
+            "W8"
+          ],
+          "model": [
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        }
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "a2c98ce78446e06f2a4d95ab96063a95a97646709bbce617626a7e42df1ff1ed",
+          "title": "思享空间·好书纪丨《一间只属于自己的房间》",
+          "url": "https://movement.gzstv.com/news/detail/Hly1q1/",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "ffafcecef40ac7e688fc1169cfe91d1ac7bdc2007c4554f103d34d6e43a83318",
+          "title": "书写即存在——读弗吉尼亚·伍尔夫《一间自己的房间》有感",
+          "url": "https://zhongwen.hytc.edu.cn/info/1048/16135.htm",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "60edc8da236ff0fde8c44b0708ddc2e025faf994a3015e3b1d36fd9a6eb22651",
+          "title": "弗吉尼亚·伍尔夫的女仆:“你的自由,就是我的不自由”",
+          "url": "https://www.chinawriter.com.cn/n1/2026/0309/c404092-40678068.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "49bf3a663ae828bdb8aba4be7568084cbcca177f262d0434b9961e429ced448b",
+          "title": "独立的房间,不可或缺的精神港湾",
+          "url": "https://xsrb.xsnet.cn/html/2025-02/11/content_79500_18248267.htm",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "27b053865daff867f3597c6c56b56794eb3d2b7519d1a1b2ddd06250ddf68d85",
+          "title": "青椒书评丨修筑“两个房间”,活出人间清醒",
+          "url": "https://news.qq.com/rain/a/20260729A02TCW00",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "eca7e375e26d0142887618694ac8b110609e4c47852dbb701b04c7851abccf6c",
+          "title": "在她的房间里,写下星辰大海",
+          "url": "https://szb.handannews.com.cn/wbpaper/pad/content/202506/16/content_275847.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "3adb495b6c934eb9fcff0b1e31bb1c6d1c110cdbbeb9f00acefcfa19480b7645",
+          "title": "人间清醒伍尔夫:从经济独立到精神自由",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2023-03/08/nw.D110000zhdsb_20230308_3-09.htm",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "fa611b0303b107b479c8cd4fb281c615a99cc6f1f58b84e19fc8bed47c49f290",
+          "title": "苏仙岭下读好书丨守好自己的“一间房间”——读《一间自己的房间》有感",
+          "url": "https://www.hunantoday.cn/news/xhn/202611/34139593.html",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "eb476ab98f9925ce17020c89ca1bf59789056a0f73aa66a75f48d22b565e190b",
+          "title": "书荐丨《一间只属于自己的房间》:伍尔夫代表作,激发无数女性精神觉醒的经典之作",
+          "url": "https://new.qq.com/rain/a/20240712A05L0300",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "2e486ae49803ab5ac4b995564c7e3ddc70fda5b710c81b28917ee4cd6424ec89",
+          "title": "弗吉尼亚·伍尔夫:女人､小说､以及“自己的房间”",
+          "url": "https://cssn.cn/wx/wx_wgwx/202208/t20220802_5443143.shtml",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "db89f65ae5e443ba6364c8004dd4f0860d9d4cdd510c288178faf06333aef1d6",
+          "title": "A Room of One's Own by Virginia Woolf",
+          "url": "https://beta.thestorygraph.com/book_reviews/1fc1f5ba-26e8-4abd-b3de-bccee46c48af/content_warning/49",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "66ca83704ff7f15ac7178e7a681124c4b31252ab93f94d0c9f69eb3f3af9db6b",
+          "title": "第卅九期 共读一本书《一间只属于自己的房间》",
+          "url": "https://www.gwng.edu.cn/library/2025/0422/c1757a97579/page.htm",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P25": "selected",
+        "P26": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "《一间自己的房间》弗吉尼亚·伍尔夫 书评",
+        "A Room of One's Own Virginia Woolf 读后感 书评 赏析",
+        "《一间自己的房间》 女性主义 研究 论文 伍尔夫 学术评论",
+        "\"一间自己的房间\" 伍尔夫 豆瓣 评分 短评 书评"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P26-B2",
+      "capture_sha256": "096e149bc2bbf66294681c1a10724760e062031c836242d764581ed1fd2cb778",
+      "P25": {
+        "candidates": [
+          "W3",
+          "W4",
+          "W6"
+        ],
+        "model": [
+          "W4",
+          "W6",
+          "W3"
+        ],
+        "final": [
+          "W4",
+          "W6",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "c8c0922c0c570670d996f1afdd3d7150f3239b52cda694a7de91c4789f4f8e74",
+          "candidates": [
+            "W3",
+            "W4",
+            "W6"
+          ],
+          "model": [
+            "W4",
+            "W6",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P26": {
+        "candidates": [
+          "W3",
+          "W4",
+          "W6",
+          "W8",
+          "W12"
+        ],
+        "model": [
+          "W12",
+          "W4",
+          "W3",
+          "W6"
+        ],
+        "final": [
+          "W12",
+          "W4",
+          "W3",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "f03b89c4f90232cf96f91d72a9b04a8ddf2b67de1efbd07ed6843e8cd8f6f019",
+          "candidates": [
+            "W3",
+            "W4",
+            "W6",
+            "W8",
+            "W12"
+          ],
+          "model": [
+            "W12",
+            "W4",
+            "W3",
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "760991d1a6b612631b6af1c5c31841962604430823cb9d2207fef5dd64d6e6d3",
+          "title": "狄更斯笔下的法律镜像",
+          "url": "https://www.cssn.cn/wx/202502/t20250217_5844915.shtml",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "7318b255a32a7edbe9d272b8ab19acea0123222ae71f6ef4181023fe5eed8ace",
+          "title": "《匹克威克外传》800字观后感范文",
+          "url": "https://m.5068.com/guanhougan/c371244.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "0ac187fc9c028727336c7b076b162150e91e136bfaa8b8df2df10c49d6c29b99",
+          "title": "Is This Book for You? 嬉笑怒骂皆是文章 ——“最经典英语文库”第十一辑之《匹克威克外传》导读",
+          "url": "https://m.on.qq.com/read/1033617130/7",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "c41619d8e1ba38bf5ff5ec1fd866a44805d71b54c0f3336e577bbadc8f8ee0f0",
+          "title": "【经典再现】嬉笑怒骂讽世情——《匹克威克外传》导读",
+          "url": "https://jyt.ah.gov.cn/tsdw/ahsjyxczx/czsbd/39850969.html",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "8debac351ade917d21a67794563487eb1fe0bfe5a13185b6a238c6ff242c80b2",
+          "title": "名著《全文匹克威克外传》读后感",
+          "url": "https://m.diyifanwen.com/zuowen/yingyongwen/dhg/2172591.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "c463a6c11430e21bc363a75bf0acd1df2c8564bf81a3fc05493980fb68f87be7",
+          "title": "《匹克威克外传》赏析",
+          "url": "https://sr.fzu.edu.cn/info/1007/3882.htm",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "225ec5ca2a49c3863eb0f1187d049fb85c0ae6711de6cb211c2a168598672098",
+          "title": "《匹克威克外传》读书心得体会范文",
+          "url": "https://m.diyifanwen.com/fanwen/dushuxindetihui/11056388.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "4e4b1a23fe0887b3f0cd8525325314c0710cefe7e52f34373817cdd6cf4e643d",
+          "title": "读《匹克威克外传》有感",
+          "url": "https://www.wszw.com/article/detail.jsp?articleId=789062",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "7effa4347b7721997f900c790df4b1b583f10c2bec76eb63edd838a8df31abb7",
+          "title": "名著《全文匹克威克外傳》讀後感",
+          "url": "https://www.mingyanjiaju.org/zuowen/yingyongwen/dhg/2172591.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "4ddda6fe120e2e3fc4921c7eb22583393a51cc878e408febc745927bf673182c",
+          "title": "没有狄更斯的这本书,就没有《小妇人》",
+          "url": "https://www.163.com/dy/article/FI6JS6VU0521AP9S.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "e9ff8146a3cb829722cdf5c70e826037e6772c68ec779e55119ea4e9d927d3ac",
+          "title": "The Pickwick Papers (Penguin Classics)",
+          "url": "http://www.reviewfocus.com/cat599/prod755164/review2.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "ae8d87fa02e2f4a412f88806c8d12deec66584257657b7dc0976bb20a7e3069e",
+          "title": "Book Review: The Pickwick Papers by Charles Dickens",
+          "url": "https://karissareadsbooks.com/2025/02/12/book-review-the-pickwick-papers-by-charles-dickens/",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "outcomes": {
+        "P25": "selected",
+        "P26": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "匹克威克外传 狄更斯 书评",
+        "The Pickwick Papers Dickens review analysis"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P26-B3",
+      "capture_sha256": "83ddba17dd466914b5c013052def1e575984848738ce7b2b777f3af2e971f18e",
+      "P25": {
+        "candidates": [
+          "W3"
+        ],
+        "model": [
+          "W3"
+        ],
+        "final": [
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "82c8e8152c9691c586fabeb06e30c58fbac6996392a184118c1164b1fc08ab3d",
+          "candidates": [
+            "W3"
+          ],
+          "model": [
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P26": {
+        "candidates": [
+          "W3"
+        ],
+        "model": [
+          "W3"
+        ],
+        "final": [
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "82c8e8152c9691c586fabeb06e30c58fbac6996392a184118c1164b1fc08ab3d",
+          "candidates": [
+            "W3"
+          ],
+          "model": [
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "4e0fc4c0cbe728ad23f3003245e88539cda2189828ebb3a16e179d97342aade4",
+          "title": "小红马",
+          "url": "https://www.book345.com/detail/9787532779437-%E5%B0%8F%E7%BA%A2%E9%A9%AC",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "6ca85f5e2e088f87376ae39531e3c073d3a4332fa8c80f60b532ac51d81000c8",
+          "title": "小红马(伊甸之东､愤怒的葡萄作者成长小说)",
+          "url": "https://weread.qq.com/book-detail?v=c6632fb0813abbc67g015da3",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "41f8967a18d2bd272d0f9f471310a89be41e447349fb03eb79c1bbb344d77158",
+          "title": "小红马(金水桶·名著阅读与成长文库第二辑)",
+          "url": "https://www.hongniba.com.cn/bookclub/bookinfo.jsp?bookid=20004224",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "c2d0a8ce974bc830d04e8a629bb143a1afda5aabf49171b2d32efd6abcc06325",
+          "title": "小红马",
+          "url": "https://www.book345.com/detail/9787559444080-%E5%B0%8F%E7%BA%A2%E9%A9%AC",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "f1799f209b793a7d7efbd3d7f998a3d06655f0b91d97be1b6e443eadec340937",
+          "title": "小紅馬",
+          "url": "http://www.elish-nbf.net/2013/03/blog-post_27.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "2870014bc23241166d05f27d697240410195d18e23c1083930ab7f5246bdfcb9",
+          "title": "诺奖得主好作品《小红马》:勇敢且有责任心的少年是怎么来的",
+          "url": "https://kknews.cc/zh-my/culture/qa5bpko.amp",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "ce115a8b5aa36330f6724132d09ca224a5281f2a67fddc1c6d20ba11b46c203a",
+          "title": "用孩子的心灵 感受生活起落",
+          "url": "https://barb.sznews.com/MB/content/202101/27/content_982901.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "2eda616869f37a7b7f899480ad5aa6c2c0c4ca77d6b2e798bab92139113fb84e",
+          "title": "小红马",
+          "url": "https://baike.com/wikiid/8208878257109241944",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "f284acb0f3ad7d0425c73cde451c043c7793d11993c947acabf0ea223108d66a",
+          "title": "小红马",
+          "url": "https://www.book345.com/detail/9787020147335-%E5%B0%8F%E7%BA%A2%E9%A9%AC",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "1791258fa8a0a257bd344742ab30ef6fd1b13e03ba59f5194744d343f483bf60",
+          "title": "《小紅馬》:生命的終點在於延續",
+          "url": "https://jonygame.com/zh-tw/a/nd4xyeyl1.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "36268262a5e4ff968872df54fda12c56d6dfbbf0748cfd0e180d4295135fe134",
+          "title": "The Red Pony",
+          "url": "https://www.supersummary.com/the-red-pony/book-brief",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "74f47946fcf5cf11e3bfca1b56c70f2f3acd8c6d426b9626557a7ff91eb553dd",
+          "title": "The Red Pony",
+          "url": "https://www.bookishelf.com/?p=28496",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P25": "selected",
+        "P26": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "小红马 斯坦贝克 书评",
+        "The Red Pony Steinbeck book review criticism"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P26-B4",
+      "capture_sha256": "acd6d31a2adf45c74f299650a4b42ab6982bba6226611b03c1bf09363921e2db",
+      "P25": {
+        "candidates": [
+          "W3",
+          "W5"
+        ],
+        "model": [
+          "W5",
+          "W3"
+        ],
+        "final": [
+          "W5",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "1ad4d2458c53fd328e96dcf660b7d6c323fb5bbf7b6ffdbc74b7a53b46b80974",
+          "candidates": [
+            "W3",
+            "W5"
+          ],
+          "model": [
+            "W5",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P26": {
+        "candidates": [
+          "W3",
+          "W5"
+        ],
+        "model": [
+          "W5",
+          "W3"
+        ],
+        "final": [
+          "W5",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "1ad4d2458c53fd328e96dcf660b7d6c323fb5bbf7b6ffdbc74b7a53b46b80974",
+          "candidates": [
+            "W3",
+            "W5"
+          ],
+          "model": [
+            "W5",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "8091ceb4dd184522b3950e6cfdc5a40a37c9232e96c2d565703250e44121220a",
+          "title": "戲劇製作《第十二夜》",
+          "url": "http://shakespeare.digital.ntu.edu.tw/shakespeare/view_record_other_file.php?Language=ch&Type=rf&rid=CCU1980TWE006",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "9ead943ffff605c078ce1041dc0cf89e9d65cfefbb7faf0c01162bb16662c22f",
+          "title": "第十二夜",
+          "url": "https://m.maigoo.com/citiao/143522.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "da3d04776bdc351ab5fd330c67f5c1247a34f0d5390e99d3ac5eea4dd30bc724",
+          "title": "莎士比亚《第十二夜》 河洛书家出品 最可爱的",
+          "url": "https://ximalaya.com/album/67963386",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "c4cb1f887d7594a6cd386e3923440aad80ba1527068628f77e919a43bc16ca17",
+          "title": "莎士比亚《第十二夜》:狂欢与哲思的交响曲",
+          "url": "https://www.qlwb.com.cn/detail/25958784.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "a11693c3ba67df33f42aa2ea266b9132243892814ca31e2f2d7bb1bb5255668c",
+          "title": "痴人说梦—莎士比亚《第十二夜》中的愚人",
+          "url": "https://www.scholarmate.com/S/aIYGXc",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "f68dfdc8c98d455fbd9ac212da6425e17bb76939969dc73b41106ac7da5246ce",
+          "title": "第十二夜(名著名译)",
+          "url": "https://www.dedao.cn/ebook/detail?id=2BeEdA94ma8x6VX2zLjQBNq5dKveMw17jaWJZPAO1lGbpRyYgonDEr97kMoLmlba",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "165d905005e35fc968c702251de3c6c078f617c911c3d5262ee95fc699ffcefe",
+          "title": "投稿書評第十二夜",
+          "url": "https://youth.books.com.tw/articles/601589",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "0e17aeb9bff79de5bc9caea9e587a9ddc95fe631cc8a7e4376e41c69e2927886",
+          "title": "第十二夜(英国莎士比亚创作的喜剧)",
+          "url": "https://baike.sogou.com/v64311520.htm",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "62bb2085e660a0708fe1c4f2c1a9bad87b262f0e138b467ed1679d2296932c22",
+          "title": "读《第十二夜》有感",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11830224",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "a901844add62999ca8fe28be392e5112913441b1fe9e9f82bdcb835d3a77ef84",
+          "title": "灵魂的伪装与流动的性别气质——评读《第十二夜》",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/review/16581434",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "d3df08d186d370e33e2b89355b1503f3ecaba49400581dec673814692b0744e4",
+          "title": "What Will the Future Hold?",
+          "url": "https://www.bard.org/study-guides/what-will-the-future-hold/",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "01ca3de9f2e784d00875b15a651659d83beb1875798e3e8d1798174a4af7fdfc",
+          "title": "《第十二夜》:一場有關性別議題的喜劇表演",
+          "url": "https://big5.cctv.com/gate/big5/news.cctv.com/2019/09/27/ARTIYnfxH9w3KCi1PyM9kgii190927.shtml",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P25": "selected",
+        "P26": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "第十二夜 莎士比亚 书评",
+        "Twelfth Night Shakespeare criticism review",
+        "第十二夜 莎士比亚 论文 研究 主题 狂欢节 性别",
+        "Twelfth Night Arden Shakespeare critical edition review 评介"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P26-B5",
+      "capture_sha256": "be44c99282669b98287a9cb1656e0252eee9d9991d02f26212431e79e4c804d7",
+      "P25": {
+        "candidates": [
+          "W7",
+          "W10"
+        ],
+        "model": [
+          "W7"
+        ],
+        "final": [
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "87132766596f19db388379fb345fe5e6874df8bbea5d59915c509e78cd977323",
+          "candidates": [
+            "W7",
+            "W10"
+          ],
+          "model": [
+            "W7"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P26": {
+        "candidates": [
+          "W7",
+          "W10"
+        ],
+        "model": [
+          "W7"
+        ],
+        "final": [
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "87132766596f19db388379fb345fe5e6874df8bbea5d59915c509e78cd977323",
+          "candidates": [
+            "W7",
+            "W10"
+          ],
+          "model": [
+            "W7"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "f01d64e2f5846881d1d00c6f7af479fcb8939379cb2b8d92bfd233c5f674e723",
+          "title": "湯姆歷險記",
+          "url": "https://share.libbyapp.com/title/13772832",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "9f6e55dad34be92ed08813e6865eae1a6f3388e90698f5ac0bde6b4ef1886014",
+          "title": "《汤姆·索亚历险记》",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1612436739&r=space%2Fperson%2Fblog%2Fview&sid=d31fbfe933114cd2a123209c0f10feb4",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "b8df099502f478070127616723dc8d7a34f46625293dd4e79dfd5b027f20cfb7",
+          "title": "《汤姆•索亚历险记》:用孩子的眼光审视世界",
+          "url": "https://wenyi.gmw.cn/2019-06/03/content_32889997.htm",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "9ee79f4c94ea2d6051eef91329d8b9b54866357abca21c9360e2ce703faa5d1d",
+          "title": "《汤姆·索亚历险记》:自由冒险的童年",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0714/c404072-31782670.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "6f019def0e053e42dbc0c3cf2df700d90ae024f02e127b37a61ca702fdd60e8e",
+          "title": "汤姆·索亚历险记",
+          "url": "https://www.dedao.cn/ebook/reviews?id=bODoM61kAj9Rql84gzG5nVNZopXKY3DMklwJLrBmEDv2QPMOyx7a6e1dbPQj2Zdm",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "5ff2b5ab9a2edce430a7bceeb326be64f3ee02d73a346e7aa6410303de5027c5",
+          "title": "Adventures of Huckleberry Finn",
+          "url": "https://www.britannica.com/topic/Adventures-of-Huckleberry-Finn-novel-by-Twain",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "4cde24b6d17e20c0738807497a5b08b842ffb4404214ad01e5304c24edd758a8",
+          "title": "《汤姆?索亚历险记》 ——读后有感_800字",
+          "url": "https://www.zuowen.com/e/20131110/527f7a851d542.shtml",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "9a0bd81c989bbcb992a3c32eff105e517396cb74c890f01e17f428572f647f96",
+          "title": "一束光,照亮成长的路——读《汤姆·索亚历险记》有感",
+          "url": "http://www.jyb.cn/rmtzcg/xwy/wzxw/202604/t20260423_2111470708.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "ab0ea43d1bf6d9c6a08700f09b9bb4352fab57ad20a548d5405fb4c0908bc59d",
+          "title": "讀《湯姆･索亞歷險記》小說有感",
+          "url": "https://kknews.cc/zh-tw/n/4j3yy6v.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "38e293cbdbe35045495e9c26410b686c0e1f77667f315c351a7989b4e77c8956",
+          "title": "《汤姆·索亚历险记》 读后感",
+          "url": "https://szb.nmgcb.com.cn/html/2019-05/23/content_53683.htm",
+          "P25": {
+            "eligible": true,
+            "selected": false
+          },
+          "P26": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "e7b7e9a5090ef9ba1d40248ceafd5cf4fe9a4d92238b84560711ac4973edf28f",
+          "title": "The Adventures of Tom Sawyer",
+          "url": "https://tstrs.me/en/b/%E6%B1%A4%E5%A7%86%E7%B4%A2%E4%BA%9A%E5%8E%86%E9%99%A9%E8%AE%B0-tmvcwi6o",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "41e0feecc4601baf1989395ca47bb91c4a5b37813e25eecc107f4912cbd7b3c6",
+          "title": "The Adventures of Tom Sawyer (1876) by Mark Twain",
+          "url": "https://pwrites.princeton.edu/?p=32884/",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P25": "selected",
+        "P26": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "汤姆·索亚历险记 金英 马克·吐温 书评",
+        "Tom Sawyer 金英 译本 评析 研究"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P26-B6",
+      "capture_sha256": "23565ffba7a9780b3164b2ba925a0cf24574601b5ddd1900237c537bb21faeec",
+      "P25": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P26": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "ce307bac741e0106a1b88f8878c5ee1ee4790f62d730f3444532503205a6476a",
+          "title": "《流动的盛宴》:想象一座城市的样子",
+          "url": "https://m.gmw.cn/baijia/2020-04/27/33781266.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "e3bba078c0ee1c5a1d669e754270e14fc1e66180deb79f96d193be02ce223570",
+          "title": "书评巴黎时的海明威,流动的盛宴",
+          "url": "https://www.neabridge.com/chwwh/shuping/201612/2278176.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "88663ed3d491a3de39a80134813abc323c0edda1dfba84b06d78b5d80f367550",
+          "title": "流放者没有归来",
+          "url": "https://news.youth.cn/jsxw/202105/t20210525_12967607.htm",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "f6913b7404d1290a69b3373049cd6c1b5bb05052bbadd03bdf3c7f7dfe429f78",
+          "title": "流动的盛宴(译文经典)",
+          "url": "https://www.dedao.cn/ebook/detail?id=V5R16yPmaYOMqGRAv82jkX4KDe175w7geEwrbx6pNgznl9VZPLJQyEBodb89mqoO",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "70f4d6c7c1ed5cc999323602aa32424efeb5417a0700f423abc4ac263da25392",
+          "title": "1922年,一个姑娘坐在“海明威的巴黎”的一个咖啡馆",
+          "url": "https://zqb.cyol.com/content/2009-01/13/content_2505701.htm",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "8b1204f425c9e37bc4faa3345aa3b9f5015e2cca7b805310eff23d2357ccf9bd",
+          "title": "《流动的盛宴》:海明威自杀之谜",
+          "url": "https://comment.dangdang.com/comment/detail/1/20450272/342104636",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "e84b5b988177ab123dd3814af18c2632f44fb79aa244bf2ab580e24b9c4d4626",
+          "title": "在经典中追寻文明的足迹",
+          "url": "https://paper.i21st.cn/story/58655.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "9a622065a8e2b5d3439c5ed0628dc0711f7ab2bcd5dcabb34e90b88fb0a783d3",
+          "title": "流动的盛宴(外研社双语读库)",
+          "url": "https://iyc.unipus.cn/reviewsController/detail/49856",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "342bb455ae590d655e3749d63dce25d7c006a87b05a9719d375fd31d15ab9a6f",
+          "title": "流动的盛宴",
+          "url": "https://www.book345.com/detail/9787508668321-%E6%B5%81%E5%8A%A8%E7%9A%84%E7%9B%9B%E5%AE%B4",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "fdc00d875862d63d2e74e33ed6057fa2b80e94514f1e77b48f74c4992932001f",
+          "title": "揭秘四个当家书评人有趣的灵魂,他们的书单你一定不想错过(超多福利!)丨读书者说",
+          "url": "https://www.163.com/dy/article/DFUMKAFS0530SFP3.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "1106cd062bf875bc37915672024bc7d98d3f21da5a2d4e14905903959be61aa8",
+          "title": "人生是流动的盛宴 —— 读 A Moveable Feast",
+          "url": "https://www.wenxuecity.com/blog/202401/78839/14810.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "6bebbd53e131b5fddbf76202013029d1252e45fd33f96304aa5e3b2b57c17a46",
+          "title": "巴黎永远与你同在《流动的盛宴》线上共读会",
+          "url": "https://douc.cc/2ikhiY",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P25": "no_candidates",
+        "P26": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "流动的盛宴 海明威 书评",
+        "\"流动的盛宴\" 海明威 读后感 短篇小说集"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P26-B7",
+      "capture_sha256": "3bb84062ef4797bc372d6d0f52ebbff7153d49f3368d7d3fb45bc951eaf07b58",
+      "P25": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [],
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "284d34fc3d1042ca9bf91206c4b57a6fc3d97c4b3b3a8fd2d15e037a2904beed",
+          "candidates": [
+            "W4"
+          ],
+          "model": [],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P26": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [],
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "284d34fc3d1042ca9bf91206c4b57a6fc3d97c4b3b3a8fd2d15e037a2904beed",
+          "candidates": [
+            "W4"
+          ],
+          "model": [],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "2c6a2667970b3fb365ced7a82eb80e2ef549f7981861b76f6b4978dbb55c48e2",
+          "title": "而已集",
+          "url": "https://baike.baidu.com/item/%E3%80%8A%E8%80%8C%E5%B7%B2%E9%9B%86%E3%80%8B/3407305",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "378be5fb1ee4c3b2c70cd1c789cc83ab21b82b8c5ef7fe0344319f23db276db4",
+          "title": "而已集",
+          "url": "http://ld.newdu.com/27619.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "49a113e0f2341e3e0d5fd3300177090c3fe96a698b32e5d0c678aef7ad81b127",
+          "title": "如何文艺,何以现实",
+          "url": "https://baike.baidu.com/planet/issue?issueId=9742345",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "95c98b852fc27e22f159caa19e73777c876179808720ccbbc26dc62edff0c4f1",
+          "title": "而已集",
+          "url": "https://baike.baidu.com/item/%E8%80%8C%E5%B7%B2%E9%9B%86/66930329",
+          "P25": {
+            "eligible": true,
+            "selected": false
+          },
+          "P26": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "6fb601801b8cf200df11d67f6fa9597a035a2181e3efc57751482fb2e0212f3f",
+          "title": "而已集",
+          "url": "https://ebook.cxstar.com/Book/Detail?pinst=1b91ae880000820bce&ruid=3014c8830000e9XXXX",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "d91c7054cff702a921e6bd6c20cfd5d3685ba4a1d38e005ed138fa2a1ee85062",
+          "title": "而已集",
+          "url": "https://neodb.social/book/1IGntvF11wtWEPaAzXtJOT?lang=zh-hans",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "a1877886d428d397ca44b3c8f7328d7299c548e5f2e37adae94842aaffcca8d2",
+          "title": "褪去直白呐喊,鲁迅在《而已集》里用短句藏下时代的锋芒鲁迅而已集_新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5366272150995444.html",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "d7ebcafa68baccf46714fc0938e92c1f7a64b9ee2953acbc8dbdf240399a81ba",
+          "title": "《而已集》",
+          "url": "https://m.hongxiu.com/novelbaike/1pcbn19zs6nwn",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "212a95e3959bac3bc1f85a7a5bc0e18ab7e94e71e5c8c3ea46d6e04c1efae1ce",
+          "title": "而已集",
+          "url": "https://baike.baidu.com/item/%E8%80%8C%E5%B7%B2%E9%9B%86/64998925",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "95af165b96ace9bafb7108e1fe162f0475051fdb2c901bbac16962ecd36c82d6",
+          "title": "而已集:時代見證者",
+          "url": "https://www.kobo.com/ww/en/ebook/_kj0p_Cl_DuuF-IGjWNwTw",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "d6ba50b35dbc2b122149426de35e54aec53e82e4dfbf7523fa5df78e5a3894b5",
+          "title": "鲁迅杂文",
+          "url": "https://baike.baidu.com/item/%E7%8E%B0%E4%BB%A3%E6%96%87%E5%BA%93-%E9%B2%81%E8%BF%85%E6%9D%82%E6%96%87/12434306",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "f52c2c9fa85c07a9b2bdeb52e06011d2050ae5e99f4f95325a2a2ca158446ca9",
+          "title": "鲁迅的杂文观",
+          "url": "https://luxunlib.com/documents/19863/",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P25": "abstained",
+        "P26": "abstained"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《而已集》鲁迅 书评 研究评论",
+        "鲁迅 而已集 杂文集 评论 导读",
+        "《而已集》 评析 论文 巴人 论鲁迅的杂文 形式与风格",
+        "而已集 豆瓣 读书笔记 书评",
+        "\"而已集\" 论文 研究 期刊 鲁迅 1927 广州 思想转折",
+        "而已集 豆瓣 book review 短评"
+      ],
+      "search_calls": 6
+    },
+    {
+      "task": "P26-B8",
+      "capture_sha256": "d95c284f8045a08d05d06dadeac07e4c5a2b5300e7a401072fd4689f75530c9e",
+      "P25": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W3",
+          "W4",
+          "W5",
+          "W6",
+          "W7",
+          "W9",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W11",
+          "W12",
+          "W3",
+          "W4"
+        ],
+        "final": [
+          "W11",
+          "W12",
+          "W3",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b49aef51e5a54fede7805ca6d3067dd5c9e561749ab6c3144d09ac0b1ff85fe5",
+          "candidates": [
+            "W1",
+            "W2",
+            "W3",
+            "W4",
+            "W5",
+            "W6",
+            "W7",
+            "W9",
+            "W11",
+            "W12"
+          ],
+          "model": [
+            "W11",
+            "W12",
+            "W3",
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P26": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W3",
+          "W4",
+          "W5",
+          "W6",
+          "W7",
+          "W9",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W11",
+          "W12",
+          "W3",
+          "W4"
+        ],
+        "final": [
+          "W11",
+          "W12",
+          "W3",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b49aef51e5a54fede7805ca6d3067dd5c9e561749ab6c3144d09ac0b1ff85fe5",
+          "candidates": [
+            "W1",
+            "W2",
+            "W3",
+            "W4",
+            "W5",
+            "W6",
+            "W7",
+            "W9",
+            "W11",
+            "W12"
+          ],
+          "model": [
+            "W11",
+            "W12",
+            "W3",
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "2686c3011a8e08722fe95956898cc1d2e4494e38b5285fcaa16be55ae6b8c174",
+          "title": "刑场上的悲歌与血性——读《檀香刑》有感",
+          "url": "http://www.topnews.cn/news/145CD4E546B94D74",
+          "P25": {
+            "eligible": true,
+            "selected": false
+          },
+          "P26": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "eb57a89ac1d3673e97832f6fd97107498093fb56700e9678cff558a87e325778",
+          "title": "血与戏:读《檀香刑》,看一场刑场上的人性大戏",
+          "url": "https://news.html5.qq.com/v1/article?docId=4678465380871381314",
+          "P25": {
+            "eligible": true,
+            "selected": false
+          },
+          "P26": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "974f009bbca9730d96d82d4476c37ea5915cf57c926cc26120bf230a186d9b9c",
+          "title": "董江波:莫言《檀香刑》读后感——难得的“完整小说”",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=77a0624218af2ed606bea93c",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "cc13af3a9b595ea4b258b7bd47f3ca9187e2e231d953f8b014ca16a8594f3de6",
+          "title": "如何评价莫言的《檀香刑》——《檀香刑》读后感",
+          "url": "https://www.toutiao.com/a7259891272943600189",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "b8381fec9386cf49afe9cb4e788a804da1f625ea773f5e68f62b066b8a0257e9",
+          "title": "心如孙丙,身似钱丁——莫言《檀香刑》读后感",
+          "url": "https://www.16175.com/1271314.html",
+          "P25": {
+            "eligible": true,
+            "selected": false
+          },
+          "P26": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "3f0c241648140618aed302a1d0dc623e3f712c94596a9d2e12e21ec4709ee22e",
+          "title": "《檀香刑》读后感",
+          "url": "http://www.jqj.tn.czedu.cn/html/article2984114.html",
+          "P25": {
+            "eligible": true,
+            "selected": false
+          },
+          "P26": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "e5f722faa4d37b6c90d1eeb8b34986af66210935cc4112240a84e15ac0d31749",
+          "title": "纪检风采丨声 音 ——《檀香刑》读后感",
+          "url": "https://www.zksjjjc.gov.cn/sitesources/hbsjcj/page_pc/gzdt/yw/jjrsj/article9aa83aa548da4cbc9e08864f502c4364.html",
+          "P25": {
+            "eligible": true,
+            "selected": false
+          },
+          "P26": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "20415758c6c34764305b7c600c03499a96852057d6da756cfa52fc87d53e5643",
+          "title": "读莫言的《檀香刑》有感_《檀香刑》读书笔记800字",
+          "url": "http://book.newdu.com/m/view.php?aid=147232",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "46796ccc4f98673cc89672cc3239150204be573561553ee4dde2377d24687d76",
+          "title": "血腥与悲歌——读莫言《檀香刑》有感",
+          "url": "https://m.toutiao.com/article/7627427024881189427",
+          "P25": {
+            "eligible": true,
+            "selected": false
+          },
+          "P26": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "6cd7578e6c228d5fd12f90eac5c548cb46624d507cf8d94508fcdff31e726b8e",
+          "title": "莫言的檀香刑读后感",
+          "url": "https://m.hujiang.com/c/xxyyyf/p1121696",
+          "P25": {
+            "eligible": false,
+            "selected": false
+          },
+          "P26": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "b049f686e09e63310f5dcab06e0a6da4279a03a2a8438a7ecde07049ccae0fa8",
+          "title": "莫言《檀香刑》:對中國近代史的民間審視",
+          "url": "https://hk.crntt.com/doc/7_0_102273344_1.html",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "4be5c1b697dc8df592ffb1ea2bd27ebe13190c6f40733688995783406722a2cd",
+          "title": "《檀香刑》:对中国近代史的民间审视",
+          "url": "https://ku.m.chinanews.com/wapapp/cns/null/zw/4260131.shtml?target=_self",
+          "P25": {
+            "eligible": true,
+            "selected": true
+          },
+          "P26": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "outcomes": {
+        "P25": "selected",
+        "P26": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "莫言 檀香刑 书评 读后感",
+        "《檀香刑》 评析 小说 评论 莫言 长篇",
+        "《檀香刑》 研究 论文 评析 茅盾文学奖 叙事 猫腔",
+        "莫言《檀香刑》 酷刑 描写 争议 评论 学者 评述"
+      ],
+      "search_calls": 4
+    }
+  ]
+}
