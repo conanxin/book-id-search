@@ -286,3 +286,34 @@ describe("article feeds and unrelated cards",()=>{
     expect(readBookWebSource).toHaveBeenCalledOnce();
   });
 });
+
+describe("locked spaces",()=>{
+  const notice="首页\n登录\n本空间已被管理员（或客服）锁定。\n本空间现无法正常访问，也无法进行任何操作。\n如需解锁，请联系当地管理员处理。";
+  const source={title:"阅读笔记",excerpt:notice};
+  const status=(text:string,truncated=false)=>excerptCheck(source,{text,truncated});
+  it("rejects even a matching access notice",()=>{
+    expect(status(notice)).toBe("locked");
+    expect(status(notice.replaceAll("本空间","当前机构空间").replace("当前机构空间现","目前机构空间").replace("锁定","封锁"))).toBe("locked");
+  });
+  it.each(["登录","本空间已被管理员锁定。","《冬岸》讲述了下列事件。"+notice,notice+"这是小说里的一个情节。",
+    notice.replace("管理员","作者"),notice.replace("任何操作","评论"),notice.replace("如需解锁","其他信息")])
+    ("does not infer an inaccessible page %#",text=>expect(status(text)).not.toBe("locked"));
+  it("does not guess from a truncated page",()=>expect(status(notice,true)).not.toBe("locked"));
+  it("does not use a locked page as evidence, and restores the reader after an explicit retry",async()=>{
+    vi.mocked(generateBookWebResearch).mockImplementationOnce(async(id,input)=>({...answer(id,input.question),scope:"direct_book_review"}));
+    vi.mocked(readBookWebSource).mockImplementationOnce(async(id,s)=>({...extracted(id,s),text:notice,snapshotToken:"A".repeat(32),truncated:false}));
+    render(view());
+    await click("联网研究");await click("本书书评");await click("联网查资料");
+    await click("查看网页依据 W1");await click("读取网页正文 W1");
+    expect(within(reader()).getByText("空间已锁定")).toBeTruthy();
+    expect(within(reader()).getByLabelText("节选核对 W1").textContent).toContain("未取得文章正文");
+    expect(within(reader()).queryByLabelText("查找原文依据 W1")).toBeNull();
+    expect(within(reader()).getByLabelText("查看已读取网页 W1")).toBeTruthy();
+    expect(readBookWebSource).toHaveBeenCalledOnce();
+    vi.mocked(readBookWebSource).mockImplementationOnce(async(id,s)=>({...extracted(id,s),snapshotToken:"B".repeat(32)}));
+    await click("重新读取网页正文 W1");
+    expect(within(reader()).queryByText("空间已锁定")).toBeNull();
+    expect(within(reader()).getByLabelText("查找原文依据 W1")).toBeTruthy();
+    expect(readBookWebSource).toHaveBeenCalledTimes(2);
+  });
+});

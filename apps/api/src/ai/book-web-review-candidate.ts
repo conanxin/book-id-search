@@ -474,6 +474,21 @@ function literaryStudy(heading: string, excerpt: string, writer?: string): boole
 
 // A review can mention a bookstore, carry a byline from a broadcaster,
 // or discuss an encyclopedia. Require corroborating page structure.
+// Column labels need supporting fields. A review can discuss the binding,
+// mention an ISBN or reproduce a rating without being a product listing.
+function storefront(heading: string, excerpt: string): boolean {
+  const text = (heading && excerpt.startsWith(heading) ? excerpt.slice(heading.length) : excerpt).trimStart()
+    .replace(/薦/gu,"荐").replace(/顏/gu,"颜").replace(/裝/gu,"装").replace(/幀/gu,"帧")
+    .replace(/紙/gu,"纸").replace(/簡/gu,"简").replace(/內/gu,"内")
+    .replace(/驗/gu,"验").replace(/設/gu,"设").replace(/計/gu,"计").replace(/開/gu,"开");
+  const front = text.slice(0,420);
+  if (/(?:出版社|出版时间|出版日期)/u.test(front) && /isbn\s*:?\s*(?:97[89][\s-]*)?\d[\d\s-]{7,20}[\dx]/iu.test(front)
+      && /评分\s*:?\s*(?:[0-9]|[★☆]{2})|[★☆]{3,}/u.test(front) && /内容简介/u.test(front)) return true;
+  return /(?:^|[。!?\s])推荐理由\s*:/u.test(text)
+    && /(?:^|[。!?\s])(?:外观颜值|外观展示|使用体验|装帧设计|外观设计)\s*:/u.test(text)
+    && /纸张|印刷|封面|开本|精装|平装|装帧/u.test(text.replace(/装帧设计\s*:/gu,""));
+}
+
 function listingOrProgram(heading: string, excerpt: string): boolean {
   const front = excerpt.slice(0, 560);
   if (/暂无库存|库存不足|库存状态|售罄|无货/u.test(front)) {
@@ -672,7 +687,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const launchReport = /推(?:出)?(?:散文集|新作|小说|新书|诗集)?《》.{0,16}新书(?:获赞|首发|发布|上市)/u.test(heading)
     && /(?:记者[/: ]|月出版后|多位.{0,8}(?:推崇|盛赞|推荐))/u.test(excerpt);
   const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading || discussion,
-    nonReviewTextSeen: listingOrProgram(heading, excerpt) || launchReport || nonReviewHeading || nonReviewExcerpt || performanceReview(heading, excerpt) || collectionLayout(excerpt)
+    nonReviewTextSeen: storefront(heading, excerpt) || listingOrProgram(heading, excerpt) || launchReport || nonReviewHeading || nonReviewExcerpt || performanceReview(heading, excerpt) || collectionLayout(excerpt)
       || editionListing(heading, excerpt) || compiledReviews(heading, excerpt)
       || /电影解说|剧评|话剧版|电影赏析|电影解析|电影《》|《》电影|剧集|改编剧|影视剧|影片赏析|观后感|书评汇总|全部书评及评分|课程讲义|音乐剧|改编版|电影版|电影评论|电影影评|影视改编|影评|电视剧|观影|舞台剧|\b(?:film|movie|tv series|screen adaptation)\b/u.test(heading)
       || /(?:馆藏|借阅)(?:状态|信息|索书号)|索书号\s*[:：]|(?:累计|全部|用户)评分\s*[:\d]|评分及书评\s*\d|给这本书评了\s*\d|(?:条|个)短评\s*(?:热门|最新)|图书定价\s*:|加入书架.{0,24}立即|立即下单|购书链接|馆藏地点|课程讲义|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };

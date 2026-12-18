@@ -152,10 +152,69 @@ function articlePage(source: Source) {
   return { article:url.origin+path[1]+path[3], heading, page:path[2] ?? "1" };
 }
 
+// A journal abstract and a reprinted article can quote different sections.
+// Require the same work, the same distinctive quoted idea in both headings
+// and separated matches in the authors' prose outside quotations.
+function sameStudy(abstract: Source, article: Source): boolean {
+  if (!/摘要/u.test(abstract.excerpt) || !/\babstract\s*[:：]/iu.test(abstract.excerpt)) return false;
+  const key = (s: Source) => {
+    const h = comparisonText(compact(s.title));
+    const works = [...h.matchAll(/《([^《》]+)》/gu)];
+    const ideas = [...h.replace(/《[^《》]+》/gu,"").matchAll(/[“「"](\p{Script=Han}{4,18})[”」"]/gu)];
+    if (works.length===1 && ideas.length===1) return works[0][1]+"|"+ideas[0][1];
+  };
+  const title=key(abstract);
+  if (!title || title!==key(article)) return false;
+  const prose = (s: Source) => comparisonText(compact(s.excerpt).replace(compact(s.title),""))
+    .replace(/[“「『"][^”」』"]{14,}[”」』"]/gu," ");
+  const record = prose(abstract), essay = prose(article);
+  if (!/^[^。:《》]{1,40}(?:学报|期刊|杂志)(?:\([^()]{1,24}\))?[。:]摘要:/u.test(record)
+      || !/abstract:[a-z]/iu.test(record) || /摘要:|abstract:/iu.test(essay)
+      || !/(?:[一二三四五六七八九十]+、|引言|结语|结论|余论)/u.test(essay)) return false;
+  const letters = (s: string) => s.replace(/[^\p{Script=Han}]/gu,"");
+  const x = letters(record.split(/abstract:/iu,1)[0]), y = letters(essay);
+  if (x.length<140 || y.length<360) return false;
+  for (let i=0; i+120<=x.length; i++) {
+    const first=x.slice(i,i+40);
+    if (new Set(first).size<20) continue;
+    const j=y.indexOf(first);
+    if (j>=0 && sharesPassage(x.slice(i+100),y.slice(j+100),20,13)) return true;
+  }
+  return false;
+}
+
+// A renamed reprint needs the same quoted work and near-identical,
+// substantial prose, not just a common introduction or a long quotation.
+function renamedReview(a: Source, b: Source): boolean {
+  const work = (s: Source) => {
+    const titles = [...compact(s.title).matchAll(/《([^《》]+)》/gu)];
+    if (titles.length===1) return titles[0][1];
+  };
+  const name=work(a);
+  if (!name || name!==work(b)) return false;
+  // Body overlap alone also matches critics using the same long quotation.
+  // Require one of two asymmetric editorial changes to the same credit.
+  const wrapped=(one:string,two:string)=>{
+    const credit= /^(?:[^《》:]{0,16}经典回顾[|:]?)?(\p{Script=Han}{2,4}):《[^《》]+》$/u.exec(one);
+    if (credit && (two===credit[1]+":《"+name+"》" || two.endsWith(credit[1]+":《"+name+"》")
+        && /^[^《》:]{0,16}经典回顾/u.test(two)
+        || two.includes(credit[1]+"的") && /——(?:重读|再读|评)《[^《》]+》(?:〔评论〕|【评论】)$/u.test(two))) return true;
+    return one==="《"+name+"》读后感" && two.endsWith(one)
+      && /^\p{Script=Han}{2,8}(?:·\p{Script=Han}{1,8}){0,2}(?:长篇|中篇|短篇)?小说$/u.test(two.slice(0,-one.length));
+  };
+  const h=compact(a.title), k=compact(b.title);
+  if (h===k || (!wrapped(h,k) && !wrapped(k,h))) return false;
+  const clean = (s: Source) => compact(s.excerpt).replace(compact(s.title),"")
+    .replace(/[“「『"][^”」』"]{32,}[”」』"]/gu,"").replace(/[^\p{L}\p{N}]/gu,"");
+  const x=clean(a), y=clean(b);
+  const width=Math.max(600,Math.ceil(0.88*Math.max(x.length,y.length)));
+  return Math.min(x.length,y.length)>=width && sharesPassage(x,y,width,100);
+}
+
 function likelySameArticle(a: Source, b: Source): boolean {
   const left = articlePage(a), right = articlePage(b);
   if (left && right && left.article===right.article && left.heading===right.heading && left.page!==right.page) return true;
-  if (parallelEssay(a,b)) return true;
+  if (renamedReview(a,b) || parallelEssay(a,b)) return true;
   const title = compact(a.title);
   const other = compact(b.title);
   const body = (s: Source) => compact(s.excerpt).replace(compact(s.title), "");
@@ -189,14 +248,16 @@ function likelySameArticle(a: Source, b: Source): boolean {
   return sharesPassage(x, y);
 }
 
-/** Keep the first eligible ID in model order. The caller retains all raw
+/** Prefer a selected article to its selected abstract. Otherwise keep the
+ * first eligible ID in model order. The caller retains all raw
  * sources and never fills the freed slot with an unselected source. */
 export function distinctReviewIds(ids: string[], sources: Source[]): string[] {
   const byId = new Map(sources.map(s => [s.id, s]));
   const kept: Source[] = [];
-  for (const id of ids) {
-    const source = byId.get(id);
-    if (source && !kept.some(prev => likelySameArticle(prev, source))) kept.push(source);
+  const selected = ids.map(id=>byId.get(id)).filter((s): s is Source => !!s);
+  for (const source of selected) {
+    if (selected.some(other=>other!==source && sameStudy(source,other))) continue;
+    if (!kept.some(prev => likelySameArticle(prev, source))) kept.push(source);
   }
   return kept.map(s => s.id);
 }
@@ -205,7 +266,7 @@ export function distinctReviewIds(ids: string[], sources: Source[]): string[] {
  * two ordinary model choices. Different sites alone cannot rule out syndication. */
 export function independentReviewPair(primary: Source, extra: Source): boolean {
   const site = (s: Source) => new URL(s.url).hostname.replace(/^(?:(?:www|m|mobile|wap)\.)+/iu, "").replace(/\.$/u, "");
-  if (site(primary) === site(extra) || likelySameArticle(primary, extra)) return false;
+  if (site(primary) === site(extra) || sameStudy(primary,extra) || sameStudy(extra,primary) || likelySameArticle(primary, extra)) return false;
   const key = (s: string) => comparisonText(s.normalize("NFKC")).toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
   if (key(primary.title) === key(extra.title)) return false;
   // A quoted passage of the novel can legitimately appear in both reviews.

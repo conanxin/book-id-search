@@ -26,6 +26,7 @@ function SourceReader({ checkExcerpt, bookId, generation, source, researchQuesti
   const [response, setResponse] = useState<BookWebSourceReadResponse | null>(null);
   const correspondence = useMemo(() => checkExcerpt && response ? excerptCheck(source, response) : null,
     [checkExcerpt, response, source]);
+  const locked = correspondence === "locked";
   const [loading, setLoading] = useState(false);
   const [readRevision, setReadRevision] = useState(0);
   const [error, setError] = useState<string | null>(null);
@@ -41,7 +42,7 @@ function SourceReader({ checkExcerpt, bookId, generation, source, researchQuesti
   const resultHeading = useRef<HTMLParagraphElement>(null);
   const highlightedText = useRef<HTMLElement>(null);
   const copyField = useRef<HTMLTextAreaElement>(null);
-  const invalidateComparison = useBookWebSourceComparisonRegistration(source, response, loading);
+  const invalidateComparison = useBookWebSourceComparisonRegistration(source, locked ? null : response, loading);
 
   useEffect(() => () => { sequence.current += 1; active.current?.abort(); }, []);
   useEffect(() => {
@@ -131,7 +132,7 @@ function SourceReader({ checkExcerpt, bookId, generation, source, researchQuesti
     {response && <section aria-label={`网页可读文字 ${source.id}`}>
       <div className="book-ai-source-heading">
         <p ref={resultHeading} tabIndex={-1} className="book-web-excerpt-label">网页可读文字（自动提取）</p>
-        <span className="library-tag">{correspondence === "navigation" || correspondence === "placeholder" || correspondence === "intro" || correspondence === "feed"
+        <span className="library-tag">{locked ? "空间已锁定" : correspondence === "navigation" || correspondence === "placeholder" || correspondence === "intro" || correspondence === "feed"
           ? "未确认正文" : "已提取网页文字"}</span>
       </div>
       {correspondence && <p className="library-meta" aria-label={"节选核对 " + source.id}>
@@ -162,7 +163,7 @@ function SourceReader({ checkExcerpt, bookId, generation, source, researchQuesti
           onClick={() => void read()}>重新读取网页正文</button>
         <button type="button" className="library-text-button" aria-label={"清除网页正文 " + source.id} onClick={clear}>清除已读文字</button>
       </div>
-      {!loading && <BookWebSourceEvidence key={readRevision} snapshot={response} source={source} generation={generation}
+      {!loading && !locked && <BookWebSourceEvidence key={readRevision} snapshot={response} source={source} generation={generation}
         initialQuestion={reviewQuestions?.initialQuestion ?? researchQuestion} questionPresets={reviewQuestions?.presets} onLocate={locate} />}
     </section>}
     {copyFallback !== null && <label className="library-field"><span>可复制的网页文字 {source.id}</span>

@@ -1,7 +1,23 @@
 // Local text correspondence only. Never a recommendation or a quality score.
 const clean = (text: string) => text.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 
+// A locked personal space can return HTTP 200 with an entire help page.
+// A login link, a mention of "锁定" or a discussion of account restrictions
+// cannot by itself override an actual article.
+function spaceNotice(text: string): boolean {
+  if (text.length > 960) return false;
+  const plain = text.normalize("NFKC").trim();
+  const start = plain.search(/(?:经过核实[,，]?\s*)?(?:本空间|当前机构空间)(?:由于|已被)/u);
+  if (start<0 || start>360 || /[。!?《》]/u.test(plain.slice(0,start))) return false;
+  const notice = plain.slice(start).replace(/\s+/gu,"");
+  return /已被管理员(?:\(或客服\))?(?:锁定|封锁)[。.!]/u.test(notice)
+    && /(?:本空间现|目前机构空间)无法正常访问[,，]也无法进行任何操作[。.!]/u.test(notice)
+    && /如需(?:解锁|重新开放)[^。!?]{1,80}联系[^。!?]{0,80}处理[。.!]?$/u.test(notice)
+    && !/[《》]/u.test(notice);
+}
+
 export function excerptCheck(source: { title: string; excerpt: string }, page: { text: string; truncated: boolean }) {
+  if (!page.truncated && spaceNotice(page.text)) return "locked";
   const body = clean(page.text.slice(0, 30000));
   if (body.length < 100 && /正在加载|加载中|正在跳转|正在跳轉|请稍候|请启用|pleasewait|loading|redirecting/u.test(body)) {
     return "placeholder";
@@ -52,6 +68,7 @@ export const excerptMessages = {
   navigation: "可能只读到导航或栏目名称，未取得可核对的正文。请打开原网页查看。",
   feed: "可能只读到推荐列表或其他文章的卡片，未确认正文。请打开原网页查看。",
   intro: "可能只读到导语，未确认正文。请打开原网页查看。",
+  locked: "这个空间已被锁定，当前页面只有访问提示，未取得文章正文。",
   placeholder: "读到的可能只是加载或跳转提示，请打开原网页查看。",
   short: "去掉标题后，节选中可供比对的文字不足。",
   partial: "仅比对了部分网页文字，暂未找到连续相同的内容。",
