@@ -1,0 +1,64 @@
+/** Previously observed cases. Proposals are fixtures, never live recommendations. */
+import { readFileSync, writeFileSync } from "node:fs";
+import { deepStrictEqual as eq } from "node:assert";
+import { dir, out, hash, plan, read, services } from "./baseline.js";
+
+async function main() {
+  const api = await services(process.argv[2]);
+  const paths = read(out+"history.json").p21;
+  const previous = "experiments/book-review-quality-v20/";
+  const trials = read(previous+"results.json").tasks;
+  const cases=read(previous+"next-cases.json").map((c:any, i:number)=>({
+    id:plan.controls[i], task:c.task, reply:[c.id], author_from:c.author_from,
+    author:c.author_from ? read(paths[c.author_from]).catalog.author : undefined,
+    before:trials.find((t:any)=>t.task===c.task).P21.candidates.filter((id:string)=>id===c.id), expected:c.expected ? [c.id] : []
+  }));
+  const checks=[];
+  for(const c of cases) {
+    const bytes=readFileSync(paths[c.task]),raw=JSON.parse(bytes.toString());
+    const capture_sha256=hash(bytes);
+    eq(capture_sha256,trials.find((t:any)=>t.task===c.task).capture_sha256);
+    const catalog=c.author?{...raw.catalog,author:c.author,isbn:""}:raw.catalog;
+    const decisions:any={};
+    for(const v of ["P21","P22"] as const) {
+      let candidates:string[]=[];
+      const response=await api[v]({
+        isEnabled:()=>true,getCatalogDocument:async()=>catalog,
+        search:async()=>structuredClone(raw.searchClient),
+        provider:async messages=>{
+          candidates=JSON.parse(messages[1].content).candidateIds;
+          return {ok:true,model:"fixture",content:JSON.stringify({sourceIds:c.reply,insufficientEvidence:false})};
+        },
+      }).research(catalog.id,{scope:plan.scope,question:plan.question});
+      eq(response.sources.map(s=>s.url),raw.selectors.P21.response.sources.map((s:any)=>s.url));
+      decisions[v]={candidates,final:response.citedSourceIds};
+    }
+    eq(decisions.P21.final,c.before,c.id);
+    eq(decisions.P22.final,c.expected,c.id);
+    eq(decisions.P22.candidates.includes(c.reply[0]),!!c.expected.length,c.id);
+    if(c.author) eq(decisions.P22.candidates,[],c.id);
+    checks.push({...c,capture_sha256,...decisions});
+  }
+  eq(checks.map(x=>x.id),plan.controls);
+  const bytes=readFileSync(paths["P21-B1"]), raw=JSON.parse(bytes.toString());
+  eq(hash(bytes),trials.find((t:any)=>t.task==="P21-B1").capture_sha256);
+  const copies=[];
+  for (const reply of [["W10","W11"],["W11","W10"]]) {
+    const response=await api.P22({
+      isEnabled:()=>true,getCatalogDocument:async()=>raw.catalog,
+      search:async()=>structuredClone(raw.searchClient),
+      provider:async messages=>{
+        const ids=JSON.parse(messages[1].content).candidateIds;
+        eq(reply.every(id=>ids.includes(id)),true);
+        return {ok:true,model:"fixture",content:JSON.stringify({sourceIds:reply,insufficientEvidence:false})};
+      },
+    }).research(raw.catalog.id,{scope:plan.scope,question:plan.question});
+    eq(response.citedSourceIds,reply.slice(0,1));
+    eq(response.sources.map(s=>s.url),raw.selectors.P21.response.sources.map((s:any)=>s.url));
+    copies.push({digest:hash(bytes), reply, final:response.citedSourceIds});
+  }
+  writeFileSync(dir+"parallel-essay.json",JSON.stringify(copies,null,2)+"\n");
+  writeFileSync(dir+"challenge.json",JSON.stringify(checks,null,2)+"\n");
+  console.log("Verified",checks.length,"development cases");
+}
+main().catch(e=>{console.error(e);process.exitCode=1;});

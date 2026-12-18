@@ -1,0 +1,134 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P27",
+  "unique_urls": 93,
+  "tasks": [
+    {
+      "task": "P27-B1",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+author+genre": [
+          "W2",
+          "W3",
+          "W6",
+          "W12"
+        ]
+      }
+    },
+    {
+      "task": "P27-B2",
+      "model": "MiniMax-M3",
+      "missed": {
+        "author": [
+          "W7"
+        ],
+        "title+author+genre": [
+          "W11",
+          "W12"
+        ]
+      }
+    },
+    {
+      "task": "P27-B3",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+author+genre": [
+          "W1",
+          "W3",
+          "W5",
+          "W7",
+          "W8",
+          "W9"
+        ],
+        "title+author": [
+          "W6"
+        ]
+      }
+    },
+    {
+      "task": "P27-B4",
+      "model": "MiniMax-M3",
+      "missed": {
+        "author": [
+          "W1"
+        ],
+        "author+genre": [
+          "W3",
+          "W7",
+          "W10"
+        ],
+        "title+author+genre": [
+          "W6",
+          "W11"
+        ]
+      }
+    },
+    {
+      "task": "P27-B5",
+      "model": "MiniMax-M3",
+      "missed": {
+        "genre": [
+          "W1",
+          "W12"
+        ],
+        "title+genre": [
+          "W7",
+          "W10"
+        ]
+      }
+    },
+    {
+      "task": "P27-B6",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+genre": [
+          "W1",
+          "W2",
+          "W10"
+        ],
+        "genre": [
+          "W3",
+          "W7",
+          "W9"
+        ],
+        "title+genre+non_review": [
+          "W8"
+        ]
+      }
+    },
+    {
+      "task": "P27-B7",
+      "model": "MiniMax-M3",
+      "missed": {
+        "genre": [
+          "W2",
+          "W4",
+          "W5",
+          "W6",
+          "W10",
+          "W11"
+        ]
+      }
+    },
+    {
+      "task": "P27-B8",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+genre": [
+          "W1",
+          "W4",
+          "W6",
+          "W7"
+        ],
+        "title": [
+          "W3"
+        ],
+        "genre": [
+          "W8",
+          "W9",
+          "W10",
+          "W11"
+        ]
+      }
+    }
+  ]
+}
