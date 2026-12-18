@@ -1,0 +1,48 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P38",
+  "batches": 157,
+  "pairs": 10242,
+  "changed": [
+    {
+      "task": "P37-B6",
+      "pair": [
+        "W2",
+        "W6"
+      ],
+      "P37": [
+        {
+          "kept": [
+            "W2",
+            "W6"
+          ],
+          "mirrors": []
+        },
+        {
+          "kept": [
+            "W6",
+            "W2"
+          ],
+          "mirrors": []
+        }
+      ],
+      "P38": [
+        {
+          "kept": [
+            "W2"
+          ],
+          "mirrors": [
+            "W6"
+          ]
+        },
+        {
+          "kept": [
+            "W6"
+          ],
+          "mirrors": [
+            "W2"
+          ]
+        }
+      ]
+    }
+  ]
+}

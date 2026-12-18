@@ -1,3 +1,4 @@
+import { bookWebReviewGuide, REVIEW_GUIDE_NOTICE } from "./bookWebReviewGuide";
 import { ensureAuthSessionLoaded, getWebAuthAuthGeneration, getWebAuthSnapshot } from "../auth/session";
 
 export interface BookWebResearchBookClues {
@@ -30,6 +31,7 @@ export interface BookWebResearchSource {
   bookClues?: BookWebResearchBookClues;
   /** Optional metadata stays untrusted until the shared getter validates its original text ranges. */
   textContexts?: unknown;
+  reviewPassage?: unknown;
 }
 export interface BookWebResearchResponse {
   scope?: "direct_book_review";
@@ -40,11 +42,15 @@ export interface BookWebResearchResponse {
   draft: { title: string; content: string };
   sources: BookWebResearchSource[];
   citedSourceIds: string[];
+  /** Independent options from this same review search, never citations. */
+  otherSelectionIds?: string[];
+  reviewAlternativeIds?: string[];
+  reviewCopies?: Array<{sourceId:string;copyId:string}>;
   search: { performed: true; queries: string[]; calls: number; limited?: boolean };
   generatedAt: string;
 }
 export interface BookWebResearchInput { question: string; scope?: "direct_book_review" }
-export const BOOK_WEB_DIRECT_REVIEW_NOTICE = "严格本书书评：仅推荐能在搜索节选中同时找到目标书身份与书评性质线索的候选；不代表已确认书评全文，未入选来源仍可查看。";
+export const BOOK_WEB_DIRECT_REVIEW_NOTICE = "严格本书书评：按作品身份与评论性质线索挑选候选；不代表已核实书评全文。具体版本需另行核对，即使出现本书 ISBN 也不等于版本已确认；未入选来源仍可查看。";
 
 export class BookWebResearchError extends Error {
   constructor(public status: number, message: string, public code?: string) {
@@ -85,6 +91,7 @@ const ERRORS: Record<number, string> = {
 };
 
 const CODE_ERRORS: Record<string, { status: number; message: string }> = {
+  BOOK_RESEARCH_SEARCH_REJECTED: { status: 502, message: "搜索服务未接受这次请求。请简化问题，例如只写“查找本书书评”，再手动搜索。" },
   BOOK_RESEARCH_SEARCH_FAILED: { status: 502, message: "本次网页搜索未完成，请稍后重试。" },
   BOOK_RESEARCH_INVALID_RESPONSE: { status: 502, message: "本次来源挑选结果未通过核对，请重新查询。" },
   BOOK_RESEARCH_SELECTION_FAILED: { status: 502, message: "网页搜索已完成，但来源挑选未完成，请重试。" },
@@ -299,7 +306,7 @@ function oneLine(value: string): string { return value.replace(/\s+/g, " ").repl
 
 /** Copy validated source excerpts, retaining available snapshots when selection is incomplete or insufficient. */
 export function bookWebResearchContent(result: BookWebResearchResponse): string {
-  assertBookWebResearchResponse(result, result.bookId, result.question);
+  assertBookWebResearchResponse(result, result.bookId, result.question, result.scope);
   if (result.source === "insufficient_sources" && result.sources.length === 0) throw new BookWebResearchError(400, "本次资料不足，请调整问题后继续查找。");
   const sources = result.source === "web_research"
     ? result.citedSourceIds.map(id => result.sources.find(source => source.id === id)!) : result.sources;
@@ -311,7 +318,19 @@ export function bookWebResearchContent(result: BookWebResearchResponse): string 
     + "\n\n" + bookWebSourceTextContextsContent(source),
   ).join("\n\n");
   const limitedNotice = result.search.limited === true ? `${BOOK_WEB_RESEARCH_LIMITED_NOTICE}\n\n` : "";
+  const scopeNotice = result.scope === "direct_book_review" ? `\n\n${BOOK_WEB_DIRECT_REVIEW_NOTICE}` : "";
   const title = result.source === "insufficient_sources" ? "本次搜索资料不足" : result.draft.title;
   const selectedNotice = bookWebResearchNeedsIsbnReview(result) ? `\n\n${BOOK_WEB_RESEARCH_SELECTED_ISBN_NOTICE}` : "";
-  return `# ${oneLine(title)}\n\n问题：${result.question}\n\n${result.draft.content}\n\n${BOOK_WEB_RESEARCH_BOOK_CLUES_NOTICE}${selectedNotice}\n\n---\n\n### 联网研究来源（搜索时摘录）\n\n生成时间：${result.generatedAt}\n\n${limitedNotice}本次搜索：\n${result.search.queries.map(query => `- ${oneLine(query)}`).join("\n")}\n\n${references}`;
+  return `# ${oneLine(title)}\n\n问题：${result.question}${scopeNotice}\n\n${result.draft.content}\n\n${BOOK_WEB_RESEARCH_BOOK_CLUES_NOTICE}${selectedNotice}\n\n---\n\n### 联网研究来源（搜索时摘录）\n\n生成时间：${result.generatedAt}\n\n${limitedNotice}本次搜索：\n${result.search.queries.map(query => `- ${oneLine(query)}`).join("\n")}\n\n${references}`;
+}
+
+/** Explicit, separate copy action. Never append optional leads to the selected draft. */
+export function bookWebReviewGuideContent(result: BookWebResearchResponse): string {
+  assertBookWebResearchResponse(result, result.bookId, result.question, result.scope);
+  const groups = bookWebReviewGuide(result);
+  if (!groups.length) throw new BookWebResearchError(400, "暂无可复制的待核对片段。");
+  return ["# 待核对的书评线索", REVIEW_GUIDE_NOTICE, "问题：" + oneLine(result.question),
+    ...groups.map(group => (group.length > 1 ? "以下来源的搜索节选高度重合\n\n" : "")
+      + group.map(({ source, label, text }) => "[" + source.id + "] " + oneLine(source.title)
+        + "\n" + source.url + "\n" + label + "（搜索节选）\n" + text).join("\n\n"))].join("\n\n");
 }

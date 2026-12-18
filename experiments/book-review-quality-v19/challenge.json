@@ -1,0 +1,128 @@
+[
+  {
+    "id": "comparison",
+    "task": "P19-B1",
+    "reply": [
+      "W7"
+    ],
+    "before": [],
+    "expected": [
+      "W7"
+    ],
+    "capture_sha256": "8f5d0c3b67d9ef955d3e4613e75ac77b350391b5a3a9cdea673e217cee207950",
+    "P19": {
+      "candidates": [],
+      "final": []
+    },
+    "P20": {
+      "candidates": [
+        "W7"
+      ],
+      "final": [
+        "W7"
+      ]
+    }
+  },
+  {
+    "id": "narrative-choice",
+    "task": "P19-B2",
+    "reply": [
+      "W4"
+    ],
+    "before": [],
+    "expected": [
+      "W4"
+    ],
+    "capture_sha256": "70e25feb13e2b98dc56aeaccf7aa33671a7de4252a711445d9bff7c37850e4a6",
+    "P19": {
+      "candidates": [],
+      "final": []
+    },
+    "P20": {
+      "candidates": [
+        "W4"
+      ],
+      "final": [
+        "W4"
+      ]
+    }
+  },
+  {
+    "id": "separated-credit",
+    "task": "P19-B5",
+    "reply": [
+      "W10"
+    ],
+    "before": [],
+    "expected": [
+      "W10"
+    ],
+    "capture_sha256": "3dea1c8c4131fc4be2991661943f7ad25814077382b76fef76e27396fbaf9bcb",
+    "P19": {
+      "candidates": [],
+      "final": []
+    },
+    "P20": {
+      "candidates": [
+        "W10"
+      ],
+      "final": [
+        "W10"
+      ]
+    }
+  },
+  {
+    "id": "other-writer",
+    "task": "P19-B6",
+    "reply": [
+      "W8"
+    ],
+    "author_from": "P19-B7",
+    "author": "鲁迅著",
+    "before": [
+      "W8"
+    ],
+    "expected": [],
+    "capture_sha256": "8915173adde662be8e11d5825bb80d347b622256ca4a6e81ec793a7b892362cf",
+    "P19": {
+      "candidates": [
+        "W8"
+      ],
+      "final": [
+        "W8"
+      ]
+    },
+    "P20": {
+      "candidates": [],
+      "final": []
+    }
+  },
+  {
+    "id": "character",
+    "task": "P19-B6",
+    "reply": [
+      "W8"
+    ],
+    "before": [],
+    "expected": [
+      "W8"
+    ],
+    "capture_sha256": "8915173adde662be8e11d5825bb80d347b622256ca4a6e81ec793a7b892362cf",
+    "P19": {
+      "candidates": [
+        "W6"
+      ],
+      "final": []
+    },
+    "P20": {
+      "candidates": [
+        "W5",
+        "W6",
+        "W8"
+      ],
+      "final": [
+        "W8"
+      ]
+    }
+  }
+]

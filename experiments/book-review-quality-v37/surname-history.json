@@ -1,0 +1,1389 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P38",
+  "totals": {
+    "books": 91,
+    "positions": 1080,
+    "P37": 30,
+    "P38": 30,
+    "real": 190,
+    "shared": 27,
+    "keepOthers": 28,
+    "new": 0
+  },
+  "rows": [
+    {
+      "task": "P18-B1",
+      "positions": 12,
+      "author": "（俄罗斯）卡洛·陀斯妥耶夫斯基著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P18-B2",
+      "positions": 12,
+      "author": "（苏联）卡洛·肖洛霍夫著",
+      "P37": [
+        "W1",
+        "W7"
+      ],
+      "P38": [
+        "W1",
+        "W7"
+      ],
+      "keepOthers": [
+        "W1",
+        "W7"
+      ],
+      "real": [
+        "W1",
+        "W7"
+      ],
+      "shared": [
+        "W1",
+        "W7"
+      ]
+    },
+    {
+      "task": "P18-B3",
+      "positions": 12,
+      "author": "（美）阿诺·海明威著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W4"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P18-B4",
+      "positions": 12,
+      "author": "（法）卡洛·巴尔扎克著",
+      "P37": [
+        "W4"
+      ],
+      "P38": [
+        "W4"
+      ],
+      "keepOthers": [
+        "W4"
+      ],
+      "real": [
+        "W4"
+      ],
+      "shared": [
+        "W4"
+      ]
+    },
+    {
+      "task": "P19-B1",
+      "positions": 12,
+      "author": "（俄）卡洛·陀思妥耶夫斯基著",
+      "P37": [
+        "W3",
+        "W7"
+      ],
+      "P38": [
+        "W3",
+        "W7"
+      ],
+      "keepOthers": [
+        "W3",
+        "W7"
+      ],
+      "real": [
+        "W3",
+        "W7"
+      ],
+      "shared": [
+        "W3",
+        "W7"
+      ]
+    },
+    {
+      "task": "P19-B2",
+      "positions": 12,
+      "author": "（美）阿诺·海明威著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W4"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P19-B3",
+      "positions": 12,
+      "author": "（英）卡洛·莎士比亚著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W2",
+        "W3"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P19-B4",
+      "positions": 12,
+      "author": "（英）卡洛·狄更斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W2"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P19-B5",
+      "positions": 12,
+      "author": "（法）卡洛·大仲马著",
+      "P37": [
+        "W10"
+      ],
+      "P38": [
+        "W10"
+      ],
+      "keepOthers": [
+        "W10"
+      ],
+      "real": [
+        "W10"
+      ],
+      "shared": [
+        "W10"
+      ]
+    },
+    {
+      "task": "P20-B1",
+      "positions": 12,
+      "author": "（俄）卡洛·屠格涅夫著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W6",
+        "W8",
+        "W10"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P20-B2",
+      "positions": 12,
+      "author": "（美国）卡洛·海明威著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W4"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P20-B3",
+      "positions": 12,
+      "author": "（法）卡洛·小仲马著",
+      "P37": [
+        "W6",
+        "W10"
+      ],
+      "P38": [
+        "W6",
+        "W10"
+      ],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W12"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P20-B4",
+      "positions": 12,
+      "author": "（英）卡洛·莎士比亚著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W4",
+        "W8",
+        "W10"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P20-B5",
+      "positions": 12,
+      "author": "（英）卡洛·狄更斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W4"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P21-B1",
+      "positions": 12,
+      "author": "（俄罗斯）卡洛·屠格涅夫著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W7",
+        "W9",
+        "W10",
+        "W11"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P21-B2",
+      "positions": 12,
+      "author": "（英）卡洛·克罗宁著",
+      "P37": [
+        "W6"
+      ],
+      "P38": [
+        "W6"
+      ],
+      "keepOthers": [
+        "W6"
+      ],
+      "real": [
+        "W6"
+      ],
+      "shared": [
+        "W6"
+      ]
+    },
+    {
+      "task": "P21-B3",
+      "positions": 12,
+      "author": "（俄）卡洛·契诃夫著",
+      "P37": [
+        "W8",
+        "W11"
+      ],
+      "P38": [
+        "W8",
+        "W11"
+      ],
+      "keepOthers": [
+        "W8",
+        "W11"
+      ],
+      "real": [
+        "W8",
+        "W11"
+      ],
+      "shared": [
+        "W8",
+        "W11"
+      ]
+    },
+    {
+      "task": "P21-B4",
+      "positions": 9,
+      "author": "（英）卡洛·奥斯汀著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W2",
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P21-B5",
+      "positions": 12,
+      "author": "（美）卡洛·米切尔著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W2",
+        "W4",
+        "W9"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P21-B6",
+      "positions": 12,
+      "author": "（英）卡洛·莎士比亚著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W8",
+        "W4"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P22-B1",
+      "positions": 12,
+      "author": "（俄）卡洛·屠格涅夫著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W4"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P22-B2",
+      "positions": 12,
+      "author": "（英）卡洛·奥斯汀著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5",
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P22-B3",
+      "positions": 12,
+      "author": "（英）卡洛·吴尔夫著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W3",
+        "W4",
+        "W5"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P22-B4",
+      "positions": 12,
+      "author": "（英）卡洛·史密斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W4",
+        "W6"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P22-B5",
+      "positions": 12,
+      "author": "（美）卡洛·德莱塞著",
+      "P37": [
+        "W7"
+      ],
+      "P38": [
+        "W7"
+      ],
+      "keepOthers": [
+        "W7"
+      ],
+      "real": [
+        "W4",
+        "W7",
+        "W8"
+      ],
+      "shared": [
+        "W7"
+      ]
+    },
+    {
+      "task": "P23-B1",
+      "positions": 12,
+      "author": "（英）卡洛·吴尔夫著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W3"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P23-B2",
+      "positions": 12,
+      "author": "（英）卡洛·奥斯汀著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W6",
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P23-B3",
+      "positions": 12,
+      "author": "（美）卡洛·德莱塞著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W4",
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P23-B4",
+      "positions": 12,
+      "author": "（英）卡洛·莎士比亚著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W2",
+        "W9",
+        "W10"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P23-B5",
+      "positions": 12,
+      "author": "（俄）卡洛·托尔斯泰著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [],
+      "shared": []
+    },
+    {
+      "task": "P23-B6",
+      "positions": 12,
+      "author": "（法）卡洛·福楼拜著",
+      "P37": [
+        "W3",
+        "W9"
+      ],
+      "P38": [
+        "W3",
+        "W9"
+      ],
+      "keepOthers": [
+        "W3",
+        "W9"
+      ],
+      "real": [
+        "W3",
+        "W9"
+      ],
+      "shared": [
+        "W3",
+        "W9"
+      ]
+    },
+    {
+      "task": "P24-B1",
+      "positions": 12,
+      "author": "（英）卡洛·伍尔夫著",
+      "P37": [
+        "W7"
+      ],
+      "P38": [
+        "W7"
+      ],
+      "keepOthers": [
+        "W7"
+      ],
+      "real": [
+        "W5",
+        "W7"
+      ],
+      "shared": [
+        "W7"
+      ]
+    },
+    {
+      "task": "P24-B2",
+      "positions": 12,
+      "author": "（英）卡洛·奥斯丁著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W8",
+        "W12"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P24-B3",
+      "positions": 12,
+      "author": "（美）卡洛·斯坦贝克著",
+      "P37": [
+        "W4"
+      ],
+      "P38": [
+        "W4"
+      ],
+      "keepOthers": [
+        "W4"
+      ],
+      "real": [
+        "W1",
+        "W4"
+      ],
+      "shared": [
+        "W4"
+      ]
+    },
+    {
+      "task": "P24-B4",
+      "positions": 12,
+      "author": "（英）卡洛·莎士比亚著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W2"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P24-B5",
+      "positions": 12,
+      "author": "（法）卡洛·莫泊桑著",
+      "P37": [
+        "W2",
+        "W3",
+        "W4",
+        "W10"
+      ],
+      "P38": [
+        "W2",
+        "W3",
+        "W4",
+        "W10"
+      ],
+      "keepOthers": [
+        "W2",
+        "W3",
+        "W4",
+        "W10"
+      ],
+      "real": [
+        "W2",
+        "W3",
+        "W10"
+      ],
+      "shared": [
+        "W2",
+        "W3",
+        "W10"
+      ]
+    },
+    {
+      "task": "P24-B6",
+      "positions": 12,
+      "author": "（苏联）卡洛·田德里亚科夫著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [],
+      "shared": []
+    },
+    {
+      "task": "P25-B1",
+      "positions": 9,
+      "author": "（英）卡洛·伍尔夫著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W7",
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P25-B2",
+      "positions": 12,
+      "author": "（英）卡洛·奥斯丁著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W2",
+        "W3",
+        "W12"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P25-B3",
+      "positions": 12,
+      "author": "（美）卡洛·斯坦贝克著",
+      "P37": [
+        "W7"
+      ],
+      "P38": [
+        "W7"
+      ],
+      "keepOthers": [
+        "W7"
+      ],
+      "real": [
+        "W3",
+        "W7"
+      ],
+      "shared": [
+        "W7"
+      ]
+    },
+    {
+      "task": "P25-B4",
+      "positions": 12,
+      "author": "（英）卡洛·莎士比亚著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W4",
+        "W11"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P25-B5",
+      "positions": 12,
+      "author": "（法）卡洛·雨果原著",
+      "P37": [
+        "W3",
+        "W6",
+        "W10"
+      ],
+      "P38": [
+        "W3",
+        "W6",
+        "W10"
+      ],
+      "keepOthers": [
+        "W3",
+        "W6",
+        "W10"
+      ],
+      "real": [
+        "W3",
+        "W6",
+        "W10"
+      ],
+      "shared": [
+        "W3",
+        "W6",
+        "W10"
+      ]
+    },
+    {
+      "task": "P25-B6",
+      "positions": 12,
+      "author": "（英）卡洛·斯蒂文森著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5",
+        "W8",
+        "W10",
+        "W11"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P26-B1",
+      "positions": 12,
+      "author": "（英）卡洛·伍尔夫著",
+      "P37": [
+        "W8"
+      ],
+      "P38": [
+        "W8"
+      ],
+      "keepOthers": [
+        "W8"
+      ],
+      "real": [
+        "W2",
+        "W8"
+      ],
+      "shared": [
+        "W8"
+      ]
+    },
+    {
+      "task": "P26-B2",
+      "positions": 12,
+      "author": "（英）卡洛·狄更斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W3",
+        "W4",
+        "W8",
+        "W12"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P26-B3",
+      "positions": 12,
+      "author": "（美）卡洛·斯坦贝克著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [],
+      "shared": []
+    },
+    {
+      "task": "P26-B4",
+      "positions": 12,
+      "author": "（英）卡洛·莎士比亚著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P26-B5",
+      "positions": 12,
+      "author": "（美）卡洛·吐温著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W7",
+        "W10"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P26-B6",
+      "positions": 12,
+      "author": "（美）卡洛·海明威著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W2",
+        "W11"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P27-B1",
+      "positions": 12,
+      "author": "（美）卡洛·海明威著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W9"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P27-B2",
+      "positions": 12,
+      "author": "（英）卡洛·莎士比亚著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W2"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P27-B3",
+      "positions": 9,
+      "author": "（英）卡洛·狄更斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W6"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P27-B4",
+      "positions": 12,
+      "author": "（英）卡洛·王尔德著",
+      "P37": [
+        "W8"
+      ],
+      "P38": [
+        "W8"
+      ],
+      "keepOthers": [
+        "W8"
+      ],
+      "real": [
+        "W8",
+        "W9"
+      ],
+      "shared": [
+        "W8"
+      ]
+    },
+    {
+      "task": "P28-B1",
+      "positions": 12,
+      "author": "（英）卡洛·狄更斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P28-B2",
+      "positions": 12,
+      "author": "（英）卡洛·莎士比亚著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W3",
+        "W12"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P28-B3",
+      "positions": 12,
+      "author": "（英国）卡洛·史蒂文森著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W6",
+        "W8",
+        "W11"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P28-B4",
+      "positions": 12,
+      "author": "（英）卡洛·王尔德著",
+      "P37": [
+        "W3"
+      ],
+      "P38": [
+        "W3"
+      ],
+      "keepOthers": [
+        "W3"
+      ],
+      "real": [
+        "W3",
+        "W10",
+        "W12"
+      ],
+      "shared": [
+        "W3"
+      ]
+    },
+    {
+      "task": "P29-B1",
+      "positions": 12,
+      "author": "（英）卡洛·狄更斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [],
+      "shared": []
+    },
+    {
+      "task": "P29-B2",
+      "positions": 12,
+      "author": "（美）卡洛·吐温著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P29-B3",
+      "positions": 12,
+      "author": "（英）卡洛·王尔德著",
+      "P37": [
+        "W4"
+      ],
+      "P38": [
+        "W4"
+      ],
+      "keepOthers": [
+        "W4"
+      ],
+      "real": [
+        "W4",
+        "W6"
+      ],
+      "shared": [
+        "W4"
+      ]
+    },
+    {
+      "task": "P29-B4",
+      "positions": 12,
+      "author": "（德）卡洛·尼采著",
+      "P37": [
+        "W3",
+        "W5"
+      ],
+      "P38": [
+        "W3",
+        "W5"
+      ],
+      "keepOthers": [
+        "W3",
+        "W5"
+      ],
+      "real": [
+        "W3",
+        "W5"
+      ],
+      "shared": [
+        "W3",
+        "W5"
+      ]
+    },
+    {
+      "task": "P30-B1",
+      "positions": 12,
+      "author": "（美）卡洛·吐温著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W6",
+        "W9",
+        "W12"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P30-B2",
+      "positions": 12,
+      "author": "（英）卡洛·王尔德著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5",
+        "W6",
+        "W10"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P30-B3",
+      "positions": 12,
+      "author": "（德）卡洛·尼采著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W3",
+        "W9"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P30-B4",
+      "positions": 12,
+      "author": "（法）卡洛·埃克苏佩里著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5",
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P31-B1",
+      "positions": 12,
+      "author": "（美）卡洛·吐温著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W3",
+        "W7"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P31-B2",
+      "positions": 12,
+      "author": "（英）卡洛·王尔德著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W5"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P31-B4",
+      "positions": 12,
+      "author": "（英国）卡洛·巴里原著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5",
+        "W7"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P32-B1",
+      "positions": 12,
+      "author": "（美）卡洛·吐温著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W4"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P32-B2",
+      "positions": 12,
+      "author": "（英）卡洛·劳伦斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W7"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P32-B3",
+      "positions": 12,
+      "author": "（法）卡洛·加缪著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W3",
+        "W6",
+        "W7",
+        "W10"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P32-B4",
+      "positions": 12,
+      "author": "（英）卡洛·格雷厄姆著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P33-B1",
+      "positions": 12,
+      "author": "（美）卡洛·吐温著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W2",
+        "W4",
+        "W6",
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P33-B2",
+      "positions": 12,
+      "author": "（英）卡洛·劳伦斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W9"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P33-B3",
+      "positions": 12,
+      "author": "（法）卡洛·加缪著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W4",
+        "W5",
+        "W6",
+        "W10"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P33-B4",
+      "positions": 12,
+      "author": "（英）卡洛·毛姆著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W3",
+        "W7",
+        "W8",
+        "W10"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P34-B1",
+      "positions": 12,
+      "author": "（美）卡洛·吐温著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W3",
+        "W4"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P34-B2",
+      "positions": 12,
+      "author": "（英）卡洛·劳伦斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W2"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P34-B3",
+      "positions": 12,
+      "author": "（德）卡洛·黑塞著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P34-B4",
+      "positions": 12,
+      "author": "（英）卡洛·毛姆著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5",
+        "W6",
+        "W7",
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P35-B1",
+      "positions": 12,
+      "author": "（美）卡洛·吐温著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P35-B2",
+      "positions": 12,
+      "author": "（英）卡洛·劳伦斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W3"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P35-B3",
+      "positions": 12,
+      "author": "（德）卡洛·黑塞著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W3",
+        "W4",
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P35-B4",
+      "positions": 12,
+      "author": "（英）卡洛·毛姆著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W6",
+        "W9"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P36-B1",
+      "positions": 12,
+      "author": "（美）卡洛·吐温著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P36-B2",
+      "positions": 12,
+      "author": "（英）卡洛·劳伦斯著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W5"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P36-B3",
+      "positions": 12,
+      "author": "（德）卡洛·黑塞著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W10",
+        "W12"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P36-B4",
+      "positions": 12,
+      "author": "（英）卡洛·毛姆著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W1",
+        "W5",
+        "W6",
+        "W8"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P37-B1",
+      "positions": 12,
+      "author": "（美）卡洛·吐温著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [],
+      "shared": []
+    },
+    {
+      "task": "P37-B3",
+      "positions": 12,
+      "author": "（德）卡洛·黑塞著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [
+        "W6"
+      ],
+      "shared": []
+    },
+    {
+      "task": "P37-B4",
+      "positions": 9,
+      "author": "（英）卡洛·毛姆著",
+      "P37": [],
+      "P38": [],
+      "keepOthers": [],
+      "real": [],
+      "shared": []
+    }
+  ]
+}

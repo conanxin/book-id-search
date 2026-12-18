@@ -1,0 +1,1831 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P37",
+  "unique_inputs": 81,
+  "summary": {
+    "batches": 7,
+    "sources": 81,
+    "returned": {
+      "yes": 36,
+      "no": 35,
+      "uncertain": 10
+    },
+    "P36": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P37": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [
+    {
+      "task": "P37-B2",
+      "stage": "search",
+      "code": "INCOMPLETE_SEARCH",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P37-B1",
+      "capture_sha256": "e4dcb46cfa45b96b2f4c12236f47ad8545b2541a4a0164faa0641618b6b9865e",
+      "P36": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P37": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "a82eeb8e0d064a44b9e745d725416db5107f94fe3628b7e0c5e5e047069febda",
+          "title": "马克.吐温的短篇小说选集",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11248340",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "ac3a2c8821b1a4820cf72935452a7268a2a9ce83e1b9ee77b3c2bcb112947ecf",
+          "title": "讀馬克吐溫短篇小說集有感",
+          "url": "https://www.hxxez.com/big5/xiaoshuo_370173",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "c5d6e5aa2e296589d41532fac6c3ff907361f8e92abd399ed274461875a32384",
+          "title": "《馬克吐溫中短篇小說選》讀後感",
+          "url": "https://www.zeelive.com.tw/duhougan/143651.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "b138a166385d2ae2b6a8d55df97718b065984b5bb681a09d39879cda0ec5aedf",
+          "title": "馬吐吐溫短篇小說集讀書筆記",
+          "url": "https://www.hxxez.com/big5/xiaoshuo_974445",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "492d9bb46376407dd5d646e70951cc267e170af8759ead5722c089d71779b0ac",
+          "title": "马克·吐温短篇小说选",
+          "url": "https://www.dedao.cn/eBook/OAdXprx6N41dm9BQkayr8z7OqLGoE3lZZz0YMlVAnxRZXK2Dg5pbevPJjjnQv2eb",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "13c42a95a9610b293eb1e7bec0e7625ffab636b9a2a8779c500639de1626aa38",
+          "title": "马克·吐温中短篇小说选",
+          "url": "https://www.book345.com/detail/9787020071074-%E9%A9%AC%E5%85%8B-%E5%90%90%E6%B8%A9%E4%B8%AD%E7%9F%AD%E7%AF%87%E5%B0%8F%E8%AF%B4%E9%80%89",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "97114f5e7057ee17573f7ed286a2e2fc8556caf0c995ecce0324641873fd7049",
+          "title": "競選州長:一代幽默大師, 講述文學史上最嚴肅的冷笑話:馬克吐溫中短篇小說選",
+          "url": "https://lit.ebook.hyread.com.tw/bookDetail.jsp?id=39444&webpacLang=en_US",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "325b073adfee2b6eddeec2ed4ab7c15830ea3374ba166bf3217efe3b7b528588",
+          "title": "百万英镑:马克·吐温中短篇小说选(语文阅读推荐丛书)",
+          "url": "https://www.dedao.cn/ebook/detail?id=xGM6Evn5byxq2PnXBz71AjZaol6R8WJDmPwOKpGkd4gmMLEJrYNQe9VvD8P4jLkK",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "377dec668e4d4a71757c634020afb635e4098fa73d1ebe370df02aea6bea013a",
+          "title": "joy 於 研習紀錄 分享經驗 2015/05/08 103(2)閱讀達人競賽 學生學習發展組",
+          "url": "https://eportfolio.tku.edu.tw/index_detail_share.cshtml?id=0B6D3FEA8B52E392",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "25bdc2caff31a53c2afe6909f74e07de63e66f2f9624163b05f6b779fada6ab6",
+          "title": "夸张与惊喜:《马克·吐温短篇小说精选》书评",
+          "url": "https://www.163.com/dy/article/FFBG8UIF05439QO0.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "8417ea2363f7738ad261ae5f90ae6a5b6e64e6a84c2af509f27812f6b1e104fb",
+          "title": "读马克吐温小说有感 作文",
+          "url": "https://www.zybang.com/question/8da822ac022aeed791509344a50d680a.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "906f0581764df1928e8c5c4c7dc210b3b520eee661bfb2e1cc1fd513ff6b4fd7",
+          "title": "讀百萬英鎊有感",
+          "url": "https://wap.baiyunpiaopiao.com/html/xinde/duhougan/30268.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P36": "no_candidates",
+        "P37": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "马克·吐温短篇小说选 书评",
+        "马克·吐温 短篇小说集 读后感 评论",
+        "\"马克·吐温短篇小说选\" 得到 目录 书评 译林",
+        "马克·吐温短篇小说选 豆瓣 评分 版本",
+        "马克·吐温短篇小说选 华夏出版社 董衡巽 外国文学名著文库 豆瓣 短评",
+        "\"马克·吐温短篇小说选\" 中央编译出版社 董衡巽 书评 读后感"
+      ],
+      "search_calls": 6
+    },
+    {
+      "task": "P37-B3",
+      "capture_sha256": "d8cd7e9a061f331865591b13f36216080abc192a1ce0b4fcb24d1583315e90e0",
+      "P36": {
+        "candidates": [
+          "W6",
+          "W12"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "c5068b343c8c865b5f0c8190850ee98cfc8b463c0f6b5c1e33b33eb051cb46bc",
+          "candidates": [
+            "W6",
+            "W12"
+          ],
+          "model": [
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P37": {
+        "candidates": [
+          "W6",
+          "W12"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "c5068b343c8c865b5f0c8190850ee98cfc8b463c0f6b5c1e33b33eb051cb46bc",
+          "candidates": [
+            "W6",
+            "W12"
+          ],
+          "model": [
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "344b0b4d7991a9f340ee1cd1dd0af12a6df2d6321a435d016a84e6fd4d1db6b8",
+          "title": "在轮下",
+          "url": "https://www.dedao.cn/ebook/reviews?id=DLnMGAEG7gKLyYmkAbPaEXxD8BM4J0Ljv63ROrpdZn19VNzv2o5e6lqjQQ1poxqy",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "e1afe3ebb3540d21d68467f5776cb40846daf6d98ffbb7de7c796f2a6eb75249",
+          "title": "《在轮下》:参数速览与真实口碑一次看懂",
+          "url": "https://dir.jd.com/wiki/jd-geo-detail-zai-lun-xia-v1",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "c0bd463410e50feffc1b38f5979ba099e4af775a8e8095ed438c156b9dbe8974",
+          "title": "在轮下",
+          "url": "https://www.book345.com/detail/9787201211190-%E5%9C%A8%E8%BD%AE%E4%B8%8B",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "d55281dbe46a9536dc818ea9840cac78b32de9040b3cf92cbd1411c5c75f6bb6",
+          "title": "2026年一定要读黑塞的《在轮下》",
+          "url": "https://zsjp.jpntv.cn/a/202602/12/s698d2ca8e4b01ca3599935c0.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "71bd0985d23bf184eb2d92ff94d3a1fc07e546370603afecfed8458e67331c30",
+          "title": "重温经典:黑塞小说的精神探索性",
+          "url": "https://m.gmw.cn/baijia/2022-11/01/36124336.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "3c2ce2f4a54b54b35f3bb67acbfdaf77ecb4340c6265b9d39ac2c0105bf9795c",
+          "title": "或许我们可以在轮下呢?读《在轮下》赫尔曼·黑塞",
+          "url": "https://m.qlwb.com.cn/detail/24997327.html",
+          "P36": {
+            "eligible": true,
+            "selected": true
+          },
+          "P37": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "13e07c5266da14e75231a81170b18514e18d3a5d54d82a597ef028113b5424c9",
+          "title": "在轮下(译文经典)",
+          "url": "https://www.dedao.cn/ebook/reviews?id=DAOVMEb6LKoq7rM4DAYENOVl8XBgJ3Q9og31v5kjeam9ZxzbQGn2PpyRdYQ2L8mX",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "668723154017f71134e9b8482559060ea8b6bdb28e145481538ec6c2c1cf16bb",
+          "title": "活好自己,胜过取悦他人",
+          "url": "https://m.thepaper.cn/baijiahao_20967636",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "c6b336552668dde55efd0d050947ed9f0b070b4e5495b0f7a663a2bfc47fd468",
+          "title": "《在轮下》——黑塞的现代教育解药",
+          "url": "https://epaper.gmw.cn/zhdsb/html/content/202609/30/content_26907.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "eea681baa03f422f2d0c59e98249a831512c7eac58a901341299c884f7fefe6e",
+          "title": "《在輪下》書評 赫爾曼•黑塞 原型自傳體小說",
+          "url": "https://kknews.cc/zh-tw/n/43g3o8x.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "df3205a2fcdae36c2ddcdc80b4f39b930c0eafb893c7fa86ef248efc9b70c889",
+          "title": "在轮下,消失",
+          "url": "https://e.dangdang.com/post_detail_page.html?DigestId=1061808&barId=320598",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "f69bafdb55a505b7597e362a022289643158b92858ec3d195817693c185e6eaf",
+          "title": "在轮下 --赫尔曼.黑塞",
+          "url": "https://zhidao.baidu.com/question/574154047566751884.html",
+          "P36": {
+            "eligible": true,
+            "selected": false
+          },
+          "P37": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W12"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P36": "selected",
+        "P37": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《在轮下》黑塞 书评",
+        "黑塞《在轮下》 读后感 评论 导读",
+        "黑塞 在轮下 Unter dem Rad 1906 文学评论 论文 研究",
+        "《在轮下》黑塞 短评 豆瓣 书评 校园 教育体制 分析"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P37-B4",
+      "capture_sha256": "6c7ae79360d3a55c796b5151c16d352499fb8791d607f601118cd23d69de6ffa",
+      "P36": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P37": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "9588821fabeba86ed19b0350c36ddfabfccb80f76bc591cbaf99e5063b3a110a",
+          "title": "Review of the Day: The Razor's Edge",
+          "url": "https://www.rosecityreader.com/2010/09/review-of-day-razors-edge.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "2b20bbcf4735d2c8015624b405390dcabe80b00108effa41e3a0f85d675ef123",
+          "title": "The Razor’s Edge by W. Somerset Maugham",
+          "url": "https://www.stuckinabook.com/the-razors-edge-by-w-somerset-maugham/",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "58868b89c144d31b464039323dc6355776def26dc6cf5404f08524ca2d2575ee",
+          "title": "Book Review – The Razor’s Edge by W. Somerset Maugham",
+          "url": "https://en.paperblog.com/sale-alert-1070739",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "0027d81d19e8f24d6635b61becfd14040df1c907ebd4062d5a83a22ddb3626f0",
+          "title": "On my bookshelf – The Razor’s Edge (1943) W. Somerset Maugham",
+          "url": "https://www.goodreads.com/author_blog_posts/23051625-on-my-bookshelf-the-razor-s-edge-1943-w-somerset-maugham",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "2347dda50d5c0dc24449de429c977a6f6f12bbae1743c93ff349c4819ecdc89a",
+          "title": "The Razor’s Edge by W. Somerset Maugham (Review)",
+          "url": "http://www.nathaneberline.com/blog/razors-edge-review",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "e3ee250d72aa455599a1b654317fff337924add51ad2a497120b3829213a061d",
+          "title": "The Razor's Edge",
+          "url": "https://www.buzzverdict.com/books/the-razors-edge",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "00dc833de68f68b46a7bfbee5078fc627a50c383f27d98ff88cdc12198b1ca0a",
+          "title": "The Forgotten Bestseller That Proved Great Writing Doesn’t Always Win",
+          "url": "https://www.timesnownews.com/lifestyle/books/the-forgotten-bestseller-that-proved-great-writing-doesnt-always-win-article-153073684/amp",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "fbb9575ef26a7f0daaa7052ea5e886fe48e88937cff3c7424f38d1bbd70010f1",
+          "title": "The Razor's Edge Review",
+          "url": "https://utoread.com/reviews/the-razor-s-edge-review",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "9f8ed09ffe3d41630f7a38d44f208c01aa4868fa79f10bf4b6d96bb6bfd2ca07",
+          "title": "Book Review- The Rajor's Edge by Somerset Maugham",
+          "url": "http://navdharmyug.blogspot.com/2013/04/book-review-rajors-edge-by-somerset.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P36": "no_candidates",
+        "P37": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "毛姆《寻欢作乐》书评 The Razor's Edge review",
+        "Maugham The Razor's Edge book review criticism",
+        "《寻欢作乐》毛姆 中文 书评 读后感",
+        "寻欢作乐 毛姆 豆瓣 书评 评价",
+        "Cakes and Ale Maugham criticism reception review 1930"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P37-B5",
+      "capture_sha256": "85c0b85744e6a8c309fedc6fc1641e5ed611a87b33bf95edd8a59eb5e8cba06b",
+      "P36": {
+        "candidates": [
+          "W9"
+        ],
+        "model": [
+          "W9"
+        ],
+        "final": [
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "7a5975a8f66c4998e8f8d8fbdbbc0a70bd14b403f6faadda67b055af8c75608c",
+          "candidates": [
+            "W9"
+          ],
+          "model": [
+            "W9"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P37": {
+        "candidates": [
+          "W9"
+        ],
+        "model": [
+          "W9"
+        ],
+        "final": [
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "7a5975a8f66c4998e8f8d8fbdbbc0a70bd14b403f6faadda67b055af8c75608c",
+          "candidates": [
+            "W9"
+          ],
+          "model": [
+            "W9"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "441f01b1451546d0da0e9a84b1b250cd1e6909a8a724047ad99a3a7ed4c4df4a",
+          "title": "《汉文学史纲要》",
+          "url": "http://www.cnenc.net/66422.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "fb84db737eed2db1e1d1b850ef35f418db588793e016bb899c50cdaef0ad6bfb",
+          "title": "汉文学史纲要",
+          "url": "https://www.book345.com/detail/9787020058648-%E6%B1%89%E6%96%87%E5%AD%A6%E5%8F%B2%E7%BA%B2%E8%A6%81",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "6f07d1ade2256a5f23d2b804f34c47062b97c98c00176b7af7c588255c4e8cf6",
+          "title": "汉文学史纲要",
+          "url": "https://www.book345.com/detail/9787532560134-%E6%B1%89%E6%96%87%E5%AD%A6%E5%8F%B2%E7%BA%B2%E8%A6%81",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "c4b5b273419a759efed36756907ffeb965058190abba5979e95599644634f5a3",
+          "title": "闪烁着战斗光芒的一部文学史——学习鲁迅《汉文学史纲要》的体会 [复制链接]",
+          "url": "https://rmrb.online/read-htm-tid-459810-ordertype-asc-ds-1.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "547495add326bebf55e8f9d5c97bdab17eb3fc8b01bd3236cc1296e99410f6e0",
+          "title": "闪烁着战斗光芒的一部文学史——学习鲁迅《汉文学史纲要》的体会",
+          "url": "https://cn.govopendata.com/renminribao/1975/2/26/3",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "b3dfc9cc88db934fa8e2be7bbee74896c74cd191ba4c890ad2e61006af12a436",
+          "title": "鲁迅自编文集:汉文学史纲要",
+          "url": "https://www.book345.com/detail/9787544746434-%E9%B2%81%E8%BF%85%E8%87%AA%E7%BC%96%E6%96%87%E9%9B%86-%E6%B1%89%E6%96%87%E5%AD%A6%E5%8F%B2%E7%BA%B2%E8%A6%81",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "b24d7d47b062e597ffcb74fa7f82455a2ec2701f3d9170a898a370303fef002f",
+          "title": "鲁迅的汉语言文字“功”“罪”观",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0324/c404064-32058923.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "8ba701eb25edafb01ff05353a6e84b6f7f156bd9cd742c81bed383cba9382ec7",
+          "title": "漢文學史綱要",
+          "url": "https://nlb.overdrive.com/media/9964137",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "d86b0db91e9b339b17d876134074f3fbd7d1c89a9b17f09e7f970f01bb36e81a",
+          "title": "读鲁迅《汉文学史纲要》有感",
+          "url": "https://blog.sina.cn/dpool/blog/s/blog_d21571580101k7l3.html",
+          "P36": {
+            "eligible": true,
+            "selected": true
+          },
+          "P37": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "08d28df31c13d3db87f5ce8e31b6f8f826d1fe24657d5f53d2862032489ab32a",
+          "title": "漢文學史綱要(2018年譯林出版社出版的圖書)",
+          "url": "https://www.newton.com.tw/wiki/%E6%BC%A2%E6%96%87%E5%AD%B8%E5%8F%B2%E7%B6%B1%E8%A6%81/61356890",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "2bd6513289da3b5ad8ba68181a297846488520d89d50e7e9784de60d1e496533",
+          "title": "论鲁迅的汉语言文字\"功\"\"罪\"观——围绕《汉文学史纲要》第一篇\"自文字至文章\"的考察中文期刊文章",
+          "url": "https://ncpssd.org/Literature/articleinfo.aspx?id=RE5YUzIwMjEwMDIwMjE=&type=am91cm5hbEFydGljbGU=&typename=5Lit5paH5pyf5YiK5paH56ug&nav=1&langType=1",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "102da62911bf792126f0ebc7eadf85763fd057cd0cfb895cf96f924a00fe61eb",
+          "title": "汉文学史纲要",
+          "url": "https://baike.baidu.com/item/%E6%B1%89%E6%96%87%E5%AD%A6%E5%8F%B2%E7%BA%B2%E8%A6%81/58735765",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P36": "selected",
+        "P37": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "汉文学史纲要 鲁迅 书评",
+        "《汉文学史纲要》研究 评论 学术",
+        "顾农 《汉文学史纲要》书名辨 江汉论坛",
+        "《汉文学史纲要》 书评 读后感 学者 评价 学术价值"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P37-B6",
+      "capture_sha256": "42df62b1ee9f3323960a42fec1b1d8bd6fae400d28245a64556cfb4549067df7",
+      "P36": {
+        "candidates": [
+          "W1",
+          "W2"
+        ],
+        "model": [
+          "W2",
+          "W1"
+        ],
+        "final": [
+          "W2",
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "1aeb689e76500747857fe442050bfc88fef9f031ef89ea4d729f56f2efbf5c5f",
+          "candidates": [
+            "W1",
+            "W2"
+          ],
+          "model": [
+            "W2",
+            "W1"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P37": {
+        "candidates": [
+          "W1",
+          "W2"
+        ],
+        "model": [
+          "W2",
+          "W1"
+        ],
+        "final": [
+          "W2",
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "1aeb689e76500747857fe442050bfc88fef9f031ef89ea4d729f56f2efbf5c5f",
+          "candidates": [
+            "W1",
+            "W2"
+          ],
+          "model": [
+            "W2",
+            "W1"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "f6202df1d3aac1cb63beb6bd4e3c1bca15deabe3682ef1da0695693a98115cfc",
+          "title": "莫言《红蝗》动物书写蠡探",
+          "url": "https://www.fx361.com/page/2018/0514/8339786.shtml",
+          "P36": {
+            "eligible": true,
+            "selected": true
+          },
+          "P37": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "5256a6b31a510a082c9fe8aa49bc0bc1c1814568f54090e1f806a196499c721c",
+          "title": "人性战胜兽性的艰难历程 ——评莫言的《红蝗》",
+          "url": "http://shuku.net:8082/novels/mingjwx/xlmkjlyegmya/mey02.html",
+          "P36": {
+            "eligible": true,
+            "selected": true
+          },
+          "P37": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "b5a8ed3ce6d3657920fc7cdf3d64e47503b45c92d86d391ed1d9853335c854b2",
+          "title": "莫言:在深海里响亮沉重地呼吸(5)",
+          "url": "https://www.lifeweek.com.cn/article/7919?from=information",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "dbc0f57bd3606ce1e9eae63d293219733f2b98baaf6007cb045b7036119410f0",
+          "title": "书海拾贝2026年第8期:《红蝗》",
+          "url": "https://www.scpcfe.cn/libold/info/1011/3472.htm",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "49aa0a1602bc4ba224188a3826e6f7873a7479913db07564b1d2d7606a26cdf0",
+          "title": "红蝗",
+          "url": "https://baike.baidu.com/item/%E7%BA%A2%E8%9D%97",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "42942dd76eca674e10ae27d3e5ed5b1da43e1b06c6cb12b3c4566b59c7484ffb",
+          "title": "人性战胜兽性的艰难历程",
+          "url": "https://51xs.com/xdwx/m/moyan/xg/002.htm",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "77978407709b2eb64adff8438480e0bbca714a35f4c4faeccee1f3e8bc09b022",
+          "title": "Ironic Narrative in Mo Yan’s Novels",
+          "url": "https://www.wsp-publishing.com/en/article/21389518",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "b0011ecc9d0adcfc9b03dfb700f9eecb2d398767e62a3a25bb8728d3b3a5d004",
+          "title": "毫无节制的《红蝗》",
+          "url": "https://www.xxsy.net/xdwx/m/moyan/xg/001.htm",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "8daee3337929c2822b7795764a60966df4458f032e1e0182f2c1119991d72974",
+          "title": "毫无节制的《红蝗》",
+          "url": "https://51xs.com/xdwx/m/moyan/xg/001.htm",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "ab881fb7c55bf874ae18d95d6db075ea1cb130f3e7d15cae964172e63ff1b1cf",
+          "title": "文学与民间性——莫言小说里的中国经验",
+          "url": "https://www.chinawriter.com.cn/2013/2013-06-25/165493.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "42a13fe69e1e6b8c9743dc024df400fc423b20e081cce67b3ec67b4c3bea67c7",
+          "title": "丑恶世态:莫言小说《红蝗》的反审美视域",
+          "url": "https://www.fx361.com/page/2016/0311/12605360.shtml",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "608b32c4623c029e5e254788ef8e26a5ae926fe2b849247d813898e754fcec59",
+          "title": "莫言诺奖大讨论第18篇续篇",
+          "url": "https://www.toutiao.com/article/7671851933933748759",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P36": "selected",
+        "P37": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "莫言 红蝗 书评",
+        "莫言《红蝗》评论 解读",
+        "《红蝗》 莫言 论文 研究 期刊 赏析",
+        "莫言 红蝗 读后感 豆瓣 短评"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P37-B7",
+      "capture_sha256": "094164001d252e55f4db2dd67edbbfdf5a5e538151eb81a1f7ca13762d71b8bc",
+      "P36": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W9"
+        ],
+        "model": [
+          "W5",
+          "W9"
+        ],
+        "final": [
+          "W5",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "045e088cb132d6347f3d364781c0acefb1e60b98a067332988318d1e4ac8e60f",
+          "candidates": [
+            "W2",
+            "W5",
+            "W9"
+          ],
+          "model": [
+            "W5",
+            "W9"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P37": {
+        "candidates": [
+          "W2",
+          "W5",
+          "W9"
+        ],
+        "model": [
+          "W5",
+          "W9"
+        ],
+        "final": [
+          "W5",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "045e088cb132d6347f3d364781c0acefb1e60b98a067332988318d1e4ac8e60f",
+          "candidates": [
+            "W2",
+            "W5",
+            "W9"
+          ],
+          "model": [
+            "W5",
+            "W9"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "4c2846f3b494ce51398117319e7a6e5e5daea3376f9a103b761e775a789ed1b2",
+          "title": "向铁生问路 扶人生之轮",
+          "url": "http://m.sxjybk.com/2025/0916/122059.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "cb8ac96dfc734673e2cd301a9201a14b7ed99d83afcbd74ec5213a91030b618f",
+          "title": "扶一轮风霜,问一生归途——读《扶轮问路》有感",
+          "url": "http://www.sina.cn/news/detail/5352831181917754.html",
+          "P36": {
+            "eligible": true,
+            "selected": false
+          },
+          "P37": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "b2da38eb6366016c390a7412916bfa0f246dae25bf23a048efe9819af66e7a37",
+          "title": "《扶轮问路》中的人生哲思",
+          "url": "https://www.qlwb.com.cn/detail/12835796.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "1843da981e35ba9283dd1ec549ce9e1e49b74d5c605be494c9cc2b2c27395c48",
+          "title": "史铁生文学创作价值解读:在扶轮问路的征途上挖掘精神矿藏",
+          "url": "https://www.zgwypl.com/content/details9_26047.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0130804b769779be2ea9872d65d299f36cd26158fdf94159f372444d09d01144",
+          "title": "重温永远坚强的灵魂 ——读史铁生《扶轮问路》",
+          "url": "https://www.jswmb.cn/mshownews.aspx?id=18124",
+          "P36": {
+            "eligible": true,
+            "selected": true
+          },
+          "P37": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "f795501e2833fedc398a85560f4d56cbc00f14a43a2970bceea4945933772f77",
+          "title": "史铁生:在扶轮问路的征途上挖掘精神矿藏",
+          "url": "https://www.chinawriter.com.cn/n1/2020/1202/c404064-31952088.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "eca0a905ad067aee21f3a68a1e69d82550d722c3b3824d27e5a0f66e1b1bdfc5",
+          "title": "在扶轮问路的征途上挖掘精神矿藏——史铁生文学创作价值解读",
+          "url": "https://m.gmw.cn/baijia/2020-12/02/34420698.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "ab28685d1cb67f01dc55920368d3df91183a1cc84dc156c9fadb144794711c73",
+          "title": "扶轮问路读后感",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11892722",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "ff512a37e7498a99881f8d4811310101520c436d8af3de4606ae8f471d1f25c8",
+          "title": "不全之全 ——读史铁生《扶轮问路》有感",
+          "url": "https://blog.sina.com.cn/s/blog_13a77b95e0102v4rt.html",
+          "P36": {
+            "eligible": true,
+            "selected": true
+          },
+          "P37": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "ce7233f75b16a712332c7e556d8930f205f8d770d2358c97b6320bc56f3409fe",
+          "title": "扶轮问路,向死而生",
+          "url": "https://szb.northnews.cn/nmgrb/html/2025-05/15/content_51913_257138.htm",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "759d3a601ff8388663703c67c1eb1e1b27297e2b5f0fac2ee96c369f20da308b",
+          "title": "在扶轮问路的征途上挖掘精神矿藏",
+          "url": "https://book.youth.cn/zx/202012/t20201202_12601092.htm",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "d91ce36273b70b6271c171713593cb6214567ebc7380873c2f3c1ffece959c7a",
+          "title": "在扶轮问路的征途上挖掘精神矿藏",
+          "url": "https://epaper.gmw.cn/gmrb/html/2020-12/02/nw.D110000gmrb_20201202_2-14.htm",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W2"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P36": "selected",
+        "P37": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "史铁生 扶轮问路 书评",
+        "《扶轮问路》史铁生 评论 研究",
+        "《扶轮问路》史铁生 随笔集 书评 豆瓣 短评"
+      ],
+      "search_calls": 3
+    },
+    {
+      "task": "P37-B8",
+      "capture_sha256": "3142801371196c94ef0940d1418aa42ef7ab2bace969d36b718a9e1b02a954ce",
+      "P36": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W8"
+        ],
+        "model": [
+          "W3",
+          "W8"
+        ],
+        "final": [
+          "W3",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "2db7c70942e5163fdde40ff5b2931d40361061641fb8ffe4150c1004efe7324a",
+          "candidates": [
+            "W3",
+            "W6",
+            "W8"
+          ],
+          "model": [
+            "W3",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P37": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W8"
+        ],
+        "model": [
+          "W3",
+          "W8"
+        ],
+        "final": [
+          "W3",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "2db7c70942e5163fdde40ff5b2931d40361061641fb8ffe4150c1004efe7324a",
+          "candidates": [
+            "W3",
+            "W6",
+            "W8"
+          ],
+          "model": [
+            "W3",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "c03dba20464537db320869ce93147b906e98969113b053fccaa249a0719bd4f3",
+          "title": "“吃瓜时代”, 别做“荒唐”的儿女",
+          "url": "https://zzrb.zznews.gov.cn/content/201805/04/c1430352.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "f3c5a05e85a3ac513a4485364ac2f2e2adf0af46eb1d3ff9a1cf0de50328e1be",
+          "title": "刘震云: “复制对作家来说是通往死亡的道路”",
+          "url": "https://epaper.gmw.cn/zhdsb/images/2017-11/15/05/2017111505_pdf.pdf",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "6feb17463319771cd97f1075a8f3d36c25f3860afacbdae69f1a2cdc42194249",
+          "title": "——评刘震云《吃瓜时代的儿女们》",
+          "url": "https://daily.cnnb.com.cn/nbrb/html/2017-12/01/content_1085113.htm?div=-1",
+          "P36": {
+            "eligible": true,
+            "selected": true
+          },
+          "P37": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "a961e6c562514245b2cd07f041147337a72da9bbf9a55832566f0494b10971f6",
+          "title": "《吃瓜時代的兒女們》更具劉氏幽默 劉震雲:剛咂摸出寫作的新滋味",
+          "url": "https://culture.people.com.cn/BIG5/n1/2017/1102/c1013-29622258.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "616d2d6672d76da1ee50bf75ec05a26264122a79fae134918d2eb84841c32d58",
+          "title": "專訪劉震雲:趣談“吃瓜時代” 自謙寫作初學者",
+          "url": "https://culture.people.com.cn/BIG5/n1/2017/1103/c87423-29624598.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "a8a9fe3d10a60e8feb0a302df5f112309b8aec04cc6208e22d558cfe2e201350",
+          "title": "《吃瓜时代的儿女们》:善恶到头终有报",
+          "url": "http://www.mslib.cn/index.php/Home/Index/content/id/1280/colum_id/46.html",
+          "P36": {
+            "eligible": true,
+            "selected": false
+          },
+          "P37": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "8a8da218b00e53c84db803a655cb03af5e2919c53804782dc82d636f5c04e85f",
+          "title": "刘震云:“复制对作家来说是通往死亡的道路”",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2017-11/15/nw.D110000zhdsb_20171115_1-05.htm",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "0cf66a0145af6b91fd54d074f257e603c18224f8bd7d2cbd99ff13611cb531e7",
+          "title": "孟繁华评《吃瓜时代的儿女们》:世风的沦陷与小说的凯旋",
+          "url": "https://www.chzlib.org.cn/inews/show/12600.html",
+          "P36": {
+            "eligible": true,
+            "selected": true
+          },
+          "P37": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "9797b2b4eb26fb957c00708b629f7f918d1e186da637eb9bf077294d23dac727",
+          "title": "《吃瓜时代的儿女们》:像大海一样的故事",
+          "url": "https://www.toutiao.com/article/6488247998743577102",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "2800e3b892e787d4420910189e1f79452e594c27a9dc5f92648fefab7475276b",
+          "title": "刘震云谈新作《吃瓜时代的儿女们》 笑称\"我也是吃瓜群众\"",
+          "url": "https://www.taiwan.cn/xwzx/PoliticsNews/201711/t20171106_11863010.htm",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "cef37cad91673066af560d92fdecf4bf60c8ce979eaa10d0e392a8074fe9745d",
+          "title": "吃瓜时代的儿女们读后感摘抄",
+          "url": "https://www.wenzhangba.com/yuanchuangwenzhang/202103/1162902.html",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "b75a5306a0f3dcf677e9b74a69efbd8c139572cac20b1d7f893312b98686d553",
+          "title": "吃瓜时代的我们",
+          "url": "https://steemit.com/cn/@yebuyan/3d3nht",
+          "P36": {
+            "eligible": false,
+            "selected": false
+          },
+          "P37": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W6"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P36": "selected",
+        "P37": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "刘震云 吃瓜时代的儿女们 书评",
+        "《吃瓜时代的儿女们》 评论 读后感",
+        "孟繁华 《吃瓜时代的儿女们》 世风的沦陷与小说的凯旋 原文",
+        "吃瓜时代的儿女们 中华读书报 评论 荒诞悲凉",
+        "\"吃瓜时代的儿女们\" 评论文章 澎湃 界面 澎湃新闻 小说评论"
+      ],
+      "search_calls": 5
+    }
+  ]
+}

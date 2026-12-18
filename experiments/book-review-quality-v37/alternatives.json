@@ -1,0 +1,434 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P38",
+  "requested": 2,
+  "rows": [
+    {
+      "task": "P37-B1",
+      "selected": [],
+      "broken": [],
+      "pool": [],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P37-B3",
+      "selected": [
+        "W6"
+      ],
+      "broken": [
+        "W6"
+      ],
+      "pool": [
+        "W6",
+        "W12"
+      ],
+      "manual": [],
+      "choices": [
+        "W12"
+      ],
+      "options": [
+        "W12"
+      ],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W6",
+          "url": "https://m.qlwb.com.cn/detail/24997327.html",
+          "label": "yes",
+          "state": "placeholder",
+          "reused": true,
+          "receipt_sha256": "afe22662381982cd586415886e22ac5de369115ab88b11640ac1d932aa5aadbd"
+        },
+        {
+          "id": "W12",
+          "url": "https://zhidao.baidu.com/question/574154047566751884.html",
+          "label": "uncertain",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "aa12131456bda763c3f5eb9d06f2e1f100c291a9d5d19068badd61a1dfee9f57"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P37-B4",
+      "selected": [],
+      "broken": [],
+      "pool": [],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P37-B5",
+      "selected": [
+        "W9"
+      ],
+      "broken": [],
+      "pool": [
+        "W9"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W9",
+          "url": "https://blog.sina.cn/dpool/blog/s/blog_d21571580101k7l3.html",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "a61d824c03ac246b722b282f6f9abbc15796493b049532ee901b9f71277084cd"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P37-B6",
+      "selected": [
+        "W2",
+        "W1"
+      ],
+      "broken": [
+        "W2",
+        "W1"
+      ],
+      "pool": [
+        "W1",
+        "W2"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [
+        {
+          "sourceId": "W2",
+          "copyId": "W6"
+        }
+      ],
+      "mirrors": [
+        {
+          "sourceId": "W2",
+          "copyId": "W6"
+        }
+      ],
+      "pages": [
+        {
+          "id": "W2",
+          "url": "http://shuku.net:8082/novels/mingjwx/xlmkjlyegmya/mey02.html",
+          "label": "yes",
+          "state": "NO_READABLE_SOURCE",
+          "reused": true,
+          "receipt_sha256": "1dc1fc595b257126dcbf4785bc990725c0cee761bd908fd1e6ee7e43f75c16e8"
+        },
+        {
+          "id": "W1",
+          "url": "https://www.fx361.com/page/2018/0514/8339786.shtml",
+          "label": "yes",
+          "state": "BOOK_SOURCE_TIMEOUT",
+          "reused": true,
+          "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc"
+        },
+        {
+          "id": "W6",
+          "url": "https://51xs.com/xdwx/m/moyan/xg/002.htm",
+          "label": "yes",
+          "state": "BOOK_SOURCE_TIMEOUT",
+          "reused": false,
+          "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P37-B7",
+      "selected": [
+        "W5",
+        "W9"
+      ],
+      "broken": [
+        "W9"
+      ],
+      "pool": [
+        "W2",
+        "W5",
+        "W9"
+      ],
+      "manual": [],
+      "choices": [
+        "W2"
+      ],
+      "options": [
+        "W2"
+      ],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W5",
+          "url": "https://www.jswmb.cn/mshownews.aspx?id=18124",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "98b5deb249d1a9de3479e609d88a82ee24b535ae6e30096a9e5d5c65163d6529"
+        },
+        {
+          "id": "W9",
+          "url": "https://blog.sina.com.cn/s/blog_13a77b95e0102v4rt.html",
+          "label": "yes",
+          "state": "absent",
+          "reused": true,
+          "receipt_sha256": "0c82517f7946aaeaf25dde619074dafb8e07cb5b6d8abf6599789c7d1bd73580"
+        },
+        {
+          "id": "W2",
+          "url": "http://www.sina.cn/news/detail/5352831181917754.html",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "9306407f4e616b08723da2b2a94374426c6540ac2049144e76698041104645b7"
+        }
+      ],
+      "pairs": [
+        {
+          "a": "W2",
+          "b": "W5",
+          "left": 735,
+          "right": 1053,
+          "common": 0
+        }
+      ]
+    },
+    {
+      "task": "P37-B8",
+      "selected": [
+        "W3",
+        "W8"
+      ],
+      "broken": [],
+      "pool": [
+        "W3",
+        "W6",
+        "W8"
+      ],
+      "manual": [],
+      "choices": [
+        "W6"
+      ],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W3",
+          "url": "https://daily.cnnb.com.cn/nbrb/html/2017-12/01/content_1085113.htm?div=-1",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "7261c8dce5687e6998621893608887393d8ed52b6ebde3862888ba80c0db6ddb"
+        },
+        {
+          "id": "W8",
+          "url": "https://www.chzlib.org.cn/inews/show/12600.html",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "8535ac67b2f804b303840e84089e584a2ab5c119e4a06137e81809b3fb30ae52"
+        }
+      ],
+      "pairs": [
+        {
+          "a": "W3",
+          "b": "W8",
+          "left": 1412,
+          "right": 3164,
+          "common": 0
+        }
+      ]
+    },
+    {
+      "task": "P38-B1",
+      "selected": [],
+      "broken": [],
+      "pool": [],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P38-B3",
+      "selected": [],
+      "broken": [],
+      "pool": [],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P38-B4",
+      "selected": [
+        "W10"
+      ],
+      "broken": [
+        "W10"
+      ],
+      "pool": [
+        "W10"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W10",
+          "url": "https://www.xgll.com.cn/cityMini/site/content/9045320261030115347.html",
+          "label": "yes",
+          "state": "BOOK_SOURCE_UNREADABLE",
+          "reused": true,
+          "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P38-B5",
+      "selected": [],
+      "broken": [],
+      "pool": [],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P38-B6",
+      "selected": [
+        "W4",
+        "W1"
+      ],
+      "broken": [
+        "W1"
+      ],
+      "pool": [
+        "W1",
+        "W3",
+        "W4"
+      ],
+      "manual": [],
+      "choices": [
+        "W3"
+      ],
+      "options": [
+        "W3"
+      ],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W4",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=d967b90342309e4e4a398268",
+          "label": "yes",
+          "state": "match",
+          "reused": true,
+          "receipt_sha256": "920b6ff1649a3654064bc2cbe207ff197abcbcdc823ab647393418749c88ccb7"
+        },
+        {
+          "id": "W1",
+          "url": "https://www.toutiao.com/article/7374372373702738441",
+          "label": "uncertain",
+          "state": "BOOK_SOURCE_UNREADABLE",
+          "reused": true,
+          "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce"
+        },
+        {
+          "id": "W3",
+          "url": "https://pweb.d.ireader.com/index.php?bid=12823509&ca=bookdetail.index",
+          "label": "uncertain",
+          "state": "match",
+          "reused": false,
+          "receipt_sha256": "b9176931274cd8da37243b97886c624b64f9773284c23341fac876b14198ac30"
+        }
+      ],
+      "pairs": []
+    },
+    {
+      "task": "P38-B7",
+      "selected": [],
+      "broken": [],
+      "pool": [
+        "W7"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [],
+      "pairs": []
+    },
+    {
+      "task": "P38-B8",
+      "selected": [
+        "W3",
+        "W12"
+      ],
+      "broken": [
+        "W3",
+        "W12"
+      ],
+      "pool": [
+        "W3",
+        "W12"
+      ],
+      "manual": [],
+      "choices": [],
+      "options": [],
+      "copies": [],
+      "mirrors": [],
+      "pages": [
+        {
+          "id": "W3",
+          "url": "https://d.wanfangdata.com.cn/Periodical/sd-sx202003263",
+          "label": "yes",
+          "state": "absent",
+          "reused": true,
+          "receipt_sha256": "fdb4690b936ee1d570cd1bdfe14099e09d5ec0a9cede58539617a2ce560d3cac"
+        },
+        {
+          "id": "W12",
+          "url": "https://www.fx361.com/page/2017/1231/26027604.shtml",
+          "label": "yes",
+          "state": "BOOK_SOURCE_TIMEOUT",
+          "reused": true,
+          "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc"
+        }
+      ],
+      "pairs": []
+    }
+  ]
+}
