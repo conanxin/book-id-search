@@ -86,7 +86,15 @@ export function linkedReading(title:string, credits:Credit[], heading:string, ex
   }
   const frame=h.toLowerCase().replace(/\s+[–—-]\s+by\s+/u," by ").replace(/\s*:\s*/gu,": ");
   const by=(original+" by "+writer).toLowerCase(), possessive=(writer+"'s "+original).toLowerCase();
-  if ([by,possessive].some(pair=>["book review: ","review: ","review of ","book review of ","analysis of ","literary analysis of ","a review of "]
+  // Accept the comma only between the full work and its complete byline.
+  // A named reading column also needs first-hand criticism in the prose.
+  const punctuated = (original+", by "+writer).toLowerCase();
+  const column = /^(?:[a-z]+(?: [a-z]+){0,2}'s )?(?:bookshelves|bookshelf|reading notes|book reviews): /u.exec(frame);
+  const columnReview = column && [by,punctuated].includes(frame.slice(column[0].length))
+    && /\b(?:i (?:think|love|found|wonder|read|reread|return|felt|admire)|in my view|for me)\b/iu.test(body)
+    && /\b(?:irony|characteri[sz]ation|narrat(?:or|ive|ion)|structure|metaphor|imagery|satire|symbolism|point of view)\b/iu.test(body)
+    && !/\b(?:reading list|synopsis|plot summary|publisher's description|study questions|book club pick|reading guide|interview)\b/iu.test(body);
+  if (columnReview || [by,punctuated,possessive].some(pair=>["book review: ","review: ","review of ","book review of ","analysis of ","literary analysis of ","a review of "]
     .some(prefix=>frame===prefix+pair) || [pair+" – independent book review",pair+" book review",pair+" – book review"].includes(frame))) {
     if (/\b(?:reviewed by|translated by|not (?:written )?by|adapted by|misattributed to|its author is|the author is)\s+[a-z]/iu.test(body)
       || /(?:本书作者|原作者|作者是|原著作者)/u.test(body)) return;

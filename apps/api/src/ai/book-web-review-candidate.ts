@@ -428,6 +428,44 @@ function researchEssay(heading: string, excerpt: string): boolean {
   return false;
 }
 
+// Some critics analyse a technique without calling the article a review.
+// The caller has already established the full title and the credited writer.
+// Require a complete claim tied to that work, independent of any references.
+function literaryStudy(heading: string, excerpt: string): boolean {
+  const h = heading.trim();
+  if (excerpt.length < 220 || /《[^》]+》|[。!?]|采访|演出|教学|试题|教案|读书会|荐书|范文|摘要|片段|摘录|目录|合集|书单|征文/u.test(h)
+      || /百科|教学目标|内容简介|书籍介绍|编辑推荐|精彩摘录|原文摘录|推荐语|思考题|参考答案|图书目录|考点|课件|论文题目|电影|电视剧|改编剧|舞台剧|编者按|新书发布/u.test(excerpt)) return false;
+  // A repeated search headline is not evidence in the article itself.
+  const text = excerpt.trimStart();
+  const prose = text.startsWith(h) ? text.slice(h.length).trimStart() : text;
+  const body = prose.split(/参考文献|参考书目|參考文獻|參考書目/u, 1)[0]
+    .replace(/[“「『"][^”」』"]{16,}[”」』"]/gu, "…");
+  // An unquoted main title needs an exact, quoted opening in the prose.
+  // Require both an account of form and the reader's own response, before
+  // another work is introduced.
+  if (/^:.{5,}/u.test(h)) {
+    const lead = body.replace(/^[^《。]{1,24}。\s*/u, "").split(/《[^》]/u, 1)[0].slice(0, 440);
+    return lead.startsWith("《》")
+      && /(?:打乱|突破|颠覆|重构)[^。!?]{0,18}(?:叙事结构|叙事顺序|叙述顺序)[^。!?]*。/u.test(lead)
+      && /(?:初读|细读|重读|再读)[^。!?]{0,16}我(?:认为|惊讶|感叹|意识到|感到)[^。!?]+。/u.test(lead);
+  }
+  const framed = /^(?:试论|论|浅论|析|浅析|试析|细读|解读|重读|重审|从)《》|《》(?:[里中]的|的.{0,16}(?:叙事|修辞|象征|隐喻|意象|视角|结构|美学)|赏析|探析|:.{5,})/u.test(h);
+  if (!framed) return false;
+  const focus = body.includes("《》") && !/《[^》]+》/u.test(body);
+  for (const match of body.matchAll(/[^。!?;]+。/gu)) {
+    const sentence = match[0];
+    if (sentence.length < 14 || sentence.length > 320 || /《[^》]+》|引文|原文|转引|引用|他认为|她认为|有人认为|据说|摘自|[“「『"][^”」』"]*《》/u.test(sentence)) continue;
+    if (!sentence.includes("《》") && !(focus && /作者(?:采取|采用|借助|运用|通过)/u.test(sentence))) continue;
+    if (/^《》:/u.test(h) && /《》[^。]{1,30}最具[^。]{0,12}象征性[^。]{0,8}作品/u.test(sentence)) {
+      const following = body.slice(match.index + sentence.length).split(/《[^》]/u, 1)[0];
+      if (/(?:情节|人物|结构|叙述)[^。]{0,100}。[^。]{0,40}(?:魅力|魅惑力|感染力|意义)在于[^。]{12,}。/u.test(following)) return true;
+    }
+    if (/叙事|叙述|意象|视角|修辞|象征|反讽|互文|隐喻|美学|结构|表现手法|文学传统|传统的.{0,12}文学/u.test(sentence)
+        && /借用|勾勒|揭示|意味着|凸显|观照|折射|阐释|映照|打破|消解|重构|突破|颠覆|转化为/u.test(sentence)) return true;
+  }
+  return false;
+}
+
 // A review can mention a bookstore, carry a byline from a broadcaster,
 // or discuss an encyclopedia. Require corroborating page structure.
 function listingOrProgram(heading: string, excerpt: string): boolean {
@@ -439,6 +477,10 @@ function listingOrProgram(heading: string, excerpt: string): boolean {
   const program = /出品|主播[:：]|有声(?:书|剧)|音频专辑/u.test(heading)
     && /喜马拉雅|蜻蜓\s*FM|懒人听书|荔枝播客/iu.test(front.slice(0, 180));
   if (program && !/评《|读《|读后感|书评|评析|评论/u.test(heading)) return true;
+  // A bare title followed by its encyclopedia masthead. A reviewer citing
+  // the encyclopedia later in an essay is not an entry.
+  if (/^(?:《》)?$/u.test(heading.trim()) && /^(?:《》\s*)?(?:百度|搜狗|互动|求真)百科[。:]/u.test(front.trimStart())
+      && /(?:^|[。\s])目录(?:\s|:)|推荐指数\s*:|(?:作者|内容)\s*:.*(?:推荐指数|出版时间)/u.test(excerpt)) return true;
   return /(?:百度|搜狗|互动)百科/u.test(front.slice(0, 160)) && /图书目录|作品目录|词条目录/u.test(excerpt);
 }
 
@@ -635,6 +677,11 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
     && (authorTextSeen || (title.titleForm === "full" && isbnText === "matched"));
   if (!(identityCue && genre.reviewTextSeen) && !cuts.title && !title.titleAmbiguous
       && !genre.nonReviewTextSeen && isbnText !== "mixed" && originalTitle === catalog.trim()) {
+    if (identityCue && authorTextSeen && title.titleForm === "full" && !cuts.excerpt && literaryStudy(heading, excerpt)) {
+      // Add this after the existing batch recovery, like a bilingual byline.
+      return { linkedReading: true, work: { ...title, authorTextSeen }, genre: { ...genre, reviewTextSeen: true },
+        edition: { isbnText }, eligible: true };
+    }
     const linked = linkedReading(originalTitle, credits, source.title, source.excerpt, !!cuts.excerpt);
     if (linked) return { linkedReading: true, work: { titleForm: linked, authorTextSeen: true, titleAmbiguous: false },
       genre: { ...genre, reviewTextSeen: true }, edition: { isbnText }, eligible: true };
