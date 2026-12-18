@@ -1,0 +1,519 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P40",
+  "scope": "Post-hoc consensus-positive only. Includes prior primary, contrast and option reads. Not a trial arm.",
+  "tasks": [
+    {
+      "task": "P40-B1",
+      "rows": [
+        {
+          "id": "W1",
+          "stage": "selected",
+          "state": "match"
+        },
+        {
+          "id": "W2",
+          "stage": "unselected",
+          "state": "match"
+        },
+        {
+          "id": "W3",
+          "stage": "selected",
+          "state": "match"
+        },
+        {
+          "id": "W4",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W6",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W7",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_UNAVAILABLE"
+        },
+        {
+          "id": "W9",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W10",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W11",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_TIMEOUT"
+        },
+        {
+          "id": "W12",
+          "stage": "excluded",
+          "state": "match"
+        }
+      ],
+      "matched": 8,
+      "pairs": [],
+      "review": [],
+      "groups": [
+        [
+          "W1"
+        ],
+        [
+          "W2"
+        ],
+        [
+          "W3"
+        ],
+        [
+          "W4"
+        ],
+        [
+          "W6"
+        ],
+        [
+          "W9"
+        ],
+        [
+          "W10"
+        ],
+        [
+          "W12"
+        ]
+      ]
+    },
+    {
+      "task": "P40-B2",
+      "rows": [
+        {
+          "id": "W2",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W3",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W4",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W5",
+          "stage": "selected",
+          "state": "BOOK_SOURCE_UNREADABLE"
+        },
+        {
+          "id": "W7",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_BLOCKED"
+        },
+        {
+          "id": "W10",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W11",
+          "stage": "excluded",
+          "state": "match"
+        }
+      ],
+      "matched": 5,
+      "pairs": [],
+      "review": [],
+      "groups": [
+        [
+          "W2"
+        ],
+        [
+          "W3"
+        ],
+        [
+          "W4"
+        ],
+        [
+          "W10"
+        ],
+        [
+          "W11"
+        ]
+      ]
+    },
+    {
+      "task": "P40-B3",
+      "rows": [
+        {
+          "id": "W1",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W4",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W5",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_TIMEOUT"
+        },
+        {
+          "id": "W7",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_TIMEOUT"
+        },
+        {
+          "id": "W9",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W11",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_TIMEOUT"
+        }
+      ],
+      "matched": 3,
+      "pairs": [
+        {
+          "a": "W1",
+          "b": "W4",
+          "common": 2117,
+          "smaller": 2194
+        }
+      ],
+      "review": [
+        {
+          "a": "W1",
+          "b": "W4",
+          "common": 2117,
+          "smaller": 2194,
+          "larger": 2281
+        }
+      ],
+      "groups": [
+        [
+          "W1",
+          "W4"
+        ],
+        [
+          "W9"
+        ]
+      ]
+    },
+    {
+      "task": "P40-B4",
+      "rows": [
+        {
+          "id": "W1",
+          "stage": "selected",
+          "state": "match"
+        },
+        {
+          "id": "W2",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W4",
+          "stage": "selected",
+          "state": "BOOK_SOURCE_TIMEOUT"
+        },
+        {
+          "id": "W5",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W7",
+          "stage": "excluded",
+          "state": "NO_READABLE_SOURCE"
+        },
+        {
+          "id": "W8",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W9",
+          "stage": "unselected",
+          "state": "match"
+        },
+        {
+          "id": "W10",
+          "stage": "selected",
+          "state": "match"
+        },
+        {
+          "id": "W11",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W12",
+          "stage": "excluded",
+          "state": "match"
+        }
+      ],
+      "matched": 8,
+      "pairs": [],
+      "review": [],
+      "groups": [
+        [
+          "W1"
+        ],
+        [
+          "W2"
+        ],
+        [
+          "W5"
+        ],
+        [
+          "W8"
+        ],
+        [
+          "W9"
+        ],
+        [
+          "W10"
+        ],
+        [
+          "W11"
+        ],
+        [
+          "W12"
+        ]
+      ]
+    },
+    {
+      "task": "P40-B5",
+      "rows": [
+        {
+          "id": "W3",
+          "stage": "excluded",
+          "state": "absent"
+        },
+        {
+          "id": "W4",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W10",
+          "stage": "selected",
+          "state": "BOOK_SOURCE_TIMEOUT"
+        }
+      ],
+      "matched": 1,
+      "pairs": [],
+      "review": [],
+      "groups": [
+        [
+          "W4"
+        ]
+      ]
+    },
+    {
+      "task": "P40-B6",
+      "rows": [
+        {
+          "id": "W2",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W3",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W5",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_UNREADABLE"
+        },
+        {
+          "id": "W7",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W8",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_TIMEOUT"
+        },
+        {
+          "id": "W9",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W10",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_UNREADABLE"
+        },
+        {
+          "id": "W11",
+          "stage": "selected",
+          "state": "BOOK_SOURCE_BLOCKED"
+        },
+        {
+          "id": "W12",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_UNREADABLE"
+        }
+      ],
+      "matched": 4,
+      "pairs": [],
+      "review": [],
+      "groups": [
+        [
+          "W2"
+        ],
+        [
+          "W3"
+        ],
+        [
+          "W7"
+        ],
+        [
+          "W9"
+        ]
+      ]
+    },
+    {
+      "task": "P40-B7",
+      "rows": [
+        {
+          "id": "W1",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_UNREADABLE"
+        },
+        {
+          "id": "W4",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W7",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W8",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_UNAVAILABLE"
+        },
+        {
+          "id": "W9",
+          "stage": "excluded",
+          "state": "match"
+        }
+      ],
+      "matched": 3,
+      "pairs": [],
+      "review": [],
+      "groups": [
+        [
+          "W4"
+        ],
+        [
+          "W7"
+        ],
+        [
+          "W9"
+        ]
+      ]
+    },
+    {
+      "task": "P40-B8",
+      "rows": [
+        {
+          "id": "W2",
+          "stage": "selected",
+          "state": "match"
+        },
+        {
+          "id": "W3",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W6",
+          "stage": "unselected",
+          "state": "match"
+        },
+        {
+          "id": "W7",
+          "stage": "excluded",
+          "state": "match"
+        },
+        {
+          "id": "W9",
+          "stage": "selected",
+          "state": "match"
+        },
+        {
+          "id": "W10",
+          "stage": "selected",
+          "state": "match"
+        },
+        {
+          "id": "W11",
+          "stage": "excluded",
+          "state": "BOOK_SOURCE_TIMEOUT"
+        },
+        {
+          "id": "W12",
+          "stage": "excluded",
+          "state": "match"
+        }
+      ],
+      "matched": 7,
+      "pairs": [
+        {
+          "a": "W2",
+          "b": "W6",
+          "common": 3094,
+          "smaller": 3155
+        }
+      ],
+      "review": [
+        {
+          "a": "W2",
+          "b": "W6",
+          "common": 3094,
+          "smaller": 3155,
+          "larger": 3155
+        }
+      ],
+      "groups": [
+        [
+          "W2",
+          "W6"
+        ],
+        [
+          "W3"
+        ],
+        [
+          "W7"
+        ],
+        [
+          "W9"
+        ],
+        [
+          "W10"
+        ],
+        [
+          "W12"
+        ]
+      ]
+    }
+  ]
+}

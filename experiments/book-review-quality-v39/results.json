@@ -1,0 +1,2184 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P40",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 58,
+      "no": 17,
+      "uncertain": 21
+    },
+    "P39": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 14,
+        "no": 0,
+        "uncertain": 4
+      },
+      "requests": 7,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P40": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 14,
+        "no": 0,
+        "uncertain": 4
+      },
+      "requests": 7,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P40-B1",
+      "capture_sha256": "69ee04301b0c6cf33451fe9875bb52c5177fba65dbd8dd760d1a9c13418e81d8",
+      "P39": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "model": [
+          "W1",
+          "W3"
+        ],
+        "final": [
+          "W1",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "5978a725098fb1635e062a76a69a18d30be898a8ba5bc0e4926b857fa8780b98",
+          "candidates": [
+            "W1",
+            "W2",
+            "W3"
+          ],
+          "model": [
+            "W1",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P40": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W3"
+        ],
+        "model": [
+          "W1",
+          "W3"
+        ],
+        "final": [
+          "W1",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "5978a725098fb1635e062a76a69a18d30be898a8ba5bc0e4926b857fa8780b98",
+          "candidates": [
+            "W1",
+            "W2",
+            "W3"
+          ],
+          "model": [
+            "W1",
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "28cfc06eda79af3c9ee216e5236fe1d4a9082dc7b97ad2af7edc238e88c7f306",
+          "title": "野性——评“野性的呼唤”",
+          "url": "https://ubook.reader.qq.com/book-comment-detail/a0000001ZSpX1pMotz0003qc",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "f409836980353393aeaa811de8a8c3590c1f2381ef7e41ed20ab28f72fdbfeb2",
+          "title": "文明枷锁与生命原力:百年重读《野性的呼唤》",
+          "url": "https://www.ql1d.com/general/27743040.html",
+          "P39": {
+            "eligible": true,
+            "selected": false
+          },
+          "P40": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "ce79e999ccb504c942308a8c4e5e17510a0c84cd912f269243334ef5555d9e64",
+          "title": "生存与爱,做自己的英雄 ——读《野性的呼唤》有感",
+          "url": "https://www.fosu.edu.cn/xiaobao/disanban/4919.html",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "757fe4ab21ef68d4de6ba6bfc0a937aa040bd3a5993e83662eb04abd0c02e74b",
+          "title": "窥月.书评 重归荒野",
+          "url": "https://dxs.moe.gov.cn/zx/a/ds_xcjs/220908/1811816.shtml",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "9464a914b7124d571c5fb07a53e21a6d673a436d8cf2916e24cd785eecdc315e",
+          "title": "《野性的呼唤》:爱是不会被忘记的",
+          "url": "https://www.toutiao.com/article/6904443181685965325/",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "4d665951102b3314f9c52a0783483cfd5476915a8b763ecafd06648f4490924a",
+          "title": "书香中南丨《野性的呼唤》读后感——生命真谛与灵魂归处的双重奏_腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20251110A02GR700",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "ea7b47ed9fbfab9a181b1a8298031722964c4c5045b901045a14a58a304326d0",
+          "title": "给人性加分的是野性",
+          "url": "https://tag.chinawriter.com.cn/member/TANYT/viewarchives_544364.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "9d208b8a237f379110a3422cca10a30e3b16ebe6020903f0ab5241bc6d3f64c8",
+          "title": "《名著经典》6月20号开始播出《野性的呼唤》",
+          "url": "https://www.cnr.cn/ydzs/pinlvxinw/20180620/t20180620_524276061.shtml",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "a1bf26b1a4b2e93bb613860f51dc488992b92da710be3d50f4fbfac11fb8db46",
+          "title": "经典是内容与语言的完美结合",
+          "url": "https://book.youth.cn/xstj/202207/t20220711_13836208.htm",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "7be242a211d05f83e284c0b3d13f8140393fcf76bcff539a4236c1425d2d1254",
+          "title": "滚烫阅读丨“生命的极致在于生命的狂喜｡”",
+          "url": "http://xazy.sxfywcourt.gov.cn/article/detail/2023/05/id/7283130.shtml",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "6151d863e32ab22321f3513873350980ba8c3767e77e9263acef55f7cb8edcbf",
+          "title": "The Call of the Wild Review: Jack London's Adventure Fiction Novel",
+          "url": "https://bookanalysis.com/JACK-LONDON/THE-CALL-OF-THE-WILD/REVIEW/",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "f881fadfe5dd0fdc9eac73d684d7f08b89e255be7ac7f2db071edb3518a84db9",
+          "title": "The Call of the Wild",
+          "url": "https://smallwhale.org/articles/the-call-of-the-wild",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W2"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P39": "selected",
+        "P40": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "野性的呼唤 杰克·伦敦 书评",
+        "Call of the Wild Jack London review criticism"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P40-B2",
+      "capture_sha256": "298a02656829b4eeb02d494b7f483c07fe2c781476904b126c32570a02a116c9",
+      "P39": {
+        "candidates": [
+          "W5",
+          "W6"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "460aeaac200e73b16e3c197d6cfedf2790d64a8dad8de9fcf8f2d5e92c46d42a",
+          "candidates": [
+            "W5",
+            "W6"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P40": {
+        "candidates": [
+          "W5",
+          "W6"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "460aeaac200e73b16e3c197d6cfedf2790d64a8dad8de9fcf8f2d5e92c46d42a",
+          "candidates": [
+            "W5",
+            "W6"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "da5bbf8fbc8a91c61e67da717e53ce7214151f36ae46fc2304930dab94cf76a6",
+          "title": "读《动物庄园》有感",
+          "url": "https://www.ruiwen.com/word/dudongwuzhuangyuanyg.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "00bdbc044733df868f7b1cbe2e52c89b8dcf0754cc5fb4948893d7954aca561f",
+          "title": "《動物農莊》讀後感",
+          "url": "https://www.hkedcity.net/eworks/detail?work_id=689f0032d65ee1792628b69c",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "ef2475055c58e080fd1d282cf308008cd49ede32663a09a5290c731021a2e4e0",
+          "title": "《動物莊園》讀後感:哀其不幸 怒其不爭",
+          "url": "https://www.wiki101.com.tw/archives/204714",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "a50556a767a9644eb021b924efc8e8a42baaad3db09af9e6b8f0bd61ffd9ebe5",
+          "title": "《動物農場》讀後心得:革命,不過是換一群豬來統治?",
+          "url": "https://charlenewedhost.com/?p=7572",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "3a1eaacbd8e9754a55a3abd6bdd2fcb2f7c9f840f2f2e97cc4c27d9c74fc7a51",
+          "title": "乔治·奥威尔《动物庄园》读后感",
+          "url": "https://m.bilibili.com/opus/286749205143179872",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "360955ad3a40d90de2f753a212df54427c1b4172b56993e067650cd0e6c84a6c",
+          "title": "《动物庄园》读后感",
+          "url": "https://m.diyifanwen.com/zuowen/miaoxiedongwudezuowen/2330952.html",
+          "P39": {
+            "eligible": true,
+            "selected": false
+          },
+          "P40": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "82a7e548693e3bd762b87050d441e9c56166b675e2205e3a410293c0956dd401",
+          "title": "[小說讀後感]《動物農莊》喬治‧歐威爾(George Orwell)",
+          "url": "https://wneverland25.pixnet.net/blog/posts/15287832912",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "bae1677eb27d3d92e2afd609dfb67f9e938fbba90b83862a672236273af55b12",
+          "title": "《动物庄园》读后感",
+          "url": "https://m.ruiwen.com/duhougan/3846482.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "810234cee1b175bd230c6ea2d301f687c5534a375f39a58d0b504e445654be54",
+          "title": "《动物庄园》读后感",
+          "url": "https://www.ruiwen.com/duhougan/2781522.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "464c2bf7b35e4e1492ff044761cb837350edb13a6e446be8839da26cb04ab925",
+          "title": "《动物庄园》读后感",
+          "url": "https://m.diyifanwen.com/qitafanwen/duhougan/11149782.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "4748cec2e0dc75f55bbc84639570692953bb232d12a0b67ebfa9cc6b6e301a68",
+          "title": "Animal Farm",
+          "url": "https://smallwhale.org/articles/animal-farm",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "2f05ae1ab500d83831526047a2365552b1cc0cdbffff19ab325485f65a6a4bed",
+          "title": "George Orwell‘Animal Farm: A Fairy Story’",
+          "url": "https://www.orwell.ru/library/novels/Animal_Farm/gallery/html/001",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W6"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P39": "selected",
+        "P40": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《动物庄园》 乔治·奥威尔 书评 读后感",
+        "Animal Farm George Orwell book review criticism",
+        "《动物庄园》 学术论文 研究 奥威尔 寓言 批评 意识形态分析",
+        "Animal Farm criticism reception Orwell 1945 initial reviews New York Times Times Literary Supplement"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P40-B3",
+      "capture_sha256": "051b32677e82fef28835872a28e99d5ab4dcfbbbd142843359c39d6101d02d67",
+      "P39": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P40": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "5d1455ed278b64f072a0efa04d6dc7859c09a794d50485180944bd5747e99534",
+          "title": "人生有憾,无须抱歉 ——读《悉达多》有感",
+          "url": "https://cqwsnews.net/news-detail?id=5000759738",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "8cd361ebca4d0b5e259b3e21a13087ea16e4826ffc21d4807bc86548a3b6a121",
+          "title": "萬籟所成的生命詩歌",
+          "url": "https://nonchurch2025.com/articles/2-7%E8%90%AC%E7%B1%9F%E6%89%80%E6%88%90%E7%9A%84%E7%94%9F%E5%91%BD%E8%A9%A9%E6%AD%8C",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "4a1facb7d2072e305fb9d964d249c3cf74a675420aff2688079ad5f1b5b207fa",
+          "title": "流浪者之歌(悉達多)",
+          "url": "https://pu.ebook.hyread.com.tw/bookDetail.jsp?id=442640&webpacLang=zh_TW",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "8635912e7f975fec8c8f503c3901edfd1ba532626cfa18ee793e985dce17e972",
+          "title": "人生有憾,无须抱歉 ——读《悉达多》有感",
+          "url": "https://h5.cqliving.com/info/detail/5000759738.html?sp=source_news_list",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c9ceace619173b62d5005f4bc3797db6f91be434abb2155579d7bc51bc290a0c",
+          "title": "赫曼･赫塞:無論是最好或最壞的時代,個人的痛苦從來都無處不在",
+          "url": "http://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/493045/gordon-flanders%E9%A6%96%E8%AB%87%E8%88%8A%E4%BD%9C%E8%A2%AB%E5%BC%B5%E9%A6%B3%E8%B1%AA%E7%96%91%E6%8A%84%E8%A5%B2-%E5%81%9A%E8%8F%AF%E6%AD%8C%E7%B4%8D%E6%89%8B%E8%A6%81%E6%85%A3%E8%A2%AB%E6%94%B9%E8%A9%9E",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "e195691f9f46939e07393e7c96ecbdf932d1ab3f26a3f47023cd96a60ed13668",
+          "title": "【主編說】《流浪者之歌》在日與夜交替中觀想傾聽",
+          "url": "https://merit-times.com.tw/NewsPage.aspx?unid=326479",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "d8b8d3d628200d4371ea0ee8463c1014665818c3602d07486879780e50feef43",
+          "title": "《流浪者之歌》:人生或許就是場無止盡的追尋,我的三刷心得!",
+          "url": "https://matters.town/a/2wuymanc47gl",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "4ddfe4dfb6ac3b8c5089b15d6096ae49e41f788c673439a26dc0bbb05ca8b37e",
+          "title": "萬籟所成嘅生命詩歌",
+          "url": "https://nonchurch2025.com/articles/2-7%E8%90%AC%E7%B1%9F%E6%89%80%E6%88%90%E7%9A%84%E7%94%9F%E5%91%BD%E8%A9%A9%E6%AD%8C?lang=zh-HK",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "6457ed53d4da8975043f934a8a669d13ad85035320972e7fe4e91bf887bf9907",
+          "title": "芦苇评论 拯救的话语",
+          "url": "https://www.luwei.ca/2022/09/blog-post_16.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "de5598a01c38d5c037e8f1a0678a56fd426986601bb6e73a2132234b9663d508",
+          "title": "黑塞作品 04:流浪者之歌",
+          "url": "https://www.dedao.cn/ebook/detail?id=EJmMZXq1b8qOpBlD69XAdP7LEGaKJWEPbG0xRnme5vrVzo4QMZYgNyk2jNA5467K",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "f9eec6822c90a35f48bd042c1c2583ab22fad0d4fca179fced654d5ba1930bc2",
+          "title": "《流浪者之歌【悉達多】》:一條貫穿赫曼赫塞文學世界的精神之路",
+          "url": "http://www.thenewslens.com/article/267101?utm_campaign=cross-site-tag&utm_medium=referral",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "722bedd71352af77f96df941fc1a2f989d9985d8915f83dfa073b7a2dfa0336b",
+          "title": "万籁构成的生命诗歌",
+          "url": "https://nonchurch2025.com/articles/2-7%E8%90%AC%E7%B1%9F%E6%89%80%E6%88%90%E7%9A%84%E7%94%9F%E5%91%BD%E8%A9%A9%E6%AD%8C?lang=zh-CN",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P39": "no_candidates",
+        "P40": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "流浪者之歌 黑塞 书评",
+        "《流浪者之歌》赫尔曼·黑塞 评介 导读"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P40-B4",
+      "capture_sha256": "c761355b720c36fb48a66c435c93b3f83f155d42b2d24cda7911d8b88820e937",
+      "P39": {
+        "candidates": [
+          "W1",
+          "W4",
+          "W9",
+          "W10"
+        ],
+        "model": [
+          "W1",
+          "W4",
+          "W10"
+        ],
+        "final": [
+          "W1",
+          "W4",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b868494d31ed44d47030a6fdbc49fb18717021674eeddfe29a0f49ec34cabea8",
+          "candidates": [
+            "W1",
+            "W4",
+            "W9",
+            "W10"
+          ],
+          "model": [
+            "W1",
+            "W4",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P40": {
+        "candidates": [
+          "W1",
+          "W4",
+          "W9",
+          "W10"
+        ],
+        "model": [
+          "W1",
+          "W4",
+          "W10"
+        ],
+        "final": [
+          "W1",
+          "W4",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b868494d31ed44d47030a6fdbc49fb18717021674eeddfe29a0f49ec34cabea8",
+          "candidates": [
+            "W1",
+            "W4",
+            "W9",
+            "W10"
+          ],
+          "model": [
+            "W1",
+            "W4",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "585a9ee6b829bb49bccd1cbd192a77f48b9ee2dbe7572d2045c8e08548377c10",
+          "title": "读《绿山墙的安妮》:拥抱生活的诗意与浪漫",
+          "url": "https://www.ihwrm.com/index/doc/info/doc_id/4837341.html",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "bbe5072474e2027d41b13542814215e47a2d7340a95d1659893211681ec814f9",
+          "title": "好书推荐—《绿山墙的安妮》",
+          "url": "https://barb.sznews.com/PC/content/202312/02/content_3150468.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "d69d1cd5689fa84b86ce7e63df63c26c04e2fdae87b6ef87fc0a6a4dc9d1d599",
+          "title": "书香中南 仰望星光,爱在绿山墙_腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20240903A08DP800",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "9b9c6de972a86ff1346001c2c60ab7d6fbda3a75576920650e80c30b0da69376",
+          "title": "《绿山墙的安妮》读后感",
+          "url": "http://epaper.dtnews.cn/dtwb/html/2024-09/23/content_56_240473.htm",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "ca0a3fbcd3059051c106e805d3c75c20679efffa724d97f8af5adeee8e23ccc6",
+          "title": "那一缕清香——再读《绿山墙的安妮》有感",
+          "url": "https://www.rmzxb.com.cn/c/2024-04-24/3531947.shtml?n2m=1",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "aad2caffc5d612d07e4b85d90f0ec47841f79028accd2e027c1e17bafbf39d38",
+          "title": "【我阅读我推荐】《绿山墙的安妮》",
+          "url": "https://www.peopleapp.com/rmharticle/30043262721",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "e938d86f24e404b220b56401768748589ec0b5004ee675d14f43b47566c73df5",
+          "title": "在想象的花海里活成永不褪色的光",
+          "url": "http://paper.zjjnews.cn:8081/zjjrbpc/content/202511/16/content_98807.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "fedaa1d94a8e78b3f255e695ef722e53e8d3d26dde3cf6c6603387d6aa0ccf41",
+          "title": "我的心里住着绿山墙的安妮",
+          "url": "https://www.wuhainews.org.cn/2023/04/13/99161245.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "4e89d4f2ea3c44647bcc68bf5a1896771806ac08df74416d7dcf8ce7d7d10baa",
+          "title": "陈立珍:《绿山墙的安妮》读后感",
+          "url": "https://hsjzfy.hebeicourt.gov.cn/article/detail/2019/07/id/5719298.shtml",
+          "P39": {
+            "eligible": true,
+            "selected": false
+          },
+          "P40": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "fac308bb5166fed875d338c47116d298b5376893c027fd1a792f1b0bae92b070",
+          "title": "读《绿山墙的安妮》有感",
+          "url": "https://epaper.wuhunews.cn/pc/djwb/content/202509/05/content_83733.html",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "3158195888da35b6a4d7c9e4c030e0cc9fa1632de2f8f94bade0d81ecaad2adc",
+          "title": "Anne of Green Gables — Book Summary & Review",
+          "url": "https://www.mybookadvisor.com/books/anne-of-green-gables-l-m-lucy-maud-montgomery",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "2d598d20dbd655cc45abdc8e12804166498870291d5d3aa46ae684d2de5e247c",
+          "title": "Anne of Green Gables",
+          "url": "https://kindredowl.com/reviews/book_anne-of-green-gables_1908",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W9"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P39": "selected",
+        "P40": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "绿山墙的安妮 露西·莫德·蒙哥马利 书评",
+        "Anne of Green Gables review literary criticism Montgomery",
+        "Anne of Green Gables Norton Critical Edition criticism Frye Atwood Waterston",
+        "《绿山墙的安妮》 评论 文学 研究 书评 主题 成长小说 分析"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P40-B5",
+      "capture_sha256": "e2e9ddaa38dcd51332fbe2bd90995d0c08af000feb392b6540684f2e519f9dc1",
+      "P39": {
+        "candidates": [
+          "W10"
+        ],
+        "model": [
+          "W10"
+        ],
+        "final": [
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b36dbcaf1d7d916f85735c43331f7e8c0c6882a62232f8eb00f0137b1d920230",
+          "candidates": [
+            "W10"
+          ],
+          "model": [
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P40": {
+        "candidates": [
+          "W10"
+        ],
+        "model": [
+          "W10"
+        ],
+        "final": [
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b36dbcaf1d7d916f85735c43331f7e8c0c6882a62232f8eb00f0137b1d920230",
+          "candidates": [
+            "W10"
+          ],
+          "model": [
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "7a1a1eb37f78c0d9238af498a1476728e9ca7c2b0b7fe2a1c64b698159097f59",
+          "title": "鲁迅自评版作品集 伪自由书",
+          "url": "https://book.cppinfo.cn/Encyclopedias/home/Index/4831109",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "6185c8ad5dc6bf537a9df67ae9110ca7266fff66eee3788a7d73f9508f5a8660",
+          "title": "伪自由书",
+          "url": "https://baike.baidu.com/item/%E4%BC%AA%E8%87%AA%E7%94%B1%E4%B9%A6",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "e0446a6029733d2af2f21c8bf86665834e4ef3fef551e2c08161274c56998b89",
+          "title": "《伪自由书》与《准风月谈》",
+          "url": "https://t.kongfz.com/p/article/43349199",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "dc57b59f9af278e8f773018c5ff24e67b906167b9e5a2d0aa894461143104702",
+          "title": "张武军:剪贴与编年——作为史诗的《伪自由书》《准风月谈》",
+          "url": "https://www.chinawriter.com.cn/n1/2024/0912/c404063-40318927.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "7bf7859e96f92b31c31335134ca7bcf23b2ae0d7ad8defc71e9c6f9f5d13f339",
+          "title": "伪自由书",
+          "url": "https://reader.hnlib.com/Book/Detail/695005",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "064e6188bcdc0ed082547a7ffff2e7ea413c898413aec6a101d2b688e06867bf",
+          "title": "伪自由书",
+          "url": "https://baike.baidu.com/item/%E4%BC%AA%E8%87%AA%E7%94%B1%E4%B9%A6/61419079",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "7cc44b4853de9c5c5fc11207b8cfd2b06779395af7533e05eb564bcddff92537",
+          "title": "伪自由书",
+          "url": "https://baike.baidu.com/view/552962",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "0b1e37e3569a5fb3833c7f3f65aeeeb37fc9078b6b0a85e8727d71412b8ec2dd",
+          "title": "伪自由书",
+          "url": "https://reader.hnlib.com/Book/Detail/736560",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "7fcebbf66b59fa6db25452424c7e9c7f5188dae190efe52d23007ac20999768d",
+          "title": "伪自由书",
+          "url": "https://voda-reg15.ru/wikipedia/zh-cn/%E4%BC%AA%E8%87%AA%E7%94%B1%E4%B9%A6",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "1a82cfb434f6648a6dc6d3035bb420e9497b3369e29a1a78e43d57ab4ac917ac",
+          "title": "读《伪自由书》",
+          "url": "https://luxunlib.com/research/articles/%E8%AF%BB%E4%BC%AA%E8%87%AA%E7%94%B1%E4%B9%A6",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "f400bb7b435b6931d15ca43966cd7095857d1ed75e5c219a4cd43499790f0afb",
+          "title": "伪自由书",
+          "url": "http://neodb.fyi/book/7ee31N3tdH5bJM18hvIUNM",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "b3616a0227e4cbaf02d1e7849e5535ddf126ad73b4094ba148a637f9571f1e66",
+          "title": "伪自由书",
+          "url": "http://neodb.fyi/book/6GUZCRZ2y3U9J6YA0yogtB",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P39": "selected",
+        "P40": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《伪自由书》 鲁迅 书评 研究",
+        "伪自由书 鲁迅 评论 读后感",
+        "鲁迅 《伪自由书》 杂文研究 论文 剪贴 《申报·自由谈》",
+        "李欧梵 鲁迅 杂文 《伪自由书》 剪贴 评析"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P40-B6",
+      "capture_sha256": "5f3ed272ef80022883ab60397bf5d0d8fea4dda289ae0ab09704252cd2eca1db",
+      "P39": {
+        "candidates": [
+          "W4",
+          "W11"
+        ],
+        "model": [
+          "W11"
+        ],
+        "final": [
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "477840eb870e826836ebab8a7dba69177aba4ccb072ad7e0590c3814f98b426f",
+          "candidates": [
+            "W4",
+            "W11"
+          ],
+          "model": [
+            "W11"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P40": {
+        "candidates": [
+          "W4",
+          "W11"
+        ],
+        "model": [
+          "W11"
+        ],
+        "final": [
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "477840eb870e826836ebab8a7dba69177aba4ccb072ad7e0590c3814f98b426f",
+          "candidates": [
+            "W4",
+            "W11"
+          ],
+          "model": [
+            "W11"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "414572943934b60ae3195a826b4ca5009005ba840d80c0a0e09d228b1bb9a185",
+          "title": "莫言《白棉花》:一次忠实却失败的改编",
+          "url": "https://post.smzdm.com/p/a2q9o2np",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "e26b6e19d8354590b16af8ce781fffe03e40f240d0b06759c6a447073fd38dec",
+          "title": "从乱弹白棉花开始--观宁静新片《白棉花》",
+          "url": "https://ent.sina.com.cn/r/i/46606.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "f6f2bef3de8a3913ff67854582313fef8f8124be1cb487f3063238fa574a6eca",
+          "title": "白棉花閱讀報告",
+          "url": "https://www.chocochannel.com/sparkView.php?essayId=3870&accessKey=1680981800",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "13609715c161ba0184b49463e6b1e9b7327f7010908909063b5f1dff0e0af1b6",
+          "title": "白棉花",
+          "url": "https://share.readmoo.com/book/505234",
+          "P39": {
+            "eligible": true,
+            "selected": false
+          },
+          "P40": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "a1d368c6e250af33c808e241e2c78756f3bc3bf8ac9033aeaecf8d5542c15350",
+          "title": "---《白棉花》莫言.读书笔记.",
+          "url": "https://www.toutiao.com/w/1719864683718656/",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "3d90f0053d9f88e1ad661b968af16715930f9d272193e458d59beb210baa6436",
+          "title": "18.5元买一场文学暴击 这才是“莫白小说”的正确打开方式",
+          "url": "https://goods.taobao.com/t/yuedu_17037/20c3e821e44a932ae5b89fff8e1e21be.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "9f19880164aa9831ac8ecf1288411b082be58c70cc3842877b7ad4df3686603e",
+          "title": "白綿花閱讀報告2",
+          "url": "https://www.chocochannel.com/sparkView.php?essayId=3872&accessKey=75731058",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "33f1bf78d514220f7aa9a6b9db2e309fc42d0d9bdf56695fd9a9ec7f35732454",
+          "title": "【書籍心得】白棉花/莫言",
+          "url": "https://papagayo.pixnet.net/blog/post/267018088",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "e63b543f4e04a66c5faa43f1fe3ae47fab00af88a517772511993e23aef3a4cc",
+          "title": "从散步的“资格”谈起 ——当代文学对城乡二元社会结构与阶层问题的书写",
+          "url": "https://www.chinawriter.com.cn/n1/2024/0911/c404030-40318254.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "9729f7fb5c630fe2026ea38456be4cbd682c85462bb0589fa4f97c7b5d820ccb",
+          "title": "莫言笔下的《白棉花》:一场关于时代与人性的深刻寓言",
+          "url": "https://www.toutiao.com/article/7499634637640237609",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "1240151bb03002d6660c3d4cda74cb6208224670f6421e36c1f8b2ba8c99accd",
+          "title": "《白棉花》的書評",
+          "url": "https://share.readmoo.com/review/detail/29910",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "f27caf06b4a39a38958c7655fc4ee12833c884d69516aaebf14da3f07e4db703",
+          "title": "《白棉花》那些浪漫得死去活来的故事,那些为了爱情奋不顾身的人",
+          "url": "https://www.toutiao.com/article/7044687447342645772",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W10"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P39": "selected",
+        "P40": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "莫言 白棉花 书评",
+        "《白棉花》莫言 读后感 评论",
+        "莫言 白棉花 论文 研究 中篇小说 魔幻现实主义 纺织厂",
+        "豆瓣 白棉花 莫言 短篇集 评分 评论"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P40-B7",
+      "capture_sha256": "50b0f2acae938795d60e6bcbc7fb8a0657e904fc5796b6dc5eacdbc6d60c0116",
+      "P39": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "6e2dbb67570a04ed16d3df570f30e90118400da5aa5836c196a0538b56af28b1",
+          "candidates": [
+            "W5"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P40": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "6e2dbb67570a04ed16d3df570f30e90118400da5aa5836c196a0538b56af28b1",
+          "candidates": [
+            "W5"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "56908f18497d9cdf330c3b2633a247b6cf1e7ad8a6e9eba3a4f5e8c8b075d901",
+          "title": "《插队的故事》:认识青春年少的史铁生,看看史铁生的青春年少!",
+          "url": "https://www.toutiao.com/article/6946838800983212578/",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "e39d097b228ca1cd3cec3282a894e538dc3e1d31f994c56ae5bdcdfaca7276cb",
+          "title": "插队的故事",
+          "url": "https://www.book345.com/detail/9787500226420-%E6%8F%92%E9%98%9F%E7%9A%84%E6%95%85%E4%BA%8B",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "99a059651793233fa2a3d260da3d0d84a748e651cfa4c0411fbe4ba0187c9b67",
+          "title": "史铁生:《插队的故事》",
+          "url": "https://2days.org/3309.html/9?viewall=true",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "2215e12d82030af3ac619cdf8b06f0be5199aa312f93f5b4f2c575ed4feca086",
+          "title": "生活加诗意,好作品应有的样子",
+          "url": "https://dzrb.dzng.com/paper/paperShare/id/755324",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "58dce8890835b6d5be006b59471316af484abfe218aa263afc6c22601537261c",
+          "title": "插队的故事",
+          "url": "https://www.book345.com/detail/9787802581166-%E6%8F%92%E9%98%9F%E7%9A%84%E6%95%85%E4%BA%8B",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "9c05a7bcdb84c0a7e9cd05778dfcde00cec765e8154751e1fe158cfba7d481cf",
+          "title": "史铁《插队的故事》",
+          "url": "https://2days.org/3309.html?viewall=true",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "8a2d6499f8c332b50a3a6f89f8581ca607e2839d9f4d9337272153c3b6d41d75",
+          "title": "他的插队故事,却留我的眼泪",
+          "url": "https://baike.baidu.com/planet/issue?issueId=10191485",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "5d24c61fc4bbb5e1d9e7fddbdee7331c802ec8d4938e2fae3e346b00f41740e4",
+          "title": "每一个中国人心中都有一个清平湾",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/review/16576960",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "5876e1f091237089600c4d5b30559f5a4bf3a29a79950b7a742ad5893dbea0a9",
+          "title": "许子东:史铁生《插队的故事》——最杰出的知青小说",
+          "url": "https://m.thepaper.cn/baijiahao_12643936",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "2122eac2df550589588a6553bbe394d946a4b1cb2a2a19e56c6b5c573b77906d",
+          "title": "插队的故事",
+          "url": "https://baike.baidu.com/item/%E6%8F%92%E9%98%9F%E7%9A%84%E6%95%85%E4%BA%8B/8858179",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "d989d5b38bb48eded2fd38ccf5822cdcd06a8ddcec7b9c28fa5abd5d67b3151c",
+          "title": "史铁生精选集读后感范文",
+          "url": "https://m.diyifanwen.com/zuowen/others/2196906.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "7bf610851aa62b952082436731af286d78ba7d67d1bdff5d7e626a2a8197681d",
+          "title": "史铁生精选集读后感",
+          "url": "https://m.diyifanwen.com/zuowen/yingyongwen/dhg/2330127.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P39": "selected",
+        "P40": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "史铁生 《插队的故事》 书评",
+        "史铁生 插队的故事 读后感 评论",
+        "许子东 史铁生《插队的故事》最杰出的知青小说 上海文学",
+        "《插队的故事》史铁生 豆瓣 短评 评价"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P40-B8",
+      "capture_sha256": "c531a2fe241b5f944e29451d386f60c41e46cde428fcabd6fd8ab29141495dfc",
+      "P39": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W6",
+          "W9",
+          "W10"
+        ],
+        "model": [
+          "W2",
+          "W10",
+          "W9"
+        ],
+        "final": [
+          "W2",
+          "W10",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "240a2ddcaae1ea89ed7e94a2d878bbc7f6f80928cf2142e522506f1b48d03fb8",
+          "candidates": [
+            "W1",
+            "W2",
+            "W6",
+            "W9",
+            "W10"
+          ],
+          "model": [
+            "W2",
+            "W10",
+            "W9"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P40": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W6",
+          "W9",
+          "W10"
+        ],
+        "model": [
+          "W2",
+          "W10",
+          "W9"
+        ],
+        "final": [
+          "W2",
+          "W10",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "240a2ddcaae1ea89ed7e94a2d878bbc7f6f80928cf2142e522506f1b48d03fb8",
+          "candidates": [
+            "W1",
+            "W2",
+            "W6",
+            "W9",
+            "W10"
+          ],
+          "model": [
+            "W2",
+            "W10",
+            "W9"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "a808c76bb723c6c8327b2691ca7b4f5cd5b537df63b77b846e0445878494812d",
+          "title": "迟子建:写完《群山之巅》 我愁肠百结仍想倾诉",
+          "url": "https://www.chinawriter.com.cn/2015/2015-02-03/233133.html",
+          "P39": {
+            "eligible": true,
+            "selected": false
+          },
+          "P40": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "b7fdaeb5f483ee948b25e6d9f97a4c2ca3a84a30e2c69ee0d059932d5179c8db",
+          "title": "迟子建长篇小说《群山之巅》:这是“未名的爱和忧伤”(孟繁华)",
+          "url": "https://www.chinawriter.com.cn/2015/2015-03-09/235962.html",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "5c7d332dbd64689c17964c5673775bf57fc2cbb5a3b53b9c90220847cb0880bc",
+          "title": "8.书写小人物,揭示大精神",
+          "url": "https://epaper.gmw.cn/gmrb/html/2016-01/05/nw.D110000gmrb_20160105_8-09.htm",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "51718506676f23221b1ceaf07854400aaac14e9b44f56c09f42bbaa7bca2b833",
+          "title": "迟子建新作《群山之巅》评论呈现两极分化",
+          "url": "https://m.chinanews.com/wap/detail/chs/zw/7163954.shtml",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "410a8b967206dd7d5d04a7bfa639eb00342b606e3ffa933c92d38791b309ef95",
+          "title": "迟子建新作《群山之巅》评论呈现两极分化",
+          "url": "https://www.chinawriter.com.cn/2015/2015-03-27/237972.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "cc114e6b90bd0e798702e3eff1d852f42c3bc02e869c32f55e226e8fc2310ca8",
+          "title": "孟繁华:迟子建长篇小说《群山之巅》:这是“未名的爱和忧伤”",
+          "url": "https://www.chinawriter.com.cn/news/2015/2015-03-09/235954.html",
+          "P39": {
+            "eligible": true,
+            "selected": false
+          },
+          "P40": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "2978f11f6058fc31c236705db978040b39a72d298491cd4d78a8330c43bd38e1",
+          "title": "《群山之巅》:中国故事与中国经验",
+          "url": "https://cssn.cn/wx/wx_zgxddwx/202208/t20220802_5442991.shtml",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "96267a0c366407edee0b09d49506eec55466ec0fa9fe62f40809f71b61a0bad9",
+          "title": "遲子建新作《羣山之巔》評論呈現兩極分化",
+          "url": "https://m.chinanews.com/wap/detail/cht/zw/7163954.shtml",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "25ab84c0550cc213009bae33c1cdca059103c7079020b09ae3660b8473ffec71",
+          "title": "平凡人的欢笑和眼泪——读迟子建《群山之巅》",
+          "url": "http://www.cnpubg.com/news/2015/0323/23896.shtml",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "762acb98c8fbd25da6c1e43fe206ec0cfca21c8772f9ca28296799d6afb67548",
+          "title": "评迟子建《群山之巅》:苍凉的温暖",
+          "url": "https://www.chinanews.com.cn/cul/2015/03-27/7165033.shtml",
+          "P39": {
+            "eligible": true,
+            "selected": true
+          },
+          "P40": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "d2cbcf3fd91a812651578bdb1eb3550f5343d69a7cdeb5eaa98e0e09d9a2f236",
+          "title": "讀遲子建《群山之巔》有感",
+          "url": "https://www.zeelive.com.tw/duhougan/182208.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "a597e909083e5a84cdeb156a9c68d479f93ee2f9468aaf0603c548d654854c4c",
+          "title": "生命的回响与人性的探索",
+          "url": "https://k.sina.com.cn/article_7517400647_1c0126e47059067ii8.html",
+          "P39": {
+            "eligible": false,
+            "selected": false
+          },
+          "P40": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W7"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P39": "selected",
+        "P40": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《群山之巅》迟子建 书评",
+        "迟子建 群山之巅 读后感 评价",
+        "《群山之巅》迟子建 论文 研究 文学评论 小说结构",
+        "迟子建《群山之巅》 中国作家网 孟繁华 潘凯雄 评论"
+      ],
+      "search_calls": 4
+    }
+  ]
+}
