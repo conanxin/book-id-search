@@ -1,0 +1,166 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P8",
+  "frozen_at": "2026-12-17T01:43:10.828967+00:00",
+  "parent_commit": "4320a3840931d38ebdcef4258b8b9f6a321c1d05",
+  "scope": "direct_book_review",
+  "question": "查找直接评论这本书的书评或研究，并提供可核对的网页来源。",
+  "budgets": {
+    "search_requests": 8,
+    "selection_requests": 16,
+    "page_read_attempts": 0,
+    "automatic_retries": 0
+  },
+  "labels": "Developer-assistant annotation of catalog/title/excerpt without viewing model or gate outputs. Frozen labels. Not independently verified. Label the pooled, shuffled visible title/excerpt pairs once per exact SHA-256. Source and article counts differ.",
+  "rubric": {
+    "yes": "Visible independent analysis or evaluation focused on this work, including a distinct substantial section of a comparative essay.",
+    "no": "Other work, copied description, shopping/catalog/ratings collection, interview, list or course recommendation without distinct independent criticism.",
+    "uncertain": "Insufficient text, uncertain focus, mixed evidence or page type not resolved. Exclude from confusion matrices and retain for review."
+  },
+  "screen": "P7 vs P8 full pipeline on three fresh titles. Positive diagnostic only with more final yes overall, no increase in no or uncertain selections, no title losing yes, no incomplete trial and no prior selected positive lost on fixed-ID replay. Record all four search and selector combinations separately. Do not tune after observing outcomes. No release inference.",
+  "selection": "Repeat the exact calligraphy record as development only. Fresh pools in fixed order: first main-title match with explicit writer plus auxiliary annotation/art credit, single writer ending in 著, or writer plus translator, respectively. First 20 public catalog results, nonempty author, valid public ID. No replacement by performance.",
+  "comparison": "One live search per policy per title. Apply that policy's own selector first, then other selector on identical search output. Alternate order by title. Selector policy includes the author check. Inputs for the other selector must not be recaptured.",
+  "groups": [
+    [
+      "人间词话"
+    ],
+    [
+      "呐喊",
+      "朝花夕拾",
+      "故事新编",
+      "边城",
+      "背影",
+      "骆驼祥子"
+    ],
+    [
+      "中国历代政治得失",
+      "中国历史研究法",
+      "中国文化要义"
+    ],
+    [
+      "菊与刀",
+      "乌合之众",
+      "论美国的民主",
+      "规训与惩罚"
+    ]
+  ],
+  "attempts": [
+    {
+      "query": "人间词话",
+      "items": 20,
+      "position": 1
+    },
+    {
+      "query": "呐喊",
+      "items": 20,
+      "position": 1
+    },
+    {
+      "query": "中国历代政治得失",
+      "items": 20,
+      "position": 1
+    },
+    {
+      "query": "菊与刀",
+      "items": 20,
+      "position": 1
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P8-B1",
+      "query": "人间词话",
+      "book_id": "13057790_000000390809",
+      "expected_catalog": {
+        "id": "13057790_000000390809",
+        "title": "人间词话",
+        "author": "王国维著；孙晓云书",
+        "publisher": "南京：南京出版社",
+        "year": 1993,
+        "pages": 45,
+        "isbn": "7805608881"
+      },
+      "sample": "development",
+      "order": [
+        "P7",
+        "P8"
+      ]
+    },
+    {
+      "task": "P8-B2",
+      "query": "呐喊",
+      "book_id": "13197161_000007901996",
+      "expected_catalog": {
+        "id": "13197161_000007901996",
+        "title": "呐喊",
+        "author": "鲁迅著；陈漱渝校勘",
+        "publisher": "桂林：漓江出版社",
+        "year": 2003,
+        "pages": 191,
+        "isbn": "7540730242"
+      },
+      "sample": "fresh",
+      "order": [
+        "P8",
+        "P7"
+      ]
+    },
+    {
+      "task": "P8-B3",
+      "query": "中国历代政治得失",
+      "book_id": "13048051_000008233410",
+      "expected_catalog": {
+        "id": "13048051_000008233410",
+        "title": "中国历代政治得失",
+        "author": "钱穆著",
+        "publisher": "北京：九州出版社",
+        "year": 2012,
+        "pages": 180,
+        "isbn": "9787510812675"
+      },
+      "sample": "fresh",
+      "order": [
+        "P7",
+        "P8"
+      ]
+    },
+    {
+      "task": "P8-B4",
+      "query": "菊与刀",
+      "book_id": "13038075_000008204711",
+      "expected_catalog": {
+        "id": "13038075_000008204711",
+        "title": "菊与刀",
+        "author": "（美）鲁思·本尼迪克特著；潘星汉译",
+        "publisher": "北京：新世界出版社",
+        "year": 2011,
+        "pages": 275,
+        "isbn": "9787510422188"
+      },
+      "sample": "fresh",
+      "order": [
+        "P8",
+        "P7"
+      ]
+    }
+  ],
+  "frozen_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "9f33cd69a6d2d3221eb87951ed42c39791faaa1fd1ae96a66bed57ec58f0104e",
+    "apps/api/src/ai/book-web-review-candidate.ts": "38c6dbab351769bed9680b9b53120a5a3501467911a4250b7e4ec98987a28524",
+    "apps/api/src/ai/book-web-research.test.ts": "b86de4f4ef1df07ef5a4e7178aa8cd6f7edf6241c8f500b323b64d4467f18846",
+    "apps/api/src/ai/book-web-review-candidate.test.ts": "0c011ec9ab625524f45c84c13f7d55f8ff4892b9b16f2bf9bf0de35d6d1a103b",
+    "apps/api/src/ai/book-web-source-clues.ts": "fb2f55e494457c8211306cf4fea3a7acfda7c05348652262ed0d09108fe28aa4",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358",
+    "apps/api/src/ai/minimax-web-search.ts": "da57fbc0991c38793f0b53fe95252331de0e0a23e0c3ec746679502976272cc0",
+    "experiments/book-review-quality-v7/baseline.ts": "9ce9d0eeaaa180d9b380bf201ba522e1b56a5e66daffac534b79f3b265b1f44c",
+    "experiments/book-review-quality-v7/capture.ts": "49300d23f993b1e51856de46e4c2594d02f1ab0811a7eb46702eddd4d762c3d5",
+    "experiments/book-review-quality-v7/evaluate.ts": "51fc655592e8ec4131e57cb594137ae1826a2eb551faa70022a3031479584c00",
+    "experiments/book-review-quality-v6/results.json": "e1ca08832aee7b9180e5ae82d81fe533b9ce60988d769ec2a01728c6f5ef90c4",
+    "apps/api/src/ai/book-web-source-text-context.ts": "533f811159e4febb4156385915e7940ebea9dd53dc2b56c4179b63863d529ad0",
+    "apps/api/src/ai/minimax.ts": "02a58c0727a98d0473b6accc32c9562dba0f4530a0a53f4bd5d3660940a88b06"
+  },
+  "baseline_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "3459b277a0673d8ad6fecc8c31581084f42d0301e1baa3012e998b739cc01ee3",
+    "apps/api/src/ai/book-web-review-candidate.ts": "42e44884f536c68908421a11cee4686f54e461902d3b4eb9b58d740c382c3dc1",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358"
+  }
+}

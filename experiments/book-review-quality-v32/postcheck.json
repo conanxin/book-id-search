@@ -1,0 +1,150 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P33",
+  "task": "P32-B3",
+  "id": "W9",
+  "cases": [
+    {
+      "version": "P32",
+      "author": "（法）阿尔贝·加缪著；李玉民译",
+      "mask": false,
+      "ids": []
+    },
+    {
+      "version": "P32",
+      "author": "鲁迅著",
+      "mask": false,
+      "ids": [
+        "W9"
+      ]
+    },
+    {
+      "version": "P32",
+      "author": "鲁迅著",
+      "mask": true,
+      "ids": []
+    },
+    {
+      "version": "P33",
+      "author": "（法）阿尔贝·加缪著；李玉民译",
+      "mask": false,
+      "ids": [
+        "W3",
+        "W6",
+        "W7",
+        "W10"
+      ]
+    },
+    {
+      "version": "P33",
+      "author": "鲁迅著",
+      "mask": false,
+      "ids": []
+    },
+    {
+      "version": "P33",
+      "author": "鲁迅著",
+      "mask": true,
+      "ids": []
+    }
+  ],
+  "pairs": [
+    {
+      "task": "P32-B3",
+      "ids": [
+        "W2",
+        "W4",
+        "W8"
+      ],
+      "previous": [
+        "W2",
+        "W4",
+        "W8"
+      ],
+      "now": [
+        "W2"
+      ]
+    },
+    {
+      "task": "P32-B3",
+      "ids": [
+        "W8",
+        "W4",
+        "W2"
+      ],
+      "previous": [
+        "W8",
+        "W4",
+        "W2"
+      ],
+      "now": [
+        "W8"
+      ]
+    },
+    {
+      "task": "P32-B4",
+      "ids": [
+        "W4",
+        "W7",
+        "W8"
+      ],
+      "previous": [
+        "W4",
+        "W7",
+        "W8"
+      ],
+      "now": [
+        "W4",
+        "W7"
+      ]
+    },
+    {
+      "task": "P32-B4",
+      "ids": [
+        "W8",
+        "W7",
+        "W4"
+      ],
+      "previous": [
+        "W8",
+        "W7",
+        "W4"
+      ],
+      "now": [
+        "W8",
+        "W7"
+      ]
+    },
+    {
+      "task": "P32-B8",
+      "ids": [
+        "W3",
+        "W8",
+        "W9"
+      ],
+      "previous": [
+        "W3",
+        "W8"
+      ],
+      "now": [
+        "W3",
+        "W8"
+      ]
+    },
+    {
+      "task": "P32-B8",
+      "ids": [
+        "W9",
+        "W8",
+        "W3"
+      ],
+      "previous": [
+        "W9",
+        "W3"
+      ],
+      "now": [
+        "W9",
+        "W3"
+      ]
+    }
+  ]
+}

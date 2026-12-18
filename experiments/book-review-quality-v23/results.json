@@ -1,0 +1,1913 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P24",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 71,
+      "no": 21,
+      "uncertain": 4
+    },
+    "P23": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 7,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P24": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 7,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P24-B1",
+      "capture_sha256": "7eb60996fff551591a9b8f0f4a741b89ab3ab2dc8aa38e9c103f082885b7157f",
+      "P23": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P24": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "ba03686d57ea84f266538213212cbde748ff13750f2a200b7bff87ffbd9f8655",
+          "title": "达洛维夫人",
+          "url": "https://www.book345.com/detail/9787568068772-%E8%BE%BE%E6%B4%9B%E7%BB%B4%E5%A4%AB%E4%BA%BA",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "69909d9be4d5b31d1ba391959dc66596558e0689f0ca1d407255df43389f82a2",
+          "title": "弗吉尼亚·伍尔夫的创新与标高",
+          "url": "https://www.peopleapp.com/rmharticle/30028925263",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "fd5f659c0d110493d28d2e914981757153f6060dca851aa4746aade00cc27af5",
+          "title": "伍尔夫:真正的生活是不受拘束的",
+          "url": "https://www.chinawriter.com.cn/n1/2018/0802/c404091-30199423.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "507ac54e77a20824dab0c05db94b362c3f12b32e2c8a9dbf0564776edbf1eb77",
+          "title": "《达洛维夫人》",
+          "url": "https://www.ihwrm.com/index/article/articleinfo/news_id/159370.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "db39edc054bf93840ab16d85251395214a77f004ea09a077c06c1440bca7b541",
+          "title": "《达洛维夫人》读后感",
+          "url": "https://www.nnjn.gov.cn/zl/nnsjnqtsg/dzyd/dsxd/t5546854.html",
+          "P23": {
+            "eligible": true,
+            "selected": true
+          },
+          "P24": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "8f009971a92c145794639c39690b4b4ee3bae8299bd1ac00c0cd3e69f72edbd8",
+          "title": "伍尔夫与她“自己的房间”",
+          "url": "https://epaper.gmw.cn/wzb/html/2021-04/06/nw.D110000wzb_20210406_3-05.htm",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "954c040eb0b4d44cfe136694225ed14ab06af478d60d7d328226e91158c26aff",
+          "title": "百年钟摆下,世界仍活在《达洛维夫人》的时代",
+          "url": "https://www.shwomen.org/shnx/hstj/content/12ff1ee1-3865-4ef1-be00-a1b4d36afff8.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "07067981e19b14930bc612076be4b175f21d9333a67f04eb78d278d665109846",
+          "title": "黄昱宁:谁害怕伍尔夫?丨凤凰书评",
+          "url": "https://www.peopleapp.com/rmharticle/30020679143",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "69d9e89230ca5a6187a9ed348bd9db24eecb4abd4db753c256c8a87c44c0040e",
+          "title": "从伍尔芙到你自己,跨越百年的女性共情",
+          "url": "https://www.shyp.gov.cn:8443/shypq/ggfw-bmgg/20261106/516454.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "df216e904d90ec650ff388bfaba98f75ec4c521eec89e2b933449f3755906d7a",
+          "title": "为什么《达洛维夫人》完美契合这个时代?",
+          "url": "https://m.thepaper.cn/baijiahao_13468725",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "f9539ab84be0e8ef1b4aa89aad9f8387129f3aa4482aed819aff76968ad6bb14",
+          "title": "Mrs Dalloway – Virginia Woolf",
+          "url": "https://mugginshere.com/2016/06/17/mrs-dalloway-virginia-woolf",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "0a4a877c3a704ef3ffe742d408e5ed6bc116246c648d116177d2e9fd1017fe85",
+          "title": "Mrs. Dalloway Review",
+          "url": "http://aesthetealley.com/?p=292/",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P23": "selected",
+        "P24": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "达洛维夫人 弗吉尼亚·伍尔夫 书评",
+        "Mrs Dalloway Virginia Woolf book review criticism",
+        "《达洛维夫人》 意识流 论文 评论 教学 研究 现代主义",
+        "Mrs Dalloway 百年 评论 澎湃 单读 界面 读书 随笔 精神分析 女性主义"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P24-B2",
+      "capture_sha256": "9d3bd3778059da1ecdf437d653dc725f0f46bac6887b7720823266da57df7c6a",
+      "P23": {
+        "candidates": [
+          "W8"
+        ],
+        "model": [
+          "W8"
+        ],
+        "final": [
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P24": {
+        "candidates": [
+          "W8"
+        ],
+        "model": [
+          "W8"
+        ],
+        "final": [
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "85182847e286bd5bd7c28bd5cfd103ab756fba3c118891e13027fa127edc7cd8",
+          "title": "芳妮的謙卑､審慎與旁觀者形象——評奧斯汀的《曼斯菲爾德莊園》",
+          "url": "https://lawdata.com.tw/tw/detail.aspx?no=493243",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "dd51ca47ea26ff77e0ccb255ec3ec13c0e523e759611e189019e52963bff6906",
+          "title": "从后殖民主义看曼斯菲尔德庄园",
+          "url": "https://search.napstic.cn/literature/degree/0620111200192151",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "fb98cbb4c83def53e2e95fd2840e79f5aac2644187c2ad40b4f46e3325d442fc",
+          "title": "品读 《曼斯菲尔德庄园》,解析小说中的女性形象与多重主题",
+          "url": "https://www.sxlib.com/sxlibbgdt/344771.htm",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "d629cb01e23dbe075b71cde73de2e5625ec671c56f6f33897080b930e7b3d7df",
+          "title": "简·奥斯丁对卫斯理之问的回应与超越",
+          "url": "http://xuebao.hebnetu.edu.cn:8000/andamagazine/frontArticle.download.do?aid=1063",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c5907a642be5bdd3ba16a8c61c7647368c6e5508e9332ee429bb796913f4db60",
+          "title": "简·奥斯丁和“我亲爱的约翰逊博士”",
+          "url": "https://www.peopleapp.com/rmharticle/30026845715",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "f844134e24187be3a1bc49c2b04ca6028de926535cc4d13f315f92dea418d193",
+          "title": "文学经典如何书写日常与世故",
+          "url": "https://www.chinawriter.com.cn/n1/2023/1101/c404030-40107819.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "d166164d7a9cb81e1742cf76cdb5f5d044a2a444c62046e6ff935422533a5ce8",
+          "title": "《曼斯菲尔德庄园》怎样把道德上的不适感变成自己的后世生命:一份关于家庭戏剧､奴隶制与范妮·普莱斯难题的语境与接受档案",
+          "url": "https://cronfeed.work/zh/literature-mansfield-park-context-reception-dossier-theatricals-slavery-fanny-afterlife-2026",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "54dd0fd5328decdc722949c2475e762f2bcf5414c2859a520eb7be2a86db08ea",
+          "title": "从《曼斯菲尔德庄园》看简·奥斯丁的小说艺术",
+          "url": "https://www.xueweilunwen.com/doc/1264704",
+          "P23": {
+            "eligible": true,
+            "selected": true
+          },
+          "P24": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "5418b78d6684738f494d235c0c57840fbecc5947c69e7eb6922835d28e0f21a7",
+          "title": "芳妮的謙卑;審慎與旁觀者形象——評奧斯汀的《曼斯菲爾德莊園》",
+          "url": "https://toaj.stpi.niar.org.tw/index/journal/volume/article/4b1141f989027565018925deafa93399",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "8fbf764fd178fd77294ce35da82d791cc2910b33e952b314115cc86e5153523e",
+          "title": "简·奥斯汀与她的“曼斯菲尔德”",
+          "url": "https://xueshu.qikan.com.cn/preview/1/310/3658643",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "22eba05cec5dcaee86f3a65a9c3b903713a2d387fd88ec42e1894138922c524a",
+          "title": "Mansfield Park review",
+          "url": "https://www.gamesradar.com/mansfield-park-review",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "8145a6cdd5abbaf2873dbb39b411d89f3217eb25e2e9c6671e223010fdb90638",
+          "title": "Book Review: Mansfield Park by Jane Austen",
+          "url": "https://mygloballiterature.blogspot.com/2025/09/book-review-mansfield-park-by-jane.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P23": "selected",
+        "P24": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "曼斯菲尔德庄园 简·奥斯丁 书评 研究",
+        "Mansfield Park Jane Austen review criticism analysis",
+        "曼斯菲尔德庄园 书评 豆瓣 范妮 埃德蒙 解读",
+        "Mansfield Park Said \"Jane Austen and Empire\" slavery criticism Fanny Price feminist"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P24-B3",
+      "capture_sha256": "f0a0b2d7a422d3a7fd1309cb9d64bbbdef0b52398771573b5f733ee9626e1e67",
+      "P23": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P24": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "09786a1f42c3d54e7010efcdea00a9e657a0070568a643595d530d8763c0e69d",
+          "title": "《愤怒的葡萄》与美国1930年代的大平原沙尘暴",
+          "url": "http://foreignliterature.cass.cn/wxgh/wxgh_7/201903/t20190325_5793509.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "8788d13b2b5fa3f75d813585e4143624791f5c91ebcea647e9ec7a146b2b8f2b",
+          "title": "从《愤怒的葡萄》看斯坦贝克的创作价值观",
+          "url": "https://www.xn--fiqs8sr9gzmd215a.com/Html/2024-04-03/14372.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "c5779dc636ef5ae984fd6baf9f562f216560a58d07f40b7c4a14f8493f49b170",
+          "title": "憤怒的葡萄",
+          "url": "https://www.wikiwand.com/zh-mo/articles/%E6%84%A4%E6%80%92%E7%9A%84%E8%91%A1%E8%90%84",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "de3879e7ccb9dfb8cf417f54bd9dd4abce8769483a9185b7459a68b8516c2ea5",
+          "title": "从《愤怒的葡萄》看斯坦贝克的创作价值观",
+          "url": "https://chinafilmnews.cn/Html/2024-04-03/14372.html",
+          "P23": {
+            "eligible": true,
+            "selected": true
+          },
+          "P24": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "e89109266bc8ac51693ab2cbc5a28cf096ce11c01d25bcbe03d58a6ff895169c",
+          "title": "葡萄与麦田",
+          "url": "https://tag.chinawriter.com.cn/member/dongyihao/viewarchives_277438.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "8459c51a519523b8d8386d59d56b9a681aa9ae706de86e09dd926c2b139c8ebb",
+          "title": "魏延安:农民的愤怒与缘起 ——读〔美〕斯坦贝克《愤怒的葡萄》",
+          "url": "https://column.chinadaily.com.cn/a/202005/22/WS5ec77508a310eec9c72baca3.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "7936793921e4f44cfd9e04465a7178f2475b1137c2cc36f9aca6e43defdbfdfa",
+          "title": "苦难中的坚守与希望",
+          "url": "https://cntcxb.ihwrm.com/index/article/articleinfo.html?doc_id=4848278",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "c24bd9d1d57de229ca560e01fe9b665aab050d30aef54e606032798dd85ce0dd",
+          "title": "愤怒的葡萄",
+          "url": "https://www.wikiwand.com/zh-tw/articles/%E6%84%A4%E6%80%92%E7%9A%84%E8%91%A1%E8%90%84",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "5838fcac9880eb7e5e47ec4eff07d7a0166753c727aad7da375b641759d9e335",
+          "title": "美国农民悲惨生活的血泪史",
+          "url": "https://paper.sxworker.com/xpaper/news/1216/5726/47349-1.shtml",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "bf2ccf96fc14e9f556014fa6291aca1a46ad56f4c464dcca4a07634e3accdb10",
+          "title": "有感于《愤怒的葡萄》",
+          "url": "https://fqxfy.hncourt.gov.cn/public/detail.php?id=1105",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "8bfbb1dad1e3038c8999386028338032a8cf2999a6707116ed5964cc2d75d5f8",
+          "title": "U.S. of Books Review: The Grapes of Wrath",
+          "url": "https://charmstrongbooks.com/2016/04/04/u-s-of-books-review-the-grapes-of-wrath/",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "f2bf4ee20e34ebc2ead34dabf3bc914fed1300b4b46567067741b8ce73ffcc8d",
+          "title": "The Grapes of Wrath – John Steinbeck",
+          "url": "http://www.pleasereadittome.com/home/the-grapes-of-wrath-john-steinbeck",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P23": "selected",
+        "P24": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "愤怒的葡萄 斯坦贝克 书评",
+        "The Grapes of Wrath John Steinbeck book review criticism"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P24-B4",
+      "capture_sha256": "0984b46135dd0904eede45fda34a76f6cf5be98a01f1d99b2354e6f15019e406",
+      "P23": {
+        "candidates": [
+          "W2"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P24": {
+        "candidates": [
+          "W2"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "dbadd6cd4a97ecc35b144a885c8994107bff624beb98298c6fb86fb85eb689bd",
+          "title": "读书笔记之《仲夏夜之梦》",
+          "url": "https://blog.sina.com.cn/s/blog_e80d02430102wdd8.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "a5c7d66e3e0900252c05244128a9277cd5a8d51f1db7eef50fc729b8e376f555",
+          "title": "幻梦织就仲夏夜 浪漫解构人间情——评莎士比亚《仲夏夜之梦》",
+          "url": "https://www.dushu263.com/?p=498",
+          "P23": {
+            "eligible": true,
+            "selected": true
+          },
+          "P24": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "be233cd436e8262c33c49e8b07f0d9c299689717cf44360d237393529c5896ce",
+          "title": "莎士比亞《仲夏夜之夢》讀後感",
+          "url": "https://knowledge.chinesewords.org/393485-57.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "9a68926a81945bda6b634789612719e508155719be123546d9d769ef038b8488",
+          "title": "《仲夏夜之梦》读书心得",
+          "url": "https://dongming.sdsjyy.cn/studio/index.php?id=239116&r=studio%2Fpost%2Fview&sid=300240",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "c159c60c457af66fa09d6919839903cf3cdc8c1de5030f18fc1e33637027716c",
+          "title": "仲夏夜之梦(莎士比亚戏剧·中文版)",
+          "url": "https://www.dedao.cn/ebook/detail?id=pAVMknaY9VDA6M7OjdpEvLnKm85rPw95eKwZxykgeQJaRb4oBqNzGlX12boL1Nl9",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "b3534524c6c3cce9e626bb5020d0b32ec976ebae0ab17d810f14a621eb421a58",
+          "title": "投稿書評仲夏夜之夢 威廉.莎士比亞",
+          "url": "https://youth.books.com.tw/articles/309715",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "d3f6299461a3906912432e3a8fed6dcf2a0efb528007e2c05bf5d1f2da05b7af",
+          "title": "仲夏夜之梦",
+          "url": "https://www.book345.com/detail/9787515911991-%E4%BB%B2%E5%A4%8F%E5%A4%9C%E4%B9%8B%E6%A2%A6",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "4cb32f6f5b426239ce9274ba83d29e26d38241b033e8ece108714af2373c5655",
+          "title": "《仲夏夜之梦》小评",
+          "url": "https://blog.sina.com.cn/s/blog_4c25fbe601009q58.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "aaea7ec4af69600d0881751cad6acad86206d78ccd73876742e7bdbbf8cf3ec8",
+          "title": "《仲夏夜之梦》:做一场爱情的美梦",
+          "url": "https://m.gmw.cn/baijia/2018-04/23/28456045.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "26d184022c03862195906a9325f582a644ee3e73f195f96f747850cf2813a1bf",
+          "title": "仲夏夜之梦",
+          "url": "https://www.book345.com/detail/9787544768139-%E4%BB%B2%E5%A4%8F%E5%A4%9C%E4%B9%8B%E6%A2%A6",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "2335b2ad307b0256a89fbece3f4b61fd3232b7e93b1503a175f18948eb15238f",
+          "title": "蘭西爾與莎劇《仲夏夜之夢》",
+          "url": "https://www.jintian.net/today/?viewnews-67531",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "c559e424bc322085a3a62d1be414a7988ad05841460b38396ec4b706e183787e",
+          "title": "A Midsummer Night's Dream Review",
+          "url": "https://utoread.com/reviews/a-midsummer-night-s-dream-review",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P23": "selected",
+        "P24": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "仲夏夜之梦 莎士比亚 书评 评论",
+        "A Midsummer Night's Dream Shakespeare criticism review analysis",
+        "仲夏夜之梦 莎士比亚 主题 改编 研究 论文 导读",
+        "A Midsummer Night's Dream criticism feminist scholarly essay Shakespeare Quarterly Folger"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P24-B5",
+      "capture_sha256": "cac2c389656f1b3f291c7e5b852ddf57bf26b4c2251fbadeb0b55d3cc261fbee",
+      "P23": {
+        "candidates": [
+          "W2",
+          "W4"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P24": {
+        "candidates": [
+          "W2",
+          "W4"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "814f84a9c1faa0cdf0f75bf31dbd63ae076e5d5f6bfba1bd2a317e6f6bc0dd67",
+          "title": "莫泊桑的《漂亮朋友》",
+          "url": "https://old.library.sh.cn/dzyd/spxc/list.asp?spid=1463",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "9f28fa5931a4b5142798e26b956faa744896b5a38c9f122bf033c314960194ff",
+          "title": "莫泊桑《漂亮朋友》:女人爱情幻灭的悲剧,逃不出这个致命原因",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=08b8cb851f1cde63d3376435",
+          "P23": {
+            "eligible": true,
+            "selected": true
+          },
+          "P24": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "c7ab008b3b87ed5a759eeba6f723ea29b90544274b77c855693b920ce50bfda1",
+          "title": "我的书柜(廿八) 莫泊桑的《漂亮朋友》",
+          "url": "https://www.shlgbj.gov.cn/zt/blog/view.html?id=1445918",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "d5e13d8aa907cf9f88d4e9df1aa7ecf3b954f02e61affe9e36d14bbb1b3abbbf",
+          "title": "小说《漂亮朋友》的读书笔记个人书评",
+          "url": "https://m.chazidian.com/zuowen/6755",
+          "P23": {
+            "eligible": true,
+            "selected": false
+          },
+          "P24": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "99a8de403e22d82bc1565b463563dcd4ae3dbafe58d9f61d182c5c9512e743f6",
+          "title": "《漂亮朋友》点评鉴赏",
+          "url": "https://www.dlvtc.edu.cn/web/guest/detail?articleId=3FFA240C-24C0-06DD-2947-8778A7B8DD47",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "6f4bdbaf32c41bc68c916eb4c5bb937c11bd2313bc5b751f0c138e7bbe10f8a9",
+          "title": "悦享书萃丨(一百一十九)湘潭市司法行政青年谢轩宇与你分享《漂亮朋友》",
+          "url": "https://xtsf.xiangtan.gov.cn/15771/19169/content_1457397.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "4026d759d478300ea3b5f062c05b1a9065e94069c172907e52628a5c1829c35d",
+          "title": "“短篇小说之王”莫泊桑《漂亮朋友》:“漂亮”是最不可信的东西",
+          "url": "https://www.toutiao.com/article/7161326961233904165/",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "6c154f5d5f30896e0b983eb1a50d166e451732886ef1644b9aa810f1848d279b",
+          "title": "读《漂亮朋友》有感",
+          "url": "https://school.sjyz.sjedu.cn/yz/dsj2/dszw/dszw_G10219_%E7%8E%8B%E9%9D%93%E5%8F%B6_%E8%AF%BB%E3%80%8A%E6%BC%82%E4%BA%AE%E6%9C%8B%E5%8F%8B%E3%80%8B%E6%9C%89%E6%84%9F.doc",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "911c6b9b1b1e28cde243f4473ce5ce9b1042f3b32481168efa10fdae8d153d21",
+          "title": "走近世界文豪之《漂亮朋友》赏析三",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=2d2e19e53bc425104c8185a8",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "c7f05c7dfe662dc86bd3bbff1313250f6a8883bb0e094d611560c42427e20a7b",
+          "title": "拒绝恋爱脑?读莫泊桑的《漂亮朋友》发现渣男是没有下限的",
+          "url": "https://www.toutiao.com/article/7181391765834924547/",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "3455ee24ef8df5d1f0116599edbf9f002e946f89e983295488e604a1ee088f3f",
+          "title": "Bel-ami",
+          "url": "https://goodreads.com/book/show/1782017",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "1ca4ad95e75d3f1c8c0e1d27a7990a17959df2c51722314bcc4130bfdd567801",
+          "title": "Bel-Ami",
+          "url": "https://www.goodreads.com/search?commit=Search&search%5Bquery%5D=2231001594&search_type=books&utf8=%E2%9C%93",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P23": "selected",
+        "P24": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《漂亮朋友》莫泊桑 书评",
+        "莫泊桑 漂亮朋友 Bel-Ami 评论 赏析"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P24-B6",
+      "capture_sha256": "77639e1c523ceef109df4e86d75fe4321ea6eca77e1b49bbde74aaf5a5acad05",
+      "P23": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P24": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "c15fa09eaeb6248bd8fdd8e38a6e2fd889f710f12b8e8bf9b76b6125ce8c5830",
+          "title": "析田德里亚科夫小说的 \"道德 \"主题",
+          "url": "https://www.doc88.com/p-5037621564102.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "88e05cbfe488b948a5cdfe26840fd23e3a73adb5c09241e605c142df2e415c41",
+          "title": "“田德里亚科夫,В.Ф.”的意思､由来-百科全书",
+          "url": "http://enc.newdu.com/32669.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "5d5cdbe0fbc69c565f5820d675de964e082cebec90304c12dc2f8863e1b64004",
+          "title": "【新青年新讀心得現代主義文學之五《審判》】",
+          "url": "https://vocus.cc/article/6ac50c47fd8978000194899e",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "200d147707825a56b14b43faacb0f01670af96b56f6e19f527fc17d040f0e7a8",
+          "title": "【新青年新讀心得現代主義文學之五《審判》】",
+          "url": "https://lajeunesse-literary-salon.marginmatters.chatgpt.site/2026/03/blog-post_26.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "31b8d57e53a946e668c94d95b1b21738f25a481309513f2ee60be40cffdd2783",
+          "title": "矛盾世界裡的荒謬生命——《審判》",
+          "url": "https://www3.cmu.edu.tw/~library/sharing_detail.php?sn=509",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "5bc93f49d4372fcda1d0f673c550e5c9bb00e724558ec55eb31493c50f9bface",
+          "title": "两种意志的较量(之一)",
+          "url": "http://www.xuge.org/ddmj/canxue/lhdc/005.htm",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "3271403f55325a4d11e7dca62dc6603ef442cc47880bad89babad00dd78c4694",
+          "title": "弗拉基米尔·费奥多罗维奇·田德里亚科夫",
+          "url": "https://baike.baidu.com/item/%E7%94%B0%E5%BE%B7%E9%87%8C%E4%BA%9A%E7%A7%91%E5%A4%AB,V.F./55480262",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "2e23a556cd119b6ca18b6fbf9f7def32f3917ca9ccffcd78c3ee94415b89bf9d",
+          "title": "《审判》书评",
+          "url": "https://www.yuque.com/onechildme/xxouq8/f2235f81a126c7b4aed628f4d9793003",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "869cd5c27b8fa46a418f08147bb5d6b9a3da8a7deadfbe3f0a7fe4d3bbcf027f",
+          "title": "Snow Falling on Cedars",
+          "url": "https://www.encyclopedia.com/arts/culture-magazines/snow-falling-cedars",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "e30068a6119982181b55c6db2723f715b69d9940767d9b3962ab4730e7d4e028",
+          "title": "Two Prosecutors",
+          "url": "https://rottentomatoes.com/m/two_prosecutors",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "3f6ebbc183ed298418023d5ea9f97a46502c7648aa873c8550b399ddba05d06e",
+          "title": "Court Slashes Bail for Ex-Judge Tandyr in Fatal Crash Case from 120 Million to 2",
+          "url": "https://inkorr.com/en/sud-zmensiv-zastavu-ekssuddi-tandiru-u-spravi-pro-smertelnu-dtp-z-120-mln-do-20-mln-303856",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "3a4f35598d21483ca96a300d179f24b19eb70a9b8ccd72fecea967b259345722",
+          "title": "Skadden report finds flaws in Tymoshenko trial",
+          "url": "https://www.kyivpost.com/article/content/yulia-tymoshenko/skadden-reports-finds-flaws-in-tymoshenko-trial-317583.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P23": "no_candidates",
+        "P24": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "田德里亚科夫 《审判》 书评",
+        "Тендряков Суд рецензия",
+        "田德里亚科夫 中篇小说 审判 1961 猎人 吉杰林 评论 译介",
+        "\"Тендряков\" \"Суд\" повесть 1961 разбор критика",
+        "田德里亚科夫《审判》读后感 书评 吉杰林 良心",
+        "Тендряков \"Суд\" повесть отзыв читателя разбор \"Тетёрин\""
+      ],
+      "search_calls": 6
+    },
+    {
+      "task": "P24-B7",
+      "capture_sha256": "2a19030ed75128759474b371c83d273840e9451427ebcc11730db013fdf68de0",
+      "P23": {
+        "candidates": [
+          "W3",
+          "W9",
+          "W12"
+        ],
+        "model": [
+          "W9",
+          "W3"
+        ],
+        "final": [
+          "W9",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P24": {
+        "candidates": [
+          "W3",
+          "W9",
+          "W12"
+        ],
+        "model": [
+          "W9",
+          "W3"
+        ],
+        "final": [
+          "W9",
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "d59528d8f09e1a2b3cd1a092539100ab8fde56ff63fb943e420d8e610a657e77",
+          "title": "《狂人日记》:鲁迅与陆帕的魂魄交融",
+          "url": "https://www.ce.cn/culture/gd/202104/02/t20210402_36436464.shtml",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "43eb6322c89959c517c511512afd59bb7cde4d24053e5c1cc028fc61f8243c3c",
+          "title": "“凡事总须研究,才会明白”——关于鲁迅小说《狂人日记》的随想",
+          "url": "https://www.chinawriter.com.cn/n1/2026/0225/c404063-40669660.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "bbba0581e9198d2eb0fd827a92c61535b483486504338b9c253010bb088951cb",
+          "title": "《狂人日记》的思想和艺术",
+          "url": "https://luxunlib.com/documents/21300",
+          "P23": {
+            "eligible": true,
+            "selected": true
+          },
+          "P24": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "f89842802d845fe212e2b01a110293efe55ac1b42bb15d704855eed065f82c8e",
+          "title": "月光穿过一百年——纪念中国第一部现代白话文小说《狂人日记》发表100周年",
+          "url": "https://www.chinawriter.com.cn/n1/2018/0518/c404019-29997845.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "679c827be42208c61c848925ecb402f6b75676684dc1844a862fba5bee030614",
+          "title": "《狂人日记》的骨骼与魂魄",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0507/c404064-31071650.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "27d318f9c58ec680ee72d0fbaf876472f9c1ff042edc4e1d07ae9caabd7b18cb",
+          "title": "鲁迅《狂人日记》:月光穿过一百年",
+          "url": "https://www.zgwypl.com/content/details9_26417.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "d18fcfbac563714f7c6dedf3c2957b892a7db00bda4c4030f2a44e426262dcb7",
+          "title": "《狂人日记》 从虫豸到人的路",
+          "url": "http://myslib.cn/content.asp?ChannelID=126&ContentID=3392",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "f3fae93f2741072ff1810938379b7e61d4411a3e9fd3e858472ad94f0c527d93",
+          "title": "狂人日记:最激越的声音",
+          "url": "http://m.jyb.cn/zgjsb/201811/t20181120_1265764_wap.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "2393bf38aba5ca8fb088d9b0f52b1362db0df462c358c1b00d0d63b35ef6ac0b",
+          "title": "张洁宇:鲁迅那代人的醒和怕——重读《狂人日记》",
+          "url": "https://www.chinawriter.com.cn/n1/2018/0928/c404030-30317473.html",
+          "P23": {
+            "eligible": true,
+            "selected": true
+          },
+          "P24": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "9c10d83eafeda16e2bf02aba3363d0eeffa4e8ef3f04c652d1765d3d971719f9",
+          "title": "月光穿过一百年",
+          "url": "https://news.gmw.cn/2018-05/18/content_28848559.htm",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "54a2cc494cf5db726d19b2cd41a959b06d6b7dd248dac07ab176e89dfcf6156b",
+          "title": "狂人日记读后感悟",
+          "url": "https://www.cooboys.com/internet/202308/1194260.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "32202b38aefa9c0cba2c28f1cfb643c85732fddd9885b1e77fa7dc6b0d30c2aa",
+          "title": "《狂人日记》读后感",
+          "url": "https://barb.sznews.com/MB/content/202111/06/content_1119117.html",
+          "P23": {
+            "eligible": true,
+            "selected": false
+          },
+          "P24": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P23": "selected",
+        "P24": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "鲁迅《狂人日记》书评 赏析 研究",
+        "\"狂人日记\" 鲁迅 读后感 文学评论"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P24-B8",
+      "capture_sha256": "131bb1e4699579abd933b2023fd99131dd0d6dd0afc5e623e93abe799b9182c4",
+      "P23": {
+        "candidates": [
+          "W4",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W11",
+          "W12"
+        ],
+        "final": [
+          "W11",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P24": {
+        "candidates": [
+          "W4",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W11",
+          "W12"
+        ],
+        "final": [
+          "W11",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "168c50edc8057ea1270d2e3d4b7a432a79a4f8f2f4ad11ce81bea0427d8118a8",
+          "title": "马伯庸回看《古董局中局》:鉴古易,鉴人难",
+          "url": "https://www.peopleapp.com/rmharticle/30025537934",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "3bf79e973ac4c209e4d84a6123b50f7a6e08c275557a8613bbf85e11cd43eac4",
+          "title": "《古董局中局》",
+          "url": "http://old.library.sh.cn/dzyd/spxc/list.asp?spid=5983",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "9020a80774cbe5e22ae4a6315526135132e217905e16a756b7718ef65a5f8e16",
+          "title": "《古董局中局》:古玩真假只是幌子,这盘局,鉴宝更鉴人心",
+          "url": "https://www.toutiao.com/a7705772346006667817",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "b69134df017e65a076490d05080f98e701ee4922273e76e6fb69be640df94b4a",
+          "title": "文艺评论 悬疑感欠缺真实合理性,《古董局中局》与原著口碑分道扬镳",
+          "url": "https://www.peopleapp.com/rmharticle/30025722861",
+          "P23": {
+            "eligible": true,
+            "selected": false
+          },
+          "P24": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "7c5bba9b5ee38b702ed13a4e25a79eb3200e9fa9b4ba03881ce04e0ea8b229f7",
+          "title": "《古董局中局》:成为“古董”奇观的八零年代",
+          "url": "https://t.m.youth.cn/transfer/index/url/fun.youth.cn/gnzx/202112/t20211206_13339303.htm",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "02bb14163dbd8d86302073b11c65b43c844692a17ee00b640e5f68b1cde52f9c",
+          "title": "古董“皮相”有瑕,做局“骨相”难支",
+          "url": "https://ent.people.com.cn/n1/2020/0605/c1012-31736668.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "41e3571b312a1deb766def73921d56a672b032b71ebcd29e268d4535692d4268",
+          "title": "馬伯庸的小說,何以在IP市場“洛陽紙貴”?",
+          "url": "https://m.chinanews.com/wap/detail/cht/zw/ft9623940.shtml",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "ca218e820da06b160fce91ac4f644d26312eb1a93759491a361da4d56aad6d4c",
+          "title": "古董局中局1:佛头奇案",
+          "url": "https://www.dedao.cn/ebook/reviews?id=Jjrvne28LQ2OjoRqkgdnmJX6NADGlWxlqoWx1KvbBz97eaMP4VZrpEYy5VB6adNX",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "8f5fbee00b3c4737b0592f39c5923cd5348576200111e629615d25d9f64f0797",
+          "title": "《古董局中局》:成为“古董”奇观的八零年代",
+          "url": "https://www.chinawriter.com.cn/n1/2021/1206/c419388-32300365.html",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "c9f1709832e01d788063df58dfe6e36890f3730d86aed3253ba000c0aaa41adf",
+          "title": "马伯庸《古董局中局》:收藏乱局背后的文化危机",
+          "url": "https://www.taiwan.cn/plzhx/wylz/201211/t20121113_3363619.htm",
+          "P23": {
+            "eligible": false,
+            "selected": false
+          },
+          "P24": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "77b36179ebb318f107abd84d520d5f54d752e52af153b188aba3b2aae8aaf2de",
+          "title": "鉴宝易,鉴人难——读《古董局中局》有感",
+          "url": "https://www.toutiao.com/article/7088569683707740706/",
+          "P23": {
+            "eligible": true,
+            "selected": true
+          },
+          "P24": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "7ba0958ca14b44ff0f44b2362da69bc5d946e5e0fee2ed548d4091ccd22972a4",
+          "title": "迷局之中,亦清醒作人——读《古董局中局》有感",
+          "url": "https://blog.sina.com.cn/s/blog_4d0ec6e60102xn26.html",
+          "P23": {
+            "eligible": true,
+            "selected": true
+          },
+          "P24": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "outcomes": {
+        "P23": "selected",
+        "P24": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "古董局中局 马伯庸 书评",
+        "马伯庸 古董局中局 读后感 评价",
+        "《古董局中局》 小说 论文 研究 叙事 马伯庸 学术评论",
+        "《古董局中局》 豆瓣 读书 短评 书评 佛头奇案",
+        "《古董局中局》 小说 叙事策略 知识型小说 类型 论文 期刊"
+      ],
+      "search_calls": 5
+    }
+  ]
+}

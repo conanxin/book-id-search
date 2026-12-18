@@ -1,0 +1,13 @@
+{
+  "general_batches": 153,
+  "positions": 1822,
+  "swapped_positions_per_version": 672,
+  "incorrectly_eligible_in_both": [
+    {
+      "task": "P26-B8",
+      "substitute": "P26-B7",
+      "id": "W9"
+    }
+  ],
+  "new_mismatches": 0
+}

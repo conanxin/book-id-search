@@ -1,0 +1,135 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P28",
+  "unique_urls": 96,
+  "tasks": [
+    {
+      "task": "P28-B1",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+author+genre": [
+          "W6",
+          "W12"
+        ],
+        "author+genre": [
+          "W8",
+          "W9",
+          "W10"
+        ],
+        "title+author": [
+          "W11"
+        ]
+      }
+    },
+    {
+      "task": "P28-B2",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+author+genre": [
+          "W1",
+          "W3",
+          "W7",
+          "W8",
+          "W12"
+        ],
+        "title+genre": [
+          "W4"
+        ]
+      }
+    },
+    {
+      "task": "P28-B3",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+author": [
+          "W5",
+          "W8",
+          "W9",
+          "W11"
+        ],
+        "author": [
+          "W6"
+        ],
+        "genre": [
+          "W10"
+        ]
+      }
+    },
+    {
+      "task": "P28-B4",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+author+genre": [
+          "W1",
+          "W6",
+          "W8",
+          "W10"
+        ],
+        "title+genre": [
+          "W2",
+          "W7"
+        ],
+        "title+author": [
+          "W5",
+          "W11",
+          "W12"
+        ],
+        "author+genre": [
+          "W9"
+        ]
+      }
+    },
+    {
+      "task": "P28-B5",
+      "model": "MiniMax-M3",
+      "missed": {}
+    },
+    {
+      "task": "P28-B6",
+      "model": "MiniMax-M3",
+      "missed": {
+        "genre": [
+          "W1",
+          "W2",
+          "W4",
+          "W7",
+          "W9",
+          "W11",
+          "W12"
+        ],
+        "title+genre": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "task": "P28-B7",
+      "model": "MiniMax-M3",
+      "missed": {
+        "genre": [
+          "W1",
+          "W3",
+          "W4",
+          "W5",
+          "W10",
+          "W12"
+        ],
+        "title+genre": [
+          "W7"
+        ]
+      }
+    },
+    {
+      "task": "P28-B8",
+      "model": "MiniMax-M3",
+      "missed": {
+        "genre": [
+          "W3",
+          "W12"
+        ],
+        "title+genre": [
+          "W8"
+        ]
+      }
+    }
+  ]
+}

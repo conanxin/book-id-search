@@ -1,0 +1,169 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P35",
+  "batches": 134,
+  "pairs": 8754,
+  "changed": [
+    {
+      "task": "P34-B1",
+      "pair": [
+        "W1",
+        "W4"
+      ],
+      "P34": [
+        {
+          "kept": [
+            "W1",
+            "W4"
+          ],
+          "mirrors": []
+        },
+        {
+          "kept": [
+            "W4",
+            "W1"
+          ],
+          "mirrors": []
+        }
+      ],
+      "P35": [
+        {
+          "kept": [
+            "W1"
+          ],
+          "mirrors": [
+            "W4"
+          ]
+        },
+        {
+          "kept": [
+            "W4"
+          ],
+          "mirrors": [
+            "W1"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P34-B1",
+      "pair": [
+        "W5",
+        "W7"
+      ],
+      "P34": [
+        {
+          "kept": [
+            "W5",
+            "W7"
+          ],
+          "mirrors": []
+        },
+        {
+          "kept": [
+            "W7",
+            "W5"
+          ],
+          "mirrors": []
+        }
+      ],
+      "P35": [
+        {
+          "kept": [
+            "W5"
+          ],
+          "mirrors": [
+            "W7"
+          ]
+        },
+        {
+          "kept": [
+            "W7"
+          ],
+          "mirrors": [
+            "W5"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P34-B4",
+      "pair": [
+        "W9",
+        "W11"
+      ],
+      "P34": [
+        {
+          "kept": [
+            "W9",
+            "W11"
+          ],
+          "mirrors": []
+        },
+        {
+          "kept": [
+            "W11",
+            "W9"
+          ],
+          "mirrors": []
+        }
+      ],
+      "P35": [
+        {
+          "kept": [
+            "W9"
+          ],
+          "mirrors": [
+            "W11"
+          ]
+        },
+        {
+          "kept": [
+            "W11"
+          ],
+          "mirrors": [
+            "W9"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P34-B5",
+      "pair": [
+        "W11",
+        "W12"
+      ],
+      "P34": [
+        {
+          "kept": [
+            "W11"
+          ],
+          "mirrors": []
+        },
+        {
+          "kept": [
+            "W12"
+          ],
+          "mirrors": []
+        }
+      ],
+      "P35": [
+        {
+          "kept": [
+            "W11"
+          ],
+          "mirrors": [
+            "W12"
+          ]
+        },
+        {
+          "kept": [
+            "W12"
+          ],
+          "mirrors": [
+            "W11"
+          ]
+        }
+      ]
+    }
+  ]
+}
