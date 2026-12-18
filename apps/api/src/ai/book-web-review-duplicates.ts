@@ -71,16 +71,31 @@ function syndicated(a: string, b: string): boolean {
 // Variant scripts can break every long exact substring. Use only the
 // reader-essay frame, and require different scripts throughout a long body.
 // This extra folding is deliberately private to deduplication.
-const scriptPairs = "們们創创貴贵銳锐紀纪趨趋開开嶄崭頁页亞亚敗败傑杰運运漲涨連连熱热犧牺幾几稱称來来業业積积備备奮奋終终欽钦顧顾給给參参細细膩腻獨独誰谁親亲蓮莲掙挣脫脱舊旧縛缚尋寻堅坚氣气覺觉婦妇麼么驗验綺绮麗丽從从養养";
+const scriptPairs = "們们創创貴贵銳锐紀纪趨趋開开嶄崭頁页亞亚敗败傑杰運运漲涨連连熱热犧牺幾几稱称來来業业積积備备奮奋終终欽钦顧顾給给參参細细膩腻獨独誰谁親亲蓮莲掙挣脫脱舊旧縛缚尋寻堅坚氣气覺觉婦妇麼么驗验綺绮麗丽從从養养" +
+  "審审視视擬拟詞词場场斷断層层豐丰關关懷怀還还強强顯显殺杀滿满蘊蕴異异應应帶带確确機机興兴傾倾聽听態态純纯兩两罰罚貓猫壯壮證证嚴严織织狀状趙赵劊刽踐践";
 const scriptMap = new Map(scriptPairs.match(/../gu)!.map(pair => [pair[0],pair[1]]));
 function parallelEssay(a: Source, b: Source): boolean {
-  const work = (title: string) => {
-    const t = comparisonText(title);
-    const frames = [...t.matchAll(/《([^《》]+)》/gu)];
-    if (frames.length === 1 && /读后感/u.test(t)) return frames[0][1];
+  const fold = (s: string) => comparisonText(s).replace(/\p{Script=Han}/gu, ch => scriptMap.get(ch) ?? ch);
+  const frame = (title: string) => {
+    const value = fold(compact(title));
+    const part = /^([\p{Script=Han}]{2,4})?《([^《》]+)》:([^《》]+)$/u.exec(value);
+    if (part) return { prefix: part[1], work: part[2], subtitle: part[3].replace(/[^\p{L}\p{N}]/gu,"") };
   };
-  const key = work(a.title);
-  if (!key || key !== work(b.title)) return false;
+  const one = frame(a.title), two = frame(b.title);
+  if (one || two) {
+    // A publisher may add the author's name before the quoted title.
+    // Do not discard two conflicting names, or compare unrelated subtitles.
+    if (!one || !two || one.work !== two.work || one.subtitle.length < 8
+        || one.subtitle !== two.subtitle || (one.prefix && two.prefix && one.prefix !== two.prefix)) return false;
+  } else {
+    const work = (title: string) => {
+      const t = comparisonText(title);
+      const frames = [...t.matchAll(/《([^《》]+)》/gu)];
+      if (frames.length === 1 && /读后感/u.test(t)) return frames[0][1];
+    };
+    const key = work(a.title);
+    if (!key || key !== work(b.title)) return false;
+  }
   const clean = (s: Source) => compact(s.excerpt).replaceAll(compact(s.title),"")
     .replace(/[“「『"][^”」』"]{64,}[”」』"]/gu,"").replace(/[^\p{L}\p{N}]/gu,"");
   const x = clean(a), y = clean(b), size = Math.min(x.length,y.length);
@@ -89,7 +104,6 @@ function parallelEssay(a: Source, b: Source): boolean {
   // Site labels at the start can differ. Align the ends and retain every
   // interior position so a different ending cannot hide under a shared intro.
   const left = x.slice(-size), right = y.slice(-size);
-  const fold = (s:string) => comparisonText(s).replace(/\p{Script=Han}/gu, ch=>scriptMap.get(ch)??ch);
   const first = fold(left), second = fold(right);
   let shared=0, variants=0;
   for (let part=0;part<3;part++) {
@@ -132,6 +146,12 @@ function likelySameArticle(a: Source, b: Source): boolean {
   if (common && common === syndicationKey(other) && syndicated(body(a), body(b))) return true;
   if (title === other && common && (consecutive(body(a),body(b)) || consecutive(body(b),body(a)))) return true;
   if (title !== other) {
+    // A column can prepend both its label and the contributor's name.
+    // Only remove that wrapper when the entire distinctive title survives.
+    const wrapped = (long: string, short: string) =>
+      !!readingTitle(short) && long.endsWith(short) &&
+      /^【[^【】《》]{2,16}】[\p{Script=Han}]{2,4}$/u.test(long.slice(0, -short.length));
+    if ((wrapped(title,other) || wrapped(other,title)) && syndicated(body(a),body(b))) return true;
     const key = readingTitle(title);
     if (!key || key !== readingTitle(other)) return false;
     const x = body(a), y = body(b);

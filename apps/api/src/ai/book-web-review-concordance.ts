@@ -35,6 +35,36 @@ const fold = (s:string) => s.normalize("NFKC").replace(/亞/gu,"亚").replace(/�
 const listing = /百科|图书详情|评分|评级人数|用户推荐指数|书籍介绍|内容简介|购买|借阅|书目|图书定价|编辑推荐|新书发布|课件|读后感范文|【荐书】|好书推荐|电影|影视|影评|观后感|话剧|剧场|演员|演出|舞台|[★☆]{2}|\b(?:ratings|summary and study guide|goodreads|film review|movie review|stage production|buy now|add to cart)\b/iu;
 const role = /(?:书评人|译者|编者|评论者|撰文|翻译|改编|并非|不是|并不是|非由|误署|误传|并未|未曾|并无|否认|并不|勿将|并不是由)[^。!?;]{0,22}$/u;
 
+// A memoir can cite chapters before it identifies the book. Re-enter at a
+// complete sentence with explicit attribution and interpretation. Never join
+// an author from one sentence to a claim about an unrelated title.
+function memoirReading(h: string, body: string, work: string, original: string, family: string) {
+  if (/线上共读|阅读打卡|分享会|读书会|新书推荐|名家推荐|文章摘录|书单|导购|电子书/u.test(h)
+      || /译者|书评人|翻译|原作者|本书作者|作者[是:]|并非|不是|编者|非由|误署|改写自/u.test(body)) return;
+  const exact = "《"+work+"》";
+  if (/[《》]/u.test(h.replaceAll(exact,""))) return;
+  const sentences = body.split(/[。!?;]/u);
+  // All interpolated values come from the closed concordance.
+  const attribution = new RegExp(exact+"(?:既是|是|由)"+family+"(?:对|记录|回忆|描绘|所写|写下|笔下)", "u");
+  if (h.includes(exact) || (/^书评/u.test(h) && h.endsWith(family+","+work))) {
+    for (const sentence of sentences) {
+      if (!attribution.test(sentence)) continue;
+      const statement = sentence.slice(sentence.indexOf(exact)+exact.length);
+      if (!statement.replaceAll(exact,"").includes("《") && /回忆|重建|写作|叙事|描绘/u.test(statement)
+          && /亦是|也可以说|不过|却是|并不只是|不仅|折射|意味着/u.test(statement))
+        return "full" as const;
+    }
+  }
+
+  // A bilingual headline needs both the credited original and an explicit
+  // translation of the title, with a judgment about the writing.
+  const credit = family+"的 "+original+" 是回忆录";
+  if (h.endsWith("读 "+original) && h.includes(work)
+      && sentences.some(s => s.includes(" "+credit) || s.startsWith(credit))
+      && body.includes("中文译名"+exact) && /书名.{0,14}(?:意境|含义|意味|象征|合适|生动)/u.test(body))
+    return "alias" as const;
+}
+
 // Return the literal linked work, not a fabricated excerpt. English titles
 // must carry a complete byline in the headline. A city, character, film,
 // unrelated author or adjacent quote in the body cannot make this match.
@@ -50,6 +80,10 @@ export function linkedReading(title:string, credits:Credit[], heading:string, ex
     .split(/参考文献|参考书目|文献目录/u,1)[0].replace(/[“「『"][^”」』"]{18,}[”」』"]/gu,"…");
   if (body.length<80) return;
   const original=entry.works[target], writer=entry.english;
+  if (target==="流动的盛宴" && !cut) {
+    const memoir=memoirReading(h,body,target,original,entry.families[0]);
+    if (memoir) return memoir;
+  }
   const frame=h.toLowerCase().replace(/\s+[–—-]\s+by\s+/u," by ").replace(/\s*:\s*/gu,": ");
   const by=(original+" by "+writer).toLowerCase(), possessive=(writer+"'s "+original).toLowerCase();
   if ([by,possessive].some(pair=>["book review: ","review: ","review of ","book review of ","analysis of ","literary analysis of ","a review of "]

@@ -45,6 +45,13 @@ function competingCredit(heading: string, excerpt: string, credits: AuthorHint[]
   const text = heading + "\n" + excerpt;
   // Every occurrence must be accounted for. A separate authorship
   // credit survives even if the writer also criticized another argument.
+  // A different writer is explicitly attached to the reviewed work.
+  // An analogy with the catalog writer's characters is not a second credit.
+  const byline = /(?:^|[—–\s:])(?:重读|再读|读|评|论)([\p{Script=Han}]{2,4})《》/u.exec(heading);
+  if (byline && byline[1] !== credit.text && !byline[1].endsWith(credit.text)) {
+    const comparison = new RegExp(credit.text + "笔下(?:的)?[^。!?;《》]{1,20}[,，]?在(?:这|该|本)(?:部|本)?(?:小说|作品|书|剧作)中", "gu");
+    if (text.includes(credit.text) && !text.replace(comparison," ").includes(credit.text)) return true;
+  }
   const criticism = "(?:批判|批评|驳斥|质疑|反驳)";
   const modifier = "(?:严厉|尖锐|公开|强烈|严肃)?";
   const end = "(?=$|[\\s。!?,;、])";
@@ -421,6 +428,20 @@ function researchEssay(heading: string, excerpt: string): boolean {
   return false;
 }
 
+// A review can mention a bookstore, carry a byline from a broadcaster,
+// or discuss an encyclopedia. Require corroborating page structure.
+function listingOrProgram(heading: string, excerpt: string): boolean {
+  const front = excerpt.slice(0, 560);
+  if (/暂无库存|库存不足|库存状态|售罄|无货/u.test(front)) {
+    const fields = [/开本\s*:/u, /装帧\s*:/u, /关注年龄\s*:/u, /推荐级别\s*:/u, /定价\s*:/u, /商品编码\s*:/u];
+    if (fields.filter(field => field.test(front)).length >= 2) return true;
+  }
+  const program = /出品|主播[:：]|有声(?:书|剧)|音频专辑/u.test(heading)
+    && /喜马拉雅|蜻蜓\s*FM|懒人听书|荔枝播客/iu.test(front.slice(0, 180));
+  if (program && !/评《|读《|读后感|书评|评析|评论/u.test(heading)) return true;
+  return /(?:百度|搜狗|互动)百科/u.test(front.slice(0, 160)) && /图书目录|作品目录|词条目录/u.test(excerpt);
+}
+
 function compiledReviews(heading: string, excerpt: string): boolean {
   if (/(?:读后感|讀後感|书评|書評|读书笔记|讀書筆記).{0,16}(?:合集|集锦|集錦|锦集|錦集|汇编|彙編|汇总|彙總|大全|精选集|精選集|[二三四五六七八九十百两兩2-9]\d*篇|1\d+篇)/u.test(heading)) return true;
   // Two different numbered sections. A repeated heading or a single
@@ -603,7 +624,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const launchReport = /推(?:出)?(?:散文集|新作|小说|新书|诗集)?《》.{0,16}新书(?:获赞|首发|发布|上市)/u.test(heading)
     && /(?:记者[/: ]|月出版后|多位.{0,8}(?:推崇|盛赞|推荐))/u.test(excerpt);
   const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading || discussion,
-    nonReviewTextSeen: launchReport || nonReviewHeading || nonReviewExcerpt || performanceReview(heading, excerpt) || collectionLayout(excerpt)
+    nonReviewTextSeen: listingOrProgram(heading, excerpt) || launchReport || nonReviewHeading || nonReviewExcerpt || performanceReview(heading, excerpt) || collectionLayout(excerpt)
       || editionListing(heading, excerpt) || compiledReviews(heading, excerpt)
       || /电影解说|剧评|话剧版|电影赏析|电影解析|电影《》|《》电影|剧集|改编剧|影视剧|影片赏析|观后感|书评汇总|全部书评及评分|课程讲义|音乐剧|改编版|电影版|电影评论|电影影评|影视改编|影评|电视剧|观影|舞台剧|\b(?:film|movie|tv series|screen adaptation)\b/u.test(heading)
       || /(?:馆藏|借阅)(?:状态|信息|索书号)|索书号\s*[:：]|(?:累计|全部|用户)评分\s*[:\d]|评分及书评\s*\d|给这本书评了\s*\d|(?:条|个)短评\s*(?:热门|最新)|图书定价\s*:|加入书架.{0,24}立即|立即下单|购书链接|馆藏地点|课程讲义|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };
