@@ -88,6 +88,9 @@ jobs:
           apps/api/src/ai/book-web-review-essay.test.ts
           apps/api/src/ai/book-web-review-overlap.test.ts
           apps/api/src/ai/book-web-review-roles.test.ts
+          apps/api/src/ai/book-web-review-foreign-essay.test.ts
+          apps/api/src/ai/book-web-review-periodical.test.ts
+          apps/api/src/ai/book-web-review-namesakes.test.ts
           experiments/book-review-quality-v1/evaluate.test.ts
           experiments/book-review-quality-v2/evaluate.test.ts
           apps/api/src/ai/book-web-source-clues.test.ts

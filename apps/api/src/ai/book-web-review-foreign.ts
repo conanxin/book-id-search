@@ -4,7 +4,12 @@ import { comparisonText } from "./book-web-review-forms.js";
 // "出版" or "百科" in critical prose alone does not make a listing.
 export function publicationPanel(heading:string, excerpt:string):boolean {
   const text=comparisonText((heading+" "+excerpt).normalize("NFKC")).replace(/\s+/gu,"");
-  return /(?:百度百科|搜狗百科|互动百科|百科词条)/u.test(text)
+  // Mixed promotional prose can end with an antique book listing. Require
+  // both an edition/condition cue and physical inventory or selling evidence.
+  const usedBook = /旧书|二手书|旧版书|旧书店|绝版书|二手图书/u.test(text)
+    && /自然旧|品相[:为]|内页(?:干净|整洁|完好|无)|无涂画|无笔迹|无划线|无缺页|几成新|[一二三四五六七八九0-9]成新/u.test(text)
+    && /淘宝百科|商品详情|库存|售价|包邮|收藏这本|出版社.{0,24}开本|[0-9]+开本|现货|下单|入手价|拍下/u.test(text);
+  return usedBook || /(?:百度百科|搜狗百科|互动百科|百科词条)/u.test(text)
       && (/播报编辑|编辑播报|参考资料|收录.{1,24}的书籍|词条目录|出版信息|词条统计/u.test(text)
         || /词条摘要.{0,160}基本介绍/u.test(text) && /书名:/.test(text)
           && /作者:/.test(text) && /出版社:/.test(text) && /出版年:|页数:|装帧:/.test(text))
@@ -29,13 +34,34 @@ function authorIdentity(credit:Credit) {
   if (/^戴维·(?:赫伯特·)?劳伦斯$/u.test(name)) return "劳伦斯";
 }
 
-// A work with a known short byline needs a compatible catalog identity.
-// Never let an unrelated first name inherit that surname through a fallback.
-export function ambiguousByline(title:string, credits:Credit[], heading:string, excerpt:string) {
-  if (credits.length!==1 || credits[0].fromMetadata) return false;
-  const person=credits[0], name=fold(person.text);
-  if (!/^西西弗(?:的)?神话$/u.test(fold(title)) || !name.endsWith("·加缪") || authorIdentity(person)==="加缪") return false;
-  return !fold(heading).includes(name) && !fold(excerpt).includes(name);
+// Short credits can be strong enough to match works across transliterations,
+// but cannot distinguish unrelated writers with the same family name.
+// Limit this restriction to surnames for which we recognize catalog spellings.
+function compatibleSurname(person:Credit) {
+  const name=fold(person.text), family=name.split("·").at(-1);
+  if (!name.includes("·")) return true;
+  switch (family) {
+    case "黑塞":
+      return /^(?:德|德国|瑞士)$/u.test(person.country??"") && /^赫尔?曼·黑塞$/u.test(name);
+    case "吐温":
+      return /^(?:美|美国)$/u.test(person.country??"") && name==="马克·吐温";
+    case "加缪": case "劳伦斯": case "毛姆":
+      return authorIdentity(person)===family;
+    default: return true;
+  }
+}
+
+export function ambiguousByline(credits:Credit[], heading:string, excerpt:string) {
+  if (credits.length!==1 || credits[0].fromMetadata || compatibleSurname(credits[0])) return false;
+  const name=fold(credits[0].text);
+  // An explicit full byline can refer to a different person. A translator's
+  // credit, a quotation or a substring of a longer dotted name cannot.
+  const explicit=(v:string)=>{
+    const parts=fold(v).split(name);
+    return parts.slice(1).some((after,i)=>!/(?:·|引自|引用|评论者|译者|主编|撰文|翻译|编者|评论家|并非|不是) *:? *$/u.test(parts[i])
+      && !/^ *(?:·|译|主编|编译|评介|评论|撰文)/u.test(after));
+  };
+  return !explicit(heading) && !explicit(excerpt);
 }
 
 const pageNoise=/书单|书讯|推荐理由|好书推荐|导读版|教案|课程简介|读后感精选|读后感大全|读后感[（(]?\d|篇[一二三四五六七八九十]|合集|汇编|简介|书摘|作者介绍|词条|评分|图书来源|当当网|出版日期|推荐语|定价|百科|在线阅读|购买|书评人|译者|采访|访谈|对谈|剧评|影评|改编|电影版|电视剧|舞台剧|关键词|摘要[: ]|参考文献|主编|编著|译本|[★☆]|\b(?:isbn|abstract|film|movie|reviewed by)\b/iu;

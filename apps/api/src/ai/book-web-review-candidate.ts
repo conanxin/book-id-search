@@ -1,3 +1,5 @@
+import { foreignEssay } from "./book-web-review-foreign-essay.js";
+import { periodicalReading } from "./book-web-review-periodical.js";
 import { essayReading } from "./book-web-review-essay.js";
 import { publicationPanel, foreignReading, ambiguousByline } from "./book-web-review-foreign.js";
 import { twainReading } from "./book-web-review-twain.js";
@@ -618,7 +620,7 @@ export function singleReviewWriter(book: Book, source: Source) {
   const credits = authors(nameDots(comparisonText(book.author.normalize("NFKC"))), true);
   if (credits.length !== 1 || credits[0].fromMetadata) return;
   const mask = (s: string) => withoutTargetTitle(comparisonText(s), comparisonText(book.title));
-  if (ambiguousByline(book.title, credits, source.title, source.excerpt)
+  if (ambiguousByline(credits, source.title, source.excerpt)
     || competingCredit(mask(source.title), mask(source.excerpt), credits)) return;
   return credits[0];
 }
@@ -702,7 +704,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   // Main-title compatibility always needs an author cue. Even an exact ISBN
   // cannot bypass a missing/wrong headline, or certify a mixed-ISBN page.
   const creditConflict = competingCredit(heading, excerpt, credits)
-    || ambiguousByline(originalTitle, credits, source.title, source.excerpt);
+    || ambiguousByline(credits, source.title, source.excerpt);
   const identityCue = !creditConflict
     && title.titleForm !== "not_seen" && !title.titleAmbiguous
     && (authorTextSeen || (title.titleForm === "full" && isbnText === "matched"));
@@ -719,7 +721,9 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
         ?? attributedStudy(originalTitle, credits, source.title, source.excerpt)
         ?? foreignReading(originalTitle, credits, source.title, source.excerpt)
         ?? (twainReading(book.title, book.author, original.title, original.excerpt) ? "alias" as const : undefined)
-        ?? (essayReading(book.title, book.author, original.title, original.excerpt) ? "full" as const : undefined);
+        ?? foreignEssay(book.title, book.author, original.title, original.excerpt)
+        ?? (essayReading(book.title, book.author, original.title, original.excerpt)
+          || periodicalReading(book.title, book.author, original.title, original.excerpt) ? "full" as const : undefined);
       if (relation) return { linkedReading: true, work: { titleForm: relation, authorTextSeen: true, titleAmbiguous: false },
         genre: { ...genre, reviewTextSeen: true }, edition: { isbnText }, eligible: true };
     }

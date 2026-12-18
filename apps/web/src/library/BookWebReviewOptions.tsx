@@ -56,9 +56,17 @@ export function ReviewOptions({ response, showSource, children }: {
   }, []);
   const choices = optionsFor(response);
   const copies = copiesFor(response);
-  return <Context.Provider value={choices.length || copies.size ? {
-    selected: response.citedSourceIds, choices, copies, states, showSource, report,
-  } : null}>{children}</Context.Provider>;
+  const selected = response.citedSourceIds;
+  const options = choices.length || copies.size ? { selected, choices, copies, states, showSource, report } : null;
+  // A successful single citation can invite further reading. Never present
+  // an ambiguous copy hint as a second article, even on a malformed response.
+  const more = selected.length === 1 && states[selected[0]] === "matched";
+  return <Context.Provider value={options}>
+    {children}
+    {options && more && <ChoiceList id={selected[0]} options={options} mode="more"
+      choices={choices.filter(s => !Array.isArray(response.reviewCopies)
+        || !response.reviewCopies.some(pair => pair?.copyId === s.id))} />}
+  </Context.Provider>;
 }
 
 export function useReviewReadState(id: string, state: State) {
@@ -70,27 +78,34 @@ export function ReviewChoices({ id }: { id: string }) {
   const ctx = useContext(Context);
   if (!ctx || !ctx.selected.includes(id)) return null;
   return <>
-    <ChoiceList id={id} options={ctx} choices={ctx.copies.get(id) ?? []} sameReview />
-    <ChoiceList id={id} options={ctx} choices={ctx.choices} />
+    <ChoiceList id={id} options={ctx} choices={ctx.copies.get(id) ?? []} mode="copy" />
+    <ChoiceList id={id} options={ctx} choices={ctx.choices} mode="failure" />
   </>;
 }
 
-function ChoiceList({ id, options, choices, sameReview }: {
-  id: string; options: Options; choices: BookWebResearchSource[]; sameReview?: boolean;
+function ChoiceList({ id, options, choices, mode }: {
+  id: string; options: Options; choices: BookWebResearchSource[]; mode: "copy" | "failure" | "more";
 }) {
   const { states, showSource } = options;
   const matched = choices.filter(s => states[s.id] === "matched");
   const unread = choices.filter(s => !states[s.id] || states[s.id] === "unread");
   if (!matched.length && !unread.length) return null;
+  const buttons = matched.concat(unread).map(s => <div key={s.id}>
+    <button type="button" className="library-text-button" onClick={() => showSource(s.id)}>
+      {states[s.id] === "matched" ? "已读 · 节选匹配" : "未读"} [{s.id}] {s.title}
+    </button>
+  </div>);
+  if (mode === "more") return <details className="book-ai-sources" aria-label={"其他候选（未引用） " + id}>
+    <summary>其他候选（未引用）</summary>
+    <p className="library-meta">这些候选来自本次搜索，未加入推荐或复制结果。点击标题定位到来源卡片，网页正文需手动读取。</p>
+    {buttons}
+  </details>;
+  const sameReview = mode === "copy";
   return <section className="book-ai-scope" aria-label={(sameReview ? "同稿换页 " : "换读其他来源 ") + id}>
     <strong>{sameReview ? "疑似同稿，换个页面看看" : "换个来源看看"}</strong>
     <p className="library-meta">{sameReview
       ? "本次搜索中的这些页面可能是同一篇书评，不计作第二篇，原引用不变。点击定位到来源卡片，未读页面需手动读取。"
       : "以下是同次搜索的其他候选。点击可查看原卡片，未读的网页需另行点击读取。"}</p>
-    {matched.concat(unread).map(s => <div key={s.id}>
-      <button type="button" className="library-text-button" onClick={() => showSource(s.id)}>
-        {states[s.id] === "matched" ? "已读 · 节选匹配" : "未读"} [{s.id}] {s.title}
-      </button>
-    </div>)}
+    {buttons}
   </section>;
 }
