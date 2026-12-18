@@ -1,0 +1,615 @@
+{
+  "totals": {
+    "yes": 275,
+    "no": 91,
+    "uncertain": 86
+  },
+  "changed": 3,
+  "checks": 2933,
+  "swaps": [],
+  "isolated": [
+    {
+      "task": "P18-B8",
+      "id": "W5",
+      "label": "yes"
+    },
+    {
+      "task": "P19-B3",
+      "id": "W3",
+      "label": "yes"
+    },
+    {
+      "task": "P19-B3",
+      "id": "W8",
+      "label": "yes"
+    },
+    {
+      "task": "P19-B7",
+      "id": "W3",
+      "label": "yes"
+    },
+    {
+      "task": "P20-B8",
+      "id": "W7",
+      "label": "yes"
+    },
+    {
+      "task": "P21-B1",
+      "id": "W6",
+      "label": "yes"
+    },
+    {
+      "task": "P21-B3",
+      "id": "W1",
+      "label": "yes"
+    },
+    {
+      "task": "P21-B6",
+      "id": "W4",
+      "label": "yes"
+    },
+    {
+      "task": "P22-B1",
+      "id": "W6",
+      "label": "yes"
+    },
+    {
+      "task": "P22-B7",
+      "id": "W4",
+      "label": "yes"
+    },
+    {
+      "task": "P22-B8",
+      "id": "W6",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B1",
+      "id": "W3",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B1",
+      "id": "W8",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B2",
+      "id": "W4",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B2",
+      "id": "W5",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B3",
+      "id": "W4",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B3",
+      "id": "W8",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B4",
+      "id": "W1",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B4",
+      "id": "W2",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B4",
+      "id": "W10",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B8",
+      "id": "W6",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B8",
+      "id": "W8",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B8",
+      "id": "W11",
+      "label": "yes"
+    }
+  ],
+  "rows": [
+    {
+      "task": "P18-B1",
+      "strict": [
+        "W5",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P18-B2",
+      "strict": [
+        "W1",
+        "W7"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P18-B3",
+      "strict": [
+        "W4"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P18-B4",
+      "strict": [
+        "W4"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P18-B5",
+      "strict": [
+        "W2",
+        "W4",
+        "W10"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P18-B6",
+      "strict": [
+        "W6",
+        "W7",
+        "W9",
+        "W12"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P18-B7",
+      "strict": [
+        "W1",
+        "W6",
+        "W7",
+        "W10",
+        "W12"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P18-B8",
+      "strict": [
+        "W3",
+        "W6",
+        "W9",
+        "W10"
+      ],
+      "eligible": [
+        {
+          "id": "W5",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P19-B1",
+      "strict": [
+        "W3",
+        "W7"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P19-B2",
+      "strict": [
+        "W4"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P19-B3",
+      "strict": [
+        "W2"
+      ],
+      "eligible": [
+        {
+          "id": "W3",
+          "label": "yes"
+        },
+        {
+          "id": "W8",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P19-B4",
+      "strict": [
+        "W2"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P19-B5",
+      "strict": [
+        "W10"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P19-B6",
+      "strict": [
+        "W5",
+        "W6",
+        "W8"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P19-B7",
+      "strict": [
+        "W1"
+      ],
+      "eligible": [
+        {
+          "id": "W3",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P19-B8",
+      "strict": [
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P20-B1",
+      "strict": [
+        "W6",
+        "W8",
+        "W10"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P20-B2",
+      "strict": [
+        "W4"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P20-B3",
+      "strict": [
+        "W1",
+        "W12"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P20-B4",
+      "strict": [
+        "W4",
+        "W8",
+        "W10"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P20-B5",
+      "strict": [
+        "W4"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P20-B6",
+      "strict": [
+        "W1",
+        "W3",
+        "W9"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P20-B7",
+      "strict": [
+        "W2",
+        "W4",
+        "W5",
+        "W9"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P20-B8",
+      "strict": [
+        "W4",
+        "W6",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "eligible": [
+        {
+          "id": "W7",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P21-B1",
+      "strict": [
+        "W7",
+        "W9",
+        "W10",
+        "W11"
+      ],
+      "eligible": [
+        {
+          "id": "W6",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P21-B2",
+      "strict": [
+        "W6"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P21-B3",
+      "strict": [
+        "W8",
+        "W11"
+      ],
+      "eligible": [
+        {
+          "id": "W1",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P21-B4",
+      "strict": [
+        "W2"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P21-B5",
+      "strict": [
+        "W2",
+        "W4",
+        "W9"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P21-B6",
+      "strict": [
+        "W8"
+      ],
+      "eligible": [
+        {
+          "id": "W4",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P21-B7",
+      "strict": [
+        "W2",
+        "W5",
+        "W8",
+        "W9"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P21-B8",
+      "strict": [
+        "W2",
+        "W6",
+        "W7",
+        "W9",
+        "W12"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P22-B1",
+      "strict": [
+        "W1",
+        "W4"
+      ],
+      "eligible": [
+        {
+          "id": "W6",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P22-B2",
+      "strict": [
+        "W2",
+        "W5",
+        "W8"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P22-B3",
+      "strict": [
+        "W3",
+        "W4",
+        "W5"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P22-B4",
+      "strict": [
+        "W4",
+        "W6"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P22-B5",
+      "strict": [
+        "W4",
+        "W7",
+        "W8"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P22-B7",
+      "strict": [
+        "W3",
+        "W9",
+        "W12"
+      ],
+      "eligible": [
+        {
+          "id": "W4",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P22-B8",
+      "strict": [
+        "W5"
+      ],
+      "eligible": [
+        {
+          "id": "W6",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P23-B1",
+      "strict": [],
+      "eligible": [
+        {
+          "id": "W3",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P23-B2",
+      "strict": [
+        "W6",
+        "W8"
+      ],
+      "eligible": [
+        {
+          "id": "W4",
+          "label": "yes"
+        },
+        {
+          "id": "W5",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P23-B3",
+      "strict": [],
+      "eligible": [
+        {
+          "id": "W4",
+          "label": "yes"
+        },
+        {
+          "id": "W8",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P23-B4",
+      "strict": [],
+      "eligible": [
+        {
+          "id": "W1",
+          "label": "yes"
+        },
+        {
+          "id": "W2",
+          "label": "yes"
+        },
+        {
+          "id": "W10",
+          "label": "yes"
+        }
+      ]
+    },
+    {
+      "task": "P23-B5",
+      "strict": [],
+      "eligible": []
+    },
+    {
+      "task": "P23-B6",
+      "strict": [
+        "W3",
+        "W9"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P23-B7",
+      "strict": [
+        "W2",
+        "W5",
+        "W10",
+        "W11",
+        "W12"
+      ],
+      "eligible": []
+    },
+    {
+      "task": "P23-B8",
+      "strict": [
+        "W1",
+        "W3",
+        "W12"
+      ],
+      "eligible": [
+        {
+          "id": "W6",
+          "label": "yes"
+        },
+        {
+          "id": "W11",
+          "label": "yes"
+        }
+      ]
+    }
+  ]
+}

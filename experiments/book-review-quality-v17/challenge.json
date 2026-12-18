@@ -1,0 +1,140 @@
+[
+  {
+    "id": "long-writer",
+    "task": "P17-B2",
+    "reply": [
+      "W3"
+    ],
+    "before": [],
+    "expected": [
+      "W3"
+    ],
+    "capture_sha256": "67ceee06d5e1bef437784a8fcfe612f7d302decf90ccd124f128d471a47a2b47",
+    "P17": {
+      "candidates": [],
+      "final": []
+    },
+    "P18": {
+      "candidates": [
+        "W3",
+        "W7"
+      ],
+      "final": [
+        "W3"
+      ]
+    }
+  },
+  {
+    "id": "surname",
+    "task": "P17-B2",
+    "reply": [
+      "W7"
+    ],
+    "before": [],
+    "expected": [
+      "W7"
+    ],
+    "capture_sha256": "67ceee06d5e1bef437784a8fcfe612f7d302decf90ccd124f128d471a47a2b47",
+    "P17": {
+      "candidates": [],
+      "final": []
+    },
+    "P18": {
+      "candidates": [
+        "W3",
+        "W7"
+      ],
+      "final": [
+        "W7"
+      ]
+    }
+  },
+  {
+    "id": "guide",
+    "task": "P17-B3",
+    "reply": [
+      "W4"
+    ],
+    "before": [
+      "W4"
+    ],
+    "expected": [],
+    "capture_sha256": "612370abc007d879b1de05ebe454b98108e34c6ca0c3c9959c3842b962f70f78",
+    "P17": {
+      "candidates": [
+        "W4",
+        "W9",
+        "W12"
+      ],
+      "final": [
+        "W4"
+      ]
+    },
+    "P18": {
+      "candidates": [
+        "W9"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "listing",
+    "task": "P17-B3",
+    "reply": [
+      "W12"
+    ],
+    "before": [
+      "W12"
+    ],
+    "expected": [],
+    "capture_sha256": "612370abc007d879b1de05ebe454b98108e34c6ca0c3c9959c3842b962f70f78",
+    "P17": {
+      "candidates": [
+        "W4",
+        "W9",
+        "W12"
+      ],
+      "final": [
+        "W12"
+      ]
+    },
+    "P18": {
+      "candidates": [
+        "W9"
+      ],
+      "final": []
+    }
+  },
+  {
+    "id": "criticism",
+    "task": "P17-B3",
+    "reply": [
+      "W9"
+    ],
+    "before": [
+      "W9"
+    ],
+    "expected": [
+      "W9"
+    ],
+    "capture_sha256": "612370abc007d879b1de05ebe454b98108e34c6ca0c3c9959c3842b962f70f78",
+    "P17": {
+      "candidates": [
+        "W4",
+        "W9",
+        "W12"
+      ],
+      "final": [
+        "W9"
+      ]
+    },
+    "P18": {
+      "candidates": [
+        "W9"
+      ],
+      "final": [
+        "W9"
+      ]
+    }
+  }
+]

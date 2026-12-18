@@ -1,0 +1,171 @@
+[
+  {
+    "id": "sole-compilation",
+    "task": "P14-B2",
+    "reply": [
+      "W1"
+    ],
+    "expected": [],
+    "capture_sha256": "8226aefd511f64350cb0f910b23e35295bb2c108f3fdaf640b91a4b513b56902",
+    "P15": {
+      "candidates": [
+        "W1"
+      ],
+      "final": [
+        "W1"
+      ]
+    },
+    "P16": {
+      "candidates": [],
+      "final": []
+    }
+  },
+  {
+    "id": "wrong-credit",
+    "task": "P15-B7",
+    "reply": [
+      "W5"
+    ],
+    "expected": [],
+    "capture_sha256": "0bc5a900877bcb3be04d1d5b66de3339320c1e677488f7ea2f2c4ecd16ffeeed",
+    "P15": {
+      "candidates": [
+        "W5"
+      ],
+      "final": [
+        "W5"
+      ]
+    },
+    "P16": {
+      "candidates": [],
+      "final": []
+    }
+  },
+  {
+    "id": "actual-credit",
+    "task": "P15-B7",
+    "reply": [
+      "W5"
+    ],
+    "expected": [
+      "W5"
+    ],
+    "capture_sha256": "0bc5a900877bcb3be04d1d5b66de3339320c1e677488f7ea2f2c4ecd16ffeeed",
+    "P15": {
+      "candidates": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "final": [
+        "W5"
+      ]
+    },
+    "P16": {
+      "candidates": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "final": [
+        "W5"
+      ]
+    }
+  },
+  {
+    "id": "reprint-a",
+    "task": "P15-B7",
+    "reply": [
+      "W4",
+      "W6"
+    ],
+    "expected": [
+      "W4"
+    ],
+    "capture_sha256": "0bc5a900877bcb3be04d1d5b66de3339320c1e677488f7ea2f2c4ecd16ffeeed",
+    "P15": {
+      "candidates": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "final": [
+        "W4",
+        "W6"
+      ]
+    },
+    "P16": {
+      "candidates": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "final": [
+        "W4"
+      ]
+    }
+  },
+  {
+    "id": "reprint-b",
+    "task": "P15-B7",
+    "reply": [
+      "W6",
+      "W4"
+    ],
+    "expected": [
+      "W6"
+    ],
+    "capture_sha256": "0bc5a900877bcb3be04d1d5b66de3339320c1e677488f7ea2f2c4ecd16ffeeed",
+    "P15": {
+      "candidates": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "final": [
+        "W6",
+        "W4"
+      ]
+    },
+    "P16": {
+      "candidates": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "final": [
+        "W6"
+      ]
+    }
+  }
+]
