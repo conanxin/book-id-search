@@ -1,5 +1,5 @@
 import { recoverReviewIds, singleReviewArticle } from "./book-web-review-recovery.js";
-import { distinctReviewIds, independentReviewPair, reviewAlternatives } from "./book-web-review-duplicates.js";
+import { distinctReviewIds, independentReviewPair, reviewAlternatives, reviewCopies } from "./book-web-review-duplicates.js";
 import { findReviewPassage, type ReviewPassage } from "./book-web-review-passage.js";
 import { createMeiliCatalogBookReader, type GetDocument } from "../s32/catalog/meili-catalog-book-reader.js";
 import type { CatalogBookSnapshot } from "../s32/domain/catalog-promotion.js";
@@ -38,6 +38,7 @@ export interface BookWebResearchResponse {
   citedSourceIds: string[];
   /** Independent options from this same review search, never citations. */
   reviewAlternativeIds?: string[];
+  reviewCopies?: Array<{sourceId:string;copyId:string}>;
   search: { performed: true; queries: string[]; calls: number; limited?: boolean };
   generatedAt: string;
 }
@@ -376,8 +377,10 @@ export function createBookWebResearchService(deps: {
         const pool = sources.filter(s => reviewCandidates.has(s.id) || recovery.has(s.id));
         alternatives = reviewAlternatives(pool, selected, sources);
       }
+      const copies = strict && selected?.length ? reviewCopies(selected, sources.filter(s=>!s.truncated)) : [];
       return selected ? { ...base, draft: selectedDraft(selected), citedSourceIds: selected,
         ...(alternatives.length ? { reviewAlternativeIds: alternatives } : {}),
+        ...(copies.length ? { reviewCopies: copies } : {}),
         source: "web_research", generatedAt: completedAt() } : insufficient();
     },
   };

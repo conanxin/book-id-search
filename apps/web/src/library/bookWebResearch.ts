@@ -44,6 +44,7 @@ export interface BookWebResearchResponse {
   citedSourceIds: string[];
   /** Independent options from this same review search, never citations. */
   reviewAlternativeIds?: string[];
+  reviewCopies?: Array<{sourceId:string;copyId:string}>;
   search: { performed: true; queries: string[]; calls: number; limited?: boolean };
   generatedAt: string;
 }

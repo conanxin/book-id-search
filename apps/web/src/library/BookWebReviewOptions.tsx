@@ -6,6 +6,7 @@ type State = "unread" | "busy" | "matched" | "failed" | "checked";
 type Options = {
   selected: string[];
   choices: BookWebResearchSource[];
+  copies: Map<string, BookWebResearchSource[]>;
   states: Record<string, State>;
   report: (id: string, state: State) => void;
   showSource: (id: string) => void;
@@ -26,6 +27,25 @@ export function optionsFor(response: BookWebResearchResponse) {
   return cards.length === ids.length ? cards.filter(s => s.readToken) : [];
 }
 
+// A copy can belong to only one selected card. Never treat it as independent evidence.
+function copiesFor(response: BookWebResearchResponse) {
+  const { reviewCopies, sources, citedSourceIds, reviewAlternativeIds } = response;
+  const copies = new Map<string, BookWebResearchSource[]>();
+  if (response.scope !== "direct_book_review" || response.source !== "web_research"
+    || !Array.isArray(reviewCopies) || reviewCopies.length > sources.length) return copies;
+  const readable = new Map(sources.filter(s => s.readToken).map(s => [s.id, s]));
+  for (const pair of reviewCopies) {
+    if (!pair || typeof pair !== "object" || Array.isArray(pair) || Object.keys(pair).length !== 2) continue;
+    const { sourceId, copyId } = pair;
+    const card = readable.get(copyId);
+    if (!card || !readable.has(sourceId) || !citedSourceIds.includes(sourceId) || citedSourceIds.includes(copyId)
+      || (Array.isArray(reviewAlternativeIds) && reviewAlternativeIds.includes(copyId))
+      || reviewCopies.filter(other => other?.copyId === copyId).length !== 1) continue;
+    copies.set(sourceId, [...(copies.get(sourceId) ?? []), card]);
+  }
+  return copies;
+}
+
 // Mounted inside the keyed search result. No page text, tokens or cross-search history are stored.
 export function ReviewOptions({ response, showSource, children }: {
   response: BookWebResearchResponse; showSource: Options["showSource"]; children: ReactNode;
@@ -35,8 +55,9 @@ export function ReviewOptions({ response, showSource, children }: {
     setStates(old => (old[id] ?? "unread") === state ? old : { ...old, [id]: state });
   }, []);
   const choices = optionsFor(response);
-  return <Context.Provider value={choices.length ? {
-    selected: response.citedSourceIds, choices, states, showSource, report,
+  const copies = copiesFor(response);
+  return <Context.Provider value={choices.length || copies.size ? {
+    selected: response.citedSourceIds, choices, copies, states, showSource, report,
   } : null}>{children}</Context.Provider>;
 }
 
@@ -48,13 +69,24 @@ export function useReviewReadState(id: string, state: State) {
 export function ReviewChoices({ id }: { id: string }) {
   const ctx = useContext(Context);
   if (!ctx || !ctx.selected.includes(id)) return null;
-  const { states, choices, showSource } = ctx;
+  return <>
+    <ChoiceList id={id} options={ctx} choices={ctx.copies.get(id) ?? []} sameReview />
+    <ChoiceList id={id} options={ctx} choices={ctx.choices} />
+  </>;
+}
+
+function ChoiceList({ id, options, choices, sameReview }: {
+  id: string; options: Options; choices: BookWebResearchSource[]; sameReview?: boolean;
+}) {
+  const { states, showSource } = options;
   const matched = choices.filter(s => states[s.id] === "matched");
   const unread = choices.filter(s => !states[s.id] || states[s.id] === "unread");
   if (!matched.length && !unread.length) return null;
-  return <section className="book-ai-scope" aria-label={"换读其他来源 " + id}>
-    <strong>换个来源看看</strong>
-    <p className="library-meta">以下是同次搜索的其他候选。点击可查看原卡片，未读的网页需另行点击读取。</p>
+  return <section className="book-ai-scope" aria-label={(sameReview ? "同稿换页 " : "换读其他来源 ") + id}>
+    <strong>{sameReview ? "疑似同稿，换个页面看看" : "换个来源看看"}</strong>
+    <p className="library-meta">{sameReview
+      ? "本次搜索中的这些页面可能是同一篇书评，不计作第二篇，原引用不变。点击定位到来源卡片，未读页面需手动读取。"
+      : "以下是同次搜索的其他候选。点击可查看原卡片，未读的网页需另行点击读取。"}</p>
     {matched.concat(unread).map(s => <div key={s.id}>
       <button type="button" className="library-text-button" onClick={() => showSource(s.id)}>
         {states[s.id] === "matched" ? "已读 · 节选匹配" : "未读"} [{s.id}] {s.title}

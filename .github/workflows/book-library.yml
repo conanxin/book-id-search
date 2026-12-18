@@ -82,6 +82,9 @@ jobs:
           apps/api/src/ai/book-web-review-studies.test.ts
           apps/api/src/ai/book-web-review-reprints.test.ts
           apps/api/src/ai/book-web-review-manual.test.ts
+          apps/api/src/ai/book-web-review-twain.test.ts
+          apps/api/src/ai/book-web-review-variant.test.ts
+          apps/api/src/ai/book-web-review-foreign.test.ts
           experiments/book-review-quality-v1/evaluate.test.ts
           experiments/book-review-quality-v2/evaluate.test.ts
           apps/api/src/ai/book-web-source-clues.test.ts

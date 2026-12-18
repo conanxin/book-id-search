@@ -1,3 +1,5 @@
+import { publicationPanel, foreignReading } from "./book-web-review-foreign.js";
+import { twainReading } from "./book-web-review-twain.js";
 import { attributedStudy } from "./book-web-review-studies.js";
 import { scopedReview } from "./book-web-review-titles.js";
 import { relatedReview } from "./book-web-review-relation.js";
@@ -626,6 +628,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   // Compare local copies only. The source API, selection payload and search
   // hints retain the text exactly as supplied by the catalog and the page.
   const isbnText = deriveBookWebSourceClues(book, source, cuts).isbn;
+  const original = source;
   const catalog = comparisonText(book.title);
   source = { ...source, title:comparisonText(source.title), excerpt:comparisonText(source.excerpt) };
   const originalTitle = catalogTitle(catalog);
@@ -690,7 +693,7 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
   const launchReport = /推(?:出)?(?:散文集|新作|小说|新书|诗集)?《》.{0,16}新书(?:获赞|首发|发布|上市)/u.test(heading)
     && /(?:记者[/: ]|月出版后|多位.{0,8}(?:推崇|盛赞|推荐))/u.test(excerpt);
   const genre = { reviewTextSeen: reviewHeading || reviewExcerpt || critique || namedReading || discussion,
-    nonReviewTextSeen: storefront(heading, excerpt) || listingOrProgram(heading, excerpt) || launchReport || nonReviewHeading || nonReviewExcerpt || performanceReview(heading, excerpt) || collectionLayout(excerpt)
+    nonReviewTextSeen: publicationPanel(source.title, source.excerpt) || storefront(heading, excerpt) || listingOrProgram(heading, excerpt) || launchReport || nonReviewHeading || nonReviewExcerpt || performanceReview(heading, excerpt) || collectionLayout(excerpt)
       || editionListing(heading, excerpt) || compiledReviews(heading, excerpt)
       || /电影解说|剧评|话剧版|电影赏析|电影解析|电影《》|《》电影|剧集|改编剧|影视剧|影片赏析|观后感|书评汇总|全部书评及评分|课程讲义|音乐剧|改编版|电影版|电影评论|电影影评|影视改编|影评|电视剧|观影|舞台剧|\b(?:film|movie|tv series|screen adaptation)\b/u.test(heading)
       || /(?:馆藏|借阅)(?:状态|信息|索书号)|索书号\s*[:：]|(?:累计|全部|用户)评分\s*[:\d]|评分及书评\s*\d|给这本书评了\s*\d|(?:条|个)短评\s*(?:热门|最新)|图书定价\s*:|加入书架.{0,24}立即|立即下单|购书链接|馆藏地点|课程讲义|立即阅读|在线免费阅读|开始阅读|篇\s*[一二三四五六七八九十\d]+.{0,15}范文/u.test(excerpt) };
@@ -709,7 +712,9 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
     if (!cuts.excerpt && !competingCredit(heading, excerpt, credits)) {
       const relation = relatedReview(originalTitle, credits, source.title, source.excerpt, authorTextSeen)
         ?? scopedReview(originalTitle, credits, source.title, source.excerpt)
-        ?? attributedStudy(originalTitle, credits, source.title, source.excerpt);
+        ?? attributedStudy(originalTitle, credits, source.title, source.excerpt)
+        ?? foreignReading(originalTitle, credits, source.title, source.excerpt)
+        ?? (twainReading(book.title, book.author, original.title, original.excerpt) ? "alias" as const : undefined);
       if (relation) return { linkedReading: true, work: { titleForm: relation, authorTextSeen: true, titleAmbiguous: false },
         genre: { ...genre, reviewTextSeen: true }, edition: { isbnText }, eligible: true };
     }

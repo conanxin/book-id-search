@@ -1,3 +1,4 @@
+import { publicationPanel } from "./book-web-review-foreign.js";
 import { comparisonText } from "./book-web-review-forms.js";
 
 type Source = { id: string; title: string; excerpt: string; url: string };
@@ -254,8 +255,97 @@ function columnReprint(a: Source, b: Source): boolean {
   return true;
 }
 
+// Keep these folds local to matching whole articles. Never fold search keys.
+const reprintPairs = "這这為为書书畫画張张學学腳脚誕诞話话僅仅論论徵征與与詩诗語语結结並并個个體体現现寫写戰战時时歐欧爭争虛虚無无價价毀毁類类對对種种籲吁淪沦義义處处問问題题喚唤於于雖虽討讨倫伦廣广闊阔領领筆笔風风簡简練练鋒锋鍵键達达讀读須须説说著着溫温輝辉閱阅眾众經经迴回響响實实會会複复雜杂發发濟济讓让復复費费許许勞劳繼继續续長长構构愛爱執执陰阴籠笼絕绝擁拥頭头遠远滾滚過过認认間间樣样說说後后頂顶窮穷動动慘惨諸诸順顺樂乐罷罢屬属識识懲惩導导貧贫盡尽穫获";
+const reprintMap = new Map([...columnMap, ...reprintPairs.match(/../gu)!.map(p => [p[0],p[1]] as const)]);
+
+function variantReprint(a: Source, b: Source): boolean {
+  const h = compact(a.title), k = compact(b.title);
+  if (h === k) return false;
+  const prose = (s: Source) => {
+    const heading = compact(s.title);
+    const raw = compact(s.excerpt).replace(/[|丨]/gu,"");
+    const body = raw.startsWith(heading) ? raw.slice(heading.length).replace(/^\p{Script=Han}{2,16}。/u,"") : raw;
+    return body.replace(/本文为我原创,未经授权禁止转载$/u,"")
+      .replace(/[“「『"][^”」』"]{24,}(?:[”」』"]|$)/gu,"")
+      .replace(/[^\p{L}\p{N}]/gu,"");
+  };
+  const fold = (s: string) => s.replace(/\p{Script=Han}/gu,ch => reprintMap.get(ch) ?? ch);
+  if (fold(h) === fold(k) && syndicationKey(h)) {
+    const x = prose(a), y = prose(b);
+    if (x.length !== y.length || x.length < 380 || new Set(x).size < 120 || new Set(y).size < 120) return false;
+    const left = fold(x), right = fold(y);
+    // Require real script changes throughout, allowing isolated localizations.
+    for (let part=0; part<3; part++) {
+      let variants=0, errors=0;
+      for (let i=Math.floor(part*x.length/3); i<Math.floor((part+1)*x.length/3); i++) {
+        if (left[i] !== right[i]) errors++;
+        else if (x[i] !== y[i]) variants++;
+      }
+      if (variants < 10 || errors > 2) return false;
+    }
+    return true;
+  }
+
+  const [plain, extended] = h.length < k.length ? [a,b] : [b,a];
+  const title = compact(plain.title), full = compact(extended.title);
+  if (syndicationKey(title) && full.toLowerCase() === title.toLowerCase()+".docx") {
+    // A manuscript mirror repeats the title before the structured abstract.
+    const x = prose(plain), y = prose(extended);
+    const heading = title.replace(/[^\p{L}\p{N}]/gu,"");
+    return x.length >= 420 && new Set(x).size >= 120 && /^摘要.{40,180}关键词.{2,60}引言.{240,}/u.test(x)
+      && y.slice(0,heading.length+x.length+64).includes(heading+x);
+  }
+  if (/^《[^《》]+》:[^《》]{8,}$/u.test(title) && full.endsWith(title)) {
+    const label = full.slice(0,-title.length);
+    if (!/^\p{Script=Han}{2,12}$/u.test(label) || !compact(extended.excerpt).startsWith(label+"|"+title)) return false;
+    const x = prose(plain);
+    return x.length >= 600 && new Set(x).size >= 140 && x === prose(extended);
+  }
+
+  // A newspaper and a longer version can show opposite ends of one essay.
+  // Require matching book metadata and ordered matches across the seam.
+  if (!/^\p{Script=Han}{8,30}$/u.test(title) || !full.startsWith(title)) return false;
+  const edition = /^——(《[^《》]+》)\([^()]{1,14}版\)书评$/u.exec(full.slice(title.length));
+  if (!edition || !compact(plain.excerpt).includes(title+edition[1])) return false;
+  const x = prose(extended), y = prose(plain);
+  const start = y.lastIndexOf(x.slice(0,24)), end = x.indexOf(y.slice(-48));
+  if (start < 160 || end < 160 || x.length-end < 208 || y.length-start < 220) return false;
+  const overlap = y.slice(start);
+  if (new Set(overlap).size < 100) return false;
+  let at=0, matched=0;
+  for (let i=0; i+12<=overlap.length; i+=12) {
+    const next = x.indexOf(overlap.slice(i,i+12),at);
+    if (next < 0 || next+12 > end+48) continue;
+    at=next+12;
+    matched+=12;
+  }
+  return matched >= 0.7*overlap.length;
+}
+
+// Keep strong reprint evidence separate from independent recommendations.
+// The link points to an existing card. It never requests the page here.
+export function reviewCopies(selected: string[], sources: Source[]) {
+  const copies: {sourceId:string;copyId:string}[] = [];
+  const used = new Set(selected);
+  const site = (s:Source) => new URL(s.url).hostname.replace(/^(?:(?:www|m|mobile|wap)\.)+/iu, "");
+  for (const sourceId of selected) {
+    const primary=sources.find(s=>s.id===sourceId);
+    if (!primary) continue;
+    for (const other of sources) {
+      if (used.has(other.id) || publicationPanel(other.title,other.excerpt) || site(primary)===site(other)
+          || /(?:百科|配送范围|商品详情|加入购物车|购买本书|立即购买|好评率|图书来源)/u.test(other.title+" "+other.excerpt)) continue;
+      if (variantReprint(primary,other) || columnReprint(primary,other)) {
+        copies.push({sourceId,copyId:other.id});
+        used.add(other.id);
+      }
+    }
+  }
+  return copies;
+}
+
 function likelySameArticle(a: Source, b: Source): boolean {
-  if (columnReprint(a,b)) return true;
+  if (variantReprint(a,b) || columnReprint(a,b)) return true;
   const left = articlePage(a), right = articlePage(b);
   if (left && right && left.article===right.article && left.heading===right.heading && left.page!==right.page) return true;
   if (renamedReview(a,b) || parallelEssay(a,b)) return true;
