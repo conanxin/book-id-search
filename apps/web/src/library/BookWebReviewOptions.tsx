@@ -39,7 +39,7 @@ function copiesFor(response: BookWebResearchResponse) {
     if (!pair || typeof pair !== "object" || Array.isArray(pair) || Object.keys(pair).length !== 2) continue;
     const { sourceId, copyId } = pair;
     const card = readable.get(copyId);
-    if (!card || !readable.has(sourceId) || !citedSourceIds.includes(sourceId) || citedSourceIds.includes(copyId)
+    if (!card || !sources.some(s => s.id === sourceId) || !citedSourceIds.includes(sourceId) || citedSourceIds.includes(copyId)
       || (Array.isArray(reviewAlternativeIds) && reviewAlternativeIds.includes(copyId))
       || reviewCopies.filter(other => other?.copyId === copyId).length !== 1) continue;
     copies.set(sourceId, [...(copies.get(sourceId) ?? []), card]);

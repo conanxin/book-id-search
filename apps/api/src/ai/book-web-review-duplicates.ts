@@ -414,6 +414,31 @@ function restartedReview(s: Source) {
   return !!match && match.index >= 40 && /最近我|我有幸|我读完|读了这本/u.test(body.slice(match.index, match.index + 110));
 }
 
+// A site can truncate its page heading just before the subtitle. The
+// excerpt must restore the complete title as its own heading. Confirm
+// author and work in BOTH passages, independently of that heading.
+function restoredSubtitle(a: Source, b: Source): boolean {
+  const h = compact(a.title), k = compact(b.title);
+  if (!/^\p{Script=Han}{9,28}$/u.test(h) || new Set(h).size < 8 || !k.startsWith(h)) return false;
+  const sub = /^——(?:评|读|重读)(\p{Script=Han}{2,4})的《([^《》]{2,16})》$/u.exec(k.slice(h.length));
+  if (!sub) return false;
+  const short = compact(a.excerpt), full = compact(b.excerpt);
+  const start = short.slice(h.length).replace(/^\p{Script=Han}{2,12}。/u, "");
+  if (!short.startsWith(h) || !start.startsWith(k) || !full.startsWith(k)) return false;
+  return [start, full].every(text => {
+    const body = text.slice(k.length).replace(/[“「『"][^”」』"]{12,}[”」』"]/gu, "");
+    return body.length >= 400 && new Set(body).size >= 100
+      && !/目录|内容简介|相关链接|推荐阅读|作者简介|作品列表|点击阅读|书评汇总|转载自/u.test(body)
+      && body.split(sub[1]).length >= 3 && body.includes("《" + sub[2] + "》");
+  });
+}
+
+function sameReviewCopy(a: Source, b: Source) {
+  return restoredSubtitle(a,b) || restoredSubtitle(b,a) || variantReprint(a,b)
+    || columnReprint(a,b) || sharedEssay(a,b);
+}
+
+
 // Keep strong reprint evidence separate from independent recommendations.
 // The link points to an existing card. It never requests the page here.
 export function reviewCopies(selected: string[], sources: Source[]) {
@@ -426,7 +451,7 @@ export function reviewCopies(selected: string[], sources: Source[]) {
     for (const other of sources) {
       if (used.has(other.id) || publicationPanel(other.title,other.excerpt) || site(primary)===site(other)
           || /(?:百科|配送范围|商品详情|加入购物车|购买本书|立即购买|好评率|图书来源)/u.test(other.title+" "+other.excerpt)) continue;
-      if (variantReprint(primary,other) || columnReprint(primary,other) || sharedEssay(primary,other)) {
+      if (sameReviewCopy(primary,other)) {
         copies.push({sourceId,copyId:other.id});
         used.add(other.id);
       }
@@ -436,7 +461,7 @@ export function reviewCopies(selected: string[], sources: Source[]) {
 }
 
 function likelySameArticle(a: Source, b: Source): boolean {
-  if (variantReprint(a,b) || columnReprint(a,b) || sharedEssay(a,b)) return true;
+  if (sameReviewCopy(a,b)) return true;
   const left = articlePage(a), right = articlePage(b);
   if (left && right && left.article===right.article && left.heading===right.heading && left.page!==right.page) return true;
   if (renamedReview(a,b) || parallelEssay(a,b)) return true;

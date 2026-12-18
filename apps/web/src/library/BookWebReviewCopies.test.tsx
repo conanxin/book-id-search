@@ -111,3 +111,31 @@ describe("同稿换页", () => {
     expect(alternatives()!.textContent).toContain("[W4]");
   });
 });
+
+it("offers a readable copy for a cited nonstandard port without fetching the blocked URL", async () => {
+  const response = result();
+  delete response.sources[0].readToken;
+  response.sources[0].url = "http://example.test:8082/a";
+  response.reviewAlternativeIds = ["W4"];
+  await search(response);
+  expect(screen.queryByText(/此链接的端口/)).not.toBeNull();
+  expect(screen.queryByRole("button",{name:"读取网页正文 W1"})).toBeNull();
+  expect(alternatives()!.textContent).toContain("[W4]");
+  await click("未读 [W3] 转载页");
+  expect(readBookWebSource).not.toHaveBeenCalled();
+  await click("读取网页正文 W3");
+  expect(readBookWebSource).toHaveBeenCalledOnce();
+  expect(vi.mocked(readBookWebSource).mock.calls[0][1].id).toBe("W3");
+});
+
+it("retains the excerpt when neither a grant nor an eligible copy exists",async()=>{
+  const response = result();
+  delete response.sources[0].readToken;
+  delete response.sources[2].readToken;
+  response.sources[0].url = "http://example.test:8082/a";
+  response.otherSelectionIds = ["W4"];
+  await search(response);
+  expect(copies()).toBeNull();
+  expect(screen.queryByText(/选本题名不同/)).not.toBeNull();
+  expect(readBookWebSource).not.toHaveBeenCalled();
+});

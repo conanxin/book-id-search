@@ -1,3 +1,4 @@
+import { discoveryHint, otherSelection } from "./book-web-review-discovery.js";
 import { recoverReviewIds, singleReviewArticle } from "./book-web-review-recovery.js";
 import { distinctReviewIds, independentReviewPair, reviewAlternatives, reviewCopies } from "./book-web-review-duplicates.js";
 import { findReviewPassage, type ReviewPassage } from "./book-web-review-passage.js";
@@ -37,6 +38,7 @@ export interface BookWebResearchResponse {
   sources: BookWebResearchSource[];
   citedSourceIds: string[];
   /** Independent options from this same review search, never citations. */
+  otherSelectionIds?: string[];
   reviewAlternativeIds?: string[];
   reviewCopies?: Array<{sourceId:string;copyId:string}>;
   search: { performed: true; queries: string[]; calls: number; limited?: boolean };
@@ -54,6 +56,7 @@ const errors = {
   BOOK_RESEARCH_INVALID_INPUT: [400, "请填写有效的研究问题，最多 1000 字。"],
   BOOK_RESEARCH_BOOK_NOT_FOUND: [404, "这本书不存在，请重新打开书籍详情。"],
   BOOK_RESEARCH_UNAVAILABLE: [503, "联网研究暂不可用，请稍后重试。"],
+  BOOK_RESEARCH_SEARCH_REJECTED: [502, "搜索服务未接受本次请求，请简化问题后再试。"],
   BOOK_RESEARCH_SEARCH_FAILED: [502, "联网研究暂未完成，请稍后重试。"],
   BOOK_RESEARCH_SELECTION_FAILED: [502, "来源选择暂未完成，请稍后重试。"],
   BOOK_RESEARCH_SEARCH_TIMEOUT: [504, "联网搜索超时，请稍后重试。"],
@@ -134,6 +137,8 @@ function safeUrl(value: unknown): string | null {
 function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnapshot, "title" | "author" | "isbn">, scope?: BookWebResearchScope) {
   const sources: BookWebResearchSource[] = [], seen = new Set<string>(), reviewCandidates = new Set<string>();
   const reserve: BookWebResearchSource[] = [];
+  const otherSelectionIds: string[] = [];
+  const writer = scope === "direct_book_review" ? reviewSearchAuthor(clean(book.author)) : "";
   const linkedIds: string[] = [];
   let remaining = BOOK_WEB_RESEARCH_LIMITS.TOTAL_SOURCE_CHARS as number;
   for (const result of results) {
@@ -156,9 +161,12 @@ function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnap
       const source = sources[sources.length - 1];
       const cut = { title: title.length < rawTitle.length, excerpt: excerpt.length < text.length };
       const evidence = assessBookReviewCandidate(source, book, cut);
-      if (evidence.linkedReading) linkedIds.push(source.id);
-      if (evidence.eligible && !evidence.linkedReading) reviewCandidates.add(source.id);
-      else if (!cut.title && !evidence.genre.nonReviewTextSeen && evidence.edition.isbnText !== "mixed") reserve.push(source);
+      if (!cut.title && otherSelection(clean(book.title), writer, title)) otherSelectionIds.push(source.id);
+      else {
+        if (evidence.linkedReading) linkedIds.push(source.id);
+        if (evidence.eligible && !evidence.linkedReading) reviewCandidates.add(source.id);
+        else if (!cut.title && !evidence.genre.nonReviewTextSeen && evidence.edition.isbnText !== "mixed") reserve.push(source);
+      }
       const passage = findReviewPassage(source, book, evidence, cut.title);
       if (passage) source.reviewPassage = passage;
     }
@@ -175,7 +183,7 @@ function snapshotSources(results: MiniMaxWebResult[], book: Pick<CatalogBookSnap
   // must not silently remove the other eligible readings from that batch.
   for (const id of linkedIds) reviewCandidates.add(id);
   const singleStrict = hasStrict && reviewCandidates.size === 1;
-  return { sources, reviewCandidates, singleStrict, reserve };
+  return { sources, reviewCandidates, singleStrict, reserve, otherSelectionIds };
 }
 
 function searchPrompt(strict: boolean) {
@@ -285,20 +293,22 @@ export function createBookWebResearchService(deps: {
       const searchBook = strict
         ? { title: book.title, author: reviewSearchAuthor(clean(clueBook.author)) } : book;
       const searchMessages: ChatMessage[] = [{ role: "system", content: searchPrompt(strict)
-        + (strict ? "\n" + DIRECT_REVIEW_SEARCH_NOTICE : "") },
+        + (strict ? "\n" + DIRECT_REVIEW_SEARCH_NOTICE + discoveryHint(book.title, searchBook.author ?? "") : "") },
         { role: "user", content: JSON.stringify({ book: searchBook, question: input.question }) }];
       let searched: MiniMaxWebSearchResponse;
       try { searched = await (deps.search ?? searchMiniMaxWeb)(searchMessages, { signal, timeoutMs: 90_000 }); }
       catch { checkCancelled(signal); throw searchFailed(); }
       checkCancelled(signal);
+      if (strict && searched?.ok === false && searched.status === 400) throw new BookWebResearchError("BOOK_RESEARCH_SEARCH_REJECTED");
       if (!searched?.ok) throw upstreamFailure("SEARCH", searched?.status);
       const search = searchEvidence(searched);
-      const { sources, reviewCandidates, singleStrict, reserve } = snapshotSources(searched.results, clueBook, input.scope);
+      const { sources, reviewCandidates, singleStrict, reserve, otherSelectionIds } = snapshotSources(searched.results, clueBook, input.scope);
       if (deps.issueSourceReadToken) for (const source of sources) {
         const token = deps.issueSourceReadToken(input.bookId, source);
         if (token) source.readToken = token;
       }
-      const base = { ...input, mode: "source_excerpts" as const, sources, search };
+      const base = { ...input, mode: "source_excerpts" as const, sources, search,
+        ...(otherSelectionIds.length ? { otherSelectionIds } : {}) };
       const completedAt = () => (deps.now ?? (() => new Date()))().toISOString();
       const insufficient = (): BookWebResearchResponse => ({ ...base, source: "insufficient_sources",
         draft: insufficientDraft(), citedSourceIds: [], generatedAt: completedAt() });
@@ -377,7 +387,7 @@ export function createBookWebResearchService(deps: {
         const pool = sources.filter(s => reviewCandidates.has(s.id) || recovery.has(s.id));
         alternatives = reviewAlternatives(pool, selected, sources);
       }
-      const copies = strict && selected?.length ? reviewCopies(selected, sources.filter(s=>!s.truncated)) : [];
+      const copies = strict && selected?.length ? reviewCopies(selected, sources.filter(s=>!s.truncated && !otherSelectionIds.includes(s.id))) : [];
       return selected ? { ...base, draft: selectedDraft(selected), citedSourceIds: selected,
         ...(alternatives.length ? { reviewAlternativeIds: alternatives } : {}),
         ...(copies.length ? { reviewCopies: copies } : {}),

@@ -43,6 +43,7 @@ export interface BookWebResearchResponse {
   sources: BookWebResearchSource[];
   citedSourceIds: string[];
   /** Independent options from this same review search, never citations. */
+  otherSelectionIds?: string[];
   reviewAlternativeIds?: string[];
   reviewCopies?: Array<{sourceId:string;copyId:string}>;
   search: { performed: true; queries: string[]; calls: number; limited?: boolean };
@@ -90,6 +91,7 @@ const ERRORS: Record<number, string> = {
 };
 
 const CODE_ERRORS: Record<string, { status: number; message: string }> = {
+  BOOK_RESEARCH_SEARCH_REJECTED: { status: 502, message: "搜索服务未接受这次请求。请简化问题，例如只写“查找本书书评”，再手动搜索。" },
   BOOK_RESEARCH_SEARCH_FAILED: { status: 502, message: "本次网页搜索未完成，请稍后重试。" },
   BOOK_RESEARCH_INVALID_RESPONSE: { status: 502, message: "本次来源挑选结果未通过核对，请重新查询。" },
   BOOK_RESEARCH_SELECTION_FAILED: { status: 502, message: "网页搜索已完成，但来源挑选未完成，请重试。" },

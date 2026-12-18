@@ -197,6 +197,9 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
       </div>
       <p className="book-web-source-url">{source.url}</p>
       {source.pageAge && <p className="library-meta">页面时间：{source.pageAge}</p>}
+      {response.scope === "direct_book_review" && Array.isArray(response.otherSelectionIds)
+        && response.otherSelectionIds.includes(source.id) && !response.citedSourceIds.includes(source.id)
+        && <p className="library-meta">选本题名不同，收录篇目待核对。此条仅供对照。</p>}
       <SourceBookClues source={source} />
       <p className="book-web-excerpt-label">搜索结果节选</p>
       <blockquote>{source.excerpt}</blockquote>

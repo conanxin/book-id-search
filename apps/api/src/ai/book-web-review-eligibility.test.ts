@@ -140,7 +140,7 @@ describe("quoted speaker and credited writer",()=>{
   it("propagates a search failure once instead of reporting no eligible reviews",async()=>{
     const provider=vi.fn(),search=vi.fn(async()=>({ok:false as const,status:400,error:"SEARCH_FAILED"}));
     const service=createBookWebResearchService({getCatalogDocument:async()=>book,isEnabled:()=>true,provider,search});
-    await expect(service.research(book.id,input)).rejects.toMatchObject({code:"BOOK_RESEARCH_SEARCH_FAILED",status:502});
+    await expect(service.research(book.id,input)).rejects.toMatchObject({code:"BOOK_RESEARCH_SEARCH_REJECTED",status:502});
     expect(search).toHaveBeenCalledTimes(1);
     expect(provider).not.toHaveBeenCalled();
   });

@@ -18,7 +18,19 @@ interface Props { checkExcerpt?: boolean; bookId: string; generation: number; so
 
 /** Each source belongs to one search result; older responses without a read token remain excerpt-only. */
 export function BookWebSourceReader(props: Props) {
-  if (!props.source.readToken) return null;
+  if (!props.source.readToken) {
+    if (!props.checkExcerpt) return null;
+    // Only a nonstandard port establishes this limitation. Old results can
+    // lack a token for unrelated reasons. Never infer a new URL or grant.
+    try {
+      const url = new URL(props.source.url);
+      if (!/^https?:$/.test(url.protocol) || !url.port || ["80", "443"].includes(url.port)) return null;
+    } catch { return null; }
+    return <>
+      <p className="library-meta">此链接的端口不支持站内读取。可点击原链接自行核对。</p>
+      <ReviewChoices id={props.source.id} />
+    </>;
+  }
   return <SourceReader key={JSON.stringify([props.bookId, props.generation, props.source.id, props.source.url, props.source.readToken])} {...props} />;
 }
 
