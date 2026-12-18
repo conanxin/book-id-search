@@ -276,3 +276,13 @@ export function independentReviewPair(primary: Source, extra: Source): boolean {
   if (!a || !b || (Math.min(a.length,b.length) >= 48 && (a.includes(b) || b.includes(a)))) return false;
   return !sharesPassage(a, b, 96, 32);
 }
+
+/** Keep the search order. Only consider the original selector pool. Do not
+ * borrow from unrelated cards or reintroduce an abstract of a selected study. */
+export function reviewAlternatives(pool: Source[], selected: string[], sources: Source[]): string[] {
+  const cited = sources.filter(s => selected.includes(s.id));
+  if (!selected.length || cited.length !== selected.length) return [];
+  const remaining = pool.filter(s => !selected.includes(s.id)
+    && cited.every(primary => independentReviewPair(primary, s)));
+  return distinctReviewIds(remaining.map(s => s.id), sources);
+}

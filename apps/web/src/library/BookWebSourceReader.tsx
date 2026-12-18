@@ -11,6 +11,7 @@ import type { BookWebSourcePassage } from "./bookWebSourceEvidence";
 import type { BookWebReviewQuestions } from "./bookWebReviewQuestions";
 import { useLibraryScope } from "./useLibraryScope";
 
+import { ReviewChoices, sourceFailure, useReviewReadState } from "./BookWebReviewOptions";
 import { excerptCheck, excerptMessages } from "./bookWebSourceOverlap";
 
 interface Props { checkExcerpt?: boolean; bookId: string; generation: number; source: BookWebResearchSource; researchQuestion?: string; reviewQuestions?: BookWebReviewQuestions | null }
@@ -30,6 +31,11 @@ function SourceReader({ checkExcerpt, bookId, generation, source, researchQuesti
   const [loading, setLoading] = useState(false);
   const [readRevision, setReadRevision] = useState(0);
   const [error, setError] = useState<string | null>(null);
+  const [unavailable, setUnavailable] = useState(false);
+  const unmatched = correspondence && correspondence !== "match" && correspondence !== "short" && correspondence !== "partial";
+  const offer = !loading && (response ? !!unmatched : unavailable);
+  useReviewReadState(source.id, loading ? "busy" : correspondence === "match" ? "matched"
+    : offer ? "failed" : response ? "checked" : "unread");
   const [expanded, setExpanded] = useState(false);
   const [highlight, setHighlight] = useState<BookWebSourcePassage | null>(null);
   const [copying, setCopying] = useState(false);
@@ -64,14 +70,14 @@ function SourceReader({ checkExcerpt, bookId, generation, source, researchQuesti
     sequence.current += 1; active.current?.abort(); active.current = null; setLoading(false);
   }
   function clear() {
-    invalidateComparison(); cancel(); setResponse(null); setError(null); setExpanded(false); setHighlight(null);
+    invalidateComparison(); cancel(); setUnavailable(false); setResponse(null); setError(null); setExpanded(false); setHighlight(null);
     setCopying(false); setCopyFallback(null); setMessage("");
   }
   async function read() {
     if (active.current || !current()) return;
     invalidateComparison();
     setReadRevision(value => value + 1);
-    setError(null); setLoading(true); setExpanded(false); setHighlight(null);
+    setUnavailable(false); setError(null); setLoading(true); setExpanded(false); setHighlight(null);
     setCopying(false); setCopyFallback(null); setMessage("");
     const request = ++sequence.current, controller = new AbortController();
     active.current = controller;
@@ -86,7 +92,10 @@ function SourceReader({ checkExcerpt, bookId, generation, source, researchQuesti
       assertBookWebSourceReadResponse(value, bookId, source);
       setResponse(value);
     } catch (e) {
-      if (request === sequence.current && current() && !controller.signal.aborted && !isBookWebResearchAbort(e)) setError(bookWebSourceReadErrorMessage(e));
+      if (request === sequence.current && current() && !controller.signal.aborted && !isBookWebResearchAbort(e)) {
+        setUnavailable(sourceFailure(e));
+        setError(bookWebSourceReadErrorMessage(e));
+      }
     } finally {
       if (request === sequence.current && current()) { active.current = null; setLoading(false); }
     }
@@ -129,6 +138,7 @@ function SourceReader({ checkExcerpt, bookId, generation, source, researchQuesti
       <button type="button" className="library-text-button" aria-label={"取消读取网页 " + source.id} onClick={cancel}>取消读取</button>
     </div>}
     {error && <p className="library-error" role="alert">{error}</p>}
+    {!response && offer && <ReviewChoices id={source.id} />}
     {response && <section aria-label={`网页可读文字 ${source.id}`}>
       <div className="book-ai-source-heading">
         <p ref={resultHeading} tabIndex={-1} className="book-web-excerpt-label">网页可读文字（自动提取）</p>
@@ -138,6 +148,7 @@ function SourceReader({ checkExcerpt, bookId, generation, source, researchQuesti
       {correspondence && <p className="library-meta" aria-label={"节选核对 " + source.id}>
         <strong>节选核对</strong>　{excerptMessages[correspondence]}
       </p>}
+      {offer && <ReviewChoices id={source.id} />}
       <p className="library-meta">{response.title}</p>
       <a className="library-text-button" href={response.finalUrl} target="_blank" rel="noopener noreferrer"
         aria-label={`查看已读取网页 ${source.id}`}>查看网页 <ExternalLink size={12} aria-hidden="true" /></a>

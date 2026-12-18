@@ -1,3 +1,4 @@
+import { scopedReview } from "./book-web-review-titles.js";
 import { relatedReview } from "./book-web-review-relation.js";
 import { linkedReading } from "./book-web-review-concordance.js";
 import { quotedCommentator } from "./book-web-review-quotation.js";
@@ -705,7 +706,8 @@ export function assessBookReviewCandidate(source: Source, book: Book, cut?: Cut)
         edition: { isbnText }, eligible: true };
     }
     if (!cuts.excerpt && !competingCredit(heading, excerpt, credits)) {
-      const relation = relatedReview(originalTitle, credits, source.title, source.excerpt, authorTextSeen);
+      const relation = relatedReview(originalTitle, credits, source.title, source.excerpt, authorTextSeen)
+        ?? scopedReview(originalTitle, credits, source.title, source.excerpt);
       if (relation) return { linkedReading: true, work: { titleForm: relation, authorTextSeen: true, titleAmbiguous: false },
         genre: { ...genre, reviewTextSeen: true }, edition: { isbnText }, eligible: true };
     }

@@ -317,3 +317,67 @@ describe("locked spaces",()=>{
     expect(readBookWebSource).toHaveBeenCalledTimes(2);
   });
 });
+
+describe("review alternatives within one result",()=>{
+  const prose = "对作品里反复出现的时钟意象，作者在不同章节采用多种叙述方法，它既是日常生活的度量，也暗示了人类对离别不可挽回的惆怅。".repeat(3);
+  const failed = new BookWebSourceReadError(504,"timeout","BOOK_SOURCE_TIMEOUT");
+  function fixture(ids:string[]=["W2","W3"]) {
+    vi.mocked(generateBookWebResearch).mockImplementation(async (id, input) => {
+      const result=answer(id,input.question);
+      result.sources.push({...result.sources[1],id:"W3",title:"第三条",url:"https://more.example.test/3",readToken:"C".repeat(32)});
+      result.sources.forEach(s=>s.excerpt=prose);
+      return {...result,scope:"direct_book_review",reviewAlternativeIds:ids};
+    });
+  }
+  const options=()=>screen.queryByLabelText("换读其他来源 W1");
+  async function setup(ids?:string[]) {
+    fixture(ids);
+    render(view()); await click("联网研究"); await click("本书书评"); await click("联网查资料");
+  }
+  it("navigates without prefetching, prioritizes an existing match, and preserves copies and resets", async()=>{
+    await setup();
+    expect(options()).toBeNull();
+    vi.mocked(readBookWebSource).mockRejectedValueOnce(failed)
+      .mockImplementationOnce(async(id,s)=>({...extracted(id,s),text:prose}));
+    await click("读取网页正文 W1");
+    expect(within(options()!).getAllByRole("button")[0].textContent).toContain("W2");
+    await click("未读 [W3] 第三条");
+    expect(document.activeElement?.getAttribute("data-web-source-id")).toBe("W3");
+    expect(readBookWebSource).toHaveBeenCalledTimes(1);
+    await click("读取网页正文 W3");
+    expect(within(options()!).getAllByRole("button")[0].textContent).toContain("已读 · 节选匹配 [W3]");
+    await click("已读 · 节选匹配 [W3] 第三条");
+    expect(readBookWebSource).toHaveBeenCalledTimes(2);
+    await click("复制结果与来源");
+    expect(writeClipboard.mock.calls[0][0]).not.toContain("W3");
+    await click("联网查资料");
+    expect(options()).toBeNull();
+    vi.mocked(readBookWebSource).mockRejectedValueOnce(failed);
+    await click("读取网页正文 W1");
+    expect(within(options()!).getAllByRole("button")[0].textContent).toContain("未读 [W2]");
+  });
+  it("hides failed options and restores a successful primary",async()=>{
+    await setup();
+    vi.mocked(readBookWebSource).mockRejectedValueOnce(failed).mockRejectedValueOnce(failed)
+      .mockImplementationOnce(async(id,s)=>({...extracted(id,s),text:prose}));
+    await click("读取网页正文 W1"); await click("未读 [W2] 其他线索"); await click("读取网页正文 W2");
+    expect(options()!.textContent).not.toContain("W2");
+    expect(options()!.textContent).toContain("W3");
+    await click("读取网页正文 W1"); expect(options()).toBeNull();
+  });
+  it.each([["W1"],["W42"],["W2","W2"]].map(ids=>({ids})))("ignores invalid optional IDs $ids",async({ids})=>{
+    await setup(ids); vi.mocked(readBookWebSource).mockRejectedValueOnce(failed);
+    await click("读取网页正文 W1"); expect(options()).toBeNull();
+  });
+  it.each([401,403,410,429])("does not treat %i as a failed page",async code=>{
+    await setup();
+    vi.mocked(readBookWebSource).mockRejectedValueOnce(new BookWebSourceReadError(code,"try later","BOOK_SOURCE_UNAVAILABLE"));
+    await click("读取网页正文 W1"); expect(options()).toBeNull();
+  });
+  it.each(["正在加载资源，请稍候","当前位置：首页 >> 正文 TOP","首页\n登录\n本空间已被管理员（或客服）锁定。\n本空间现无法正常访问，也无法进行任何操作。\n如需解锁，请联系当地管理员处理。"])("offers options for unusable text %s",async text=>{
+    await setup();
+    vi.mocked(readBookWebSource).mockImplementationOnce(async(id,s)=>({...extracted(id,s),text,truncated:false}));
+    await click("读取网页正文 W1"); expect(options()).toBeTruthy();
+    expect(readBookWebSource).toHaveBeenCalledTimes(1);
+  });
+});

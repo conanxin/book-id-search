@@ -2,6 +2,7 @@ import { bookWebReviewGuide, REVIEW_GUIDE_NOTICE } from "./bookWebReviewGuide";
 import { useEffect, useId, useMemo, useRef, useState, type FormEvent } from "react";
 import { Copy, ExternalLink, Globe } from "lucide-react";
 import { useLibraryScope } from "./useLibraryScope";
+import { ReviewOptions } from "./BookWebReviewOptions";
 import { BookWebSourceReader } from "./BookWebSourceReader";
 import { bookWebReviewQuestions, type BookWebReviewQuestions, type BookWebReviewTarget } from "./bookWebReviewQuestions";
 import { BookWebSourceComparison } from "./BookWebSourceComparison";
@@ -235,6 +236,7 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
     {loading && <p className="library-status" role="status">正在查找网页并挑选相关资料，请稍候。</p>}
     {error && <p className="library-error" role="alert">{error}</p>}
     {response && <BookWebSourceComparisonProvider key={resultRevision} bookId={bookId} sources={response.sources}>
+      <ReviewOptions response={response} showSource={showSource}>
       <div className="book-ai-result">
       <div className="book-ai-result-heading">
         <h3 ref={resultHeading} tabIndex={-1}>{response.source === "insufficient_sources" ? "本次搜索资料不足" : response.draft.title}</h3>
@@ -281,6 +283,7 @@ export function BookWebResearch({ bookId, generation, reviewBook }: { bookId: st
         {allSourceCards}
       </details>}
       </div>
+      </ReviewOptions>
     </BookWebSourceComparisonProvider>}
   </div>;
 }

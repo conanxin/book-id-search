@@ -42,6 +42,8 @@ export interface BookWebResearchResponse {
   draft: { title: string; content: string };
   sources: BookWebResearchSource[];
   citedSourceIds: string[];
+  /** Independent options from this same review search, never citations. */
+  reviewAlternativeIds?: string[];
   search: { performed: true; queries: string[]; calls: number; limited?: boolean };
   generatedAt: string;
 }
