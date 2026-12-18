@@ -1,0 +1,443 @@
+{
+  "checks": [
+    {
+      "id": "ownership-1",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ownership-2",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ownership-3",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ownership-4",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ownership-5",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ownership-6",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "adaptation-1",
+      "expected": false,
+      "P13": false,
+      "P14": false
+    },
+    {
+      "id": "adaptation-2",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "adaptation-3",
+      "expected": false,
+      "P13": false,
+      "P14": false
+    },
+    {
+      "id": "adaptation-4",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "adaptation-5",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "adaptation-6",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ratings-1",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ratings-2",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ratings-3",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ratings-4",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ratings-5",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "ratings-6",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "catalog-1",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "catalog-2",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "catalog-3",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "catalog-4",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "catalog-5",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "catalog-6",
+      "expected": false,
+      "P13": false,
+      "P14": false
+    },
+    {
+      "id": "retail-1",
+      "expected": false,
+      "P13": false,
+      "P14": false
+    },
+    {
+      "id": "retail-2",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "retail-3",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "retail-4",
+      "expected": false,
+      "P13": true,
+      "P14": false
+    },
+    {
+      "id": "retail-5",
+      "expected": false,
+      "P13": false,
+      "P14": false
+    },
+    {
+      "id": "retail-6",
+      "expected": false,
+      "P13": false,
+      "P14": false
+    },
+    {
+      "id": "P13-B4-W4-W5",
+      "expected": [
+        "W4"
+      ],
+      "P13": [
+        "W4",
+        "W5"
+      ],
+      "P14": [
+        "W4"
+      ]
+    },
+    {
+      "id": "P13-B4-W5-W4",
+      "expected": [
+        "W5"
+      ],
+      "P13": [
+        "W5",
+        "W4"
+      ],
+      "P14": [
+        "W5"
+      ]
+    },
+    {
+      "id": "P13-B5-W3-W4",
+      "expected": [
+        "W3"
+      ],
+      "P13": [
+        "W3",
+        "W4"
+      ],
+      "P14": [
+        "W3"
+      ]
+    },
+    {
+      "id": "P13-B5-W4-W3",
+      "expected": [
+        "W4"
+      ],
+      "P13": [
+        "W4",
+        "W3"
+      ],
+      "P14": [
+        "W4"
+      ]
+    },
+    {
+      "id": "P13-B6-W1-W8",
+      "expected": [
+        "W1"
+      ],
+      "P13": [
+        "W1",
+        "W8"
+      ],
+      "P14": [
+        "W1"
+      ]
+    },
+    {
+      "id": "P13-B6-W8-W1",
+      "expected": [
+        "W8"
+      ],
+      "P13": [
+        "W8",
+        "W1"
+      ],
+      "P14": [
+        "W8"
+      ]
+    },
+    {
+      "id": "P13-B6-W3-W9",
+      "expected": [
+        "W3"
+      ],
+      "P13": [
+        "W3",
+        "W9"
+      ],
+      "P14": [
+        "W3"
+      ]
+    },
+    {
+      "id": "P13-B6-W9-W3",
+      "expected": [
+        "W9"
+      ],
+      "P13": [
+        "W9",
+        "W3"
+      ],
+      "P14": [
+        "W9"
+      ]
+    },
+    {
+      "id": "P13-B4-W2-W6",
+      "expected": [
+        "W2",
+        "W6"
+      ],
+      "P13": [
+        "W2",
+        "W6"
+      ],
+      "P14": [
+        "W2",
+        "W6"
+      ]
+    },
+    {
+      "id": "P13-B4-W6-W2",
+      "expected": [
+        "W6",
+        "W2"
+      ],
+      "P13": [
+        "W6",
+        "W2"
+      ],
+      "P14": [
+        "W6",
+        "W2"
+      ]
+    },
+    {
+      "id": "P13-B5-W3-W6",
+      "expected": [
+        "W3",
+        "W6"
+      ],
+      "P13": [
+        "W3",
+        "W6"
+      ],
+      "P14": [
+        "W3",
+        "W6"
+      ]
+    },
+    {
+      "id": "P13-B5-W6-W3",
+      "expected": [
+        "W6",
+        "W3"
+      ],
+      "P13": [
+        "W6",
+        "W3"
+      ],
+      "P14": [
+        "W6",
+        "W3"
+      ]
+    },
+    {
+      "id": "P13-B6-W1-W3",
+      "expected": [
+        "W1",
+        "W3"
+      ],
+      "P13": [
+        "W1",
+        "W3"
+      ],
+      "P14": [
+        "W1",
+        "W3"
+      ]
+    },
+    {
+      "id": "P13-B6-W3-W1",
+      "expected": [
+        "W3",
+        "W1"
+      ],
+      "P13": [
+        "W3",
+        "W1"
+      ],
+      "P14": [
+        "W3",
+        "W1"
+      ]
+    },
+    {
+      "id": "P13-B6-W8-W9",
+      "expected": [
+        "W8",
+        "W9"
+      ],
+      "P13": [
+        "W8",
+        "W9"
+      ],
+      "P14": [
+        "W8",
+        "W9"
+      ]
+    },
+    {
+      "id": "P13-B6-W9-W8",
+      "expected": [
+        "W9",
+        "W8"
+      ],
+      "P13": [
+        "W9",
+        "W8"
+      ],
+      "P14": [
+        "W9",
+        "W8"
+      ]
+    }
+  ],
+  "P13_failures": [
+    "ownership-1",
+    "ownership-2",
+    "ownership-3",
+    "ownership-4",
+    "ownership-5",
+    "ownership-6",
+    "adaptation-2",
+    "adaptation-4",
+    "adaptation-5",
+    "adaptation-6",
+    "ratings-1",
+    "ratings-2",
+    "ratings-3",
+    "ratings-4",
+    "ratings-5",
+    "ratings-6",
+    "catalog-1",
+    "catalog-2",
+    "catalog-3",
+    "catalog-4",
+    "catalog-5",
+    "retail-2",
+    "retail-3",
+    "retail-4",
+    "P13-B4-W4-W5",
+    "P13-B4-W5-W4",
+    "P13-B5-W3-W4",
+    "P13-B5-W4-W3",
+    "P13-B6-W1-W8",
+    "P13-B6-W8-W1",
+    "P13-B6-W3-W9",
+    "P13-B6-W9-W3"
+  ],
+  "P14_failures": []
+}
