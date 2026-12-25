@@ -1,3 +1,4 @@
+import { isbnLookupKeys } from "./isbn.js";
 // ------------------------------------------------------------------
 // matchReason: explains WHY a result was returned.
 // ------------------------------------------------------------------
@@ -91,7 +92,10 @@ export function classifyHit(
   // *exact* branch — partial ISBN hits fall through to unknown/mixed.
   if (isPresent(hit.isbn) && normToken) {
     const isbnToken = asToken(hit.isbn);
-    if (isbnToken && isbnToken === normToken) {
+    // A checksum-valid ISBN-10 and its 978 ISBN-13 name the same book.
+    const isbnKeys =
+      detectedType === "isbn" ? isbnLookupKeys(normToken) : [normToken];
+    if (isbnToken && isbnKeys.includes(isbnToken)) {
       return {
         type: "exact_isbn",
         label: LABEL_BY_TYPE.exact_isbn,
