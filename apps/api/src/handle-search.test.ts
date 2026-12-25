@@ -880,3 +880,105 @@ describe("handleSearch — S31-B2 query interpretation", () => {
     expect((await lookup("北京旅游")).body.queryInfo).not.toHaveProperty("interpretation");
   });
 });
+
+// ---------------------------------------------------------------------------
+// ISBN-10 <-> ISBN-13 equivalence (2026-12-19 trial miss, 圆神《Y先生的結局》)
+// ---------------------------------------------------------------------------
+
+describe("ISBN-10/13 equivalent lookup", () => {
+  const yuanshen = {
+    id: "12698066_000007635142",
+    ssid: "12698066",
+    dxid: "000007635142",
+    title: "Y先生的結局",
+    isbn: "9861333037",
+    parseStatus: "ok",
+  };
+  const shanghai = {
+    id: "12815424_000008137402",
+    ssid: "12815424",
+    dxid: "000008137402",
+    title: "Y先生的结局",
+    isbn: "9787208098480",
+    parseStatus: "ok",
+  };
+  // Seven near-miss records like the ones the 13-digit query returned live.
+  const noise = Array.from({ length: 7 }, (_, i) => ({
+    id: `noise-${i}`,
+    ssid: `1000000${i}`,
+    dxid: `00000000000${i}`,
+    title: `近似记录 ${i}`,
+    isbn: `97898613330${i}${i}`,
+    parseStatus: "ok",
+  }));
+
+  function fakeIndex(rows: any[]) {
+    const search = vi.fn(async (q: string) => ({
+      hits: rows.filter((r) => [r.ssid, r.dxid, r.isbn].some((v) => String(v).includes(q.slice(0, 6)))),
+    }));
+    return { search };
+  }
+
+  it("exactSearchWith: 13-digit query finds the row stored as ISBN-10", async () => {
+    const { exactSearchWith } = await import("./index.js");
+    const idx = fakeIndex([yuanshen, shanghai, ...noise]);
+    const hits = await exactSearchWith(idx, "9789861333038", 15);
+    expect(hits.map((h: any) => h.id)).toEqual(["12698066_000007635142"]);
+    expect(idx.search).toHaveBeenCalledTimes(2);
+  });
+
+  it("exactSearchWith: 10-digit query still finds it (unchanged path)", async () => {
+    const { exactSearchWith } = await import("./index.js");
+    const hits = await exactSearchWith(fakeIndex([yuanshen, shanghai]), "9861333037", 3);
+    expect(hits.map((h: any) => h.id)).toEqual(["12698066_000007635142"]);
+  });
+
+  it("exactSearchWith: 上海版 13-digit query does not pull in 圆神版", async () => {
+    const { exactSearchWith } = await import("./index.js");
+    const hits = await exactSearchWith(fakeIndex([yuanshen, shanghai]), "9787208098480", 15);
+    expect(hits.map((h: any) => h.id)).toEqual(["12815424_000008137402"]);
+  });
+
+  it("exactSearchWith: a row stored in both forms is returned once", async () => {
+    const { exactSearchWith } = await import("./index.js");
+    const twin = { ...yuanshen, isbn: "9789861333038" };
+    const hits = await exactSearchWith(fakeIndex([twin]), "9789861333038", 15);
+    expect(hits).toHaveLength(1);
+  });
+
+  it("exactSearchWith: wrong check digit does not convert", async () => {
+    const { exactSearchWith } = await import("./index.js");
+    const idx = fakeIndex([yuanshen]);
+    const hits = await exactSearchWith(idx, "9789861333039", 15);
+    expect(hits).toEqual([]);
+    expect(idx.search).toHaveBeenCalledTimes(1);
+  });
+
+  it("classifyHit: 13-digit query vs ISBN-10 row is exact_isbn", () => {
+    const info = classifyHit(yuanshen, "9789861333038", "9789861333038", "isbn");
+    expect(info.type).toBe("exact_isbn");
+  });
+
+  it("classifyHit: hyphenated 13-digit query vs ISBN-10 row is exact_isbn", () => {
+    const info = classifyHit(yuanshen, "978-986-133-303-8", "9789861333038", "isbn");
+    expect(info.type).toBe("exact_isbn");
+  });
+
+  it("classifyHit: a non-isbn query never uses the equivalent", () => {
+    const info = classifyHit(yuanshen, "9789861333038", "9789861333038", "numeric");
+    expect(info.type).not.toBe("exact_isbn");
+  });
+
+  it("handleSearch: 13-digit query returns the 圆神 row first with the exact badge", async () => {
+    const req = mockReq("9789861333038");
+    const res = mockRes();
+    const meili = mockMeili();
+    const exact = vi.fn(async () => [yuanshen]);
+    await handleSearch(req, res, meili, exact, isExactLikeImpl);
+    const body = res.body as any;
+    expect(body.queryInfo.detectedType).toBe("isbn");
+    expect(body.total).toBe(1);
+    expect(body.items[0].id).toBe("12698066_000007635142");
+    expect(body.items[0].match.type).toBe("exact_isbn");
+  });
+});

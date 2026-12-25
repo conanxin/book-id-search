@@ -7,6 +7,7 @@ import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { interpretBookQuery, type BookQueryInterpretation } from "./search/query-interpretation.js";
+import { isbnLookupKeys } from "./search/isbn.js";
 import {
   AiDisabledError,
   isAiEnabled,
@@ -414,20 +415,41 @@ function buildCompactImportSummary(report: ImportReportFile | null) {
   };
 }
 
-async function exactSearch(q: string, limit: number) {
+export async function exactSearchWith(
+  searchIndex: { search: (q: string, opts: any) => Promise<{ hits: any[] }> },
+  q: string,
+  limit: number
+) {
   const normalized = normalizeToken(q);
-  const result = await index.search(q, {
-    limit: Math.max(limit, 100),
-    attributesToSearchOn: ["ssid", "dxid", "isbn"]
-  });
+  // ISBN-10 and ISBN-13 of the same book are the same identifier. The
+  // catalog keeps whichever form its source line had, so also look up
+  // the checksum-derived other form. Typed form first.
+  const isbnKeys = isbnLookupKeys(normalized);
+  const seen = new Set<string>();
+  const out: any[] = [];
+  for (const key of isbnKeys) {
+    const result = await searchIndex.search(key, {
+      limit: Math.max(limit, 100),
+      attributesToSearchOn: ["ssid", "dxid", "isbn"]
+    });
+    for (const book of result.hits) {
+      const matches =
+        (key === normalized &&
+          (normalizeToken(String(book.ssid ?? "")) === normalized ||
+            normalizeToken(String(book.dxid ?? "")) === normalized)) ||
+        normalizeToken(String(book.isbn ?? "")) === key;
+      if (!matches) continue;
+      const id = String(book.id ?? "");
+      if (id && seen.has(id)) continue;
+      if (id) seen.add(id);
+      out.push(book);
+    }
+  }
+  return out;
+}
 
-  return result.hits.filter((book) => {
-    return (
-      normalizeToken(book.ssid) === normalized ||
-      normalizeToken(book.dxid) === normalized ||
-      normalizeToken(book.isbn) === normalized
-    );
-  });
+async function exactSearch(q: string, limit: number) {
+  return exactSearchWith(index, q, limit);
 }
 
 interface ExtendedQueryInfo {
