@@ -1,0 +1,126 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P40",
+  "batches": 172,
+  "pairs": 11232,
+  "changed": [
+    {
+      "task": "P39-B2",
+      "pair": [
+        "W6",
+        "W7"
+      ],
+      "P39": [
+        {
+          "kept": [
+            "W6",
+            "W7"
+          ],
+          "mirrors": []
+        },
+        {
+          "kept": [
+            "W7",
+            "W6"
+          ],
+          "mirrors": []
+        }
+      ],
+      "P40": [
+        {
+          "kept": [
+            "W6"
+          ],
+          "mirrors": [
+            "W7"
+          ]
+        },
+        {
+          "kept": [
+            "W7"
+          ],
+          "mirrors": [
+            "W6"
+          ]
+        }
+      ]
+    },
+    {
+      "task": "P39-B7",
+      "pair": [
+        "W1",
+        "W4"
+      ],
+      "P39": [
+        {
+          "kept": [
+            "W1",
+            "W4"
+          ],
+          "mirrors": []
+        },
+        {
+          "kept": [
+            "W4",
+            "W1"
+          ],
+          "mirrors": []
+        }
+      ],
+      "P40": [
+        {
+          "kept": [
+            "W1"
+          ],
+          "mirrors": []
+        },
+        {
+          "kept": [
+            "W4"
+          ],
+          "mirrors": []
+        }
+      ]
+    },
+    {
+      "task": "P39-B8",
+      "pair": [
+        "W7",
+        "W9"
+      ],
+      "P39": [
+        {
+          "kept": [
+            "W7",
+            "W9"
+          ],
+          "mirrors": []
+        },
+        {
+          "kept": [
+            "W9",
+            "W7"
+          ],
+          "mirrors": []
+        }
+      ],
+      "P40": [
+        {
+          "kept": [
+            "W7"
+          ],
+          "mirrors": [
+            "W9"
+          ]
+        },
+        {
+          "kept": [
+            "W9"
+          ],
+          "mirrors": [
+            "W7"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P35",
+  "pairs": [
+    {
+      "task": "P34-B1",
+      "ids": [
+        "W1",
+        "W4"
+      ],
+      "prior": [
+        "W1",
+        "W4"
+      ],
+      "kept": [
+        "W1"
+      ],
+      "hints": [
+        {
+          "sourceId": "W1",
+          "copyId": "W4"
+        }
+      ]
+    },
+    {
+      "task": "P34-B1",
+      "ids": [
+        "W4",
+        "W1"
+      ],
+      "prior": [
+        "W4",
+        "W1"
+      ],
+      "kept": [
+        "W4"
+      ],
+      "hints": [
+        {
+          "sourceId": "W4",
+          "copyId": "W1"
+        }
+      ]
+    },
+    {
+      "task": "P34-B1",
+      "ids": [
+        "W5",
+        "W7"
+      ],
+      "prior": [
+        "W5",
+        "W7"
+      ],
+      "kept": [
+        "W5"
+      ],
+      "hints": [
+        {
+          "sourceId": "W5",
+          "copyId": "W7"
+        }
+      ]
+    },
+    {
+      "task": "P34-B1",
+      "ids": [
+        "W7",
+        "W5"
+      ],
+      "prior": [
+        "W7",
+        "W5"
+      ],
+      "kept": [
+        "W7"
+      ],
+      "hints": [
+        {
+          "sourceId": "W7",
+          "copyId": "W5"
+        }
+      ]
+    },
+    {
+      "task": "P34-B4",
+      "ids": [
+        "W9",
+        "W11"
+      ],
+      "prior": [
+        "W9",
+        "W11"
+      ],
+      "kept": [
+        "W9"
+      ],
+      "hints": [
+        {
+          "sourceId": "W9",
+          "copyId": "W11"
+        }
+      ]
+    },
+    {
+      "task": "P34-B4",
+      "ids": [
+        "W11",
+        "W9"
+      ],
+      "prior": [
+        "W11",
+        "W9"
+      ],
+      "kept": [
+        "W11"
+      ],
+      "hints": [
+        {
+          "sourceId": "W11",
+          "copyId": "W9"
+        }
+      ]
+    },
+    {
+      "task": "P34-B5",
+      "ids": [
+        "W11",
+        "W12"
+      ],
+      "prior": [
+        "W11"
+      ],
+      "kept": [
+        "W11"
+      ],
+      "hints": [
+        {
+          "sourceId": "W11",
+          "copyId": "W12"
+        }
+      ]
+    },
+    {
+      "task": "P34-B5",
+      "ids": [
+        "W12",
+        "W11"
+      ],
+      "prior": [
+        "W12"
+      ],
+      "kept": [
+        "W12"
+      ],
+      "hints": [
+        {
+          "sourceId": "W12",
+          "copyId": "W11"
+        }
+      ]
+    },
+    {
+      "task": "P34-B1",
+      "ids": [
+        "W1",
+        "W5"
+      ],
+      "prior": [
+        "W1",
+        "W5"
+      ],
+      "kept": [
+        "W1",
+        "W5"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P34-B1",
+      "ids": [
+        "W5",
+        "W1"
+      ],
+      "prior": [
+        "W5",
+        "W1"
+      ],
+      "kept": [
+        "W5",
+        "W1"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P34-B1",
+      "ids": [
+        "W4",
+        "W7"
+      ],
+      "prior": [
+        "W4",
+        "W7"
+      ],
+      "kept": [
+        "W4",
+        "W7"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P34-B1",
+      "ids": [
+        "W7",
+        "W4"
+      ],
+      "prior": [
+        "W7",
+        "W4"
+      ],
+      "kept": [
+        "W7",
+        "W4"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P34-B2",
+      "ids": [
+        "W3",
+        "W8"
+      ],
+      "prior": [
+        "W3",
+        "W8"
+      ],
+      "kept": [
+        "W3",
+        "W8"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P34-B2",
+      "ids": [
+        "W8",
+        "W3"
+      ],
+      "prior": [
+        "W8",
+        "W3"
+      ],
+      "kept": [
+        "W8",
+        "W3"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P34-B5",
+      "ids": [
+        "W3",
+        "W9"
+      ],
+      "prior": [
+        "W3",
+        "W9"
+      ],
+      "kept": [
+        "W3",
+        "W9"
+      ],
+      "hints": []
+    },
+    {
+      "task": "P34-B5",
+      "ids": [
+        "W9",
+        "W3"
+      ],
+      "prior": [
+        "W9",
+        "W3"
+      ],
+      "kept": [
+        "W9",
+        "W3"
+      ],
+      "hints": []
+    }
+  ]
+}

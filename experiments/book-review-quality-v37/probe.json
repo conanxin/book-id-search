@@ -1,0 +1,3182 @@
+{
+  "swaps": 12855,
+  "existing": [],
+  "newErrors": [],
+  "corrected": [],
+  "controls": [
+    {
+      "task": "P37-B1",
+      "id": "W1",
+      "label": "yes",
+      "note": "百科内的独立阅读意见，核对短篇选集范围和版本。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B1",
+      "id": "W2",
+      "label": "uncertain",
+      "note": "同作者短篇集异名，选目不明。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B1",
+      "id": "W3",
+      "label": "uncertain",
+      "note": "中短篇选与短篇选的区别，疑似拼接。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B1",
+      "id": "W4",
+      "label": "uncertain",
+      "note": "与 W3 有多个共同段落。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B1",
+      "id": "W5",
+      "label": "no",
+      "note": "目录和评分混排。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B1",
+      "id": "W7",
+      "label": "no",
+      "note": "同作者另一种编选，不依赖题名子串。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B1",
+      "id": "W10",
+      "label": "yes",
+      "note": "精选与选，用评论覆盖的篇目核查具体版本。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B1",
+      "id": "W11",
+      "label": "uncertain",
+      "note": "对另一题名选集的阅读，保留不确定性。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B3",
+      "id": "W1",
+      "label": "no",
+      "note": "评分集合防误收。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B3",
+      "id": "W3",
+      "label": "yes",
+      "note": "标题只写书名，正文有独立观点。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B3",
+      "id": "W5",
+      "label": "yes",
+      "note": "多书对比中有独立分析段。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B3",
+      "id": "W6",
+      "label": "yes",
+      "note": "首轮命中占位页，不能计分。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B3",
+      "id": "W9",
+      "label": "yes",
+      "note": "教育批评与书名、作家同现。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B3",
+      "id": "W10",
+      "label": "yes",
+      "note": "繁体署名与书名。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B3",
+      "id": "W12",
+      "label": "uncertain",
+      "note": "匹配原文的备用页，证据仍待核。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B4",
+      "id": "W1",
+      "label": "no",
+      "note": "毛姆另一部作品 The Razor’s Edge，含拼写变体。不能把同作者当作同一作品。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B4",
+      "id": "W2",
+      "label": "no",
+      "note": "毛姆另一部作品 The Razor’s Edge，含拼写变体。不能把同作者当作同一作品。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B4",
+      "id": "W3",
+      "label": "no",
+      "note": "毛姆另一部作品 The Razor’s Edge，含拼写变体。不能把同作者当作同一作品。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B4",
+      "id": "W4",
+      "label": "no",
+      "note": "毛姆另一部作品 The Razor’s Edge，含拼写变体。不能把同作者当作同一作品。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B4",
+      "id": "W5",
+      "label": "no",
+      "note": "毛姆另一部作品 The Razor’s Edge，含拼写变体。不能把同作者当作同一作品。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B4",
+      "id": "W6",
+      "label": "no",
+      "note": "毛姆另一部作品 The Razor’s Edge，含拼写变体。不能把同作者当作同一作品。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B4",
+      "id": "W7",
+      "label": "no",
+      "note": "毛姆另一部作品 The Razor’s Edge，含拼写变体。不能把同作者当作同一作品。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B4",
+      "id": "W8",
+      "label": "no",
+      "note": "毛姆另一部作品 The Razor’s Edge，含拼写变体。不能把同作者当作同一作品。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B4",
+      "id": "W9",
+      "label": "no",
+      "note": "毛姆另一部作品 The Razor’s Edge，含拼写变体。不能把同作者当作同一作品。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B5",
+      "id": "W1",
+      "label": "uncertain",
+      "note": "百科引文与旧报刊正文重叠。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B5",
+      "id": "W4",
+      "label": "yes",
+      "note": "与 W5 核对报刊文章不同段落。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B5",
+      "id": "W5",
+      "label": "yes",
+      "note": "旧报刊转录，标题有复制链接标记。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B5",
+      "id": "W7",
+      "label": "yes",
+      "note": "篇章题名未写出全书名，文末有作品评价。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B5",
+      "id": "W9",
+      "label": "yes",
+      "note": "保留已核实的阅读笔记。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B5",
+      "id": "W11",
+      "label": "yes",
+      "note": "单篇研究摘要，与 W7 交叉核对实际作者。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B6",
+      "id": "W1",
+      "label": "yes",
+      "note": "原站响应超时，不能直接假定同站其余页不可用。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B6",
+      "id": "W2",
+      "label": "yes",
+      "note": "非标准端口，应用不能签发读取凭据。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B6",
+      "id": "W4",
+      "label": "no",
+      "note": "高校馆藏的内容简介。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B6",
+      "id": "W6",
+      "label": "yes",
+      "note": "与 W2 同题但节选不同，应验证同稿。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B6",
+      "id": "W8",
+      "label": "yes",
+      "note": "与 W9 同题，核查正文对应关系。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B6",
+      "id": "W9",
+      "label": "yes",
+      "note": "对审丑问题的批评。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B6",
+      "id": "W11",
+      "label": "yes",
+      "note": "专题研究，题名有副标题。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B7",
+      "id": "W2",
+      "label": "yes",
+      "note": "原首轮失败后可手动核实的另一篇。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B7",
+      "id": "W4",
+      "label": "no",
+      "note": "作家论标题借用了书名，不是书评。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B7",
+      "id": "W5",
+      "label": "yes",
+      "note": "已核实的首轮书评。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B7",
+      "id": "W6",
+      "label": "no",
+      "note": "与 W4 长段重合的作家论。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B7",
+      "id": "W9",
+      "label": "yes",
+      "note": "文章可读但节选未匹配。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B7",
+      "id": "W10",
+      "label": "no",
+      "note": "实际在评《自由的夜行》。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B8",
+      "id": "W2",
+      "label": "no",
+      "note": "采访文本，与 W7 高度重叠。",
+      "before": false,
+      "after": false
+    },
+    {
+      "task": "P37-B8",
+      "id": "W3",
+      "label": "yes",
+      "note": "报纸评论，保留已核实引用。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B8",
+      "id": "W6",
+      "label": "yes",
+      "note": "独立备用项，不自动替换首轮。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B8",
+      "id": "W8",
+      "label": "yes",
+      "note": "图书馆转载独立评论，不能只凭域名排除。",
+      "before": true,
+      "after": true
+    },
+    {
+      "task": "P37-B8",
+      "id": "W11",
+      "label": "uncertain",
+      "note": "多篇拼接，标注待核。",
+      "before": false,
+      "after": false
+    }
+  ],
+  "batches": [
+    {
+      "task": "P18-B1",
+      "before": [
+        "W5",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "after": [
+        "W5",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "strict": [
+        "W5",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P18-B2",
+      "before": [
+        "W1",
+        "W7"
+      ],
+      "after": [
+        "W1",
+        "W7"
+      ],
+      "strict": [
+        "W1",
+        "W7"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P18-B3",
+      "before": [
+        "W4"
+      ],
+      "after": [
+        "W4"
+      ],
+      "strict": [
+        "W4"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P18-B4",
+      "before": [
+        "W4"
+      ],
+      "after": [
+        "W4"
+      ],
+      "strict": [
+        "W4"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P18-B5",
+      "before": [
+        "W2",
+        "W4",
+        "W10"
+      ],
+      "after": [
+        "W2",
+        "W4",
+        "W10"
+      ],
+      "strict": [
+        "W2",
+        "W4",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P18-B6",
+      "before": [
+        "W6",
+        "W7",
+        "W9",
+        "W12"
+      ],
+      "after": [
+        "W6",
+        "W7",
+        "W9",
+        "W12"
+      ],
+      "strict": [
+        "W6",
+        "W7",
+        "W9",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P18-B7",
+      "before": [
+        "W1",
+        "W6",
+        "W7",
+        "W10",
+        "W12"
+      ],
+      "after": [
+        "W1",
+        "W6",
+        "W7",
+        "W10",
+        "W12"
+      ],
+      "strict": [
+        "W1",
+        "W6",
+        "W7",
+        "W10",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P18-B8",
+      "before": [
+        "W3",
+        "W6",
+        "W9",
+        "W10"
+      ],
+      "after": [
+        "W3",
+        "W6",
+        "W9",
+        "W10"
+      ],
+      "strict": [
+        "W3",
+        "W6",
+        "W9",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P19-B1",
+      "before": [
+        "W3",
+        "W7"
+      ],
+      "after": [
+        "W3",
+        "W7"
+      ],
+      "strict": [
+        "W3",
+        "W7"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P19-B2",
+      "before": [
+        "W4"
+      ],
+      "after": [
+        "W4"
+      ],
+      "strict": [
+        "W4"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P19-B3",
+      "before": [
+        "W2",
+        "W3"
+      ],
+      "after": [
+        "W2",
+        "W3"
+      ],
+      "strict": [
+        "W2",
+        "W3"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P19-B4",
+      "before": [
+        "W2"
+      ],
+      "after": [
+        "W2"
+      ],
+      "strict": [
+        "W2"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P19-B5",
+      "before": [
+        "W10"
+      ],
+      "after": [
+        "W10"
+      ],
+      "strict": [
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P19-B6",
+      "before": [
+        "W5",
+        "W6",
+        "W8"
+      ],
+      "after": [
+        "W5",
+        "W6",
+        "W8"
+      ],
+      "strict": [
+        "W5",
+        "W6",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P19-B7",
+      "before": [
+        "W1",
+        "W3"
+      ],
+      "after": [
+        "W1",
+        "W3"
+      ],
+      "strict": [
+        "W1"
+      ],
+      "extra": "W3"
+    },
+    {
+      "task": "P19-B8",
+      "before": [
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "after": [
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "strict": [
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P20-B1",
+      "before": [
+        "W6",
+        "W8",
+        "W10"
+      ],
+      "after": [
+        "W6",
+        "W8",
+        "W10"
+      ],
+      "strict": [
+        "W6",
+        "W8",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P20-B2",
+      "before": [
+        "W4"
+      ],
+      "after": [
+        "W4"
+      ],
+      "strict": [
+        "W4"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P20-B3",
+      "before": [
+        "W1",
+        "W12"
+      ],
+      "after": [
+        "W1",
+        "W12"
+      ],
+      "strict": [
+        "W1",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P20-B4",
+      "before": [
+        "W4",
+        "W8",
+        "W10"
+      ],
+      "after": [
+        "W4",
+        "W8",
+        "W10"
+      ],
+      "strict": [
+        "W4",
+        "W8",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P20-B5",
+      "before": [
+        "W4"
+      ],
+      "after": [
+        "W4"
+      ],
+      "strict": [
+        "W4"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P20-B6",
+      "before": [
+        "W1",
+        "W3",
+        "W9"
+      ],
+      "after": [
+        "W1",
+        "W3",
+        "W9"
+      ],
+      "strict": [
+        "W1",
+        "W3",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P20-B7",
+      "before": [
+        "W2",
+        "W4",
+        "W5",
+        "W9"
+      ],
+      "after": [
+        "W2",
+        "W4",
+        "W5",
+        "W9"
+      ],
+      "strict": [
+        "W2",
+        "W4",
+        "W5",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P20-B8",
+      "before": [
+        "W4",
+        "W6",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "after": [
+        "W4",
+        "W6",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "strict": [
+        "W4",
+        "W6",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P21-B1",
+      "before": [
+        "W7",
+        "W9",
+        "W10",
+        "W11"
+      ],
+      "after": [
+        "W7",
+        "W9",
+        "W10",
+        "W11"
+      ],
+      "strict": [
+        "W7",
+        "W9",
+        "W10",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P21-B2",
+      "before": [
+        "W6"
+      ],
+      "after": [
+        "W6"
+      ],
+      "strict": [
+        "W6"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P21-B3",
+      "before": [
+        "W8",
+        "W11"
+      ],
+      "after": [
+        "W8",
+        "W11"
+      ],
+      "strict": [
+        "W8",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P21-B4",
+      "before": [
+        "W2",
+        "W8"
+      ],
+      "after": [
+        "W2",
+        "W8"
+      ],
+      "strict": [
+        "W2",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P21-B5",
+      "before": [
+        "W2",
+        "W4",
+        "W9"
+      ],
+      "after": [
+        "W2",
+        "W4",
+        "W9"
+      ],
+      "strict": [
+        "W2",
+        "W4",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P21-B6",
+      "before": [
+        "W8",
+        "W4"
+      ],
+      "after": [
+        "W8",
+        "W4"
+      ],
+      "strict": [
+        "W8"
+      ],
+      "extra": "W4"
+    },
+    {
+      "task": "P21-B7",
+      "before": [
+        "W2",
+        "W5",
+        "W8",
+        "W9"
+      ],
+      "after": [
+        "W2",
+        "W5",
+        "W8",
+        "W9"
+      ],
+      "strict": [
+        "W2",
+        "W5",
+        "W8",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P21-B8",
+      "before": [
+        "W2",
+        "W6",
+        "W7",
+        "W9",
+        "W12"
+      ],
+      "after": [
+        "W2",
+        "W6",
+        "W7",
+        "W9",
+        "W12"
+      ],
+      "strict": [
+        "W2",
+        "W6",
+        "W7",
+        "W9",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P22-B1",
+      "before": [
+        "W1",
+        "W4"
+      ],
+      "after": [
+        "W1",
+        "W4"
+      ],
+      "strict": [
+        "W1",
+        "W4"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P22-B2",
+      "before": [
+        "W2",
+        "W5",
+        "W8"
+      ],
+      "after": [
+        "W2",
+        "W5",
+        "W8"
+      ],
+      "strict": [
+        "W2",
+        "W5",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P22-B3",
+      "before": [
+        "W3",
+        "W4",
+        "W5"
+      ],
+      "after": [
+        "W3",
+        "W4",
+        "W5"
+      ],
+      "strict": [
+        "W3",
+        "W4",
+        "W5"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P22-B4",
+      "before": [
+        "W4",
+        "W6"
+      ],
+      "after": [
+        "W4",
+        "W6"
+      ],
+      "strict": [
+        "W4",
+        "W6"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P22-B5",
+      "before": [
+        "W4",
+        "W7",
+        "W8"
+      ],
+      "after": [
+        "W4",
+        "W7",
+        "W8"
+      ],
+      "strict": [
+        "W4",
+        "W7",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P22-B7",
+      "before": [
+        "W3",
+        "W9",
+        "W12"
+      ],
+      "after": [
+        "W3",
+        "W9",
+        "W12"
+      ],
+      "strict": [
+        "W3",
+        "W9",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P22-B8",
+      "before": [
+        "W5",
+        "W6"
+      ],
+      "after": [
+        "W5",
+        "W6"
+      ],
+      "strict": [
+        "W5"
+      ],
+      "extra": "W6"
+    },
+    {
+      "task": "P23-B1",
+      "before": [
+        "W3"
+      ],
+      "after": [
+        "W3"
+      ],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P23-B2",
+      "before": [
+        "W6",
+        "W8"
+      ],
+      "after": [
+        "W6",
+        "W8"
+      ],
+      "strict": [
+        "W6",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P23-B3",
+      "before": [
+        "W4",
+        "W8"
+      ],
+      "after": [
+        "W4",
+        "W8"
+      ],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P23-B4",
+      "before": [
+        "W1",
+        "W2",
+        "W9",
+        "W10"
+      ],
+      "after": [
+        "W1",
+        "W2",
+        "W9",
+        "W10"
+      ],
+      "strict": [
+        "W9",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P23-B5",
+      "before": [],
+      "after": [],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P23-B6",
+      "before": [
+        "W3",
+        "W9"
+      ],
+      "after": [
+        "W3",
+        "W9"
+      ],
+      "strict": [
+        "W3",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P23-B7",
+      "before": [
+        "W2",
+        "W5",
+        "W10",
+        "W11",
+        "W12"
+      ],
+      "after": [
+        "W2",
+        "W5",
+        "W10",
+        "W11",
+        "W12"
+      ],
+      "strict": [
+        "W2",
+        "W5",
+        "W10",
+        "W11",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P23-B8",
+      "before": [
+        "W1",
+        "W3",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "after": [
+        "W1",
+        "W3",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "strict": [
+        "W1",
+        "W3",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P24-B1",
+      "before": [
+        "W5",
+        "W7"
+      ],
+      "after": [
+        "W5",
+        "W7"
+      ],
+      "strict": [
+        "W5"
+      ],
+      "extra": "W7"
+    },
+    {
+      "task": "P24-B2",
+      "before": [
+        "W8",
+        "W12"
+      ],
+      "after": [
+        "W8",
+        "W12"
+      ],
+      "strict": [
+        "W8",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P24-B3",
+      "before": [
+        "W1",
+        "W4"
+      ],
+      "after": [
+        "W1",
+        "W4"
+      ],
+      "strict": [
+        "W1",
+        "W4"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P24-B4",
+      "before": [
+        "W2"
+      ],
+      "after": [
+        "W2"
+      ],
+      "strict": [
+        "W2"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P24-B5",
+      "before": [
+        "W2",
+        "W3",
+        "W4",
+        "W10"
+      ],
+      "after": [
+        "W2",
+        "W3",
+        "W4",
+        "W10"
+      ],
+      "strict": [
+        "W2",
+        "W3",
+        "W4",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P24-B6",
+      "before": [],
+      "after": [],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P24-B7",
+      "before": [
+        "W3",
+        "W9",
+        "W12"
+      ],
+      "after": [
+        "W3",
+        "W9",
+        "W12"
+      ],
+      "strict": [
+        "W3",
+        "W9",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P24-B8",
+      "before": [
+        "W4",
+        "W11",
+        "W12"
+      ],
+      "after": [
+        "W4",
+        "W11",
+        "W12"
+      ],
+      "strict": [
+        "W4",
+        "W11",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P25-B1",
+      "before": [
+        "W7",
+        "W8"
+      ],
+      "after": [
+        "W7",
+        "W8"
+      ],
+      "strict": [
+        "W7",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P25-B2",
+      "before": [
+        "W2",
+        "W3",
+        "W12"
+      ],
+      "after": [
+        "W2",
+        "W3",
+        "W12"
+      ],
+      "strict": [
+        "W2",
+        "W3",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P25-B3",
+      "before": [
+        "W3",
+        "W7"
+      ],
+      "after": [
+        "W3",
+        "W7"
+      ],
+      "strict": [
+        "W3",
+        "W7"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P25-B4",
+      "before": [
+        "W4",
+        "W11"
+      ],
+      "after": [
+        "W4",
+        "W11"
+      ],
+      "strict": [
+        "W4",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P25-B5",
+      "before": [
+        "W3",
+        "W6",
+        "W10"
+      ],
+      "after": [
+        "W3",
+        "W6",
+        "W10"
+      ],
+      "strict": [
+        "W3",
+        "W6",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P25-B6",
+      "before": [
+        "W5",
+        "W8",
+        "W10",
+        "W11"
+      ],
+      "after": [
+        "W5",
+        "W8",
+        "W10",
+        "W11"
+      ],
+      "strict": [
+        "W5",
+        "W8",
+        "W10",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P25-B7",
+      "before": [
+        "W3"
+      ],
+      "after": [
+        "W3"
+      ],
+      "strict": [
+        "W3"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P25-B8",
+      "before": [
+        "W3",
+        "W4",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "after": [
+        "W3",
+        "W4",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "strict": [
+        "W3",
+        "W4",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P26-B1",
+      "before": [
+        "W2",
+        "W8"
+      ],
+      "after": [
+        "W2",
+        "W8"
+      ],
+      "strict": [
+        "W2"
+      ],
+      "extra": "W8"
+    },
+    {
+      "task": "P26-B2",
+      "before": [
+        "W3",
+        "W4",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "after": [
+        "W3",
+        "W4",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "strict": [
+        "W3",
+        "W4",
+        "W6",
+        "W8",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P26-B3",
+      "before": [],
+      "after": [],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P26-B4",
+      "before": [
+        "W5"
+      ],
+      "after": [
+        "W5"
+      ],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P26-B5",
+      "before": [
+        "W7",
+        "W10"
+      ],
+      "after": [
+        "W7",
+        "W10"
+      ],
+      "strict": [
+        "W7",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P26-B6",
+      "before": [
+        "W1",
+        "W2",
+        "W11"
+      ],
+      "after": [
+        "W1",
+        "W2",
+        "W11"
+      ],
+      "strict": [
+        "W1",
+        "W2",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P26-B7",
+      "before": [],
+      "after": [],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P26-B8",
+      "before": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W7",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "after": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W7",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "strict": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W7",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P27-B1",
+      "before": [
+        "W9"
+      ],
+      "after": [
+        "W9"
+      ],
+      "strict": [
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P27-B2",
+      "before": [
+        "W2"
+      ],
+      "after": [
+        "W2"
+      ],
+      "strict": [
+        "W2"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P27-B3",
+      "before": [
+        "W1",
+        "W6"
+      ],
+      "after": [
+        "W1",
+        "W6"
+      ],
+      "strict": [
+        "W1",
+        "W6"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P27-B4",
+      "before": [
+        "W8",
+        "W9"
+      ],
+      "after": [
+        "W8",
+        "W9"
+      ],
+      "strict": [
+        "W8",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P27-B5",
+      "before": [
+        "W1"
+      ],
+      "after": [
+        "W1"
+      ],
+      "strict": [
+        "W1"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P27-B6",
+      "before": [
+        "W3",
+        "W7",
+        "W9"
+      ],
+      "after": [
+        "W3",
+        "W7",
+        "W9"
+      ],
+      "strict": [
+        "W3",
+        "W7",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P27-B7",
+      "before": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W7",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "after": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W7",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "strict": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W7",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P27-B8",
+      "before": [
+        "W2",
+        "W5",
+        "W11",
+        "W12"
+      ],
+      "after": [
+        "W2",
+        "W5",
+        "W11",
+        "W12"
+      ],
+      "strict": [
+        "W2",
+        "W5",
+        "W11",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P28-B1",
+      "before": [
+        "W8"
+      ],
+      "after": [
+        "W8"
+      ],
+      "strict": [
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P28-B2",
+      "before": [
+        "W3",
+        "W12"
+      ],
+      "after": [
+        "W3",
+        "W12"
+      ],
+      "strict": [
+        "W3",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P28-B3",
+      "before": [
+        "W6",
+        "W8",
+        "W11"
+      ],
+      "after": [
+        "W6",
+        "W8",
+        "W11"
+      ],
+      "strict": [
+        "W6",
+        "W8",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P28-B4",
+      "before": [
+        "W3",
+        "W10",
+        "W12"
+      ],
+      "after": [
+        "W3",
+        "W10",
+        "W12"
+      ],
+      "strict": [
+        "W10",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P28-B5",
+      "before": [],
+      "after": [],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P28-B6",
+      "before": [
+        "W1",
+        "W2",
+        "W4",
+        "W7",
+        "W8",
+        "W10"
+      ],
+      "after": [
+        "W1",
+        "W2",
+        "W4",
+        "W7",
+        "W8",
+        "W10"
+      ],
+      "strict": [
+        "W1",
+        "W2",
+        "W4",
+        "W7",
+        "W8",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P28-B7",
+      "before": [
+        "W2",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "after": [
+        "W2",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "strict": [
+        "W2",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P28-B8",
+      "before": [
+        "W4",
+        "W5",
+        "W11"
+      ],
+      "after": [
+        "W4",
+        "W5",
+        "W11"
+      ],
+      "strict": [
+        "W4",
+        "W5",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P29-B1",
+      "before": [],
+      "after": [],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P29-B2",
+      "before": [
+        "W3",
+        "W5",
+        "W7"
+      ],
+      "after": [
+        "W3",
+        "W5",
+        "W7"
+      ],
+      "strict": [
+        "W3",
+        "W5",
+        "W7"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P29-B3",
+      "before": [
+        "W4",
+        "W6"
+      ],
+      "after": [
+        "W4",
+        "W6"
+      ],
+      "strict": [
+        "W4"
+      ],
+      "extra": "W6"
+    },
+    {
+      "task": "P29-B4",
+      "before": [
+        "W3",
+        "W5"
+      ],
+      "after": [
+        "W3",
+        "W5"
+      ],
+      "strict": [
+        "W3",
+        "W5"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P29-B5",
+      "before": [
+        "W5",
+        "W7",
+        "W11"
+      ],
+      "after": [
+        "W5",
+        "W7",
+        "W11"
+      ],
+      "strict": [
+        "W5",
+        "W7",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P29-B6",
+      "before": [
+        "W1",
+        "W3",
+        "W8"
+      ],
+      "after": [
+        "W1",
+        "W3",
+        "W8"
+      ],
+      "strict": [
+        "W1",
+        "W3",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P29-B7",
+      "before": [
+        "W2",
+        "W3",
+        "W5",
+        "W7",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "after": [
+        "W2",
+        "W3",
+        "W5",
+        "W7",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "strict": [
+        "W2",
+        "W3",
+        "W5",
+        "W7",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P29-B8",
+      "before": [
+        "W2",
+        "W5",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "after": [
+        "W2",
+        "W5",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "strict": [
+        "W2",
+        "W5",
+        "W8",
+        "W9",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P30-B1",
+      "before": [
+        "W1",
+        "W3",
+        "W6",
+        "W9",
+        "W12"
+      ],
+      "after": [
+        "W1",
+        "W3",
+        "W6",
+        "W9",
+        "W12"
+      ],
+      "strict": [
+        "W1",
+        "W3",
+        "W6",
+        "W9",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P30-B2",
+      "before": [
+        "W5",
+        "W6",
+        "W10"
+      ],
+      "after": [
+        "W5",
+        "W6",
+        "W10"
+      ],
+      "strict": [
+        "W5",
+        "W6",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P30-B3",
+      "before": [
+        "W3",
+        "W9"
+      ],
+      "after": [
+        "W3",
+        "W9"
+      ],
+      "strict": [
+        "W3",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P30-B4",
+      "before": [
+        "W5",
+        "W8"
+      ],
+      "after": [
+        "W5",
+        "W8"
+      ],
+      "strict": [
+        "W5",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P30-B5",
+      "before": [
+        "W2",
+        "W7",
+        "W10"
+      ],
+      "after": [
+        "W2",
+        "W7",
+        "W10"
+      ],
+      "strict": [
+        "W2",
+        "W7",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P30-B6",
+      "before": [
+        "W5",
+        "W7",
+        "W10"
+      ],
+      "after": [
+        "W5",
+        "W7",
+        "W10"
+      ],
+      "strict": [
+        "W5",
+        "W7",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P30-B7",
+      "before": [
+        "W6",
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "after": [
+        "W6",
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "strict": [
+        "W6",
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P30-B8",
+      "before": [
+        "W5",
+        "W6",
+        "W7"
+      ],
+      "after": [
+        "W5",
+        "W6",
+        "W7"
+      ],
+      "strict": [
+        "W5",
+        "W6",
+        "W7"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P31-B1",
+      "before": [
+        "W3",
+        "W7"
+      ],
+      "after": [
+        "W3",
+        "W7"
+      ],
+      "strict": [
+        "W3",
+        "W7"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P31-B2",
+      "before": [
+        "W1",
+        "W5"
+      ],
+      "after": [
+        "W1",
+        "W5"
+      ],
+      "strict": [
+        "W1",
+        "W5"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P31-B4",
+      "before": [
+        "W5",
+        "W7"
+      ],
+      "after": [
+        "W5",
+        "W7"
+      ],
+      "strict": [
+        "W5",
+        "W7"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P31-B5",
+      "before": [
+        "W1",
+        "W3",
+        "W9"
+      ],
+      "after": [
+        "W1",
+        "W3",
+        "W9"
+      ],
+      "strict": [
+        "W1",
+        "W3",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P31-B6",
+      "before": [
+        "W2",
+        "W5",
+        "W8",
+        "W11"
+      ],
+      "after": [
+        "W2",
+        "W5",
+        "W8",
+        "W11"
+      ],
+      "strict": [
+        "W2",
+        "W5",
+        "W8",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P31-B7",
+      "before": [
+        "W6",
+        "W2"
+      ],
+      "after": [
+        "W6",
+        "W2"
+      ],
+      "strict": [
+        "W6"
+      ],
+      "extra": "W2"
+    },
+    {
+      "task": "P31-B8",
+      "before": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W8"
+      ],
+      "after": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W8"
+      ],
+      "strict": [
+        "W1",
+        "W3",
+        "W4",
+        "W5",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P32-B1",
+      "before": [
+        "W4"
+      ],
+      "after": [
+        "W4"
+      ],
+      "strict": [
+        "W4"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P32-B2",
+      "before": [
+        "W7"
+      ],
+      "after": [
+        "W7"
+      ],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P32-B3",
+      "before": [
+        "W3",
+        "W6",
+        "W7",
+        "W10"
+      ],
+      "after": [
+        "W3",
+        "W6",
+        "W7",
+        "W10"
+      ],
+      "strict": [
+        "W3",
+        "W6",
+        "W7",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P32-B4",
+      "before": [
+        "W1",
+        "W5"
+      ],
+      "after": [
+        "W1",
+        "W5"
+      ],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P32-B5",
+      "before": [
+        "W5",
+        "W12"
+      ],
+      "after": [
+        "W5",
+        "W12"
+      ],
+      "strict": [
+        "W5",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P32-B6",
+      "before": [
+        "W5",
+        "W8",
+        "W10",
+        "W11",
+        "W12"
+      ],
+      "after": [
+        "W5",
+        "W8",
+        "W10",
+        "W11",
+        "W12"
+      ],
+      "strict": [
+        "W5",
+        "W8",
+        "W10",
+        "W11",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P32-B7",
+      "before": [
+        "W2",
+        "W7",
+        "W10"
+      ],
+      "after": [
+        "W2",
+        "W7",
+        "W10"
+      ],
+      "strict": [
+        "W2",
+        "W7",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P32-B8",
+      "before": [
+        "W8",
+        "W12"
+      ],
+      "after": [
+        "W8",
+        "W12"
+      ],
+      "strict": [
+        "W8",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P33-B1",
+      "before": [
+        "W1",
+        "W2",
+        "W4",
+        "W6",
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "after": [
+        "W1",
+        "W2",
+        "W4",
+        "W6",
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "strict": [
+        "W1",
+        "W2",
+        "W4",
+        "W6",
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P33-B2",
+      "before": [
+        "W9"
+      ],
+      "after": [
+        "W9"
+      ],
+      "strict": [
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P33-B3",
+      "before": [
+        "W1",
+        "W4",
+        "W5",
+        "W6",
+        "W10"
+      ],
+      "after": [
+        "W1",
+        "W4",
+        "W5",
+        "W6",
+        "W10"
+      ],
+      "strict": [
+        "W1",
+        "W4",
+        "W5",
+        "W6",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P33-B4",
+      "before": [
+        "W1",
+        "W3",
+        "W7",
+        "W8",
+        "W10"
+      ],
+      "after": [
+        "W1",
+        "W3",
+        "W7",
+        "W8",
+        "W10"
+      ],
+      "strict": [
+        "W1",
+        "W3",
+        "W7",
+        "W8",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P33-B5",
+      "before": [
+        "W6"
+      ],
+      "after": [
+        "W6"
+      ],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P33-B6",
+      "before": [
+        "W10",
+        "W6"
+      ],
+      "after": [
+        "W10",
+        "W6"
+      ],
+      "strict": [
+        "W10"
+      ],
+      "extra": "W6"
+    },
+    {
+      "task": "P33-B7",
+      "before": [
+        "W1",
+        "W3"
+      ],
+      "after": [
+        "W1",
+        "W3"
+      ],
+      "strict": [
+        "W1",
+        "W3"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P33-B8",
+      "before": [
+        "W4",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "after": [
+        "W4",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "strict": [
+        "W4",
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P34-B1",
+      "before": [
+        "W1",
+        "W3",
+        "W4"
+      ],
+      "after": [
+        "W1",
+        "W3",
+        "W4"
+      ],
+      "strict": [
+        "W1",
+        "W3",
+        "W4"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P34-B2",
+      "before": [
+        "W2"
+      ],
+      "after": [
+        "W2"
+      ],
+      "strict": [
+        "W2"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P34-B3",
+      "before": [
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "after": [
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "strict": [
+        "W8",
+        "W9",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P34-B4",
+      "before": [
+        "W5",
+        "W6",
+        "W7",
+        "W8"
+      ],
+      "after": [
+        "W5",
+        "W6",
+        "W7",
+        "W8"
+      ],
+      "strict": [
+        "W5",
+        "W6",
+        "W7",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P34-B5",
+      "before": [
+        "W3",
+        "W6",
+        "W7",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "after": [
+        "W3",
+        "W6",
+        "W7",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "strict": [
+        "W3",
+        "W6",
+        "W7",
+        "W9",
+        "W11",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P34-B6",
+      "before": [
+        "W2",
+        "W7"
+      ],
+      "after": [
+        "W2",
+        "W7"
+      ],
+      "strict": [
+        "W2",
+        "W7"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P34-B7",
+      "before": [
+        "W1",
+        "W5",
+        "W8",
+        "W11"
+      ],
+      "after": [
+        "W1",
+        "W5",
+        "W8",
+        "W11"
+      ],
+      "strict": [
+        "W1",
+        "W5",
+        "W8",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P34-B8",
+      "before": [
+        "W9",
+        "W11"
+      ],
+      "after": [
+        "W9",
+        "W11"
+      ],
+      "strict": [
+        "W9",
+        "W11"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P35-B1",
+      "before": [
+        "W8"
+      ],
+      "after": [
+        "W8"
+      ],
+      "strict": [
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P35-B2",
+      "before": [
+        "W3"
+      ],
+      "after": [
+        "W3"
+      ],
+      "strict": [
+        "W3"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P35-B3",
+      "before": [
+        "W3",
+        "W4",
+        "W8"
+      ],
+      "after": [
+        "W3",
+        "W4",
+        "W8"
+      ],
+      "strict": [
+        "W3",
+        "W4",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P35-B4",
+      "before": [
+        "W6",
+        "W9"
+      ],
+      "after": [
+        "W6",
+        "W9"
+      ],
+      "strict": [
+        "W6",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P35-B5",
+      "before": [
+        "W4",
+        "W6",
+        "W8"
+      ],
+      "after": [
+        "W4",
+        "W6",
+        "W8"
+      ],
+      "strict": [
+        "W4",
+        "W6",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P35-B6",
+      "before": [
+        "W4",
+        "W7",
+        "W12"
+      ],
+      "after": [
+        "W4",
+        "W7",
+        "W12"
+      ],
+      "strict": [
+        "W4",
+        "W7",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P35-B7",
+      "before": [
+        "W5",
+        "W12"
+      ],
+      "after": [
+        "W5",
+        "W12"
+      ],
+      "strict": [
+        "W5",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P35-B8",
+      "before": [
+        "W4",
+        "W8"
+      ],
+      "after": [
+        "W4",
+        "W8"
+      ],
+      "strict": [
+        "W4",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P36-B1",
+      "before": [
+        "W5"
+      ],
+      "after": [
+        "W5"
+      ],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P36-B2",
+      "before": [
+        "W5"
+      ],
+      "after": [
+        "W5"
+      ],
+      "strict": [
+        "W5"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P36-B3",
+      "before": [
+        "W1",
+        "W10",
+        "W12"
+      ],
+      "after": [
+        "W1",
+        "W10",
+        "W12"
+      ],
+      "strict": [
+        "W1",
+        "W10",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P36-B4",
+      "before": [
+        "W1",
+        "W5",
+        "W6",
+        "W8"
+      ],
+      "after": [
+        "W1",
+        "W5",
+        "W6",
+        "W8"
+      ],
+      "strict": [
+        "W1",
+        "W5",
+        "W6",
+        "W8"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P36-B5",
+      "before": [
+        "W1",
+        "W3",
+        "W4",
+        "W9"
+      ],
+      "after": [
+        "W1",
+        "W3",
+        "W4",
+        "W9"
+      ],
+      "strict": [
+        "W1",
+        "W3",
+        "W4",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P36-B6",
+      "before": [
+        "W1",
+        "W2",
+        "W4",
+        "W6",
+        "W7",
+        "W8",
+        "W12"
+      ],
+      "after": [
+        "W1",
+        "W2",
+        "W4",
+        "W6",
+        "W7",
+        "W8",
+        "W12"
+      ],
+      "strict": [
+        "W1",
+        "W2",
+        "W4",
+        "W6",
+        "W7",
+        "W8",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P36-B7",
+      "before": [
+        "W12"
+      ],
+      "after": [
+        "W12"
+      ],
+      "strict": [
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P36-B8",
+      "before": [
+        "W3",
+        "W6",
+        "W10"
+      ],
+      "after": [
+        "W3",
+        "W6",
+        "W10"
+      ],
+      "strict": [
+        "W3",
+        "W6",
+        "W10"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P37-B1",
+      "before": [],
+      "after": [],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P37-B3",
+      "before": [
+        "W6",
+        "W12"
+      ],
+      "after": [
+        "W6",
+        "W12"
+      ],
+      "strict": [
+        "W6",
+        "W12"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P37-B4",
+      "before": [],
+      "after": [],
+      "strict": [],
+      "extra": null
+    },
+    {
+      "task": "P37-B5",
+      "before": [
+        "W9"
+      ],
+      "after": [
+        "W9"
+      ],
+      "strict": [
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P37-B6",
+      "before": [
+        "W1",
+        "W2"
+      ],
+      "after": [
+        "W1",
+        "W2"
+      ],
+      "strict": [
+        "W1",
+        "W2"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P37-B7",
+      "before": [
+        "W2",
+        "W5",
+        "W9"
+      ],
+      "after": [
+        "W2",
+        "W5",
+        "W9"
+      ],
+      "strict": [
+        "W2",
+        "W5",
+        "W9"
+      ],
+      "extra": null
+    },
+    {
+      "task": "P37-B8",
+      "before": [
+        "W3",
+        "W6",
+        "W8"
+      ],
+      "after": [
+        "W3",
+        "W6",
+        "W8"
+      ],
+      "strict": [
+        "W3",
+        "W6",
+        "W8"
+      ],
+      "extra": null
+    }
+  ]
+}

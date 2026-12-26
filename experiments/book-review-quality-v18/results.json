@@ -1,0 +1,1878 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P19",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 61,
+      "no": 20,
+      "uncertain": 15
+    },
+    "P18": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 5,
+        "no": 0,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 6,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P19": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 5,
+        "no": 0,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 6,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P19-B1",
+      "capture_sha256": "8f5d0c3b67d9ef955d3e4613e75ac77b350391b5a3a9cdea673e217cee207950",
+      "P18": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P19": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "3f3ee4a249d647ccb64f83f92606ba4e75531534311ed721d5df3f19a8209066",
+          "title": "全员恶人!陀氏这部“发疯巨著”,看得人头皮发麻",
+          "url": "https://thepaper.cn/newsDetail_forward_30996086",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "e0e4f3474672fea8783b3145ff2ed0d3e9ee63d76c089decfabc7e64d0a7e466",
+          "title": "留比莫夫:舞台上的信疑善恶——《群魔》赏析",
+          "url": "https://www.chinawriter.com.cn/2014/2014-12-25/229007.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "98ce898d0306ff9fa589244088c88c97bc4a4eb4082a225df7bd9b6bfc314fc6",
+          "title": "在陀思妥耶夫斯基的《群魔》中,美国国会山的闹剧早已上演",
+          "url": "https://www.peopleapp.com/rmharticle/30019600586",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "86c74c18ef1b5f6f79c543da44d1c13a4d4853b99a9cce7acc97b76abc4c1d52",
+          "title": "群魔",
+          "url": "https://www.book345.com/detail/9787020166084-%E7%BE%A4%E9%AD%94",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "8890197118ea3ef7cd1475d368802ec19ae43d4c7571b4511e1ed453afc2820f",
+          "title": "群魔书评(陀思妥耶夫斯基)",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=814b65ae7e08fcb75977765a",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "e8ddfb80ee8a2050cf92cb255fe97d75c58ebf883db5397a75c43631d8f85285",
+          "title": "群魔",
+          "url": "https://neodb.fyi/@yiW345@neodb.social/posts/262148166894072912/",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "bec4cd4431cf55187a55793577e43683366948e3f3d9328c4d9a25a5f3cba90b",
+          "title": "《群魔》承上启下",
+          "url": "https://www.sina.cn/news/detail/5304273945494532.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "7bc25f7e24807c727b4fb7c10fc83c4031ced04a050172801f466bb773da80fe",
+          "title": "群魔",
+          "url": "https://www.book345.com/detail/9787542651013",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "98e8f0a63307ac93fce80e90987d447570e7c63e34c344b8aa4e36aa47046f75",
+          "title": "群魔",
+          "url": "https://www.book345.com/detail/9787575303385-%E7%BE%A4%E9%AD%94",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "f7588f838d7de505ef83f6d853ceffd545528451514202a3eff4b6b2ece25d68",
+          "title": "观点:百年前预见到极权主义兴起的大文豪",
+          "url": "https://www.bbc.com/zhongwen/simp/world/2014/11/141129_world_outlook_dostoevski_relevent",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "67ea4b83bb7b83916ff7a61b1606f85f3990990e4ab74e24e4fb7d26ec3d72cc",
+          "title": "对谈陀思妥耶夫斯基《群魔》的不朽与重生_腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20250807A05XKO00",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "5d7c8b3c9fc5bfcc241be44f126fc67ff82260350b1b6efb7aabd6b918486f9e",
+          "title": "刘文飞张猛李春雨:陀思妥耶夫斯基《群魔》的不朽与重生(下)",
+          "url": "https://news.qq.com/rain/a/20251018A04Y1H00?id=20251018A04Y1H00",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P18": "no_candidates",
+        "P19": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "《群魔》陀思妥耶夫斯基 书评",
+        "陀思妥耶夫斯基 群魔 别尔金 拉基金 研究 评论",
+        "《群魔》 巴赫金 《陀思妥耶夫斯基诗学问题》 复调 讲述者 评析",
+        "《群魔》 评论 论文 研究 现代性 虚无主义 巴赫金 中文"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P19-B2",
+      "capture_sha256": "70e25feb13e2b98dc56aeaccf7aa33671a7de4252a711445d9bff7c37850e4a6",
+      "P18": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P19": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "c02a499bce79c86fa039d4f1774dd5c9d5a516d3c251c9b3cb8dd3af0664022d",
+          "title": "好书推荐 《永别了,武器》",
+          "url": "https://tuwen.yit.edu.cn/tj/2026/8/526a3b845c8f419e9c12d082023df232.htm",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "9df61694f4cbd0a90e4df41d30b0d38a4c157289b56b787072f1c8b98152efe5",
+          "title": "主编推荐之《永别了,武器》",
+          "url": "https://www.tyu.edu.cn/bjb/info/1221/5622.htm",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "6d56abdf566481ab22532b55e0b08841217aabb3a70e298df7cc65773495b499",
+          "title": "《永别了,武器》:看看海明威如何用创造性的技巧讲述战争和爱情",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=9b9d9c1a18394235d8269e33",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "5ba3939109475cffe9614aed710d28ccba5777b42b0b549e5a845a378e3f4c22",
+          "title": "从《永别了,武器》看第一次世界大战",
+          "url": "https://zqb.cyol.com/html/2014-08/04/nw.D110000zgqnb_20140804_6-02.htm",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "45391178c09d60b29a7f3676082744fe85a7b4c781639d3bed46329b640a0397",
+          "title": "永别了,武器",
+          "url": "https://www.tedala.teda.gov.cn/contents/199/3579.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "7964068836d14e0dde3a3d9a67e930c85591f4e7e5909b930b629a741ebb6384",
+          "title": "他把文学的读者带入了20世纪",
+          "url": "https://ent.chinadaily.com.cn/a/201907/19/WS5d311e09a3106bab40a015e9.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "7b7f1482de6854432b60ae59a185f1710ac7fa97599a9b57f0118bc345928671",
+          "title": "读书 王宏图:从迷惘者到硬汉",
+          "url": "https://www.peopleapp.com/rmharticle/30025493794",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "f5b06dfb1b5f0781874bbedd0b5f03d12bc95facef9c1abd90aa653f791db51a",
+          "title": "中青報:從《永別了,武器》看第一次世界大戰",
+          "url": "https://opinion.people.com.cn/BIG5/n/2014/0804/c1003-25395754.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "a7b49e72316910553f7592afe26bd43dbfe8471cc49350b3367eeac790cae94e",
+          "title": "夏天读书:永别了武器——海明威",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=c879ed0e5e7b72147e340958",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "ff9826c14b5509ffbbd8d79bf8e3b7868c97867b8269103c7b67925becc24e06",
+          "title": "战争与爱情:一场冰冷的告别",
+          "url": "https://www.toutiao.com/a7657926994016928292",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "3f08ee3378903653c218e4b69124b454ba92e6ec207243dc11f494d693f0f6f6",
+          "title": "Review of 'A Farewell to Arms'",
+          "url": "https://www.stevedrice.net/reviews/books/fiction/627",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "b604944e6ae32f4ca6513905ff710673504d33a298fddeba956ede571921ed54",
+          "title": "A Farewell to Arms",
+          "url": "https://www.enotes.com/topics/a-farewell-to-arms/critical-essays/critical-overview",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P18": "no_candidates",
+        "P19": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "永别了，武器 海明威 书评",
+        "\"A Farewell to Arms\" Hemingway book review criticism",
+        "海明威 永别了武器 研究 论文 解读 叙事 冰山理论",
+        "\"A Farewell to Arms\" scholarly article criticism feminist reappraisal Hemingway journal"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P19-B3",
+      "capture_sha256": "0c482a5128fcc59fd1fdddd1b3df8c07ea29b04fdf12dcac1bad0bd0b6c5769b",
+      "P18": {
+        "candidates": [
+          "W2"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P19": {
+        "candidates": [
+          "W2"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "ed0efb728ca232680ad417744f566df116e8b016767f7dff964d291ea574f3ad",
+          "title": "《哈姆雷特》:高峰上最耀眼的明珠",
+          "url": "https://www.1xuezhe.exuezhe.com/Academic/detail?code=00&nid=362707",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "e0d4b5ffe961d328750d5f573ca217ca106ee813d1520fffbd7506778176cfaf",
+          "title": "生死叩问中的人性深渊 命运博弈里的灵魂史诗——评莎士比亚《哈姆雷特》",
+          "url": "https://www.dushu263.com/?p=496/",
+          "P18": {
+            "eligible": true,
+            "selected": true
+          },
+          "P19": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "4caeab3ee063df46048a4140b34813604e374f84578e20218f95276b91a17010",
+          "title": "莎士比亚剧作分析——以《哈姆雷特》为例",
+          "url": "https://tt.jxnews.com.cn/news/2196071",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "7739a1711f6e5e7322cff85c4ab76251b6d188a9d02374516779639770a49168",
+          "title": "“都是些空话,空话,空话” ——《哈姆雷特》的悲恸书写",
+          "url": "https://www.bfsujournals.com/c/2020-12-18/499893.shtml",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "bd77b23e95a429810e9f4ef6c5b4b4a3177c412d12f5b89a2851e50eb752fcc4",
+          "title": "隐蔽的“啃莎”:小说《哈姆奈特》对《哈姆雷特》起源的简单粗暴解读",
+          "url": "https://www.chinawriter.com.cn/n1/2026/0427/c404092-40709324.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "e88ccf9c2077b03a363a65b9ae5b7974665d9d88e1c582af2f53bbbb09549e2e",
+          "title": "论哈姆雷特复杂形象中的文化镜像",
+          "url": "https://xueshu.qikan.com.cn/preview/1/92/4996688",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "d197bac8594a775b7ed2918127ab478bb0daecd4898d902bfa7407294bcf829d",
+          "title": "肖锦龙:批评视角与西方《哈姆莱特》评论",
+          "url": "https://www.aisixiang.com/data/109215.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "cd09838e541e9265c6d8b03c494de2c0252e956c9e1e87db150a1a7ac41566f6",
+          "title": "莎士比亚剧作分析――以《哈姆雷特》为例",
+          "url": "https://jiangxi.jxnews.com.cn/system/2023/05/13/020064924.shtml",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "deca4aff57d2f2b10ba51681cfa1bea8bc72f11bdda62189875076c3a60e0d86",
+          "title": "哈姆雷特 黑皮阅读(朱生豪译本)",
+          "url": "https://comment.dangdang.com/comment/detail/1/23407597/342804606",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "e15cabceb45b818f8e4e90c9096ce11fe3b6154d1bea4ebea8e659273aff4a69",
+          "title": "《哈姆雷特》:悲剧英雄",
+          "url": "http://www.allhistory.com/article/5ec3ac4ed47fa20001ce1a7e",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "443318576c888eec5aafa706e8573f653003850ac90cbafad49f2320a4a24330",
+          "title": "A Modern Perspective: Hamlet",
+          "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/hamlet-a-modern-perspective",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "7e7565497dc2c0c732489cdeeae851454c6f73bd1c0f92c6347cad12f33dec4d",
+          "title": "Critical approaches to Hamlet",
+          "url": "https://en.academic.ru/dic.nsf/enwiki/6387258/Critical_approaches_to_Hamlet",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P18": "selected",
+        "P19": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "哈姆雷特 莎士比亚 书评 研究评论",
+        "Hamlet Shakespeare criticism review analysis"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P19-B4",
+      "capture_sha256": "809b8c81f65dd30865bfbcad9921d58f0ac5fb90aed3447c3c6c13da818bfcb7",
+      "P18": {
+        "candidates": [
+          "W2"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P19": {
+        "candidates": [
+          "W2"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "e8ea76ed3c281f7c3c39df8b3dd7ba12b3d11afa4fa3327817870ad9464d4593",
+          "title": "艰难时世",
+          "url": "https://baike.baidu.com/planet/issue?issueId=9984902",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "44583a60dab24fc1f20cc0e3dba69cbcc4ea45fe91f397b1cac11345765ecfca",
+          "title": "于艰难时世,守住人的温度——重读狄更斯《艰难时世》",
+          "url": "https://m.toutiao.com/article/7682064265951396391",
+          "P18": {
+            "eligible": true,
+            "selected": true
+          },
+          "P19": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "e734532b0acfe7bbb749c12b2092191aca5f42520f6726919d3ed5efc488abe9",
+          "title": "《艰难时世》与葛擂硬的学校教育",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0116/c404092-30544936.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "d85bec792315e822be2ad5086bd7cd79d97f169093fb0b120ed2fef1323431bd",
+          "title": "艰难时世",
+          "url": "https://www.book345.com/detail/9787542648648-%E8%89%B0%E9%9A%BE%E6%97%B6%E4%B8%96",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "1e51a44fed18a93b9726052b7d10dc04a78c477c52938b6e8c87bcc586375b66",
+          "title": "Tiempos difíciles",
+          "url": "https://read.libraryofalexandria.com/es/read/top3500-00156/1?with=zh-CN",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "c098d2faa5813148a00cff4bbdbbadc3f6a45a1e29d354e5370c583f93763d2e",
+          "title": "醒世小说家与“理想现实主义”",
+          "url": "https://www.peopleapp.com/rmharticle/30017686805",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "5e80935a5b6f128fe2d6ffe8467a8d82b7af27ecac81e4df4a3db444d16f2cf1",
+          "title": "正文 露意莎視角下《艱難時世》中功利主義的悲劇",
+          "url": "https://m.xsw.tw/564396/86636907.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "4b29897e390122bf99273cb6af3bad9ed678f349d24adabd86043ba369f500aa",
+          "title": "狄更斯:醒世小说家与“理想现实主义”",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0907/c404091-31851565.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "2df8046cb8e7cf91f9a53b31a136932c824857c9e73f70482f28c42690d5352f",
+          "title": "露易莎为何会厌倦一切事物",
+          "url": "https://barb.sznews.com/MB/content/202310/07/content_3127062.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "db4c344868273bf9c7a844fd489110a7b43cc13fc1fd4601d71d11bd3ec84b47",
+          "title": "真实的证明",
+          "url": "https://vip.chinawriter.com.cn/member/Deafwriter/viewarchives_124992.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "6c6f26442569eb513e2a0ab7e28c7e920f4a8b61203505eb0a39e85f17532866",
+          "title": "Dickens’s Hard Times: Victorian Industrial Critique",
+          "url": "https://www.student-notes.net/dickenss-hard-times-victorian-industrial-critique",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "35c5cbd3ebc9dcff5a7a677ca7c1919f7cfde9ef5cb12ab4032ff824a6cf4af2",
+          "title": "Hard Times by Charles Dickens review — A Critique of the Victorian Era",
+          "url": "https://themoveee.com/2023/09/13/hard-times-by-charles-dickens-review-a-critique-of-the-victorian-era-by-aliyu-idris/",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P18": "selected",
+        "P19": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "艰难时世 狄更斯 书评",
+        "Hard Times Dickens review criticism analysis",
+        "Hard Times Dickens book review Guardian OR New York Times 1854 reception Macaulay Ruskin",
+        "狄更斯 艰难时世 论文 研究 思想 功利主义 焦煤镇"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P19-B5",
+      "capture_sha256": "3dea1c8c4131fc4be2991661943f7ad25814077382b76fef76e27396fbaf9bcb",
+      "P18": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P19": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "f9e2c8837c22d866f62b4e67b5ce2c91a470f5c117c40926044d6880dedc3dd7",
+          "title": "三个火枪手 [法国]大仲马",
+          "url": "https://wellnovel.com/jingdian/wgxs/4186.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "aec9d2ea4b3d1a842a2dbda0dc50d61aa73bee29d0954ce7cf455922b444ccde",
+          "title": "朋友一生一起走",
+          "url": "http://rb.lhrb.com.cn/html/2018-09/30/content_33760.htm",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "93870e21c7e29a326ca5252146214413809d5c9e37224080465d80877b79880c",
+          "title": "三个火枪手读后感",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1611509407&r=space%2Fperson%2Fblog%2Fview&sid=F259F9A563C97692E04010AC73D40970",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "6c6f024e558e47facedfbc3541f062081ffb369f17b434ae692982f08a0dab13",
+          "title": "三个火枪手(经典译林)",
+          "url": "https://www.dedao.cn/ebook/reviews?id=xGM6Evn5byxq2PnXBz71AjZaol6R8WJVydWOKpGkd4gmMLEJrYNQe9VvD8P4jLkK",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "44d080bf0a43773537feae9ad1d3555a69493549b4f435ae65ba0ab2f75b2188",
+          "title": "三个火枪手",
+          "url": "https://baike.baidu.com/item/%E4%B8%89%E5%89%91%E5%AE%A2/64012729",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "757714c88b7189ff34922fe04f3ce955dbb3c6c5d23b8fe99999161ed13fb959",
+          "title": "《三個火槍手》書評·讀後感_學達書庫",
+          "url": "https://xuoda.com/wgwx/zpj/dzm/sjk/00.htm",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "5f60ff1c64b04b2cde128e779b483a2f80e1be73b3f0907095450c119d3d6fbc",
+          "title": "赴一场侠义之约,读懂跨越时空的英雄史诗《三个火枪手》",
+          "url": "https://m.toutiao.com/article/7654129417333047849",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "c51d4d6245dcd8c19312e69b2325c351e697bb539c93c111a2b910758fbd5ff2",
+          "title": "《三个火枪手》",
+          "url": "https://www.tedala.teda.gov.cn/contents/199/3619.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "1cf3d552cb7b396778e18bddc0c9842a6d580d6a4f3b59af8c15b5273945c73b",
+          "title": "图书推荐丨经典冒险巨著:《三个火枪手》",
+          "url": "https://lib.nsu.edu.cn/2025/1D34C9D5-8C02-42B4-829C-45A6A15FF054.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "3ab1c36a2c56d8e65481ea3ccd996ec059b12758599b511096009ea1e2d341dc",
+          "title": "《三个火枪手》书评·读后感_大仲马_虚阁网",
+          "url": "https://xuges.com/wgwx/zpj/dzm/sjk/0.htm",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "906b72ee7a6418d6d287e4a4daa4838cc76b2da09651712c792d5dbc9b2765f1",
+          "title": "Book Review: The Three Musketeers by Alexandre Dumas",
+          "url": "https://www.seattlepi.com/lifestyle/blogcritics/article/Book-Review-The-Three-Musketeers-by-Alexandre-4091857.php",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "54733c794a1d4ec24f1ce92955b0d54ab27c6d4483cc13504712c11eb66dbf11",
+          "title": "Review: THE THREE MUSKETEERS by Alexandre Dumas",
+          "url": "http://projectgutenbergproject.blogspot.be/2013/05/review-three-musketeers-by-alexandre.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P18": "no_candidates",
+        "P19": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "三个火枪手 大仲马 书评",
+        "Three Musketeers Alexandre Dumas book review"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P19-B6",
+      "capture_sha256": "8915173adde662be8e11d5825bb80d347b622256ca4a6e81ec793a7b892362cf",
+      "P18": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P19": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "8e45c4f8cb54f6826f2ed320e093c32cba27c1a7b411c6625a3308cdc86459c6",
+          "title": "母 亲",
+          "url": "http://www.hgjjjc.gov.cn/Item/8835.aspx",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "17c63fb608931ea5284bafc11779a1f692f7259a23027a00358945e4172c991b",
+          "title": "《母亲》",
+          "url": "https://jykxxy.hynu.cn/info/1101/23509.htm",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "b995cdace17853c1956f8fee33690f41efe5e2740d6731bea4c13121abaa33e8",
+          "title": "《母亲》:历久弥新的经典之作",
+          "url": "https://epaper.gmw.cn/wzb/html/2021-08/26/nw.D110000wzb_20210826_6-03.htm",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "a02bf971f089da278485ba2270f15df9b1837cd1770802c5cabf1c9f08816b54",
+          "title": "历久弥新的经典之作(经典流芳)",
+          "url": "https://m.people.cn/n4/0/2021/0815/c23-15144331-2_2.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "ab56adc8b813497c3aea5ef50e2884f0a450e719d694fb785e6b1c0255e95615",
+          "title": "基于､超越刻板印象的革命母亲典型——读《母亲》",
+          "url": "https://vip.chinawriter.com.cn/member/sunyulin/viewarchives_919193.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "a03d799432427098a7ecd7acffc4e6977df4e5a79da999783bd09657551070c7",
+          "title": "重读高尔基《母亲》:有一种力量叫被逼出来的倔强",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=a8faef4942902c27fbb12748",
+          "P18": {
+            "eligible": true,
+            "selected": true
+          },
+          "P19": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "3ec986145865f6331a79c66426c5a9cecd1ef4a88ad029a97a0e401ac066f4ed",
+          "title": "历久弥新的经典之作(经典流芳)",
+          "url": "https://m.people.cn/n4/0/2021/0815/c23-15144331-4_2.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "b644afed2c08bf9fa7c09fcb1f15c094b7300d4e79361c83d142ac4b29a49f54",
+          "title": "变读《母亲》有感",
+          "url": "https://m.qlwb.com.cn/detail/28052005.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "36fa186eb02436628d4a444618e3333c95b4e081295c43b0631610c080e6ac18",
+          "title": "母亲",
+          "url": "https://libnew.dzu.edu.cn/info/1157/3959.htm",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "bb2d936c67581da5c06ee1bd59a8c54662e94a4b2dcf5e1a2596dbe66f967e57",
+          "title": "历久弥新的经典之作(经典流芳)",
+          "url": "https://world.people.com.cn/n1/2021/0815/c1002-32193208.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "82456b7a5f23f6c31d9f093780377ab42ecfbba6e09c55f0c644f1ed535ba627",
+          "title": "Mother",
+          "url": "https://www.bookatlas.co/works/mother",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "6854ce6adad7729a446adc06bd8b3f2535421481500127ad70faa9831faf0da9",
+          "title": "Mother (novel)",
+          "url": "https://en.wikipedia.com/wiki/Mother_(Gorky_novel)",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P18": "selected",
+        "P19": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "高尔基 《母亲》 书评 研究",
+        "Gorky \"Mother\" novel review criticism analysis"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P19-B7",
+      "capture_sha256": "fdfc912ce884268d5a429989e6867f2d30f9c10a09d819807e50fe1fff402e47",
+      "P18": {
+        "candidates": [
+          "W1"
+        ],
+        "model": [
+          "W1"
+        ],
+        "final": [
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P19": {
+        "candidates": [
+          "W1"
+        ],
+        "model": [
+          "W1"
+        ],
+        "final": [
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "f7abd311916d72029d0feba37ef8b366a099131ad0121fa80229d76ede86f919",
+          "title": "鲁迅对于知识分子的思考——读鲁迅《彷徨》有感",
+          "url": "https://rwxy.hmudq.edu.cn/rwrprs/19637.jhtml",
+          "P18": {
+            "eligible": true,
+            "selected": true
+          },
+          "P19": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "87f52843d3b64ac713984a50ebf7541184898f26570f51868e74db8c6e3bba5d",
+          "title": "1924:流离者鲁迅的“彷徨”",
+          "url": "https://www.chinawriter.com.cn/n1/2024/0520/c404064-40239165.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "666ca7ccd22d8fec2749fa2c7d2bee09910c80167301a5a451ad472b8073557f",
+          "title": "醒了之后,往哪里走——鲁迅《彷徨》评论",
+          "url": "https://m.toutiao.com/article/7709222842361037354",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "8521c86381e4cb5cb284960cf754585e901215e54ed890bd99fdd64a02f1f487",
+          "title": "彷徨",
+          "url": "https://baike.baidu.com/item/%E5%BD%B7%E5%BE%A8/61521218",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "4e5b45d91e7845a1a1b9c3d91746753287cdf1788e2633e7461e752c12e692ab",
+          "title": "《彷徨》深度解读",
+          "url": "https://book.qq.com/book-detail/60583652",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "4fd337fcc517e3774d72663ab847882955f902a2aa9e2eab4e53d1d4afbeafaf",
+          "title": "鲁迅先生的如椽大笔",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=afa769b9aebde341c9cfd721",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "f34a7e3611a29d7d7943121978b4649f67204e862d863fbd9f384988dd908e00",
+          "title": "重读《坟》:鲁迅绝望的1926年",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0122/c419384-32008727.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "8e116ab2c2d3b41117e046cbf574e96ec427c8ba27e56545c146e6904c72076c",
+          "title": "重读《祝福》:“第二次绝望”与鲁迅的文学行动",
+          "url": "https://www.chinawriter.com.cn/n1/2024/0821/c419384-40303040.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "db837f3c27bc821b34ac4192ad8ae42bdea350e22eac49ed0a50431c050c055a",
+          "title": "夜读 喊不出的“呐喊”,逃不掉的“彷徨”",
+          "url": "https://static.nfapp.southcn.com/content/202103/16/c4950140.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "0106ed54a6bc9a9827c99a1f2cf1e74524f94950923fa6a050abb2b351336f9f",
+          "title": "《书香应城》第85期从鲁迅《彷徨》里,读懂百年前的呐喊与当下的清醒",
+          "url": "https://news.hubeidaily.net/pc/c_4874884.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "5d913b12fe4cf2f76fafe9e39f4e01d0ec8307d5c213fa7c4dcbc5a578550549",
+          "title": "彷徨",
+          "url": "https://www.kemingbaike.com/baike/2026023277091.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "d2e846309e6e761d54f43004727c60c655961cd50a2007c4be33593a606986bc",
+          "title": "《彷徨》摘要",
+          "url": "https://libraryofalexandria.com/apps/loa/zh-CN/summary/%E5%BD%B7%E5%BE%A8",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P18": "selected",
+        "P19": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "鲁迅 彷徨 书评 研究 评论",
+        "《彷徨》 鲁迅 小说集 解读 赏析",
+        "《彷徨》 论文 研究 现代文学 学术 鲁迅 思想研究",
+        "读《彷徨》 随笔 赏析 篇目 评论 祝福 伤逝 孤独者"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P19-B8",
+      "capture_sha256": "80ca0dba3d86df2d9f75bf312445816dfe5cca486c1539c5cfd24991a02f2c6d",
+      "P18": {
+        "candidates": [
+          "W7",
+          "W8",
+          "W9"
+        ],
+        "model": [
+          "W9",
+          "W7"
+        ],
+        "final": [
+          "W9",
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P19": {
+        "candidates": [
+          "W7",
+          "W8",
+          "W9"
+        ],
+        "model": [
+          "W9",
+          "W7"
+        ],
+        "final": [
+          "W9",
+          "W7"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "05fa2a88ec09c7fd3f1c0d9cd626eeb8b9e8d063e25e9d88e226dd9244a69fc8",
+          "title": "巴金《秋》:所有落幕,都是旧时代的退场,新时代的开场",
+          "url": "https://www.toutiao.com/a7663315207388807743",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "15c60279b7e51af1a51ab9474292a66bb994aba4aef1f4d097d63fe0d0cf19a8",
+          "title": "巴金笔下的觉新,令人深思",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11802839",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "66034f6209682f008d57dfaa7ac8f4bff6bf017ffd79b890bfbbf2eed6de45ab",
+          "title": "巴金《秋》:所有落幕,都是旧时代的退场,新时代的开场",
+          "url": "https://www.toutiao.com/article/7663315207388807743",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "8201b04e5b25aa6e69c050e785a3783dcedcbd8475554d15fab5e0a87c758978",
+          "title": "2024-10-1406",
+          "url": "https://szb.gnrbs.cn/resfile/2024-10-14/06/gnrb-20241014-006.pdf",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "a2e9426d9e54e0a3f3c49401e77bb30d98243a336f7b54f1d9694ad9354cf5ac",
+          "title": "秋简介巴金",
+          "url": "https://www.cooboys.com/cycx/202308/1195075.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "31505612d06c806a9ff84d10b4359311a298f7cb2a4d7878299698382469d60f",
+          "title": "“并没有一个永久的秋天”",
+          "url": "https://szb.gnrbs.cn/html/2024-10/14/content_95767_17886444.htm",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "9ed7a5a78d01c1c67dd318e863a0556e12a2f9186e100d39e35f550ed4ada497",
+          "title": "读《秋》有感",
+          "url": "https://www.nmkeerqinzuoyizhong.jcy.gov.cn/jcfc/202408/t20240815_6609942.shtml",
+          "P18": {
+            "eligible": true,
+            "selected": true
+          },
+          "P19": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "6834e6b79742697bce3bb99d37d1c2fbad66398b739348172c9ebfd4b8132218",
+          "title": "秋寒浸骨,觉醒微光——读巴金《秋》有感",
+          "url": "https://www.toutiao.com/a1860251709923420?channel=",
+          "P18": {
+            "eligible": true,
+            "selected": false
+          },
+          "P19": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "8915e82a0a4cad4eab0f5e99bc89926eddfa44cd58a4882a4cb05e126a7ad39e",
+          "title": "巴金《秋》的讀後感",
+          "url": "https://knowledge.chinesewords.org/541588-71.html",
+          "P18": {
+            "eligible": true,
+            "selected": true
+          },
+          "P19": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "5e30e10d67058fe76e53fb4b3d1d07d9529d8058737aa7c81dea8c5f444e959f",
+          "title": "没有一个永久的秋天",
+          "url": "http://paper.srxww.com/pc/content/202604/25/content_30924.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "db8f5b338b491698214b71447b905ed8e7e6f03fbf5714fe84be6129422f0330",
+          "title": "“矛盾”的修改与巴金文学转型的复杂逻辑——以《秋》的版本变迁为考察中心",
+          "url": "https://cstj.cqvip.com/Qikan/Article/Detail?id=7202350105",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "c42e36e864e2a3af9768705daae1c4e2f49e49df26494b9b50af4b1893364e9a",
+          "title": "巴金文学世界中的双重镜像,从家族禁锢到革命理想 论激流三部曲与爱情三部曲的新旧思想碰撞与情感抉择嬗变",
+          "url": "https://www.rmjn.cn/mrgs/5067.html",
+          "P18": {
+            "eligible": false,
+            "selected": false
+          },
+          "P19": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P18": "selected",
+        "P19": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "巴金 《秋》 长篇 小说 书评",
+        "巴金 激流三部曲 秋 研究 论文 文学评论",
+        "巴金《秋》修改 版本 1940 1950 巴金自述 序言 研究 中国现代文学研究丛刊",
+        "\"巴金\" \"秋\" 论文 知网 《秋》的思想意蕴 OR 人物形象 OR 艺术特色",
+        "巴金《秋》序 洗去了这本小说的阴郁的颜色 关于激流 原文",
+        "巴金《秋》 人物 觉新 觉民 论文 学术 赏析 \"秋\" 巴金 长篇 分析 学报"
+      ],
+      "search_calls": 6
+    }
+  ]
+}

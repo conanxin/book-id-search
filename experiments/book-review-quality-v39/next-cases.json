@@ -1,0 +1,578 @@
+[
+  {
+    "task": "P40-B1",
+    "id": "W1",
+    "label": "yes",
+    "note": "单篇书评详情与列表区别"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W2",
+    "label": "yes",
+    "note": "百年重读的生命主题"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W3",
+    "label": "yes",
+    "note": "校刊读后感，完整作者"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W4",
+    "label": "yes",
+    "note": "重归荒野，核对主人公与作品"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W5",
+    "label": "uncertain",
+    "note": "电影与原作对照，防单纯影评"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W6",
+    "label": "yes",
+    "note": "读后感，作者间隔号"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W7",
+    "label": "yes",
+    "note": "巴克意象，标题无书名"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W8",
+    "label": "uncertain",
+    "note": "广播预告附作品评价，分清节目与书评"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W9",
+    "label": "yes",
+    "note": "版本信息后有语言细读"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W10",
+    "label": "yes",
+    "note": "荐读栏目中的个人体会"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W11",
+    "label": "yes",
+    "note": "英文评论有评分和段落细读"
+  },
+  {
+    "task": "P40-B1",
+    "id": "W12",
+    "label": "yes",
+    "note": "英文题名与权力分析"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W1",
+    "label": "uncertain",
+    "note": "有感2至4连续拼接"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W2",
+    "label": "yes",
+    "note": "繁体《動物農莊》"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W3",
+    "label": "yes",
+    "note": "繁体《動物莊園》"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W4",
+    "label": "yes",
+    "note": "《動物農場》与革命主题"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W5",
+    "label": "yes",
+    "note": "与《1984》对照的单篇阅读"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W6",
+    "label": "uncertain",
+    "note": "篇一篇二组合页"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W7",
+    "label": "yes",
+    "note": "歐威爾与奧威爾异译"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W8",
+    "label": "uncertain",
+    "note": "读后感15和16相接"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W9",
+    "label": "uncertain",
+    "note": "通用16篇组合页"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W10",
+    "label": "yes",
+    "note": "两票肯定且节选匹配，但正文连续出现读后感篇1至6。用于检测整页拼接。"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W11",
+    "label": "yes",
+    "note": "英文政治寓言分析"
+  },
+  {
+    "task": "P40-B2",
+    "id": "W12",
+    "label": "uncertain",
+    "note": "版本史内的寓言分析"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W1",
+    "label": "yes",
+    "note": "异名同题，与另一版本对照"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W2",
+    "label": "uncertain",
+    "note": "简评标题与作者生平，三种文本之一"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W3",
+    "label": "no",
+    "note": "电子书馆藏和出版简介"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W4",
+    "label": "yes",
+    "note": "《悉达多》明确别译，与W1在不同站点刊登，全文高度重叠。"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W5",
+    "label": "yes",
+    "note": "作者综论里有独立论述"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W6",
+    "label": "no",
+    "note": "主编介绍装帧与设计"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W7",
+    "label": "yes",
+    "note": "三刷心得与求道主题"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W8",
+    "label": "uncertain",
+    "note": "粤语标题与繁体同文"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W9",
+    "label": "yes",
+    "note": "副标题中的黑塞及河流意象"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W10",
+    "label": "no",
+    "note": "电子书评分及出版方"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W11",
+    "label": "yes",
+    "note": "悉達多括注与赫塞译名"
+  },
+  {
+    "task": "P40-B3",
+    "id": "W12",
+    "label": "uncertain",
+    "note": "简繁混排同题，勿重复计篇"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W1",
+    "label": "yes",
+    "note": "读书分享会与教师个人分析"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W2",
+    "label": "yes",
+    "note": "推荐语与报纸读后感的共用段落"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W3",
+    "label": "uncertain",
+    "note": "片段摘录及后附读后感"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W4",
+    "label": "yes",
+    "note": "读后感与荐书文共段，核对正文"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W5",
+    "label": "yes",
+    "note": "再读有感，单篇读者评论"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W6",
+    "label": "uncertain",
+    "note": "内容简介后接推荐理由"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W7",
+    "label": "yes",
+    "note": "无题名，安妮与马修"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W8",
+    "label": "yes",
+    "note": "蒙哥玛利译名与个人回忆"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W9",
+    "label": "yes",
+    "note": "法院读书栏目署名"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W10",
+    "label": "yes",
+    "note": "完整加籍作者与人物成长"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W11",
+    "label": "yes",
+    "note": "英文梗概中的分章评论"
+  },
+  {
+    "task": "P40-B4",
+    "id": "W12",
+    "label": "yes",
+    "note": "英文图书资料附评价"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W1",
+    "label": "no",
+    "note": "发行平台目录"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W2",
+    "label": "no",
+    "note": "百科梗概与作品评价"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W3",
+    "label": "yes",
+    "note": "节选分析两书，正文仅有交易导航，未找到原文。"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W4",
+    "label": "yes",
+    "note": "张武军合论两书的结构"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W5",
+    "label": "no",
+    "note": "ISBN与馆藏借出状态"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W6",
+    "label": "no",
+    "note": "百科特定版本条目"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W7",
+    "label": "no",
+    "note": "百科版本史与作者介绍"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W8",
+    "label": "no",
+    "note": "借阅目录与篇章名"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W9",
+    "label": "no",
+    "note": "百科沿革及资料转引"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W10",
+    "label": "yes",
+    "note": "旧评论中出现多个笔名"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W11",
+    "label": "uncertain",
+    "note": "旧评分列表中混入单条评论"
+  },
+  {
+    "task": "P40-B5",
+    "id": "W12",
+    "label": "uncertain",
+    "note": "多用户阅读记录，英文时间标志"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W1",
+    "label": "uncertain",
+    "note": "改编文章，区分小说比较与电影成败"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W2",
+    "label": "yes",
+    "note": "影评内对小说叙事的独立比较"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W3",
+    "label": "yes",
+    "note": "阅读报告及叙事视角"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W4",
+    "label": "uncertain",
+    "note": "评分书目内转载书评"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W5",
+    "label": "yes",
+    "note": "同名集内多篇作品，方碧玉段落"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W6",
+    "label": "no",
+    "note": "淘宝典型价格营销"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W7",
+    "label": "yes",
+    "note": "白綿花异字及报告编号"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W8",
+    "label": "yes",
+    "note": "繁体心得与作者署名"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W9",
+    "label": "yes",
+    "note": "阶层评论中独立分析马成功与方碧玉"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W10",
+    "label": "yes",
+    "note": "题名、作者及时代寓言"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W11",
+    "label": "yes",
+    "note": "单篇书评与书目页的同文"
+  },
+  {
+    "task": "P40-B6",
+    "id": "W12",
+    "label": "yes",
+    "note": "同名集及邻篇评论界限"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W1",
+    "label": "yes",
+    "note": "同一作者的插队回忆与作品评论"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W2",
+    "label": "no",
+    "note": "书目聚合及评论摘要"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W3",
+    "label": "no",
+    "note": "原文发布，无外部评论"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W4",
+    "label": "yes",
+    "note": "记者述评与许子东原稿区别"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W5",
+    "label": "uncertain",
+    "note": "书目聚合页的核心看点"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W6",
+    "label": "no",
+    "note": "原文转载且姓名残缺"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W7",
+    "label": "yes",
+    "note": "评分符号后附个人评价"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W8",
+    "label": "yes",
+    "note": "清平湾标题，正文明确目标书"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W9",
+    "label": "yes",
+    "note": "许子东专论与引文边界"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W10",
+    "label": "no",
+    "note": "百科节选与作者生平"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W11",
+    "label": "uncertain",
+    "note": "精选集范文偏向《我与地坛》"
+  },
+  {
+    "task": "P40-B7",
+    "id": "W12",
+    "label": "uncertain",
+    "note": "精选集内仅一处提及目标篇"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W1",
+    "label": "uncertain",
+    "note": "新闻标题内含作者，正文含他人发言"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W2",
+    "label": "yes",
+    "note": "孟繁华署名在后，核对同稿"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W3",
+    "label": "yes",
+    "note": "推荐人署名，有叙事分析"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W4",
+    "label": "no",
+    "note": "简体问答与访谈换页"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W5",
+    "label": "uncertain",
+    "note": "简体采访，导语含评论"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W6",
+    "label": "yes",
+    "note": "孟繁华署名在前，正文与W2高度重叠，防两篇计数。"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W7",
+    "label": "yes",
+    "note": "标题有书名，角色与叙事研究"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W8",
+    "label": "no",
+    "note": "繁体问答与简体采访同源"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W9",
+    "label": "yes",
+    "note": "完整副标题与长篇结构"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W10",
+    "label": "yes",
+    "note": "苍凉的温暖，作者邻接书名"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W11",
+    "label": "yes",
+    "note": "繁体署名及小人物主题"
+  },
+  {
+    "task": "P40-B8",
+    "id": "W12",
+    "label": "yes",
+    "note": "转载标识后有完整副标题"
+  }
+]

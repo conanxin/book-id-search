@@ -1,0 +1,430 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P40",
+  "scope": "Separate post-trial manual checks only",
+  "rows": [
+    {
+      "task": "P40-B1",
+      "id": "W2",
+      "url": "https://www.ql1d.com/general/27743040.html",
+      "receipt_sha256": "43a2114de9817cb023a35350294612f819efaacb193b54500bd6bea96fd73633",
+      "card": "f409836980353393aeaa811de8a8c3590c1f2381ef7e41ed20ab28f72fdbfeb2",
+      "state": "match",
+      "chars": 4102,
+      "digest": "5c6d505a2caab29d64c2532d699c4199d8aeadf317e172f54943f8cd590fdd6b"
+    },
+    {
+      "task": "P40-B1",
+      "id": "W4",
+      "url": "https://dxs.moe.gov.cn/zx/a/ds_xcjs/220908/1811816.shtml",
+      "receipt_sha256": "5fe22a2ecdbb9828546ee80fd0a15abd7ee8bcd54f9ee06c24947c177a96cbf2",
+      "card": "757fe4ab21ef68d4de6ba6bfc0a937aa040bd3a5993e83662eb04abd0c02e74b",
+      "state": "match",
+      "chars": 1624,
+      "digest": "daa55be1f8188bd584850333f230ae1403f3762fb1c0f59c9b47ba842870ad9f"
+    },
+    {
+      "task": "P40-B1",
+      "id": "W6",
+      "url": "https://news.qq.com/rain/a/20251110A02GR700",
+      "receipt_sha256": "de15ebbebc259a6571a58968695f4ca350b74c763f596e61efec34e653a4f68f",
+      "card": "4d665951102b3314f9c52a0783483cfd5476915a8b763ecafd06648f4490924a",
+      "state": "match",
+      "chars": 3096,
+      "digest": "113d32a442250063d826f5e997a9540b79087e0ca2083c2fb1fd75f2041fc01f"
+    },
+    {
+      "task": "P40-B1",
+      "id": "W7",
+      "url": "https://tag.chinawriter.com.cn/member/TANYT/viewarchives_544364.html",
+      "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+      "card": "ea7b47ed9fbfab9a181b1a8298031722964c4c5045b901045a14a58a304326d0",
+      "state": "BOOK_SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "P40-B1",
+      "id": "W9",
+      "url": "https://book.youth.cn/xstj/202207/t20220711_13836208.htm",
+      "receipt_sha256": "52693ee932dfd37d066fc3a39859bdf2b369df92d341acdbfd16636198eab375",
+      "card": "a1bf26b1a4b2e93bb613860f51dc488992b92da710be3d50f4fbfac11fb8db46",
+      "state": "match",
+      "chars": 1857,
+      "digest": "6ad63b5f327e4563df82201790a1c27871195ff03e584a1efab35e7e00974581"
+    },
+    {
+      "task": "P40-B1",
+      "id": "W10",
+      "url": "http://xazy.sxfywcourt.gov.cn/article/detail/2023/05/id/7283130.shtml",
+      "receipt_sha256": "6c956b86af81c66650cf90f9ee6d292000b5eeb127ad202e943d3817dc034a7a",
+      "card": "7be242a211d05f83e284c0b3d13f8140393fcf76bcff539a4236c1425d2d1254",
+      "state": "match",
+      "chars": 1278,
+      "digest": "cd1d00e49a4ce71bd5b108524772a01b6c553cf53e60149cfc6f705d3c5795f6"
+    },
+    {
+      "task": "P40-B1",
+      "id": "W11",
+      "url": "https://bookanalysis.com/JACK-LONDON/THE-CALL-OF-THE-WILD/REVIEW/",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "6151d863e32ab22321f3513873350980ba8c3767e77e9263acef55f7cb8edcbf",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P40-B1",
+      "id": "W12",
+      "url": "https://smallwhale.org/articles/the-call-of-the-wild",
+      "receipt_sha256": "508d4902a61a98e631ddf5d2ae39cccc28c054777c586710e6838f39f0567f83",
+      "card": "f881fadfe5dd0fdc9eac73d684d7f08b89e255be7ac7f2db071edb3518a84db9",
+      "state": "match",
+      "chars": 3640,
+      "digest": "5b23864938170e78f54ce37b20392bc086fa3b48772b8c6dfe0b6651dbd879fc"
+    },
+    {
+      "task": "P40-B2",
+      "id": "W2",
+      "url": "https://www.hkedcity.net/eworks/detail?work_id=689f0032d65ee1792628b69c",
+      "receipt_sha256": "13329c8d3e3105d63ce25b266474701dec8ee783a1ac4064c31c9e9a6b4ac848",
+      "card": "00bdbc044733df868f7b1cbe2e52c89b8dcf0754cc5fb4948893d7954aca561f",
+      "state": "match",
+      "chars": 781,
+      "digest": "dc12463c4bd7429a3ec677a423e26cc546039d62b9d2b1155ce92f5dea1a13fe"
+    },
+    {
+      "task": "P40-B2",
+      "id": "W3",
+      "url": "https://www.wiki101.com.tw/archives/204714",
+      "receipt_sha256": "9ff3f06756df30982ef8c9009359f3966211f767db328ac6699515fc74d4bf66",
+      "card": "ef2475055c58e080fd1d282cf308008cd49ede32663a09a5290c731021a2e4e0",
+      "state": "match",
+      "chars": 2342,
+      "digest": "1231a5084cf9c02a72a5630e92a33b44088541461766db60e32661dcc8c475e6"
+    },
+    {
+      "task": "P40-B2",
+      "id": "W4",
+      "url": "https://charlenewedhost.com/?p=7572",
+      "receipt_sha256": "99d81d0bc762c914af3118425283047c7c2a08994c53f511c5c00def249bea77",
+      "card": "a50556a767a9644eb021b924efc8e8a42baaad3db09af9e6b8f0bd61ffd9ebe5",
+      "state": "match",
+      "chars": 3897,
+      "digest": "893095ab00a5ee6d88913e08e47d1303fcb73f7e12a8b2ddb1ab73c8b4ccc20a"
+    },
+    {
+      "task": "P40-B2",
+      "id": "W7",
+      "url": "https://wneverland25.pixnet.net/blog/posts/15287832912",
+      "receipt_sha256": "e4fdbdca66f0c992beacfb2357e4424ac039f106a2c0c1be770cbdbffc8c457a",
+      "card": "82a7e548693e3bd762b87050d441e9c56166b675e2205e3a410293c0956dd401",
+      "state": "BOOK_SOURCE_BLOCKED"
+    },
+    {
+      "task": "P40-B2",
+      "id": "W10",
+      "url": "https://m.diyifanwen.com/qitafanwen/duhougan/11149782.html",
+      "receipt_sha256": "78354e5716c01e53ae8ccfce37de2e95cf4385ee06917287241262471d5f63bd",
+      "card": "464c2bf7b35e4e1492ff044761cb837350edb13a6e446be8839da26cb04ab925",
+      "state": "match",
+      "chars": 12077,
+      "digest": "cefcdea94298403808ccc4066ec586d62b5f00f9d4026f0d5249834db80d9c84"
+    },
+    {
+      "task": "P40-B2",
+      "id": "W11",
+      "url": "https://smallwhale.org/articles/animal-farm",
+      "receipt_sha256": "86fc7fc497b9edaaa619a13a973d8c3037230ebd04b52e9c40ede7e9d5c7abf2",
+      "card": "4748cec2e0dc75f55bbc84639570692953bb232d12a0b67ebfa9cc6b6e301a68",
+      "state": "match",
+      "chars": 4840,
+      "digest": "bcca8db7a54434c96ffd440d4518f9c7be7be4e949ada04737fb2c8dc6e8257d"
+    },
+    {
+      "task": "P40-B3",
+      "id": "W1",
+      "url": "https://cqwsnews.net/news-detail?id=5000759738",
+      "receipt_sha256": "1fcfbfff1de86f6d8fc3ae85a113ab5e1d5e415faacde1697135fbeb602b7321",
+      "card": "5d1455ed278b64f072a0efa04d6dc7859c09a794d50485180944bd5747e99534",
+      "state": "match",
+      "chars": 2752,
+      "digest": "d95b54436a79ca472393d3ed643ea13d0ca5d2e67799e0c1d60e4e00dbb39f62"
+    },
+    {
+      "task": "P40-B3",
+      "id": "W4",
+      "url": "https://h5.cqliving.com/info/detail/5000759738.html?sp=source_news_list",
+      "receipt_sha256": "c36712431ababf9851a7f56d1ededaffa30e5584c29c754412974efbac4abf89",
+      "card": "8635912e7f975fec8c8f503c3901edfd1ba532626cfa18ee793e985dce17e972",
+      "state": "match",
+      "chars": 2686,
+      "digest": "5a82f66a4de577ff9db80d3807d4f9c7b4dc05f04b2138c5c7e91c4bdd1f03d9"
+    },
+    {
+      "task": "P40-B3",
+      "id": "W5",
+      "url": "http://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/493045/gordon-flanders%E9%A6%96%E8%AB%87%E8%88%8A%E4%BD%9C%E8%A2%AB%E5%BC%B5%E9%A6%B3%E8%B1%AA%E7%96%91%E6%8A%84%E8%A5%B2-%E5%81%9A%E8%8F%AF%E6%AD%8C%E7%B4%8D%E6%89%8B%E8%A6%81%E6%85%A3%E8%A2%AB%E6%94%B9%E8%A9%9E",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "c9ceace619173b62d5005f4bc3797db6f91be434abb2155579d7bc51bc290a0c",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P40-B3",
+      "id": "W7",
+      "url": "https://matters.town/a/2wuymanc47gl",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "d8b8d3d628200d4371ea0ee8463c1014665818c3602d07486879780e50feef43",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P40-B3",
+      "id": "W9",
+      "url": "https://www.luwei.ca/2022/09/blog-post_16.html",
+      "receipt_sha256": "44159fb27ed03633f6b7b062fc5239cb7513581b4fe84312270d340a11bf2dd7",
+      "card": "6457ed53d4da8975043f934a8a669d13ad85035320972e7fe4e91bf887bf9907",
+      "state": "match",
+      "chars": 5742,
+      "digest": "ba76002da98b0f31e292ae861de3fb590e35e6cb7723b91cf42a0e7025d9f223"
+    },
+    {
+      "task": "P40-B3",
+      "id": "W11",
+      "url": "http://www.thenewslens.com/article/267101?utm_campaign=cross-site-tag&utm_medium=referral",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "f9eec6822c90a35f48bd042c1c2583ab22fad0d4fca179fced654d5ba1930bc2",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P40-B4",
+      "id": "W2",
+      "url": "https://barb.sznews.com/PC/content/202312/02/content_3150468.html",
+      "receipt_sha256": "439d6fd69b4374f0c3fdd9fb4d5d1a0138974f8dc3168550b217100ad04c988b",
+      "card": "bbe5072474e2027d41b13542814215e47a2d7340a95d1659893211681ec814f9",
+      "state": "match",
+      "chars": 627,
+      "digest": "b2cc901cacf52b468eb658449b7170b7a5bce78f54ed0810baac0e41da7979cf"
+    },
+    {
+      "task": "P40-B4",
+      "id": "W5",
+      "url": "https://www.rmzxb.com.cn/c/2024-04-24/3531947.shtml?n2m=1",
+      "receipt_sha256": "41e5d6366c18fe289bf4ac37496499e01e72d881159fb06410898f68a5c4710e",
+      "card": "ca0a3fbcd3059051c106e805d3c75c20679efffa724d97f8af5adeee8e23ccc6",
+      "state": "match",
+      "chars": 2970,
+      "digest": "2bc1c15e9737a1c03efa1dc93d07b349bac056e3b72e474d0f9ec5bb54899704"
+    },
+    {
+      "task": "P40-B4",
+      "id": "W7",
+      "url": "http://paper.zjjnews.cn:8081/zjjrbpc/content/202511/16/content_98807.html",
+      "receipt_sha256": "1dc1fc595b257126dcbf4785bc990725c0cee761bd908fd1e6ee7e43f75c16e8",
+      "card": "e938d86f24e404b220b56401768748589ec0b5004ee675d14f43b47566c73df5",
+      "state": "NO_READABLE_SOURCE"
+    },
+    {
+      "task": "P40-B4",
+      "id": "W8",
+      "url": "https://www.wuhainews.org.cn/2023/04/13/99161245.html",
+      "receipt_sha256": "694f3b7270e71d89aea6907532881f3990a7aadc795fd9eb7758ca3039a39c54",
+      "card": "fedaa1d94a8e78b3f255e695ef722e53e8d3d26dde3cf6c6603387d6aa0ccf41",
+      "state": "match",
+      "chars": 2377,
+      "digest": "087aad2a3cf0f16abe77ee6c262b78a46f7098da1cfa8bba78d2a8ca4840d78c"
+    },
+    {
+      "task": "P40-B4",
+      "id": "W11",
+      "url": "https://www.mybookadvisor.com/books/anne-of-green-gables-l-m-lucy-maud-montgomery",
+      "receipt_sha256": "173f8ea8bb2c8e2caaf0001d8c4a8c863b178dbac75e526826e2b796b2625d64",
+      "card": "3158195888da35b6a4d7c9e4c030e0cc9fa1632de2f8f94bade0d81ecaad2adc",
+      "state": "match",
+      "chars": 7042,
+      "digest": "7f8caef4ef9f5e7ce81b720c6002bf903d411b19f3e48cd75eb211cdabcd9115"
+    },
+    {
+      "task": "P40-B4",
+      "id": "W12",
+      "url": "https://kindredowl.com/reviews/book_anne-of-green-gables_1908",
+      "receipt_sha256": "668425b744408a79ba8a28368cba6ac52280add97fd68285b69f6eff765f121f",
+      "card": "2d598d20dbd655cc45abdc8e12804166498870291d5d3aa46ae684d2de5e247c",
+      "state": "match",
+      "chars": 6522,
+      "digest": "9f7a64feb5b9eeb8bf568c542f59f996ca43e373d29735373335443f8637a716"
+    },
+    {
+      "task": "P40-B5",
+      "id": "W3",
+      "url": "https://t.kongfz.com/p/article/43349199",
+      "receipt_sha256": "cd00b8cac13766eeb3deca94ae5adf0072edc83228c89ab0ab67e3f15b1b0d09",
+      "card": "e0446a6029733d2af2f21c8bf86665834e4ef3fef551e2c08161274c56998b89",
+      "state": "absent",
+      "chars": 256,
+      "digest": "83a54bb210644f17f347832470f16dbb1b4079c39b6d7ea9bf14401379c2dce6"
+    },
+    {
+      "task": "P40-B5",
+      "id": "W4",
+      "url": "https://www.chinawriter.com.cn/n1/2024/0912/c404063-40318927.html",
+      "receipt_sha256": "c115808a2d4752550fec06f4dc660fea6828ec98aac3319fa1b75d574cf7a69c",
+      "card": "dc57b59f9af278e8f773018c5ff24e67b906167b9e5a2d0aa894461143104702",
+      "state": "match",
+      "chars": 23712,
+      "digest": "2ee8ca5f0ee482df5827491090eac60c27b13e40e7642d2c089d583b3710c7ac"
+    },
+    {
+      "task": "P40-B6",
+      "id": "W2",
+      "url": "https://ent.sina.com.cn/r/i/46606.html",
+      "receipt_sha256": "3799e6e7f927958cdd99a115aae00903f9a6e941a1d06bc33ebc84888d8ae1d0",
+      "card": "e26b6e19d8354590b16af8ce781fffe03e40f240d0b06759c6a447073fd38dec",
+      "state": "match",
+      "chars": 5092,
+      "digest": "13a6687feb9321b18dc0cf06a346d44c10dbed4cfbb51ac826e9433af704d595"
+    },
+    {
+      "task": "P40-B6",
+      "id": "W3",
+      "url": "https://www.chocochannel.com/sparkView.php?essayId=3870&accessKey=1680981800",
+      "receipt_sha256": "20ba831f905e8a9b404832c941ea69bff8d042a4c078fc2c8b89113f6b6d17ed",
+      "card": "f6f2bef3de8a3913ff67854582313fef8f8124be1cb487f3063238fa574a6eca",
+      "state": "match",
+      "chars": 1523,
+      "digest": "e6b6872292bccb358f302ed6f0a42c528dd4b762f1d2399fc32c098fbbb4689d"
+    },
+    {
+      "task": "P40-B6",
+      "id": "W5",
+      "url": "https://www.toutiao.com/w/1719864683718656/",
+      "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+      "card": "a1d368c6e250af33c808e241e2c78756f3bc3bf8ac9033aeaecf8d5542c15350",
+      "state": "BOOK_SOURCE_UNREADABLE"
+    },
+    {
+      "task": "P40-B6",
+      "id": "W7",
+      "url": "https://www.chocochannel.com/sparkView.php?essayId=3872&accessKey=75731058",
+      "receipt_sha256": "7ff1a19f1c90a5631c71150055417f9e0426bdcfb5b3db8eb0239b794c4e32c1",
+      "card": "9f19880164aa9831ac8ecf1288411b082be58c70cc3842877b7ad4df3686603e",
+      "state": "match",
+      "chars": 1411,
+      "digest": "648502c2484403c29cbc200bdd5bcaf8a6f9bbcbe3d391e5c7421fcf8850aaa3"
+    },
+    {
+      "task": "P40-B6",
+      "id": "W8",
+      "url": "https://papagayo.pixnet.net/blog/post/267018088",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "33f1bf78d514220f7aa9a6b9db2e309fc42d0d9bdf56695fd9a9ec7f35732454",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P40-B6",
+      "id": "W9",
+      "url": "https://www.chinawriter.com.cn/n1/2024/0911/c404030-40318254.html",
+      "receipt_sha256": "0797aecff3f3e69366a54e24fa64520f3a7501acdb1e7cdacba67acb8134eefa",
+      "card": "e63b543f4e04a66c5faa43f1fe3ae47fab00af88a517772511993e23aef3a4cc",
+      "state": "match",
+      "chars": 16920,
+      "digest": "7d108ae45e6c341de6170730815c91892ac53904d7c988bdfd0dfc6fe39d92a3"
+    },
+    {
+      "task": "P40-B6",
+      "id": "W12",
+      "url": "https://www.toutiao.com/article/7044687447342645772",
+      "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+      "card": "f27caf06b4a39a38958c7655fc4ee12833c884d69516aaebf14da3f07e4db703",
+      "state": "BOOK_SOURCE_UNREADABLE"
+    },
+    {
+      "task": "P40-B7",
+      "id": "W1",
+      "url": "https://www.toutiao.com/article/6946838800983212578/",
+      "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+      "card": "56908f18497d9cdf330c3b2633a247b6cf1e7ad8a6e9eba3a4f5e8c8b075d901",
+      "state": "BOOK_SOURCE_UNREADABLE"
+    },
+    {
+      "task": "P40-B7",
+      "id": "W4",
+      "url": "https://dzrb.dzng.com/paper/paperShare/id/755324",
+      "receipt_sha256": "5022a1de2102919acb263bd84dd660e42527ef93bece95f92341d30f898c51f9",
+      "card": "2215e12d82030af3ac619cdf8b06f0be5199aa312f93f5b4f2c575ed4feca086",
+      "state": "match",
+      "chars": 1954,
+      "digest": "cb0ca100e7b57d881a1b986fe929cb4dbe503a41acb4f1d9ced7fc3b56d40697"
+    },
+    {
+      "task": "P40-B7",
+      "id": "W7",
+      "url": "https://baike.baidu.com/planet/issue?issueId=10191485",
+      "receipt_sha256": "1d58ff9d0eac892108ef037ec1500263dc1e1e371d1d9af77db97dbf62dadbe2",
+      "card": "8a2d6499f8c332b50a3a6f89f8581ca607e2839d9f4d9337272153c3b6d41d75",
+      "state": "match",
+      "chars": 612,
+      "digest": "5eeac5b9bd682c7e4cb45d9d89a23f1315e71eeaf83b370e9c5917526066b515"
+    },
+    {
+      "task": "P40-B7",
+      "id": "W8",
+      "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/review/16576960",
+      "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+      "card": "5d24c61fc4bbb5e1d9e7fddbdee7331c802ec8d4938e2fae3e346b00f41740e4",
+      "state": "BOOK_SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "P40-B7",
+      "id": "W9",
+      "url": "https://m.thepaper.cn/baijiahao_12643936",
+      "receipt_sha256": "d571a8466d953c89a92673bba0f129dd4a96240441bfdf6429a9951a9d914be4",
+      "card": "5876e1f091237089600c4d5b30559f5a4bf3a29a79950b7a742ad5893dbea0a9",
+      "state": "match",
+      "chars": 4942,
+      "digest": "91ba40bb926651518b99355d819339555fa7fa84708a4a1586010ccdbd94fcc0"
+    },
+    {
+      "task": "P40-B8",
+      "id": "W3",
+      "url": "https://epaper.gmw.cn/gmrb/html/2016-01/05/nw.D110000gmrb_20160105_8-09.htm",
+      "receipt_sha256": "ce762138257d3fd719802918012a0eb815fc245a5ee4947ddb2d52cafa121c4a",
+      "card": "5c7d332dbd64689c17964c5673775bf57fc2cbb5a3b53b9c90220847cb0880bc",
+      "state": "match",
+      "chars": 1123,
+      "digest": "4ce1f414f54a24469006e4d33cb872a43c8c612c8a3b56df18f19f66eb34b654"
+    },
+    {
+      "task": "P40-B8",
+      "id": "W6",
+      "url": "https://www.chinawriter.com.cn/news/2015/2015-03-09/235954.html",
+      "receipt_sha256": "975da8dbaa5181aa60f21a6238dc94e11e38429af0c2c7d1ea5a46780d656cc0",
+      "card": "cc114e6b90bd0e798702e3eff1d852f42c3bc02e869c32f55e226e8fc2310ca8",
+      "state": "match",
+      "chars": 3688,
+      "digest": "8af926d17ed251eb93a02ddc8a1beed46742f85023d4d2b72a91f468d85a6f39"
+    },
+    {
+      "task": "P40-B8",
+      "id": "W7",
+      "url": "https://cssn.cn/wx/wx_zgxddwx/202208/t20220802_5442991.shtml",
+      "receipt_sha256": "b5fc3bcabbb0502cee8c4acfbca0981c2e32dc8250d84aa5523fd78f2f1cc6b1",
+      "card": "2978f11f6058fc31c236705db978040b39a72d298491cd4d78a8330c43bd38e1",
+      "state": "match",
+      "chars": 5635,
+      "digest": "a24941d6f599415a57022756891c4fcda344063fe291de680a981136ff659db2"
+    },
+    {
+      "task": "P40-B8",
+      "id": "W11",
+      "url": "https://www.zeelive.com.tw/duhougan/182208.html",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "d2cbcf3fd91a812651578bdb1eb3550f5343d69a7cdeb5eaa98e0e09d9a2f236",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P40-B8",
+      "id": "W12",
+      "url": "https://k.sina.com.cn/article_7517400647_1c0126e47059067ii8.html",
+      "receipt_sha256": "e7c149f249ca3ee13706866a6c2ae9c82c5c09046c732558a0805fa9e720124a",
+      "card": "a597e909083e5a84cdeb156a9c68d479f93ee2f9468aaf0603c548d654854c4c",
+      "state": "match",
+      "chars": 2556,
+      "digest": "08b3b38fef5d70e554ad2408caca166deb1f00672c82031c57d022b954f4354a"
+    }
+  ]
+}

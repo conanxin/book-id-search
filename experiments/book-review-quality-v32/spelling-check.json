@@ -1,0 +1,300 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P33",
+  "flags": {
+    "1": "first credit only",
+    "2": "t2s, dotted separator and title variants",
+    "4": "hypothetical full name substitution"
+  },
+  "rows": [
+    {
+      "task": "P33-B1",
+      "mask": 0,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B1",
+      "mask": 1,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B1",
+      "mask": 2,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B1",
+      "mask": 4,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B1",
+      "mask": 3,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B1",
+      "mask": 5,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B1",
+      "mask": 6,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B1",
+      "mask": 7,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B2",
+      "mask": 0,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B2",
+      "mask": 1,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B2",
+      "mask": 2,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B2",
+      "mask": 4,
+      "ids": [
+        "W8"
+      ],
+      "labels": [
+        "no"
+      ]
+    },
+    {
+      "task": "P33-B2",
+      "mask": 3,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B2",
+      "mask": 5,
+      "ids": [
+        "W8"
+      ],
+      "labels": [
+        "no"
+      ]
+    },
+    {
+      "task": "P33-B2",
+      "mask": 6,
+      "ids": [
+        "W8"
+      ],
+      "labels": [
+        "no"
+      ]
+    },
+    {
+      "task": "P33-B2",
+      "mask": 7,
+      "ids": [
+        "W8"
+      ],
+      "labels": [
+        "no"
+      ]
+    },
+    {
+      "task": "P33-B3",
+      "mask": 0,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B3",
+      "mask": 1,
+      "ids": [
+        "W4",
+        "W10"
+      ],
+      "labels": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "task": "P33-B3",
+      "mask": 2,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B3",
+      "mask": 4,
+      "ids": [
+        "W4",
+        "W6",
+        "W10"
+      ],
+      "labels": [
+        "yes",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "task": "P33-B3",
+      "mask": 3,
+      "ids": [
+        "W1",
+        "W4",
+        "W10"
+      ],
+      "labels": [
+        "yes",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "task": "P33-B3",
+      "mask": 5,
+      "ids": [
+        "W4",
+        "W6",
+        "W10"
+      ],
+      "labels": [
+        "yes",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "task": "P33-B3",
+      "mask": 6,
+      "ids": [
+        "W1",
+        "W4",
+        "W6",
+        "W10"
+      ],
+      "labels": [
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "task": "P33-B3",
+      "mask": 7,
+      "ids": [
+        "W1",
+        "W4",
+        "W6",
+        "W10"
+      ],
+      "labels": [
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "task": "P33-B4",
+      "mask": 0,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B4",
+      "mask": 1,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B4",
+      "mask": 2,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B4",
+      "mask": 4,
+      "ids": [
+        "W1",
+        "W3",
+        "W8"
+      ],
+      "labels": [
+        "yes",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "task": "P33-B4",
+      "mask": 3,
+      "ids": [],
+      "labels": []
+    },
+    {
+      "task": "P33-B4",
+      "mask": 5,
+      "ids": [
+        "W1",
+        "W3",
+        "W8"
+      ],
+      "labels": [
+        "yes",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "task": "P33-B4",
+      "mask": 6,
+      "ids": [
+        "W1",
+        "W3",
+        "W8"
+      ],
+      "labels": [
+        "yes",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "task": "P33-B4",
+      "mask": 7,
+      "ids": [
+        "W1",
+        "W3",
+        "W8"
+      ],
+      "labels": [
+        "yes",
+        "yes",
+        "yes"
+      ]
+    }
+  ]
+}

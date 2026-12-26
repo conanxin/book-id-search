@@ -1,0 +1,1194 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P9",
+  "unique_inputs": 60,
+  "summary": {
+    "batches": 5,
+    "sources": 60,
+    "returned": {
+      "yes": 35,
+      "no": 12,
+      "uncertain": 13
+    },
+    "P8": {
+      "selected": {
+        "yes": 4,
+        "no": 0,
+        "uncertain": 2
+      },
+      "eligible": {
+        "yes": 4,
+        "no": 1,
+        "uncertain": 2
+      },
+      "requests": 5,
+      "invalid": 0
+    },
+    "P9": {
+      "selected": {
+        "yes": 7,
+        "no": 0,
+        "uncertain": 2
+      },
+      "eligible": {
+        "yes": 7,
+        "no": 1,
+        "uncertain": 2
+      },
+      "requests": 4,
+      "invalid": 0
+    },
+    "newly_eligible": {
+      "yes": 3,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 3,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "tasks": [
+    {
+      "task": "P9-B1",
+      "capture_sha256": "9122832276c5218ed11e853046f54e352aa3951890d97c781e4cccd621155f60",
+      "P8": {
+        "candidates": [],
+        "model": [
+          "W3",
+          "W6",
+          "W1"
+        ],
+        "final": [],
+        "requested": true,
+        "valid": true
+      },
+      "P9": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "6216fc396567c0911f6cafae1517a2038f346470182d51b9a47ddfcdc4643669",
+          "title": "《月亮与六便士》——名著需要“误读”,不看到最后一页你就亏了",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=edc68a0a41210a11fa86a1c4",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "3c74a41328e734e7a3f063bb8dbf9e10e012430ea722337513d4087f0d1e3f83",
+          "title": "满地都是六便士,他却抬头看见了月亮",
+          "url": "https://szb.northnews.cn/nmgrb/html/2023-04/20/content_41806_205602.htm",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "a7fbe5433cf6f3f14adba74697884f81cb8c9c01446c45e987c34a592386071a",
+          "title": "从伦敦的“六便士”到塔希提岛的“月亮”",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0411/c404092-31669606.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "3c85cd6a8eb095c61d66ffc722c4a9be2410248621115d941b2e5d324fadfe18",
+          "title": "读《月亮与六便士》有感",
+          "url": "https://www.jsjc.gov.cn/ds/sz/202309/t20230918_186337.shtml",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "5bcf4b3979b70235b522121af138de4eabfb955e1efc7e81c49ac38c6531d7d4",
+          "title": "《月亮和六便士》,灵魂深处的触摸",
+          "url": "https://www.cdclib.cn/libmag/detail.htm?i=268&n=13",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "3755b57854b22eb6bb1d3aa3f7d63c7b734b6edf2cdfff230b875b890e959474",
+          "title": "书评:不甘于平庸的人,都应该读毛姆",
+          "url": "https://www.why.com.cn/epaper/webpc/shzk/html/2017-09/19/content_38118.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "42f42f8ea9d69ee1d9c25ea1e4a4e6490c3b3046c0ed6262b1746272814af7c4",
+          "title": "伊川检察:《月亮与六便士》读后感",
+          "url": "https://www.toutiao.com/article/6726828880696443400/",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "24cd377b49f93e5a13d2bb5afff3baf23338a25de07a84cc572cdc766f4c1ef2",
+          "title": "第75期:《月亮与六便士》",
+          "url": "https://lib.haut.edu.cn/info/1309/4507.htm",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "b7380988c414d92e487a2a0bde2619b820e32220314506fa5d84c56007786e0a",
+          "title": "明月照心,有舟可渡 ——读毛姆《月亮与六便士》",
+          "url": "https://vip.chinawriter.com.cn/member/zhuyiyao197805/viewarchives_677881.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "5d5adee15b335f692dae82d42a9edd614c92a7818d6a992445f975902c06e548",
+          "title": "《月亮與六便士》閱讀書評 你的月亮值幾便士呢?文學大師毛姆經典之作",
+          "url": "https://yourbookerl.com/the-moon-and-sixpence",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "9903f8b93466972bc0d50156057a260e78ed0a1abb5221ad96e1efb5fe6acb6e",
+          "title": "读《月亮与六便士》有感",
+          "url": "https://slt.gansu.gov.cn/slt/c114998/c115025/c115029/202405/173912420.shtml",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "030677c9817da8987f476e26ed4571b31c4315d078730dfe326ac5b50082ceb9",
+          "title": "有人见尘埃,有人见星辰 ——《月亮与六便士》读后感",
+          "url": "https://szb.handannews.com.cn/wbpaper/pc/content/202504/08/content_271316.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《月亮与六便士》毛姆 书评",
+        "毛姆《月亮与六便士》读后感 评析",
+        "《月亮与六便士》 学术论文 研究 毛姆 叙事 第一人称 不可靠叙述",
+        "The Moon and Sixpence Maugham review analysis Strauss"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P9-B2",
+      "capture_sha256": "d8988dc34e9af7fd42b62a8a7272eae4a9a16d1b7fe7ae96a6ebf628f67fb9f0",
+      "P8": {
+        "candidates": [
+          "W5",
+          "W9"
+        ],
+        "model": [
+          "W5",
+          "W9"
+        ],
+        "final": [
+          "W5",
+          "W9"
+        ],
+        "requested": true,
+        "valid": true
+      },
+      "P9": {
+        "candidates": [
+          "W5",
+          "W6",
+          "W9"
+        ],
+        "model": [
+          "W5",
+          "W6",
+          "W9"
+        ],
+        "final": [
+          "W5",
+          "W6",
+          "W9"
+        ],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "4a16857da16a8c9d2263f001c82020072f211d111a4b05dff07ba754749a1f22",
+          "title": "《动物农场》读后感",
+          "url": "https://m.ruiwen.com/ganwu/8060279.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "ea97448b688181da41ef0fc290d85f210bfa23cec504e32794df80a9fa5a5f16",
+          "title": "《动物农场》读后感",
+          "url": "https://m.ruiwen.com/duhougan/2795807.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "4eb00a774d4d9c70a050c3f14af1dc3c4510e6c6d04239ab66510697fe005ea6",
+          "title": "动物农场(奥威尔作品全集)",
+          "url": "https://www.dedao.cn/ebook/reviews?id=bxEYR1zAbZMmVzK4p1oxl67XeNaB83OpRmw92GJERgryYQdDnqjkPLvO5eOZ8Nqr",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "f3f0fb1a1b4e2afebf9632e5ec38dfe231d4e6fe1bbaffc5510a3bdd773a0c12",
+          "title": "《动物农场》读后感100字优秀(五篇)",
+          "url": "https://www.chazidian.com/fanwen/1180723",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "62fe9e4171783ec51b3ff52e50e8982671a478e25f294ad9548509cd6a6ae023",
+          "title": "《动物农场》优秀读后感",
+          "url": "https://www.yuwenmi.com/duhougan/1788362.html",
+          "P8": {
+            "eligible": true,
+            "selected": true
+          },
+          "P9": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "f0c927c90eb2c0424f7f4f027eca3d722c207e0219814570c594dd5c6b1c874b",
+          "title": "《动物农场》读后感",
+          "url": "http://epaper.hljnews.cn/shb/pc/con/202412/15/content_213100.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "0d47d9b403c35be467e4ce61b42204cfbe6440690419109151100496d3df2ecc",
+          "title": "《动物农场》读后感",
+          "url": "https://jianshu.com/p/c79fb6799ef6",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "810234cee1b175bd230c6ea2d301f687c5534a375f39a58d0b504e445654be54",
+          "title": "《动物庄园》读后感",
+          "url": "https://www.ruiwen.com/duhougan/2781522.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "5996089f776125ccd51f4bbff223a95ea70cff43ca1d188c651e70c76c9f2acf",
+          "title": "《动物农场》读后感锦集",
+          "url": "http://www.hxsight.com/article-95-262786-0.html",
+          "P8": {
+            "eligible": true,
+            "selected": true
+          },
+          "P9": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "50f042413f6f80904b0e06866c4e46c1e94aa362c58c995ee01950feb9c7708f",
+          "title": "动物农场读后感",
+          "url": "https://m.ruiwen.com/duhougan/3209801.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "c0002a358f3d9f2d3d01f54efa13c9c8e41c4293f63269f2e3fc8b91d0181b7f",
+          "title": "Book Review: Animal Farm by George Orwell",
+          "url": "http://www.bookreviewblog.co.uk/2007/11/animal-farm-by-george-orwell.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "a285e573f6a3bb83d7ba991bf2711fe87b899cdf47e3fb0e3ef554b7da6a6f4e",
+          "title": "Animal Farm",
+          "url": "https://kindredowl.com/reviews/book_animal-farm_1945",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "《动物农场》 乔治·奥威尔 书评 读后感",
+        "Animal Farm George Orwell book review criticism",
+        "《动物农场》 译林出版社 教材 分析 论文 研究",
+        "Animal Farm scholarly criticism Orwell allegory analysis essay"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P9-B3",
+      "capture_sha256": "81a9e1f994ef1e8e31d1b4e4a2e42d7aa8824cd7cba884c367bb9b01d3370f16",
+      "P8": {
+        "candidates": [],
+        "model": [
+          "W4",
+          "W1",
+          "W3",
+          "W11"
+        ],
+        "final": [],
+        "requested": true,
+        "valid": true
+      },
+      "P9": {
+        "candidates": [
+          "W4",
+          "W10"
+        ],
+        "model": [
+          "W4",
+          "W10"
+        ],
+        "final": [
+          "W4",
+          "W10"
+        ],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "6edef7a864866d167aca5561103864f4df7d9e4f06d8bf3ed8332d4e21b4bc6c",
+          "title": "郭永玉:人类社会:自由与安全不可兼得?——重读弗洛姆的《逃避自由》",
+          "url": "https://www.aisixiang.com/data/141236.html?utm_source=openai",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "f6f2b1ca5de655af968e90075991c66be36b47ec93c631982454e436613ba5fd",
+          "title": "逃避自由(弗洛姆作品系列)",
+          "url": "https://www.dedao.cn/ebook/reviews?id=N4yqKRVn1jAJaMyOQ2YorRp6DvXm7wexdAx3GBKLzkPq5gdxEV98eNbZl467ovjz",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "39b4a08cc8fe49270ffdc5b067e6b7af683a7e808e3f68e827db8d764b85ecdd",
+          "title": "弗洛姆:追求自由与逃避自由确实是一对孪生兄弟",
+          "url": "https://m.thepaper.cn/baijiahao_11302752",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "7e215b93bedc9d8c256f84077900cab319ba5cc1515f600fc9cfa4021e98c499",
+          "title": "若为自由故——读艾里希·弗洛姆《逃避自由》",
+          "url": "https://culture.southcn.com/node_4c9645c0e1/7d618be2f8.shtml",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "6004c81390081654e1753d35d8db7201225cfc112de2fead1ff991b94f37370f",
+          "title": "【悦读】现代人类和文明的软弱——艾里希·弗洛姆《逃避自由》",
+          "url": "https://fe.bnu.edu.cn/xsyd/jjxz/sqjs/97b7f26f86f745b6818edde35e149e57.htm",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "08042657b73b16c0a5278018ab34e2934ff0746c77616324a5c37ab977fd02a4",
+          "title": "现代社会人类的软弱――《逃避自由》",
+          "url": "https://www.bbc.edu.cn/xljk/2019/0830/c3024a87857/page.htm",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "9bafb7c33baa8468703d1543c5a726f0e0acb92cc89c8f8d144becafa080bce3",
+          "title": "逃避自由",
+          "url": "https://baike.baidu.com/view/409844.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "8c358b0dc5f8174603b9248e2501798c3768b681b4c4a78d7ac753784a9a7e47",
+          "title": "心理百科 书籍推荐《逃避自由》:如果除了自由一无所有",
+          "url": "http://counselling.scnu.edu.cn/a/20230505/195.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "db453d56e5c2e131c251e66e9046165ce4d5dd5716c605dfa7c4c6968529add3",
+          "title": "逃避自由",
+          "url": "https://twwiki.net/wiki/gv342x2oylqxxvr.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "d1346c75633655a5fa241beed2357aca65802a1a50049a4252eb10537a0b70d3",
+          "title": "若为自由故——读艾里希·弗洛姆《逃避自由》",
+          "url": "https://xapp.southcn.com/node_fb07388412?k=7d618be2f8",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "d07a1724ba7c064c10eddeb6d8ddd96c284eb2bb26f24658e892085bbbf456c7",
+          "title": "Book Review: Escape from Freedom by Erich Fromm",
+          "url": "https://ashcombka.com/2019/05/13/book-review-escape-from-freedom-by-erich-fromm/",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "6946bed689e69ae63a91c48b4cfd0c0a95d48b0d494ffef227a51f29c424eaa7",
+          "title": "Review of Escape from Freedom by Erich Fromm",
+          "url": "https://www.inquiryreviews.com/2026/05",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "逃避自由 弗洛姆 书评",
+        "Escape from Freedom Erich Fromm book review"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P9-B4",
+      "capture_sha256": "6690097da21d1cd9fa0730bdc16aa8c7593628fdec16bf788a7c9d8434347d3c",
+      "P8": {
+        "candidates": [
+          "W3"
+        ],
+        "model": [],
+        "final": [],
+        "requested": true,
+        "valid": true
+      },
+      "P9": {
+        "candidates": [
+          "W3"
+        ],
+        "model": [],
+        "final": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "bfe25c98569b668afe0f248ac821fbcf0be92b1403c90e41208ce14c242285ec",
+          "title": "人类简史",
+          "url": "https://baike.baidu.com/item/%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2/22159563",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "766abe177b6ddf68d9f1ff33c91cc9dee7909b7cf4d23bbaf66602ed3d619451",
+          "title": "《人类简史》:曾一度成为美国中学的历史教材",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=043d1618dfe66c42b6b8ab2c",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "82da1e41029715b37324254ce08efc27c96c81f922a3ee535e18a6b17a9f0414",
+          "title": "人类简史:听房龙讲人类的故事",
+          "url": "https://m.bookschina.com/7461901.htm",
+          "P8": {
+            "eligible": true,
+            "selected": false
+          },
+          "P9": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "e5f033edc3f9d945e8ed53504b078b98edaf8a968ca937199a0ef42c5e92e36d",
+          "title": "【新书书讯】《人类简史》被诸多文人学者推荐的世界史入门读物",
+          "url": "https://3g.babyzone.cn/bbs/redirect.php?dir=next&goto=findpost&tid=652232",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "60e99ee3a61b766c9a3eeccdfb40ceab5d51041012feff4f112be99dcca227c1",
+          "title": "房龙《人类简史》精装版:参数速览与真实口碑一次看懂",
+          "url": "https://dir.jd.com/wiki/jd-geo-detail-ren-lei-jian-shi-jing-dong-zi-ying-v1",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "3f476cfd62c761593ac67cf4c9ae0058acda3c1a1fdef4b3a0de5d26874b450e",
+          "title": "读《给孩子的人类简史》有感",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=b990360ad1b01f5a452acea9",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "2c5f914114c38d8ccd65305123e1524a2d45691c8bf4484f03c54eb49c90c6f6",
+          "title": "人类简史",
+          "url": "https://www.book345.com/detail/9787569932492-%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "136f88a542c882450867c0d10741bae7dd9b48f782a97f4c8620000998fb7416",
+          "title": "人类简史",
+          "url": "https://www.book345.com/detail/9787547048528-%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "cd5a1b334dbadfc4b58a0f572e34da296b0eddd12c159e0900b71f599ca67f28",
+          "title": "人类简史",
+          "url": "https://www.bookmall.com.cn/shop/index.php?act=goods&goods_id=1375265&op=index",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "a6c4f488f1cd014985e963cb611c0d6b4f099070ba7cead8bfa7274aa9118d0d",
+          "title": "《人类简史》(百年经典纪念版)",
+          "url": "https://artsbj.cn/wenxue/302605.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "3e9ee15a29eac3a42f32eca9bf520e600fb9b815b27c1a722acbc68269d77cba",
+          "title": "A Short History of the World",
+          "url": "https://discx.libtop.com/book/7129802274327",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "92cd85d1dbc37fda3ca7d98a6e1a18d56fc4b2eb1e492bd1a2e926db72421e6b",
+          "title": "A Brief History of the World",
+          "url": "https://tstrs.me/en/b/%E4%B8%96%E7%95%8C%E7%AE%80%E5%8F%B2-57gxeo",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "人类简史 房龙 书评",
+        "Hendrik Willem van Loon \"A Short History of the World\" review",
+        "房龙 人类简史 沈性仁 译本 评价 读后感 书评",
+        "Van Loon \"The Story of Mankind\" Newbery 1922 reviews criticism Kirkus"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P9-B5",
+      "capture_sha256": "0005dfb5c4393179f4aa662ff4e6ec9171ca4ac362cfc763b48eccc76b3fed76",
+      "P8": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W8",
+          "W10"
+        ],
+        "model": [
+          "W3",
+          "W10",
+          "W8",
+          "W1"
+        ],
+        "final": [
+          "W3",
+          "W10",
+          "W8",
+          "W1"
+        ],
+        "requested": true,
+        "valid": true
+      },
+      "P9": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W8",
+          "W10"
+        ],
+        "model": [
+          "W3",
+          "W10",
+          "W8",
+          "W1"
+        ],
+        "final": [
+          "W3",
+          "W10",
+          "W8",
+          "W1"
+        ],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "8281b8fa9fd049228a8a20bb7ec2bfff3b695528e34bfcb84afad55d02a9932d",
+          "title": "渐行渐远的田园牧歌——沈从文《边城》书评",
+          "url": "https://news.hnust.edu.cn/lmbf/xysbbf/wxyd/40505.htm",
+          "P8": {
+            "eligible": true,
+            "selected": true
+          },
+          "P9": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "faa5abcc9345d6325ed1f53a880d051e1da88cecf6c2ef3e7fa917b2d6180f90",
+          "title": "《边城》的道德理想主义情怀",
+          "url": "https://wenyi.gmw.cn/2017-07/31/content_25335963.htm",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "db8a985c18a6d8e1e73f59a354e23cc5b27350766e50107140ff21661581b9c9",
+          "title": "重读《边城》:情感与人､时间与文明､文化与人性",
+          "url": "https://www.chinawriter.com.cn/n1/2024/1023/c419384-40345208.html",
+          "P8": {
+            "eligible": true,
+            "selected": true
+          },
+          "P9": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "10f601e52abd3cf651e75c88570d299d647690b480447351542ea7143fc3f1ee",
+          "title": "诗中的悲叹——读沈从文的《边城》有感",
+          "url": "https://www.sxfj.gov.cn/723f88/ef332f10940710.shtml",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "016ccffe1abb8e1e8f680c35c790c5c79b80eb741065ef6ef193bd3f0c313e0d",
+          "title": "乡土视域下沈从文《边城》的人性理想与悲剧意蕴探析",
+          "url": "https://xueshu.qikan.com.cn/preview/1/86/5871895",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "92d0d7782fa5596f181fe517c8e4dcb3e6a35e080a087ee7d6d246e75244148f",
+          "title": "李松睿:渡船与商船 ——论《边城》牧歌形象的裂隙",
+          "url": "https://www.chinawriter.com.cn/n1/2018/0416/c404030-29928290.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "b148227e597fc1b896e07c8d6e62b533ac34fd819c615c6ae16b45e40e4a73cc",
+          "title": "《边城》:一个梦,一种寄托",
+          "url": "https://www.news.cn/book/20210702/C96E4301DD700001522713A091903610/c.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "421006aee27c2d96ee5d6e8ac86ff16460e6119298887fa06224cc82d93e6060",
+          "title": "【书评】边城",
+          "url": "https://news.gdufs.edu.cn/info/1009/17374.htm",
+          "P8": {
+            "eligible": true,
+            "selected": true
+          },
+          "P9": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "c722d74b076223894cb28613f9d8610c3bc3045928835f7f8a2405fbe4d8164c",
+          "title": "《边城》,一曲爱与美的田园牧歌",
+          "url": "https://ldrb.ldnews.cn/2020/10/28/576510.html",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "a3d8932a5b7aa4a8191c7b91c6eec4973ada65542ff1c68b66db27cbb6b1db85",
+          "title": "美丽中的悲情——《边城》书评",
+          "url": "https://www.ahjzu.edu.cn/xsc/2020/1124/c5419a154030/page.htm",
+          "P8": {
+            "eligible": true,
+            "selected": true
+          },
+          "P9": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "65d95e016fe24f48360e150b3d44b141c2e9ba75c7d3cb01a92e4e6d4ec16dcd",
+          "title": "《边城》: 东方神韵*",
+          "url": "https://skxb.jsu.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=1645",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "bcdcede202efbbf1fe2eeb772acf4179279a4493063121c265db7053635fa5f3",
+          "title": "从《边城》看沈从文的人生理想",
+          "url": "https://wap.ipub.exuezhe.com/Wz/Wz_main/34688",
+          "P8": {
+            "eligible": false,
+            "selected": false
+          },
+          "P9": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "沈从文 边城 书评 研究评论",
+        "《边城》 沈从文 文学评论 赏析 论文",
+        "《边城》 论文 李健吾 夏志清 刘洪涛 牧歌 研究综述",
+        "边城 沈从文 读后感 书评 豆瓣 主题"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

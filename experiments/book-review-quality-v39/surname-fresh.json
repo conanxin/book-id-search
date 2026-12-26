@@ -1,0 +1,70 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P40",
+  "purpose": "Exploratory offline surname swap after paired scoring",
+  "trials": [
+    {
+      "task": "P40-B1",
+      "author": "（美）彼得·伦敦著",
+      "retained": false,
+      "positions": 12,
+      "P39": [],
+      "P40": []
+    },
+    {
+      "task": "P40-B1",
+      "author": "（美）彼得·伦敦著；解凯译",
+      "retained": true,
+      "positions": 12,
+      "P39": [],
+      "P40": []
+    },
+    {
+      "task": "P40-B2",
+      "author": "（英）彼得·奥威尔著",
+      "retained": false,
+      "positions": 12,
+      "P39": [],
+      "P40": []
+    },
+    {
+      "task": "P40-B2",
+      "author": "（英）彼得·奥威尔著；张保红译",
+      "retained": true,
+      "positions": 12,
+      "P39": [],
+      "P40": []
+    },
+    {
+      "task": "P40-B3",
+      "author": "（德）彼得·黑塞著",
+      "retained": false,
+      "positions": 12,
+      "P39": [],
+      "P40": []
+    },
+    {
+      "task": "P40-B3",
+      "author": "（德）彼得·黑塞著；柯晏邾译",
+      "retained": true,
+      "positions": 12,
+      "P39": [],
+      "P40": []
+    },
+    {
+      "task": "P40-B4",
+      "author": "（加）彼得·蒙哥马利著",
+      "retained": false,
+      "positions": 12,
+      "P39": [],
+      "P40": []
+    },
+    {
+      "task": "P40-B4",
+      "author": "（加）彼得·蒙哥马利著；王蔚译",
+      "retained": true,
+      "positions": 12,
+      "P39": [],
+      "P40": []
+    }
+  ]
+}

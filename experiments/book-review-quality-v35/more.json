@@ -1,0 +1,25 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P36",
+  "task": "P34-B6",
+  "digest": "e4e4b0ec7efd1bf4a621616b3fcba9b812496ce274987a5fea946751779e839a",
+  "selected": [
+    "W7"
+  ],
+  "choices": [
+    "W2"
+  ],
+  "state": [
+    {
+      "id": "W7",
+      "label": "yes",
+      "match": true,
+      "receipt_sha256": "946f5f8e83b7397226b5c01534284ff877cc150f5defa871620513b08132a30b"
+    },
+    {
+      "id": "W2",
+      "label": "yes",
+      "match": true,
+      "receipt_sha256": "3b3328dd032b030ccc2548a1a1f20419e268867eb189fe6878526815d3915815"
+    }
+  ]
+}

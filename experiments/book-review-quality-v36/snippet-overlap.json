@@ -1,0 +1,78 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P37",
+  "pairs": 432,
+  "overlaps": [
+    {
+      "task": "P37-B1",
+      "a": "W3",
+      "b": "W4",
+      "left": 864,
+      "right": 883,
+      "common": 477
+    },
+    {
+      "task": "P37-B5",
+      "a": "W1",
+      "b": "W4",
+      "left": 531,
+      "right": 653,
+      "common": 492
+    },
+    {
+      "task": "P37-B7",
+      "a": "W4",
+      "b": "W6",
+      "left": 859,
+      "right": 876,
+      "common": 674
+    },
+    {
+      "task": "P37-B7",
+      "a": "W4",
+      "b": "W11",
+      "left": 859,
+      "right": 848,
+      "common": 668
+    },
+    {
+      "task": "P37-B7",
+      "a": "W4",
+      "b": "W12",
+      "left": 859,
+      "right": 878,
+      "common": 677
+    },
+    {
+      "task": "P37-B7",
+      "a": "W6",
+      "b": "W11",
+      "left": 876,
+      "right": 848,
+      "common": 824
+    },
+    {
+      "task": "P37-B7",
+      "a": "W6",
+      "b": "W12",
+      "left": 876,
+      "right": 878,
+      "common": 764
+    },
+    {
+      "task": "P37-B7",
+      "a": "W11",
+      "b": "W12",
+      "left": 848,
+      "right": 878,
+      "common": 735
+    },
+    {
+      "task": "P37-B8",
+      "a": "W2",
+      "b": "W7",
+      "left": 766,
+      "right": 852,
+      "common": 689
+    }
+  ]
+}

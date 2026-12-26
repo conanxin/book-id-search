@@ -1,0 +1,115 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P39",
+  "unique_urls": 96,
+  "tasks": [
+    {
+      "task": "P39-B1",
+      "model": "MiniMax-M3",
+      "missed": {
+        "author+genre": [
+          "W3",
+          "W10"
+        ],
+        "author": [
+          "W7"
+        ],
+        "title+author": [
+          "W8",
+          "W9"
+        ]
+      }
+    },
+    {
+      "task": "P39-B2",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+genre": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "author": [
+          "W6",
+          "W7"
+        ]
+      }
+    },
+    {
+      "task": "P39-B3",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+author+genre": [
+          "W1",
+          "W4",
+          "W11",
+          "W12"
+        ],
+        "title+genre": [
+          "W3",
+          "W7",
+          "W8"
+        ],
+        "author": [
+          "W6"
+        ],
+        "author+genre": [
+          "W9"
+        ]
+      }
+    },
+    {
+      "task": "P39-B4",
+      "model": "MiniMax-M3",
+      "missed": {}
+    },
+    {
+      "task": "P39-B5",
+      "model": "MiniMax-M3",
+      "missed": {}
+    },
+    {
+      "task": "P39-B6",
+      "model": "MiniMax-M3",
+      "missed": {
+        "genre": [
+          "W1",
+          "W6"
+        ],
+        "title+genre": [
+          "W9",
+          "W12"
+        ]
+      }
+    },
+    {
+      "task": "P39-B7",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+genre": [
+          "W1"
+        ],
+        "genre": [
+          "W4"
+        ]
+      }
+    },
+    {
+      "task": "P39-B8",
+      "model": "MiniMax-M3",
+      "missed": {
+        "title+genre": [
+          "W1",
+          "W2",
+          "W4",
+          "W5",
+          "W10"
+        ],
+        "genre": [
+          "W8",
+          "W9",
+          "W12"
+        ]
+      }
+    }
+  ]
+}
