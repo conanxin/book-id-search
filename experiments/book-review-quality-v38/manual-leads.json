@@ -1,0 +1,316 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P39",
+  "scope": "Separate post-trial manual checks only",
+  "rows": [
+    {
+      "task": "P39-B1",
+      "id": "W3",
+      "url": "https://epaper.gmw.cn/zhdsb/html/2015-03/18/nw.D110000zhdsb_20150318_3-11.htm",
+      "receipt_sha256": "25f2642274283c2f8eb1edc7e872917ee885e2525f24b2fd60037fae59520986",
+      "card": "43034a785182765be60d7465ea88506c9454f24f7f8d12ec3815f5531113d585",
+      "state": "match",
+      "chars": 3447,
+      "digest": "468e1ec4bc46bf7d1122668179953fdfd439eb06ecb37568dd0185c722fea263"
+    },
+    {
+      "task": "P39-B1",
+      "id": "W7",
+      "url": "http://www.219dm.com/index.php?ac=show&app=article&id=6474",
+      "receipt_sha256": "660f2228e0fed17b4d51a55fceb8d7e135a66fc0c7a16070670bced0c4b0b35c",
+      "card": "89d50c8db64bc7ea11edf618eca660f275796552d885d7776753a7cc04df2ec5",
+      "state": "match",
+      "chars": 2838,
+      "digest": "971c1269001b3f2fe6ef3ac61c38aa4d6d1d5814e53c3c65b9567d26624e04fc"
+    },
+    {
+      "task": "P39-B1",
+      "id": "W8",
+      "url": "https://m.paipai.fm/r7650900",
+      "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+      "card": "16b3390d3aa95f5c6614e986e1729a2b79a2f35479de43cce63ca7d212a1b6e0",
+      "state": "BOOK_SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "P39-B1",
+      "id": "W9",
+      "url": "https://paipai.fm/r7650900",
+      "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+      "card": "67fcd6b94abec3b21d1bed2e5798107c685cd2ea03973b5ba6765166c719f135",
+      "state": "BOOK_SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "P39-B1",
+      "id": "W10",
+      "url": "https://www.chinawriter.com.cn/bk/2012-12-24/66630.html",
+      "receipt_sha256": "f6d09a878340887b6cbadf583ca505374c2db76703fd16de9ea3aae1c4b0266a",
+      "card": "f5c5d869f701aa21d41c0cf7b09e0ae16fae4e8bdd7324734ad3ea32849926b7",
+      "state": "match",
+      "chars": 1285,
+      "digest": "ac4f31811b22ec6dce4a8c7855585b790f197fc893ad64f98c4f62b00808330a"
+    },
+    {
+      "task": "P39-B2",
+      "id": "W2",
+      "url": "https://vip.chinawriter.com.cn/member/Deafwriter/viewarchives_93422.html",
+      "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+      "card": "ec713e5395dc7ce1346c6960042254dd4c09b3e303fd8d16b39802ecd7cdc3dd",
+      "state": "BOOK_SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "P39-B2",
+      "id": "W3",
+      "url": "https://www.nnjn.gov.cn/zl/nnsjnqtsg/dzyd/dsxd/t4453421.html",
+      "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+      "card": "6c06742e5035ac6cf92da2b9c1933e1fe12606dad1a1fa0615f587b40492c4ac",
+      "state": "BOOK_SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "P39-B2",
+      "id": "W4",
+      "url": "https://vip.chinawriter.com.cn/member/weifeng168/viewarchives_673537.html",
+      "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+      "card": "4d5cd8c379a4ded0b4830f2c5217bd3b7ca980e9f7348dcc3e4fa0e091834ad0",
+      "state": "BOOK_SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "P39-B2",
+      "id": "W6",
+      "url": "https://share.app3.jyb.cn/news_d/eb5a7396a0f305d93a644ff32fb266e8",
+      "receipt_sha256": "b8dc284eee2ef1364745820165b319f797623b693e4cb3715d337a65e9f86f95",
+      "card": "4bbd4dd5d1c09c059dbc38d1fdb6219c95a56684b180f0c3d62bcdfe8402838c",
+      "state": "match",
+      "chars": 1201,
+      "digest": "f9af7ae59bb0fd9dc2f1f22306d5498534d5e841e732ea337fa811cd0f674140"
+    },
+    {
+      "task": "P39-B2",
+      "id": "W7",
+      "url": "http://m.jyb.cn/rmtzcg/xwy/wzxw/202604/t20260427_2111472267_wap.html",
+      "receipt_sha256": "0c0c1493169cd888fa4571953f0d8b71b73a84dbbbff60944ae16666594a1cd1",
+      "card": "042ce82edd9d80687ef3562fae5a942f076b1f940d920945e2553af1e350cbc7",
+      "state": "match",
+      "chars": 980,
+      "digest": "6f9bac6ecfb1f5d2bfab05d9fed06b5b75d968a4911869544b8c696a18970b83"
+    },
+    {
+      "task": "P39-B2",
+      "id": "W9",
+      "url": "https://bjgy.bjcourt.gov.cn/article/detail/2003/02/id/818770.shtml",
+      "receipt_sha256": "442087be1b2926147b61ad4c7fd8fdec243527e449c84084d54bb36ac4b4e459",
+      "card": "cd5eb1966a943984cbdb1dc7d0ec4bfeab13e7a10784e3946a96ee2346fd2c12",
+      "state": "match",
+      "chars": 2379,
+      "digest": "b9e186b0c7f1876f87e93a3f01d7871f9e3a3ed448dbff9b862a6a44ea9e4fe2"
+    },
+    {
+      "task": "P39-B2",
+      "id": "W10",
+      "url": "https://news.hubeidaily.net/pc/c_5945742.html",
+      "receipt_sha256": "060ed0c2220f5affa415ab8275b19f00346425899821d7e329594bc5f586708a",
+      "card": "39503930426e6018eb96eaa101e7d4afc22d6ac1e748f668c80efbddeda0f943",
+      "state": "match",
+      "chars": 1207,
+      "digest": "ba92a41c7be586cea6ee13315cfac4cb65cbe2b478e5b31fe6d88f0e4993b37f"
+    },
+    {
+      "task": "P39-B3",
+      "id": "W1",
+      "url": "https://www.thepaper.cn/newsDetail_forward_30696192?ref=news.ricci.sg",
+      "receipt_sha256": "c13a11d8411696e7a9c55e2b7c414dd6fad27dd71e2ea1ab5425c13ddc77d95f",
+      "card": "50e60c6066133a2f6f2b4fdd4b73667c197cb5ba4951308fa42995049aa01630",
+      "state": "match",
+      "chars": 2699,
+      "digest": "90d80db7d53d0d0fcb556ba741caed4c963dd313f52d2195dcdf03e917f26e76"
+    },
+    {
+      "task": "P39-B3",
+      "id": "W3",
+      "url": "https://www.lifeyk.com/html/2026-01/05/content_2587489.htm",
+      "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+      "card": "8aecc2019bf1c4292021c00d3985deebc5d9ed33a979a15f944edf01f1448bb9",
+      "state": "BOOK_SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "P39-B3",
+      "id": "W4",
+      "url": "https://syssft.hljjcy.gov.cn/jcwh/202604/t20260429_7708212.shtml",
+      "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+      "card": "47031e305618470dcad1bf33e009677a2d37c07500c20474142a0f5b1b49da74",
+      "state": "BOOK_SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "P39-B3",
+      "id": "W6",
+      "url": "https://tzapp.taizhou.com.cn/webDetails/news?id=3615438&tenantId=64",
+      "receipt_sha256": "2219136b09cea784de1bc0737637eec2bda65a4b2db68154d8e9814d86bc2b2a",
+      "card": "be146c5239cbbdcae539d31754a6bd1ac42cef6c00297ae4a9f006f2fdb07b2a",
+      "state": "match",
+      "chars": 1314,
+      "digest": "2446c2988bed02e6b938d83dbfd9d16fc4fdb73992a2272e15a596977a345844"
+    },
+    {
+      "task": "P39-B3",
+      "id": "W7",
+      "url": "https://thepaper.cn/newsDetail_forward_31471130",
+      "receipt_sha256": "f05052a7e0fbf646e78084c078e5e526feb94f0ab1ff0e151e0506528324961c",
+      "card": "ce7358b6470553424d5c098a203a5aad464db779b27e42f39030b5317e1e0d47",
+      "state": "match",
+      "chars": 4321,
+      "digest": "8121ab03bac6f220a574a7cc2c66ed82dbe82db01a8702b4a63224651d637bed"
+    },
+    {
+      "task": "P39-B3",
+      "id": "W8",
+      "url": "https://epaper.gxbhxww.cn/bhrb/html/2025-08/16/content_7_162927.htm",
+      "receipt_sha256": "38c680d529dc0374eb82ee39db99605d71492b8d0c037e012092e687c784c133",
+      "card": "fa8fbe9328d4f932563a98f963a37c7ebc24d29d111fe6c16d8a45cba1d14ec7",
+      "state": "match",
+      "chars": 1280,
+      "digest": "cd9538c15b54d8b5fc42edf80c88997d04da6ed784ff60e4a921a31022869480"
+    },
+    {
+      "task": "P39-B3",
+      "id": "W9",
+      "url": "https://www.cqaas.cn/agriculture/index/news_detail/id/1485.html",
+      "receipt_sha256": "5d13290ec8e53ef2abe9f0c54e1df4604f2a5081f897f03371173cadca4ca97b",
+      "card": "482c0512ba1723da8a7923b51ced7b3d618725c4b7120ba79e4277dd890b7270",
+      "state": "match",
+      "chars": 3152,
+      "digest": "9dabcf930c66a61656cecdaea1fecfa6a4e3b3c0ad9d1c26b2c9a6584ad97ba4"
+    },
+    {
+      "task": "P39-B3",
+      "id": "W11",
+      "url": "https://hngc.powerchina.cn/col/col1969/art/2026/art_6e0c8fcae8ae4d5d9f75cb98dec47832.html",
+      "receipt_sha256": "dc2ac92f5cf9c23517c57da599aa29eb7682fa8bb8eea7a252b3a87b9bce9bfc",
+      "card": "425c18324ca764e6075ef706d4243bab4b87af5c3b9ad59e848ae37ef75c334b",
+      "state": "BOOK_SOURCE_TIMEOUT"
+    },
+    {
+      "task": "P39-B3",
+      "id": "W12",
+      "url": "http://paper.qntv.net/h5/html5/2026-06/07/content_52010_19600269.htm",
+      "receipt_sha256": "8d618c41a3211030b393f68672b439290e60d4b8a73ac9371d24f919874cc678",
+      "card": "349029eb002976548d15d71e47883784bf33078936a5eb7c7c4f0db7008d7d56",
+      "state": "match",
+      "chars": 1381,
+      "digest": "d06daec48e10641e906b9c30fe5b1b8e9cee8b3474d80f1a53ee51491d438035"
+    },
+    {
+      "task": "P39-B6",
+      "id": "W1",
+      "url": "https://post.m.smzdm.com/zz/p/a746v8g9/",
+      "receipt_sha256": "45a4a751458aad83f1064e50c99de2c2b49329ac16c54939f18baa2cbb36fb64",
+      "card": "d7a33870aa0c26c8734cec0a20bb06424416e2a236f6e024cd65feb99d72a402",
+      "state": "match",
+      "chars": 81,
+      "digest": "70f7da29138f8d6e44514bd02ea7095e3532a2bb7973ed6230dc07dfe7a8a0d6"
+    },
+    {
+      "task": "P39-B6",
+      "id": "W9",
+      "url": "https://yinheyuedu.com/article/detail/10739",
+      "receipt_sha256": "3cbc38efe1e2cb85fe881ace8ee899c24de4ee3f55af59031e697fb0e6cbf01d",
+      "card": "cfa711cee58852999993dd7c5becd34de96f4e78d4b397a11bb62fec5e489db9",
+      "state": "match",
+      "chars": 2331,
+      "digest": "5edde7bd3953fa5c6a40bd9f34989829b5ee3c30c619dbdd3f68661fef19449f"
+    },
+    {
+      "task": "P39-B6",
+      "id": "W12",
+      "url": "https://www.chinawriter.com.cn/n1/2018/0524/c404030-30011455.html",
+      "receipt_sha256": "d2cc1f4bf47afd3c65d5819eb7de47a7f4f9a46fb31a91b28c0950f45e111546",
+      "card": "3b3eb44687448930396174abdc0aa50f66e1c3862587600a6d5d36f7290b5391",
+      "state": "match",
+      "chars": 5311,
+      "digest": "e6ba9962231fdee6804f5f297cd1c1363dbc3483794d1e9f1b8338583190ae46"
+    },
+    {
+      "task": "P39-B7",
+      "id": "W1",
+      "url": "https://thepaper.cn/newsDetail_forward_24917278",
+      "receipt_sha256": "b8b8b39af4706ac03122f4b5450379607c2a9c7baa04a54d3c00884c07c69a8c",
+      "card": "33599a4795544656e2092f73735b18af8fa4c09acc992a1244cc01c045c2dbd6",
+      "state": "match",
+      "chars": 1589,
+      "digest": "edf597d11098b9e965f7eb638d258c82f5c7b5231542b9815549cd0a9f47e51a"
+    },
+    {
+      "task": "P39-B7",
+      "id": "W4",
+      "url": "https://ep.cannews.com.cn/index.php?c=PhonePaper&id=36143&m=showWen",
+      "receipt_sha256": "b594c8d3f238f12d39ad1c694be35e5ed985dc379fc7b1c5e90d37b65b245bec",
+      "card": "e9bfd2abdfe3cd823882dd7adfc977d808a9e07d88fbff0dad368ecd688527e2",
+      "state": "match",
+      "chars": 951,
+      "digest": "798454bdbfdeb7555121ac982442b98a936c4ed513f8da8dd203903778fdbece"
+    },
+    {
+      "task": "P39-B8",
+      "id": "W2",
+      "url": "http://pc.cmrnn.com.cn/shtml/zggsb/20161012/89078.html",
+      "receipt_sha256": "133e5fae50a19355becdedd5310e8c8a3a0c395c87208af0fd59c02d2cb2f249",
+      "card": "ae113e049675aee3156619f7e6c606ba77f334635ec49ef58e87e422443f94fd",
+      "state": "match",
+      "chars": 2489,
+      "digest": "30aedfeb1524a428447e409a69dbdcf215a002552e96d454a31933c3e0be4c64"
+    },
+    {
+      "task": "P39-B8",
+      "id": "W4",
+      "url": "https://www.toutiao.com/article/6851421685829403144/",
+      "receipt_sha256": "691dcb55dbb35044669fd0fb16a1a0e5f30a8ba3e6bae94609356f99130480ce",
+      "card": "0af75f80fd5c3ab90fc7c3f61fa8753c52ac41d264de480ae7ea21b96188733b",
+      "state": "BOOK_SOURCE_UNREADABLE"
+    },
+    {
+      "task": "P39-B8",
+      "id": "W5",
+      "url": "https://www.chinawriter.com.cn/n1/2021/0525/c404030-32112377.html",
+      "receipt_sha256": "f05b40847b878310f4f4526b608e3504764151bce0c01ab337b3bab2ee124cef",
+      "card": "8585f10d91978771e1d6fc58755f57a302f78548ad73b904a52a864bcaf08181",
+      "state": "match",
+      "chars": 10909,
+      "digest": "26932f9b93e68318d230a9e7dc6c969a30d1440a9fcaa894399b351bba2a5e90"
+    },
+    {
+      "task": "P39-B8",
+      "id": "W8",
+      "url": "https://wenyi.gmw.cn/2020-03/19/content_33664956.htm",
+      "receipt_sha256": "71587593416366d6d79013416242acf280175b4365a73ec19dea2c48d82d066f",
+      "card": "bb8be35907474afd93e09b22e055a9f86acf0e6a4278a693cfe5b72fb3ea6fcb",
+      "state": "BOOK_SOURCE_UNSUPPORTED"
+    },
+    {
+      "task": "P39-B8",
+      "id": "W9",
+      "url": "https://www.chinawriter.com.cn/GB/n1/2020/0404/c404030-31661636.html",
+      "receipt_sha256": "1e0c37d7a8c19851ba24df77910cdcca2cb602ff15ed7e19a1de0768f31511dd",
+      "card": "c420f286d1e2890a12a60ad553576e41f33d37187eb9b4e7e5fc1b701b36097b",
+      "state": "match",
+      "chars": 1581,
+      "digest": "b57a8d0fe3ca7d860a1c5fd2f7aa41352b6a554aa4f7e164e0501087b572d5de"
+    },
+    {
+      "task": "P39-B8",
+      "id": "W10",
+      "url": "https://wyb.chinawriter.com.cn/Pad/content/201010/25/content28228.html",
+      "receipt_sha256": "e70c2245ca27b89c64bfcdc249b67ef795520a3f1bc93aceca50279b3d57d554",
+      "card": "d4e23d52e75cced38e35dcece40a00d9c21e744b785bf1474948eaca39ff633b",
+      "state": "match",
+      "chars": 3342,
+      "digest": "22cb2cf728fcb8bbb70ef813d5d1b18bf77c0c9ab14044c6cb8ea6b53d03f600"
+    },
+    {
+      "task": "P39-B8",
+      "id": "W12",
+      "url": "https://blog.sina.com.cn/s/blog_46e06be30100oluf.html",
+      "receipt_sha256": "d4cf12fc4a05d51ad4d6c22c92e835ddd89cb239bb36e8a87a7b2d8b2c840b47",
+      "card": "251c25c879278e6bc62b45b8d861bfc3febb149ca540c116198db41ec71de147",
+      "state": "match",
+      "chars": 1667,
+      "digest": "66755e4c59475bf3df04a288719c6f9f6a1802b75e1af7e2357d6396f40e7c5e"
+    }
+  ]
+}

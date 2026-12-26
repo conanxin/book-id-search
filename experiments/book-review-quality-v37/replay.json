@@ -1,0 +1,69 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P38",
+  "summary": {
+    "batches": 239,
+    "sources": 2848,
+    "returned": {
+      "yes": 1955,
+      "no": 504,
+      "uncertain": 389
+    },
+    "P37": {
+      "proposed_outside": 28,
+      "supplemental_calls": 10,
+      "selected": {
+        "yes": 281,
+        "no": 0,
+        "uncertain": 11
+      },
+      "eligible": {
+        "yes": 711,
+        "no": 0,
+        "uncertain": 26
+      },
+      "requests": 223,
+      "invalid": 0,
+      "unavailable_replay": 87,
+      "duplicate_positions": 3
+    },
+    "P38": {
+      "proposed_outside": 28,
+      "supplemental_calls": 10,
+      "selected": {
+        "yes": 281,
+        "no": 0,
+        "uncertain": 11
+      },
+      "eligible": {
+        "yes": 711,
+        "no": 0,
+        "uncertain": 26
+      },
+      "requests": 223,
+      "invalid": 0,
+      "unavailable_replay": 87,
+      "duplicate_positions": 3
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "changed": []
+}

@@ -1,0 +1,2038 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P28",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 56,
+      "no": 23,
+      "uncertain": 17
+    },
+    "P27": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 4,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P28": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 8,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 4,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P28-B1",
+      "capture_sha256": "44dffdc75054d00d359796f3d8d4e9bf48eb7790cdc9146c100a2b9d896915d9",
+      "P27": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P28": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "2e9d3c8ced2757b7077e8a58a0d45379328069d0c1a2d863ae35d43529ea1456",
+          "title": "《老古玩店》人民文学出版社版狄更斯经典重现!读完我眼泪止不住了",
+          "url": "http://goods.taobao.com/t/shijiemingzhu_1929/7aacefee318180a85e57ceb9be6a9639.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "298a18a0df0a0b30bbce43c3075b3569a156774e99ef207438604d4ffb254ed0",
+          "title": "读完这个故事,想给狄更斯寄刀片",
+          "url": "https://www.thepaper.cn/newsDetail_forward_10365373",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "f869e20682a9708ea4e4bb83d80288658fba20bfb5c8fa1e4faaed7b7f84b7dd",
+          "title": "加强网络文学的“在线批评”",
+          "url": "https://www.chinanews.com/cul/2012/04-11/3810992.shtml",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "aea03cdc7c118460d6a512992928b509ff93446aab960d889153103e25efde2f",
+          "title": "老古玩店 - 查尔斯·狄更斯",
+          "url": "https://www.dushubiji-yutori.com/2026/07/lao-gu-wan-dian-chaersi-digengsi.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "4db3a1d1bf428678617868537eb2e607061d622894dac04f88bd6f92676d9db7",
+          "title": "老古玩店",
+          "url": "https://www.book345.com/detail/9787542650627-%E8%80%81%E5%8F%A4%E7%8E%A9%E5%BA%97",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "023c7ae8fcf05ca8c8eb1b031b2f24a701c7d41dc950335085d359d302e7317d",
+          "title": "無雙古玩狄更斯",
+          "url": "https://www.mpweekly.com/culture/?p=153502",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "2e0e1b15560ce3a001f2da9053e332f7c62f0b663163af901065ed62a11acfe0",
+          "title": "查尔斯·狄更斯 《老古玩店》",
+          "url": "https://blog.sina.com.cn/s/blog_4ff798050102wjll.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "67f1b8d182ab81365335c605648c528509ebbc58ae84d803fbee716b88e2d443",
+          "title": "为什么说狄更斯的这本《老古玩店》为赌徒们敲响了警钟",
+          "url": "https://www.toutiao.com/article/7142758134073868804",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "564162eb2d4b1d7269a487648ec06befab6c0c854b3ff0fb6fb8147093788f82",
+          "title": "老古玩店",
+          "url": "https://www.mpweekly.com/culture?p=153197",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "74f57076121a1ce9713bacb27524e7a30d32b724aec6c65ec56bf752f80e09ab",
+          "title": "第488期《老古玩店》:世間當有很多像小耐兒一樣善良的姑娘",
+          "url": "https://kknews.cc/zh-tw/n/gxrrab9.amp",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "9e1ca62f2126b92303eb8972a8f61ba779dbbc45ca81f2b7bdcadc01c56f0f06",
+          "title": "Book Review: The Old Curiosity Shop",
+          "url": "http://www.goodreads.com/author_blog_posts/17832323-book-review-the-old-curiosity-shop",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "b791ecb6a90b8e8ed1870f0523b65003f1945bb43eacef483491dc4c5112061e",
+          "title": "A ripping yarn from Dickens",
+          "url": "https://harrisonwein.com/blog/2023/03/25/a-ripping-yarn-from-dickens",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P27": "no_candidates",
+        "P28": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "老古玩店 狄更斯 书评",
+        "The Old Curiosity Shop Dickens review criticism"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P28-B2",
+      "capture_sha256": "a0aab389ec90c4083451e2d6bbf2c0fd320f79d72161b8c3218965cec5925597",
+      "P27": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P28": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "edb3d888bbe925b752525a0bcab4113ff176c29ad4a82f01a47f16ae396ef76d",
+          "title": "一读四百年",
+          "url": "https://epaper.ynet.com/html/2016-09/09/content_217483.htm",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "36930d50b1aa933f51e692c8aac52d419909ba88b8b530ba891f59825159e4d6",
+          "title": "莎士比亚十四行诗(中英对照本)",
+          "url": "https://www.book345.com/detail/9787513589390-%E8%8E%8E%E5%A3%AB%E6%AF%94%E4%BA%9A%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97-%E4%B8%AD%E8%8B%B1%E5%AF%B9%E7%85%A7%E6%9C%AC",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "12f0e0956c87dba6c58c4851bd40333258eae1e4c101b98cfdb800a5f4c4c3f9",
+          "title": "莎翁《十四行诗》一读四百年",
+          "url": "https://culture.qianlong.com/2016/0909/916305.shtml",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "9a5278612d7f01fda079ed8a757e1f638a0e0fdfb66cebc2e6f115254179a982",
+          "title": "该作是莎翁十四行诗翻译的典范之作",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11431573",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "96d52109b13aff7849b4afa88eb09a3254b2055d07bbac1eeeca1e25872b32dd",
+          "title": "莎士比亚十四行诗",
+          "url": "https://www.book345.com/detail/9787513517300-%E8%8E%8E%E5%A3%AB%E6%AF%94%E4%BA%9A%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "defa8144d92b556da2fe148d535044bd8ad42796f63a93c0629585b84c7befed",
+          "title": "莎士比亚十四行诗",
+          "url": "https://www.book345.com/detail/9787567544994-%E8%8E%8E%E5%A3%AB%E6%AF%94%E4%BA%9A%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "7b0844c21dc075b060e6937d09c7f127f03f800cb5636ca21412bb172e0a56f6",
+          "title": "非戏剧类的文学著作,一本抒情的诗集",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11242424",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "eb5bfa15056d507d56ac45b3654cae8fd80c97e5dc40305c92d2ff741c3390e7",
+          "title": "莎士比亚的十四行诗",
+          "url": "https://m.on.qq.com/read/1024147361/10",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "9df972881eed1e69b222643fa9500cf7c63b67de8c98f29721e4685558981aa9",
+          "title": "莎士比亚十四行诗集",
+          "url": "https://www.dedao.cn/ebook/detail?id=V5R16yPmaYOMqGRAv82jkX4KDe175w7DOa0rbx6pNgznl9VZPLJQyEBodb89mqoO",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "e7641c58688d6c8db971ab260ebde9f05e01d94b50059d49c226ba3c06794396",
+          "title": "莎士比亚十四行诗",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/subject/37650992",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "cac23ccffaae0236c86240894046455bf2fd4c236cf519fa7783983c9c79e8d0",
+          "title": "莎士比亚第29首十四行诗的汉译对比",
+          "url": "https://jss.usst.edu.cn/html/2019/4/20190406.htm",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "4843e8792e35fe6cbc81a3099ee94eb93c639d9ae6e284a3f1b2187b2d6ce8ce",
+          "title": "用中国古典词句传达莎翁的真善美",
+          "url": "https://paper.i21st.cn/story/120690.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P27": "no_candidates",
+        "P28": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "莎士比亚十四行诗 书评 评介",
+        "威廉·莎士比亚 十四行诗 译本 评论 赏析",
+        "Shakespeare's Sonnets 豆瓣 短评 书评",
+        "十四行诗 莎士比亚 论文 研究 莎体 结构 主题 阐释"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P28-B3",
+      "capture_sha256": "76eba01c5572191722ff905d150e6143024bc759dbf911266fa3e7d455269d96",
+      "P27": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P28": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "bcb0e462f0745c482539b9ddbd665d2d3a661530815fde0cbcf65047f16e698a",
+          "title": "金银岛 化身博士的读后感大全",
+          "url": "https://www.wenzhangba.com/jingdianjingxuan/202101/1087036.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "428913f195008751c94b337f5a171ce202ee010a4487aa0c5b8f037e3917a6ab",
+          "title": "《金银岛 化身博士》的读后感大全",
+          "url": "https://www.wenzhangba.com/yuanchuangwenzhang/202012/1033041.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "880433bc423fe99c9c8845c181dbb35941b6695dc63ea83fa6bb818fb6587402",
+          "title": "化身博士读后感",
+          "url": "https://m.ruiwen.com/duhougan/2884764.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "582248be837f254bc27e81d70fad85f68480b938db3839eda5c5504277d17877",
+          "title": "《化身博士》读后感",
+          "url": "https://m.diyifanwen.com/zuowen/liunianjiduhougan/2055822.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "604fae633093d4fae38c922f244cbe5284a3bffdc419b2392b3ec1c3abf5d61f",
+          "title": "化身博士读后感700字 化身博士读后感",
+          "url": "https://55087.cn/article/808685.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "1e0cf1ad6730353d22e3be099fd058173bdbdd3362c90dc3b30ff2553b20b4b3",
+          "title": "善与恶的角力场 ——《化身博士》读后感",
+          "url": "https://m.toutiao.com/w/1830267069024263/",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "2c891b30fd86eb5ad421e2744bc154ef451507a8a89d19ed42e41f98df0a1625",
+          "title": "化身博士读后感100字(10篇)",
+          "url": "https://www.985ks.com/show/167763.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "1f384e00963235035bfe0ea4b15077207d001e00c3afb794a7a95b82620a9622",
+          "title": "化身博士的讀後感",
+          "url": "https://bimogu.com/fanben/xiaoyuan/57l1eg.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "7e3aa5b67d2316d97a592d81394180b711994d7452a78c2962780fbcde12bd3b",
+          "title": "化身博士读后感",
+          "url": "https://www.sxqingyun.com/lizhidianying/59659/",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "174c55b11a44b5b0acd4dd45de41a55cf54848ed765699c8934625e254dfbe39",
+          "title": "《化身博士》兩千年前的儒家,早已開了博士的處方",
+          "url": "https://vocus.cc/article/6a86fcf4fd89780001c01dd8",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "696386292b2f589c61605bbdb639de25416c97693662d2b3668e3ff7c16006b7",
+          "title": "Horror Book Review 4: The Strange Case of Dr Jekyll and Mr Hyde by Robert Louis ",
+          "url": "https://www.clawsonbooks.com/?p=5527",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "0165eb6af79172c96ad374c9dd0291ee827d225c08c29c92d69f9b267f911a7b",
+          "title": "Strange Case of Dr Jekyll and Mr Hyde Review",
+          "url": "https://utoread.com/reviews/strange-case-of-dr-jekyll-and-mr-hyde-review",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P27": "no_candidates",
+        "P28": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "化身博士 史蒂文森 书评 读后感",
+        "Strange Case of Dr Jekyll and Mr Hyde book review criticism",
+        "化身博士 史蒂文森 学术论文 研究 双重人格 维多利亚",
+        "Jekyll and Hyde criticism Victorian morality gothic novella scholarly analysis Stevenson's duality"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P28-B4",
+      "capture_sha256": "74d75ff7b8bc1a5d15a3ab69c297a958f281cb280943c3cbad74eeec0b187dff",
+      "P27": {
+        "candidates": [
+          "W3"
+        ],
+        "model": [
+          "W3"
+        ],
+        "final": [
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "36e639d11075e8d06a5bb345d20444ec060da3917307c957f49c72aa62f36680",
+          "candidates": [
+            "W3"
+          ],
+          "model": [
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P28": {
+        "candidates": [
+          "W3"
+        ],
+        "model": [
+          "W3"
+        ],
+        "final": [
+          "W3"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "36e639d11075e8d06a5bb345d20444ec060da3917307c957f49c72aa62f36680",
+          "candidates": [
+            "W3"
+          ],
+          "model": [
+            "W3"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "75334dafb2caee1745e053cd2eee981a13365329c506dea8127f9eec110a2a58",
+          "title": "检察日报 美到极致的悲剧何以上演",
+          "url": "https://www.chaoyangst.jcy.gov.cn/jcfc/202104/t20210410_6377486.shtml",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "056358a441403444e1d74155fad54120c370e00cdf9d8d8209668d9aedf736e1",
+          "title": "贩卖灵魂,只为不老容颜",
+          "url": "https://newspaper.cupl.edu.cn/index/article/articleinfo?doc_id=536",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "c011d8d7f102284fd53f81f778337130035cadcf57a79ce21b17cd221850a5b3",
+          "title": "不看,不听,但存在——评《道林·格雷的画像》",
+          "url": "https://qxcm.tsjc.tsinghua.edu.cn/pc/folder120/folder129/2018-10-26/882.html",
+          "P27": {
+            "eligible": true,
+            "selected": true
+          },
+          "P28": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "bc616efd05c740c2b2ac33e0683831caa818cbfbcc481b10e9d976e48b9195bf",
+          "title": "保持生命纯洁",
+          "url": "https://epaper.gmw.cn/gmrb/html/2011-01/18/nw.D110000gmrb_20110118_4-14.htm",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "881eeaa8e9f9f0985c8c8a6ad246f3a7bfab196a963075655a409f6ffccc4d24",
+          "title": "书评 《道连·葛雷的画像》:恶之吸引与善之必要",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=097c7835c6cfece452495773",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "ead308bb4a039045774beee0540961dafa1f2720ebf2454636b1a287aa5a7498",
+          "title": "精神分析视域下的道连·格雷自我同一性危机",
+          "url": "https://www.cssn.cn/skgz/bwyc/202208/t20220803_5455953.shtml",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "73d86fea0bc6d7a58ded375cbb8403ef60bdb08089be505db49c2f342e24a5ab",
+          "title": "【法韵人和·青年说】相由心生",
+          "url": "https://sgxfy.jxfy.gov.cn/article/detail/2023/04/id/7248719.shtml",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "713a70ccbc2733cb97218e59f72a2b68ec172e985d5230458137a5d4d1aa4188",
+          "title": "道连·格雷的冻龄秘诀:一幅画像就够了!",
+          "url": "https://www.peopleapp.com/rmharticle/30016482568",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "8fc3d63378f2ddb8f604adb8116be1dab09a5a6c010cbaeca8f0aaddc8630dd0",
+          "title": "《道林格雷的画像》——一部反映英国上层贵族生活面貌的名作",
+          "url": "https://vip.chinawriter.com.cn/member/acd2099/viewarchives_326011.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "aada63ea0da506bae8209ccfe588318064bbac1b5059f28da8844efd82ef7e9e",
+          "title": "王尔德《道连·格雷的画像》:谁夺走了道连·格雷的纯真?",
+          "url": "https://m.thepaper.cn/baijiahao_19260996",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "189409cdecdfa445daec71d8eae5b0bb456e4c43c949191b248e36e9d790649b",
+          "title": "The Picture of Dorian Gray",
+          "url": "https://www.editorsreads.com/books/the-picture-of-dorian-gray",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "f1d574b97e5e1ee96288a9dbbc5b172beb5ca26eb9af1e791525b9688419b513",
+          "title": "Review: The Picture of Dorian Gray – Oscar Wilde",
+          "url": "https://thelitedit.com/the-picture-of-dorian-gray-oscar-wilde",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P27": "selected",
+        "P28": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "道林·格雷的画像 王尔德 书评",
+        "The Picture of Dorian Gray Oscar Wilde book review",
+        "《道林·格雷的画像》 研究 唯美主义 论文 评析",
+        "道林·格雷的画像 书评 豆瓣 读后感 唯美主义 亨勋爵"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P28-B5",
+      "capture_sha256": "1eb29b6197bf9e06c41cdc0d76728e4775db1ab4ba6a1380fa55184edf9247ee",
+      "P27": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P28": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "64fc63891dd0d6d7ae07f9d4d576277abb9714a13eb819c41e386b7a0cbe9f3c",
+          "title": "鲁迅《二心集》杂文集:《答文艺新闻社问》",
+          "url": "https://m.ruiwen.com/wenxue/luxun/239884.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "01224127aef8dc621568c7f6a1f2b948785efdd2e1ab4b0441a7386763dd73f7",
+          "title": "二心集",
+          "url": "https://m.bookschina.com/6737639.htm",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "7125136266fdfd5a76922a4e0611599cbbac92a3a061c37996db7a284228fadb",
+          "title": "二心集",
+          "url": "https://baike.baidu.com/item/%E4%BA%8C%E5%BF%83%E9%9B%86/59999958",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "62325c3a27146ed3246a3c3f284ee55e8df12bc22ac82439d0a4b6b2c610322e",
+          "title": "《二心集》《且介亭杂文二集》",
+          "url": "https://part.wuzmc.edu.cn/tsg/?list_20/1168.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "537c0f7917c430283540a6c9e3df343048fbdc1bedea8e51af4df298f8f96375",
+          "title": "鲁迅自编文集12:二心集",
+          "url": "https://baike.baidu.com/item/%E9%B2%81%E8%BF%85%E8%87%AA%E7%BC%96%E6%96%87%E9%9B%8612%EF%BC%9A%E4%BA%8C%E5%BF%83%E9%9B%86/16282821",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "cc036bef7a4cff60d1698172f713dfffca2138e6c5ac1d909d5d60cad96c942b",
+          "title": "二心集",
+          "url": "https://baike.baidu.com/item/%E4%BA%8C%E5%BF%83%E9%9B%86/61049762",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "c62aebbb8eb6e3261cd8908c539b433efc6b07f19eec4742009d3cf8f778e837",
+          "title": "鲁迅自编文集:二心集",
+          "url": "https://baike.baidu.com/item/%E9%B2%81%E8%BF%85%E8%87%AA%E7%BC%96%E6%96%87%E9%9B%86%EF%BC%9A%E4%BA%8C%E5%BF%83%E9%9B%86/16505330",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "1ebd2eabb34cabc2ba8130c30a85941b5aebecb1ad5eb8c4e92fff27f17953c9",
+          "title": "二心集",
+          "url": "https://nlb.overdrive.com/media/9963931",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "e5aa4b65953fd61e6d61b8a52b8bd9c9b5360c82bc3552eea68d06e52a3d000b",
+          "title": "二心集",
+          "url": "https://www.kekeshici.com/shicizhoubian/wenxuecidian/dierjuan/5502.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "94d56a78f47b925ed36dee5b45f50dead298cf779e752ad5873ba28068b00eda",
+          "title": "二心集",
+          "url": "https://neodb.social/book/0kg4VABKJ5aIucSKkiIiSt?lang=zh-hans",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "afc88beabeac765762edd4563fdc14d561fb3e70bb21bb93493407370673913b",
+          "title": "鲁迅《二心集》杂文集:《一八艺社习作展览会小引》",
+          "url": "https://m.ruiwen.com/wenxue/luxun/246267.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "3f00eeb768bd12da90ef7af82fadf91435eb963ec883a368c6242cf98829cf21",
+          "title": "二心集:血脈濃深,言辭激昂",
+          "url": "https://www.kobo.com/ww/en/ebook/7MFy8BXHZj2c3qXBvFyLZA",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P27": "no_candidates",
+        "P28": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "《二心集》鲁迅 书评 散文集 研究",
+        "鲁迅 《二心集》 赏析 评论 杂文集",
+        "李长之 《二心集》 评价 \"已不是用匕首而是大炮了\" 鲁迅研究",
+        "\"二心集\" 论文 期刊 研究 国民性 杂文 左联 学术"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P28-B6",
+      "capture_sha256": "fa2de796efef666ab5de054256198ed04b76f6fba4fdf6ec64aadbdc3add04ac",
+      "P27": {
+        "candidates": [
+          "W8",
+          "W10"
+        ],
+        "model": [
+          "W8",
+          "W10"
+        ],
+        "final": [
+          "W8",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "9123b47ab464f32bd1e720db470a5bded838909dca7310b2e843d741b3f20cb6",
+          "candidates": [
+            "W8",
+            "W10"
+          ],
+          "model": [
+            "W8",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P28": {
+        "candidates": [
+          "W8",
+          "W10"
+        ],
+        "model": [
+          "W8",
+          "W10"
+        ],
+        "final": [
+          "W8",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "9123b47ab464f32bd1e720db470a5bded838909dca7310b2e843d741b3f20cb6",
+          "candidates": [
+            "W8",
+            "W10"
+          ],
+          "model": [
+            "W8",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "5c4f0c36c7dab3fe9190a4a47e5d7256616ef32db68bbb66d5d114fb1d96b602",
+          "title": "莫言《酒国》:“魔幻现实主义”的政治文化语境构造",
+          "url": "https://www.chinawriter.com.cn/2014/2014-04-29/201926.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "8cf1c0b357dba9e1c91e84996b32a77ad72aa966d91fed205b0cdc2f0872b534",
+          "title": "莫言《酒国》:“魔幻现实主义”的政治文化语境构造(6)",
+          "url": "https://www.chinawriter.com.cn/2014/2014-04-29/201926_6.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "a4fd89f1e6a01d76dd70efca7cfec05692b039c8fd257a4f5e5cc38293dadb57",
+          "title": "莫言作品简介及点评",
+          "url": "https://epaper.gmw.cn/wzb/html/2012-11/03/nw.D110000wzb_20121103_1-03.htm",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "9ae113da8959572f70fcd4b114f7cb002f2ec9509506e3fffca7a445554d5bf8",
+          "title": "莫言《酒国》:“魔幻现实主义”的政治文化语境构造(2)",
+          "url": "https://www.chinawriter.com.cn/2014/2014-04-29/201926_2.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "cf5bcce3f564653f19fe858b005ae0d52d031f35d08bc901a598a01373a21baa",
+          "title": "《酒国》",
+          "url": "https://www.gslib.com.cn/xstj/content_8835",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "89ae56c0bfe74a0397591d82578b2ea1680c467f314ff5b4248736aeea73f55a",
+          "title": "人民日报 :译莫言作品 看中国文学",
+          "url": "https://opinion.people.com.cn/n/2014/1102/c1003-25955162.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "5a4216b092ae0d936a71c77d8b9039963fb96b684a8b6a5efd1670160e76c400",
+          "title": "莫言《酒国》:“魔幻现实主义”的政治文化语境构造(3)",
+          "url": "https://www.chinawriter.com.cn/2014/2014-04-29/201926_3.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "bb9935f8a76dde3cf900441e1494f3a1c006f5669ec1f3d8d32f5628837c83f7",
+          "title": "《酒国》:介入的和开放的小说",
+          "url": "https://www.bjnews.com.cn/detail/155145509114435.html",
+          "P27": {
+            "eligible": true,
+            "selected": true
+          },
+          "P28": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "4383d0079328083ec31c82d26d7eeb031019bcf58efbfc273df32ef6ecc02904",
+          "title": "阳光书屋丨本期推荐莫言—《酒国》",
+          "url": "https://www.peopleapp.com/rmharticle/30028484981",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "2e866da8be116188785bdee91fecf1c73c787b230a9b9bd36f8bc7d2d78b8bcf",
+          "title": "《酒国》:虚实互补 创造出奇异瑰丽的艺术境界",
+          "url": "https://www.chinanews.com.cn/cul/2012/10-24/4273999.shtml",
+          "P27": {
+            "eligible": true,
+            "selected": true
+          },
+          "P28": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "f3c876aba6ad823153b3989acc090b1be67cef578f2692deb7abb127fc4b1262",
+          "title": "《酒国》:介入的和开放的小说",
+          "url": "https://m.bookdao.com/Article.aspx?id=49152",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "5232962e4bd3500b45b8eccdc409ac4c73bc5a1069f2d9e5a4820e23127ebf8d",
+          "title": "读懂莫言《酒国》:一场醉生梦死的寓言,藏着人性最可怕的沉沦",
+          "url": "https://m.toutiao.com/article/7702714643222921743",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P27": "selected",
+        "P28": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "莫言 酒国 书评",
+        "《酒国》莫言 小说 评论 赏析",
+        "《酒国》莫言 论文 研究 元叙事 论文集",
+        "余华 评价 《酒国》伟大的小说 推荐 莫言"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P28-B7",
+      "capture_sha256": "0e37c44c99881ae8569c9e51aa3331af80addebcdc13f320fc77cb7f12eac893",
+      "P27": {
+        "candidates": [
+          "W2",
+          "W8",
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W8",
+          "W11",
+          "W2",
+          "W9"
+        ],
+        "final": [
+          "W8",
+          "W11",
+          "W2",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "6baeee4fbe654b5a3c0f840558da438671e2cdf95c0f73ce0dee0bdedd68db62",
+          "candidates": [
+            "W2",
+            "W8",
+            "W9",
+            "W11"
+          ],
+          "model": [
+            "W8",
+            "W11",
+            "W2",
+            "W9"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P28": {
+        "candidates": [
+          "W2",
+          "W8",
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W8",
+          "W11",
+          "W2",
+          "W9"
+        ],
+        "final": [
+          "W8",
+          "W11",
+          "W2",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "6baeee4fbe654b5a3c0f840558da438671e2cdf95c0f73ce0dee0bdedd68db62",
+          "candidates": [
+            "W2",
+            "W8",
+            "W9",
+            "W11"
+          ],
+          "model": [
+            "W8",
+            "W11",
+            "W2",
+            "W9"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "59ee68f59df204fe0cd9252497178166c1fcbb9d7c969ce9a08ca945ad616232",
+          "title": "书香纪检 悦读有我 “品书”第129期《病隙碎笔》",
+          "url": "http://www.jcjjjc.gov.cn/lzxw/gzdt/art/2026/art_cfeb8b5975634eb9aeef352ca62d3e24.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "6b37e959409843d67f5f15c5beef4cf659668bc8ef437a277c1e6e7851ce5cb4",
+          "title": "以笔为杖,丈量生命的深度——读《病隙碎笔》有感",
+          "url": "https://www.syzx.gov.cn/html/SYSZX/168049213885889/16551923464928/165519234649269/1388588968478355.html",
+          "P27": {
+            "eligible": true,
+            "selected": true
+          },
+          "P28": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "865f11165464f8427a8e3100960542eeb29121a5396495f57624ca4c7e4be8c9",
+          "title": "史铁生《病隙碎笔》——在病隙中寻找星光",
+          "url": "https://www.thepaper.cn/newsDetail_forward_32130612",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "a9a97cd57bba5219e6073bf1856b2009bca076d0d8f4e3d67938872424c2aae9",
+          "title": "《病隙碎笔》可以静心",
+          "url": "https://www.workercn.cn/papers/grrb/2017/11/06/7/news-4.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c5c1f50b957debbd279c0b64f95f5980e96be807b968d5450ad84e412af83c5d",
+          "title": "【荐书全院读】史铁生:《病隙碎笔》",
+          "url": "http://www.zysfy.hbfy.gov.cn/DocManage/ViewDoc?docId=0094aa5d-7b22-4453-9340-0623cf9e32c2",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "01c7ed9df4feb60a7c30b61009dcce9da04269950642649de8046ecb7131c822",
+          "title": "【检苑书香】看清这个世界,然后爱它",
+          "url": "https://dd.jm.hbjc.gov.cn/djxw/jcwh_70529/202204/t20220425_1703671.shtml",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "42557370ad49ea6f0214c774e4b53051a83b3f2e39f1cb5c0735234892d7c9e7",
+          "title": "在困顿中寻找生命的光亮",
+          "url": "https://www.mm111.net/mmwb/2025-11/19/content_991530297.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "42e21cc339bf5f895f02a8c8b509e673e4f756068a3e10bf2d58df5992abcc76",
+          "title": "勤思助长智慧——读史铁生《病隙碎笔》",
+          "url": "https://www.longquan.gov.cn/art/2020/9/2/art_1229359063_59035353.html",
+          "P27": {
+            "eligible": true,
+            "selected": true
+          },
+          "P28": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "a0c714943ab0ddd038cd878e75b5221f76d3e4d8b6decd203810d8b351f6374d",
+          "title": "读《病隙碎笔》有感——于病隙中窥见生命真意",
+          "url": "https://slt.gansu.gov.cn/slt/c114998/c115025/c115029/202504/174120126.shtml",
+          "P27": {
+            "eligible": true,
+            "selected": true
+          },
+          "P28": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "4c0f447fc09486ae88ad9bd9fd2c159e1ed7a8320da2079a4ee3c141ead28bc7",
+          "title": "委员荐书《病隙碎笔》",
+          "url": "https://zx.fuzhou.gov.cn/zz/ywjx/ywjx/202508/t20250814_5061680.htm",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "c388c0f960256aa4236dc38c59e6f647b3ff25e7547102b15f0fbed03d8d4941",
+          "title": "《病隙碎笔》读后感",
+          "url": "https://paper.ycnews.cn/rb/pc/content/202404/24/content_185779.html",
+          "P27": {
+            "eligible": true,
+            "selected": true
+          },
+          "P28": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "82d9cd71d62ed5e9571cb18b4b8fe0d7f0c31789d4920b2e847e0ef02f176f3e",
+          "title": "读书心得之:病隙碎笔",
+          "url": "https://yjglj.suzhou.gov.cn/szsafety/jgdj/201306/527b958e28bb450385377bfdbec7fc19.shtml",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P27": "selected",
+        "P28": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "病隙碎笔 史铁生 书评",
+        "《病隙碎笔》史铁生 读后感 评价",
+        "病隙碎笔 史铁生 论文 研究 文学评论 哲思文体",
+        "史铁生 病隙碎笔 韩少功 评论 随笔 十周年"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P28-B8",
+      "capture_sha256": "2dd1a1d980bd3867d4686d0d8c1887cde9d40f5cd125cdfeb4e9c994029ba980",
+      "P27": {
+        "candidates": [
+          "W4",
+          "W5",
+          "W11"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "f277eb41abae8d0da3d7bbb2f4034d1ab946d5410f2df4de0234b8a50a6ef232",
+          "candidates": [
+            "W4",
+            "W5",
+            "W11"
+          ],
+          "model": [
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P28": {
+        "candidates": [
+          "W4",
+          "W5",
+          "W11"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "f277eb41abae8d0da3d7bbb2f4034d1ab946d5410f2df4de0234b8a50a6ef232",
+          "candidates": [
+            "W4",
+            "W5",
+            "W11"
+          ],
+          "model": [
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "2a409e710d09287bcb9a708db3b38ba082fbc5d3e0dbc086adb99461a29e8fbf",
+          "title": "《温故一九四二》:从小说到电影",
+          "url": "https://www.people.com.cn/24hour/n/2012/1208/c25408-19832204.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "57c57c93b71a1da532489fe793f9ad39638be65ceeda95238887f383bf0c0773",
+          "title": "锐评 束彩婷:《一九四二》——历史灾难面前的女性困境与自我救赎",
+          "url": "https://thepaper.cn/newsDetail_forward_29453060",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "1e6845c7560e8487158ecd9243ae0f3f4deb2f5c30ee02b68e723b713be4241d",
+          "title": "温故一九四二",
+          "url": "https://baike.baidu.com/item/%E6%B8%A9%E6%95%85%E4%B8%80%E4%B9%9D%E5%9B%9B%E4%BA%8C/8073565",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "6774e81c6bc7526bb10f82cbfe53d11b1e1de6df006fc01aee52ee0c7ab23510",
+          "title": "感知历史深处的民族之疼——读刘震云《温故一九四二》",
+          "url": "http://paper.0746news.com/Html/2013-01-22/26831.html",
+          "P27": {
+            "eligible": true,
+            "selected": true
+          },
+          "P28": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c21edaee2847ed31fdbffcaed7aad72e4852267fb5ed8645f7f211479c46a55f",
+          "title": "经典文学40年•刘震云《温故一九四二》",
+          "url": "https://www.qingyewh.com.cn/contact_view.aspx?Id=3427",
+          "P27": {
+            "eligible": true,
+            "selected": false
+          },
+          "P28": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "b3b56974cb820b33c64fb94555e14411149877286c616844b6e97fa948bd0501",
+          "title": "《温故一九四二》",
+          "url": "https://szb.gyxww.net/html/2013-05/10/content_52853.htm",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "e601ec8d3ad5d39c1969d400ab0e3134bfb58bd2b3222cca8c703bc43b5a1b8f",
+          "title": "刘震云:弄清真相得下笨工夫",
+          "url": "https://old.library.sh.cn/dzyd/spxc/list.asp?spid=5552",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "01cef652e3baecf09a1ac5f9ab3620e886be87c7ad5ce4a6417e8feae777ac87",
+          "title": "唤醒当代人的民族记忆(张光茫)",
+          "url": "https://www.chinawriter.com.cn/wxpl/2012/2012-12-17/149593.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "57d2aea41a3467d1c53de012bfbb9c7ea3c5b8731dcd57c336dfa6ad00e76c36",
+          "title": "《温故1942》:从小说到电影",
+          "url": "https://www.liaoningwriter.org.cn/news-show-10528.html",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "b56ad2bd4996d1e3e24c36a182e795af256bda91cb944ff5579a5fa69d6eec22",
+          "title": "《溫故一九四二》:從小說到電影",
+          "url": "http://news.big5.enorth.com.cn/system/2012/12/08/010375687.shtml",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "a9d268ac7e6d13740678ee55ab62cafa7a005ef2991b9180c34675446ff458c9",
+          "title": "《温故一九四二》读后感",
+          "url": "https://zhuwanyu.com/articles/wen-gu-yi-jiu-si-er-du-hou-gan/",
+          "P27": {
+            "eligible": true,
+            "selected": false
+          },
+          "P28": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "d998c50787139a8d050de1fde438adabb6cc8ab0c9f455bd92d87f77bde76408",
+          "title": "《温故一九四二》读后小记",
+          "url": "https://www.toutiao.com/article/7126699957998174750/",
+          "P27": {
+            "eligible": false,
+            "selected": false
+          },
+          "P28": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P27": "selected",
+        "P28": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "刘震云《温故一九四二》书评",
+        "《温故一九四二》读后感 评论 刘震云",
+        "《温故一九四二》 研究 论文 调查体小说 评析",
+        "刘震云 温故一九四二 豆瓣 短评 评价"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P5",
+  "status": "QUALITY_GATE_NOT_PASSED",
+  "comparison": "same captured sources, same model-selected IDs, two pure guards; no independent baseline provider rerun",
+  "known_development_sources": 36,
+  "fresh_provider_sources": 31,
+  "actual_pipeline_replays_match": true,
+  "independent_method_review": {
+    "sources_recomputed": 67,
+    "evidence_mismatches": 0,
+    "cut_flags_match": true,
+    "uncertain_excluded": true,
+    "reviewer": "separate assistant; not human validation"
+  },
+  "runtime_unchanged_after_freeze": true,
+  "runtime_sha256": "d05377556a7a578e67f990f4e414ff27eedca0a359afe64ff2495f32dec54652",
+  "post_freeze_reporting_correction": {
+    "file": "experiments/book-review-quality-v4/evaluate.ts",
+    "old": "search.calls.length ?? 0",
+    "new": "search.calls ?? 0",
+    "reason": "search.calls is numeric, not an array",
+    "frozen_sha256": "ced6eb64d80bdf1f21086b20cea2dd94ee88fb41625387bc2ea169b683f0ce86",
+    "current_sha256": "f97d385c6adad29150915cb72601ded323f340efc6cde7c6429ad1797772a830",
+    "only_this_line_changed": true,
+    "old_36_source_rows_and_metrics_unchanged": true,
+    "rules_or_labels_changed": false
+  },
+  "fresh_final_ids_unchanged": true,
+  "fresh_guard_new_false_positive": {
+    "task": "P5-B1",
+    "source_id": "W2",
+    "label": "no",
+    "model_selected": false,
+    "actual_retained": false,
+    "reason": "course recommendation page with quoted endorsements; main-title matching exposes old genre weakness"
+  },
+  "tests": {
+    "native_integration": {
+      "passed": 233,
+      "failed": 0,
+      "files": 7
+    },
+    "api_build": "PASS",
+    "independent_candidate_probes": {
+      "passed": 12,
+      "failed": 0
+    },
+    "root_suite": "NOT_RERUN; PR86 retained 16 failures and 1 unhandled error"
+  },
+  "dependency_installation": "frozen offline install attempted and own process terminated for slow progress; byte-identical manifests/lockfile checked before reusing P4 dependency installation",
+  "merge": false,
+  "deploy": false
+}

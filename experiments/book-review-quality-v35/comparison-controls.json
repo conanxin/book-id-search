@@ -1,0 +1,67 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P36",
+  "task": "P34-B8",
+  "id": "W9",
+  "cases": [
+    {
+      "version": "P35",
+      "author": "刘震云著",
+      "mask": false,
+      "ids": [
+        "W9",
+        "W11"
+      ]
+    },
+    {
+      "version": "P35",
+      "author": "刘震云著",
+      "mask": true,
+      "ids": [
+        "W9",
+        "W11"
+      ]
+    },
+    {
+      "version": "P35",
+      "author": "鲁迅著",
+      "mask": false,
+      "ids": []
+    },
+    {
+      "version": "P35",
+      "author": "鲁迅著",
+      "mask": true,
+      "ids": []
+    },
+    {
+      "version": "P36",
+      "author": "刘震云著",
+      "mask": false,
+      "ids": [
+        "W9",
+        "W11"
+      ]
+    },
+    {
+      "version": "P36",
+      "author": "刘震云著",
+      "mask": true,
+      "ids": [
+        "W9",
+        "W11"
+      ]
+    },
+    {
+      "version": "P36",
+      "author": "鲁迅著",
+      "mask": false,
+      "ids": []
+    },
+    {
+      "version": "P36",
+      "author": "鲁迅著",
+      "mask": true,
+      "ids": []
+    }
+  ]
+}

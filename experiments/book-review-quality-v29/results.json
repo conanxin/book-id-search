@@ -1,0 +1,2101 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P30",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 61,
+      "no": 18,
+      "uncertain": 17
+    },
+    "P29": {
+      "proposed_outside": 0,
+      "supplemental_calls": 1,
+      "selected": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 3
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P30": {
+      "proposed_outside": 0,
+      "supplemental_calls": 1,
+      "selected": {
+        "yes": 9,
+        "no": 0,
+        "uncertain": 1
+      },
+      "eligible": {
+        "yes": 10,
+        "no": 0,
+        "uncertain": 3
+      },
+      "requests": 5,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P30-B1",
+      "capture_sha256": "33c3a0cddff57f8616541ab0731bf9cc3f1a6a9b4bdd8df41a11670147219e42",
+      "P29": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W12"
+        ],
+        "model": [
+          "W6",
+          "W12"
+        ],
+        "final": [
+          "W6",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "cb7aeac2a450af6c967af9b6f1f34918e1222bc3b97fa4d812e21ca46e6e100e",
+          "candidates": [
+            "W3",
+            "W6",
+            "W12"
+          ],
+          "model": [
+            "W6",
+            "W12"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P30": {
+        "candidates": [
+          "W3",
+          "W6",
+          "W12"
+        ],
+        "model": [
+          "W6",
+          "W12"
+        ],
+        "final": [
+          "W6",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "cb7aeac2a450af6c967af9b6f1f34918e1222bc3b97fa4d812e21ca46e6e100e",
+          "candidates": [
+            "W3",
+            "W6",
+            "W12"
+          ],
+          "model": [
+            "W6",
+            "W12"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "e56d8a162f7911962990bdcb32b64b50eddece8d843f710b9467c0e70d9a50a8",
+          "title": "马克·吐温的《百万英镑》",
+          "url": "https://www.peopleapp.com/rmharticle/30019092199",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "2477920ed53295ac587e7c27d1dfe2d6f608ec2dd4e6315f05e395f1ed468e9f",
+          "title": "百万英镑的故事",
+          "url": "https://baike.baidu.com/planet/issue?issueId=12172447",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "0adc54a3a3251d4aa1b329b0156daec0e354405212917a3fb4380f9d70ce4695",
+          "title": "｢跟着王源来读书｣之《百万英镑》",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=7a442b40abbb00c8e0b3fbde",
+          "P29": {
+            "eligible": true,
+            "selected": false
+          },
+          "P30": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "b837d085c10ea981010bf2490b5c985732bb650dce9e460b718c2393ee102a91",
+          "title": "读小说《百万英镑》有感",
+          "url": "https://www.yuwenmi.com/duhougan/1053514.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c9c1f626ae7121fa034e029db07dfdb54839e7abc6946158be8e219407d04453",
+          "title": "《百万英镑》:一个底层男人暴富的背后,是作者对拜金主义的讽刺",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=56eafc2068e92928256b4184",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "7be72a0e59ad699690ff6c7731d4d6d20069a355ee7d9e4c0fda47ed72f767b2",
+          "title": "[阳光书评]做个幸运人——《百万英镑》",
+          "url": "https://54shine.neepu.edu.cn/content.jsp?wbnewsid=4054&wbtreeid=1226",
+          "P29": {
+            "eligible": true,
+            "selected": true
+          },
+          "P30": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "5f2db656b9ebb5c403ecfb1d4db365da93c4704989aa2d36aba5d764a937c8af",
+          "title": "《百万英镑》 一场金钱与人性的幽默盛宴",
+          "url": "https://news.hubeidaily.net/pc/c_3529123.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "a9a0fe699ecc08a81368a5c675977d08995b2f5b8e8f4259de7e80e112add2fd",
+          "title": "批判但不绝望",
+          "url": "https://epaper.gmw.cn/blqs/html/2015-12/01/nw.D110000blqs_20151201_2-02.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "e09887b85b5fd7b533be5c77c9c91bd874c86611a861d7bac112ab11687b320c",
+          "title": "读《百万英镑》有感",
+          "url": "https://szb.hz66.com/hzwb/html/2019-04/28/content_10_5.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "646b53fe85925469dff2886844bd45a59ee67c77bd438cf14a07e5f0888bf3a3",
+          "title": "百万英镑",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1612875321&r=space%2Fperson%2Fblog%2Fview&sid=F259F9A57BE87692E04010AC73D40970",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "360eee13ba23dbb2982ef1ebe3ab5b6f381c9f3ae400a6d8d7d81e5795e4e555",
+          "title": "《百万英镑》观后感",
+          "url": "https://www.icourse163.org/forum/1001974001/topic-1320905748.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "df0c2fe20f9907bd6723509156100a47f1eaa343b3c3b3f3c54a9a9849140b94",
+          "title": "《百万英镑》读后感600字500字作文",
+          "url": "https://mip.55087.cn/article/781248.html",
+          "P29": {
+            "eligible": true,
+            "selected": true
+          },
+          "P30": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "outcomes": {
+        "P29": "selected",
+        "P30": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "马克·吐温 百万英镑 书评",
+        "\"百万英镑\" 吐温 读后感 赏析",
+        "《百万英镑》 吐温 论文 研究 分析 英文评论",
+        "\"The £1,000,000 Bank Note\" Mark Twain criticism analysis essay"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P30-B2",
+      "capture_sha256": "6053d2ffc21b15b9c65cc414faf9dba066a6cdb43ea0570680c81b2e53feb632",
+      "P29": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P30": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "71ff5d43094198a5fcd3fac88678076381b14f2151c3a09acc7e6ba7087b30e4",
+          "title": "The Happy Prince and Other Tales",
+          "url": "https://www.book345.com/detail/9780679444732-The-Happy-Prince-and-Other-Tales",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "1175b582afbddf90c40be72578abf51b39d277fd30281160a6064aeb3ed8018e",
+          "title": "快樂王子與王爾德童話",
+          "url": "https://webpac.ntcu.edu.tw/WebpacMobile/bookdetail.do?action=view_2&id=446980",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "04909bb892f82e6d9afd14b383f887dd8615039945bd685e63090a5c1434e47c",
+          "title": "眾神寵愛的天才( Complete Oscar Wilde’s Fairy Tales)",
+          "url": "https://children.moc.gov.tw/book/217105",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "030e3518b38cc42a95c9b839256bc598747a109498aca7d5c87bc34a56bf7ea6",
+          "title": "星孩(奥斯卡·王尔德著书籍)",
+          "url": "https://baike.sogou.com/v83231194.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "9ae60261c62119263acaccb3d58d6e511ceef5a7a5e0f96bbabfaff7db0ea573",
+          "title": "奥斯卡·王尔德的唯美主义世界童话",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1614193204&r=space%2Fperson%2Fblog%2Fview&sid=F259F9AF108D7692E04010AC73D40970",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "917dc1a7d24425fdab9386597151e6f77d173c412a608b4a9857d7f7d98ddcfe",
+          "title": "青报读书周刊 童话是打开现实世界的另一道拱门",
+          "url": "https://www.guanhai.com.cn/p/317224.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "8a752e8158c4347a4149309572580d92f18c0c3c3c86c0c12cf98961272c8af0",
+          "title": "《王尔德童话》读后感700字范文",
+          "url": "https://m.diyifanwen.com/fanwen/xiaoxueshengduhougan/19331327.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "dbdecd129203879dd5df96c85a6c5e5d56bed87e2cb9668d4ebb7a067a4a7d5b",
+          "title": "【亲子阅读·英文故事】全年龄段绝美童话:王尔德与他的《快乐王子童话故事集》",
+          "url": "https://www.peopleapp.com/rmharticle/30021497238",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "69b27bdea06697f78a8cc164c8b209dffc83e24c7bea2244cf68a935210eee21",
+          "title": "《快乐王子》阅读赏析",
+          "url": "https://www.wuhaneduyun.cn/index.php?r=space/school/content/view&id=58992",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "bb46756e09faba733ac1b2e23ec1d19299e72e443879f0d82e6e388e6600624b",
+          "title": "美的淋漓盡致—奧斯卡.王爾德(中文四A 496010934李柔潔)",
+          "url": "https://folkanddrama.pixnet.net/blog/posts/10001201441",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "6208b56c52e08d53a1e53f1a50fa909d094ec274ec46bd0c666314e46107fa9c",
+          "title": "The Happy Prince and Other Tales: fortuna editoriale delle fiabe di Oscar Wilde",
+          "url": "https://www.tesionline.it/v3/thesis-paragraph.jsp?id=33297",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "a61c96ee2ac87d9154b46ca5a66fd8ab5f55457e5a0dcfda67a7c9c426ea9546",
+          "title": "The Happy Prince",
+          "url": "https://grokipedia.opelly.me/articles/the-happy-prince",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P29": "no_candidates",
+        "P30": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "王尔德童话 书评 奥斯卡·王尔德 童话",
+        "Oscar Wilde fairy tales review criticism \"The Happy Prince\"",
+        "王尔德童话 译林出版社 王林 译 书评 评介",
+        "Wilde fairy tales criticism Jack Zipes subversive texts Wilde's fairy tales scholarly article"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P30-B3",
+      "capture_sha256": "5f79591e602d83920c8af79dbe799083e2bac603679ce4361531ce61ffc989ac",
+      "P29": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P30": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "3531d51c5bfee59704893af7c8afdabcf44ebd8789e63509549914ac56ac26ee",
+          "title": "《查拉图斯特拉如是说》",
+          "url": "https://www.dushuguan.com/book/66162560",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "1ca522fcc03d2d4e85a7debd45624f8e1fda3338dd3717662a4d4197e338a489",
+          "title": "查拉图斯特拉如是说",
+          "url": "https://www.book345.com/detail/9787553518329-%E6%9F%A5%E6%8B%89%E5%9B%BE%E6%96%AF%E7%89%B9%E6%8B%89%E5%A6%82%E6%98%AF%E8%AF%B4",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "5b078549316a8a6b04aaf00bc864d385ff6baff95a9e06ef6a79cf7e9bc968b3",
+          "title": "诗意的哲学宣言——尼采《查拉图斯特拉如是说》深度解析",
+          "url": "https://m.toutiao.com/article/7696498017030537737",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "2120dc9fd44e5f3d50403c69eca1d6ba6cf9882917a2822241215a9b42f5adec",
+          "title": "《查拉图斯特拉如是说》",
+          "url": "https://book.heie.cn/0dc/10008818.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "4cb33b6b7f049766ffa6428dd9828238272741e238ce5de2453b14ede1dd4315",
+          "title": "一小時讀通《查拉圖斯特拉如是說》",
+          "url": "https://www.ebookservice.tw/ml/book/c240415f-62d2-4d58-9433-ed80a4da601d",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "1a27cf9d65f103f097a15dff8fc1cebb56a24c0289d0b5a0b6a33b064ecaf34b",
+          "title": "尼采《查拉图斯特拉如是说》:所谓勇敢,就是敢于超越",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=c88e91fe59f4081a8590db0c",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "4ae3e2ff2097e3ca5962996612fea831afc04d7ef2484b444530f84bce4b20fb",
+          "title": "《查拉图斯特拉如是说》",
+          "url": "https://book.heie.cn/b41/10008938.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "af8719a61463e91e9555b4ac985227f6527063abf5eef2a76ee3805da206665c",
+          "title": "查拉图斯特拉如是说(德国哲学家弗里德里希·尼采创作的书籍)",
+          "url": "https://baike.sogou.com/v661990.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "c12e6334f83371ae68548f14f17acb17a9fccf9ca05cde3a3afab1cfea769ace",
+          "title": "《查拉图斯特拉如是说》书评",
+          "url": "https://ycct.swjtu.edu.cn/info/1015/1086.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "a42ba2b52ad27a21821968566b7e9503aad461f4a9ac59720cb690ae8db21921",
+          "title": "《查拉图斯特拉如是说》",
+          "url": "https://book.heie.cn/199/10010753.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "e8a5371cfff29ca79d682dd6ac537c7dfad35759dd4a2f239ec030d9aaf0ce06",
+          "title": "查拉图斯特拉如是说",
+          "url": "https://www.dedao.cn/ebook/detail?id=6JvkYVNn8NXVry5MeG6Z9RALK2dxJ3GPdVLw7olBEmjgakz1DPvYObQ4qpQdZqme",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "069f1337ed9f89d9a3778ce6fa857056e9935b671ff638ffa2dc3a17bf0d8a0b",
+          "title": "查拉图斯特拉如是说",
+          "url": "https://www.dedao.cn/ebook/detail?id=bBVDEXGGLn7eB51b8NjVRqDoQJPMk3a9q63adYrXmAxE4Ov92lgzK6ZypxLqdQjp&source=douban",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P29": "no_candidates",
+        "P30": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "查拉图斯特拉如是说 书评 尼采 导读 评述",
+        "《查拉图斯特拉如是说》 豆瓣 读书 评论",
+        "Thus Spoken Zarathustra book review scholarly analysis interpretation",
+        "《查拉图斯特拉如是说》 论文 研究 孙周兴 解读 导读 书评"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P30-B4",
+      "capture_sha256": "31b40f48cf03358025d6e9bf50cd92755a901c665e76281dff66e6bc2e174173",
+      "P29": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P30": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "fb911d30c8b40219bc90323ec811e7006c52377c0bae76b929b99481432762e5",
+          "title": "《小王子》作者圣埃克苏佩里:每次返航,都是为了再次出发",
+          "url": "https://news.gmw.cn/2024-08/29/content_37529964.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "a7aca0568f558ca56b3738e83b7b41734609f888363976c79e5fa62f5c2e4b27",
+          "title": "《小王子》作者圣埃克苏佩里:每次返航,都是为了再次出发",
+          "url": "https://epaper.gmw.cn/gmrb/html/2024-08/29/nw.D110000gmrb_20240829_1-13.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "396612ce0b74597dc014624b973e3f2c2b8a3a42e13b46fccb6ce4ce21356d27",
+          "title": "跟“小王子”学会的",
+          "url": "http://paper.ce.cn/jjrb/html/2013-06/01/content_158347.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "75dd8f8d1e2edfec28503af70b016852e0437fc620e53bb07ca3af9cb4c468a6",
+          "title": "第55期:《小王子》",
+          "url": "https://lib.haut.edu.cn/info/1309/3779.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "d74e607d38eba17c0b2c1cbf0d3e6cd5dc39c92b7c9369eac03bc2dec6bd73ca",
+          "title": "通天·玲珑·气息如兰——我读《小王子》 毕飞宇",
+          "url": "https://www.peopleapp.com/rmharticle/30021517017",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "9547df2ff7a12bc47b12d8f0e1d16881beabb2b45c609ead4213e11d3e9886d0",
+          "title": "以玫瑰之名,叩问爱与责任的本真",
+          "url": "https://cinic.org.cn/zgzz/qy/1641013.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "a172a0f4d998f40146a6882c71a723af7efe58ab485d6b5fd3c7c4a16a722bdb",
+          "title": "《小王子》问世80周年“本质上的东西用眼睛看不见”_腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20260604A05FOT00",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "e213dc75aabc3a7118686fc96ff3587e1361fa58b527880293bc281d2289a11d",
+          "title": "《小王子》书评",
+          "url": "https://ycct.swjtu.edu.cn/info/1015/1052.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "49d6df2d778150016491376241122a8acca1d9046f39bbbe0349c43335191211",
+          "title": "以童心看世界",
+          "url": "https://m.chinanews.com/wap/detail/cht/zw/9222193.shtml",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "932b79a58860e1e04fe273d20ca479ca5b3c633b96c7523bac34ae5b7256d409",
+          "title": "以童心看世界(一捧书香)",
+          "url": "https://book.youth.cn/zx/202006/t20200627_12385379.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "7461e35a86b57bc8e053dd588489235dd1a55f71f6ce0156498354d76d5bcc60",
+          "title": "Review: Antoine de Saint-Exupéry’s “The Little Prince”",
+          "url": "https://www.words-and-dirt.com/?p=7512/",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "4a50f6c02de0521e45ae4a13729fc38aba36b470b4c5d24cd715128fcb1e0ed5",
+          "title": "The Little Prince",
+          "url": "https://readandrecommend.com/books/the-little-prince",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P29": "no_candidates",
+        "P30": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "小王子 圣埃克苏佩里 书评",
+        "The Little Prince Antoine de Saint-Exupéry book review criticism",
+        "《小王子》 译本 研究 批评 论文 圣埃克苏佩里 童话 体裁 研究",
+        "小王子 读后感 书评 site:book.douban.com"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P30-B5",
+      "capture_sha256": "8d7865565dae6f14c708e44fc7547c6fc39a43901bc67c4b5663d8d2da883b3f",
+      "P29": {
+        "candidates": [
+          "W2",
+          "W7",
+          "W10"
+        ],
+        "model": [
+          "W7",
+          "W10"
+        ],
+        "final": [
+          "W7",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "dbd21b02e848f105e6ca51c3cddd57f3558c8aa7113ae338e02f67979379c3c5",
+          "candidates": [
+            "W2",
+            "W7",
+            "W10"
+          ],
+          "model": [
+            "W7",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P30": {
+        "candidates": [
+          "W2",
+          "W7",
+          "W10"
+        ],
+        "model": [
+          "W7",
+          "W10"
+        ],
+        "final": [
+          "W7",
+          "W10"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "dbd21b02e848f105e6ca51c3cddd57f3558c8aa7113ae338e02f67979379c3c5",
+          "candidates": [
+            "W2",
+            "W7",
+            "W10"
+          ],
+          "model": [
+            "W7",
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "648550daa478db2c5be8d4a4fe906314827d362e327353c708da9c84a21c7804",
+          "title": "坟-鲁迅杂文",
+          "url": "https://baike.baidu.com/item/%E5%9D%9F-%E9%B2%81%E8%BF%85%E6%9D%82%E6%96%87/12079671",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "2fec14018f72a064b0584a4ef0affa23ded6d048d51cbaa8e5489e5e9796bd02",
+          "title": "《坟》读后感摘抄",
+          "url": "https://www.wenzhangba.com/jingdianjingxuan/202011/1025759.html",
+          "P29": {
+            "eligible": true,
+            "selected": false
+          },
+          "P30": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "34b2eeda9eab4c0e426178387d6d8414d818370cad441caf556bdcc9be251c4d",
+          "title": "为了忘却的记忆",
+          "url": "http://news.sdut.edu.cn/article?id=1648",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "f0256d21cd0c98a1d2c68a71243bf5c1ebcaee71c736576b3276ae1fe2977b62",
+          "title": "坟",
+          "url": "https://baike.baidu.com/item/%E5%9D%9F/64998922",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "18ba348ef33a178ccbc68bd93aadfadd83bdb1dfed005e3539efb155a63e75c4",
+          "title": "《坟》与“坟”:鲁迅绝望的1926年",
+          "url": "https://www.wyzxwk.com/e/mp/content.php?classid=21&id=429159",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "1175783010607c39a837bf4acbcac3dcf0a8a665a62610d2cd3711a27cb47bf8",
+          "title": "阴暗而明亮——浅谈《坟》中的历史批判与文化革新",
+          "url": "https://ecatest.cdnetworks.com/douban-proxy/--rw--book---douban---com--wr--/review/9282940",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "8fcda6a0f6d617f27dd40f4d94ef9dba67b1c070f6a77c25be9f5e0b4e316fac",
+          "title": "重读《坟》:鲁迅绝望的1926年",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0122/c419384-32008727.html",
+          "P29": {
+            "eligible": true,
+            "selected": true
+          },
+          "P30": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "ec8dc164dc11d29e16dc04d495e6bbe687d0fdf5dbe7f7b489b31e994f351294",
+          "title": "坟",
+          "url": "https://baike.baidu.com/item/%E5%9D%9F/60683402",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "d770f85e5311275195157bfe3f0ecf44ba8852a7aa66479bacf7748e1aaad54b",
+          "title": "让女人也像人一样地活下去——《坟》读后",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=c305a5b01e13736edb20b608",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "19fbe56f106e6498678990667bea855a3d0933a7c5675e6e09073cd820c354d6",
+          "title": "掘坟与铸剑——重读鲁迅《坟》于绝望的荒原找寻启蒙的火光",
+          "url": "https://www.toutiao.com/w/1849361215540234/",
+          "P29": {
+            "eligible": true,
+            "selected": true
+          },
+          "P30": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "809f77fc5a58371733f4f4a01f5ff5ce5673b37e9e5810aa1821369a5165d700",
+          "title": "陈平原:分裂的趣味与抵抗的立场——鲁迅的述学文体及其接受",
+          "url": "https://www.aisixiang.com/data/40857.html?page=10",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "d5c560faae838f576ea9fcbac0883515ce0e22b1c0bdbb5aef269f76bf416179",
+          "title": "鲁迅杂文集《坟》简介 发布时间:2024/6/19 阅读次数:398 字体大小: 【小】 【中】【大】",
+          "url": "https://www.qlwz.web-16.com/Article.asp?ClassID=1323&id=48675",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P29": "selected",
+        "P30": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "鲁迅 《坟》 书评 研究 评论",
+        "《坟》 鲁迅 杂文集 评析 论文",
+        "陈平原 鲁迅 《坟》 述学文体 论文 研究",
+        "钱理群 《坟》 导读 鲁迅 解读 纪念"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P30-B6",
+      "capture_sha256": "4014f66499da792245df7e376ec4f29b355d20f228085e1317198edceed7b415",
+      "P29": {
+        "candidates": [
+          "W5",
+          "W10"
+        ],
+        "model": [
+          "W10",
+          "W5"
+        ],
+        "final": [
+          "W10",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "7d83ff4434d40d3421dd93edd20e6855c064132e7b3a91474f7f04c1bd21fe34",
+          "candidates": [
+            "W10"
+          ],
+          "model": [
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": {
+          "digest": "6a46806919135e89ce49a587322fb5c60e06fa7449774ac35b12b9171abcba31",
+          "candidates": [
+            "W5"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        }
+      },
+      "P30": {
+        "candidates": [
+          "W5",
+          "W10"
+        ],
+        "model": [
+          "W10",
+          "W5"
+        ],
+        "final": [
+          "W10",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "7d83ff4434d40d3421dd93edd20e6855c064132e7b3a91474f7f04c1bd21fe34",
+          "candidates": [
+            "W10"
+          ],
+          "model": [
+            "W10"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": {
+          "digest": "6a46806919135e89ce49a587322fb5c60e06fa7449774ac35b12b9171abcba31",
+          "candidates": [
+            "W5"
+          ],
+          "model": [
+            "W5"
+          ],
+          "valid": true,
+          "outside": []
+        }
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "097fbd97bffef7e7e4456e68a5369941ba62073677100d22e8e8d4dec6672ab8",
+          "title": "读懂莫言《天堂蒜薹之歌》:一场丰收的灾难,一曲底层农民的悲歌",
+          "url": "https://m.toutiao.com/article/7702715379142951458",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "9bd07849ebc78dcb6d4e9004f7eabda1ebe6c1443e90a659c222757940fe2c56",
+          "title": "天堂蒜薹之歌",
+          "url": "https://www.dedao.cn/ebook/reviews?id=lxaVvndNG6D4kgLJ2OKxqVMmE1zXPwV2ovpwAdjyQeYR75vbaBnr9ol8pZERLg1m",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "28409a784fe78a1111ae56f851e40238dd80053bebdcdf71878f826c18a09162",
+          "title": "天堂蒜薹之歌",
+          "url": "https://baike.com/wikiid/7244884151353229369",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "1273d4ac311d395b912a2b96873f6a9eae2ccdc97c0e189efca9201da3e18963",
+          "title": "读《天堂蒜苔之歌》有感",
+          "url": "http://www.chinacourt.cn/article/detail/2014/05/id/1286348.shtml",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "c946cfec0a38dc4db841d4fc9e2039f2ab3bcf322daff44a8a83ca625e64a500",
+          "title": "《天堂蒜薹之歌》:搅动热血和良知之作",
+          "url": "https://www.chinanews.com.cn/cul/2012/10-24/4273987.shtml",
+          "P29": {
+            "eligible": true,
+            "selected": true
+          },
+          "P30": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "uncertain",
+          "input_sha256": "e4cb5892ab27fffad7d6d914a9532629cd0eb25976b0e1664a50e1d4715c6669",
+          "title": "天堂蒜薹之歌",
+          "url": "http://www.newton.com.tw/wiki/%E5%A4%A9%E5%A0%82%E8%92%9C%E8%96%B9%E4%B9%8B%E6%AD%8C/2098527",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "17bbe7833b6e75d90b07794d76b788756e9f43414804bb13ae8ca238d1d9a8d2",
+          "title": "从现实哀歌到时代寓言——论《天堂蒜薹之歌》的版本变迁与民间面向",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0125/c404030-32010866.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "78b139f9b7e6a6724ccd9c1e8722515232a3fa269414de6c42d3a248d1fb9644",
+          "title": "莫言作品简介及点评",
+          "url": "https://epaper.gmw.cn/wzb/html/2012-11/03/nw.D110000wzb_20121103_1-03.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "eb6350264a8afb307f85637dbeda5e3f88ca0c8ea469c96bac9a1dd9d25a497f",
+          "title": "对现实的追问和思考",
+          "url": "https://vip.chinawriter.com.cn/member/gongbaoyan/viewarchives_298615.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "f272966b8b9189ef9895ca1c286a67688c84825bafaac17237fd24ced39c0987",
+          "title": "书评:《天堂蒜薹之歌》",
+          "url": "https://www.toutiao.com/article/7311981501464756762",
+          "P29": {
+            "eligible": true,
+            "selected": true
+          },
+          "P30": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "d9b9f9d60308b191a3bc8ce6d54947348529ddd253f8ba0c7eb5ac26d83ef73c",
+          "title": "解读莫言之六:《天堂蒜薹之歌》——生存的苍凉与温顺的羔羊//李恒昌",
+          "url": "https://m.booea.com/news/show_2692468.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "b568e27a3ff14848534d02e596409f0c9c9e00d95e3878438432e4f168e7ae3d",
+          "title": "解读莫言之六:《天堂蒜薹之歌》——生存的苍凉与温顺的羔羊//李恒昌",
+          "url": "https://www.zdwx.com//news/show_2692468.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P29": "selected",
+        "P30": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "天堂蒜薹之歌 莫言 书评",
+        "《天堂蒜薹之歌》 莫言 评论 解读"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P30-B7",
+      "capture_sha256": "9f0d9849929020f4c074a7962bb3b92a18aad21b5b286dd4d97bbfa71ea772a0",
+      "P29": {
+        "candidates": [
+          "W6",
+          "W7",
+          "W9"
+        ],
+        "model": [
+          "W7",
+          "W6"
+        ],
+        "final": [
+          "W7",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "3808aea6f6d033bf8565b19331671346c41f1e3a2be15f59a17591ab6c29958b",
+          "candidates": [
+            "W6",
+            "W7",
+            "W9"
+          ],
+          "model": [
+            "W7",
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P30": {
+        "candidates": [
+          "W6",
+          "W7",
+          "W9"
+        ],
+        "model": [
+          "W7",
+          "W6"
+        ],
+        "final": [
+          "W7",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "3808aea6f6d033bf8565b19331671346c41f1e3a2be15f59a17591ab6c29958b",
+          "candidates": [
+            "W6",
+            "W7",
+            "W9"
+          ],
+          "model": [
+            "W7",
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "31d09b2c23542192ac41b9491a4142d5de58ec0ee2a3cca65707aa252ce57646",
+          "title": "写给黄土地的诗篇",
+          "url": "https://app.yanews.cn/yarb/20250309/html/content_20250309002001.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "4685a7a4f648c112952acaac71f081219732279cdb191ef42f503e1e13832fc7",
+          "title": "我的遥远的清平湾",
+          "url": "https://douc.cc/kxlUag",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "8616e31ac8709ede4615a78ff3e8088c53b4026513dafde8d4fc640daa56dda4",
+          "title": "我的遥远的清平湾",
+          "url": "https://baike.baidu.com/view/528853.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "e84213026b1407f3fceb6b56d8a8abf6651447fc004d1d6578bf48bcc5fc653c",
+          "title": "《我的遥远的清平湾》",
+          "url": "https://lib.huse.edu.cn/engine2/general-rest/34489703/proxy-detail-url?pageType=1&typeId=14803252&dataTypeId=14803252&pageId=1235625&engineInstanceId=7282807&sign=7f3d220f01426c3e30eb9a3281156f1f&currentBranch=0",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "dc99bb214f25d62d0c41c80f1a0f82e607ad7f72adf2c8d00d0c475a02827c54",
+          "title": "一首朴实动人的民歌",
+          "url": "https://epaper.zgkqw.com/html/2020-11/01/content_16495_3528644.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "4da0de29e1e4da6781f345cb4d088fb5483455e79b241a58edb624489877c23d",
+          "title": "美丽总是哀愁的——读《我的遥远的清平湾》有感",
+          "url": "https://www.wuhaneduyun.cn/index.php?id=1612830684&r=space/person/blog/view",
+          "P29": {
+            "eligible": true,
+            "selected": true
+          },
+          "P30": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "aa26e5d7181afe44fb86a64dcf92f25da3bdce17b32ac8ced83551ce5f0fef2f",
+          "title": "作用于情感的“涡流”以及背景依赖——重读史铁生《我的遥远的清平湾》",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0729/c429085-31262183.html",
+          "P29": {
+            "eligible": true,
+            "selected": true
+          },
+          "P30": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "d08d0a93d7769f30d5a2d9cf3308cb3647c77dcd4792b1df1f006b9afcc6047e",
+          "title": "史铁生《我的遥远的清平湾》:面对薄情的命运,我们温情地活着",
+          "url": "https://c.m.163.com/news/a/FG814CF40541HL0Z.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "8a44e9328f4aa60f4586d75a0c4c4f8fa29108aa47385a3454e532103b251b6d",
+          "title": "读史铁生《我的遥远的清平湾》有感",
+          "url": "https://www.art-child.com/NewsDetail?id=1108280",
+          "P29": {
+            "eligible": true,
+            "selected": false
+          },
+          "P30": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "34de2e8032454fa72ea8b8edd5eba7bb4a2f1030378ae3c37651fa3a4b384fa1",
+          "title": "【荐书】史铁生:《我的遥远的清平湾》",
+          "url": "https://culture.hqu.edu.cn/info/1016/4094.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "128c42103fd301a388bfdedeecb78e12bb6e52a7bf3656f9127161be368923d2",
+          "title": "我的遥远的清平湾",
+          "url": "https://baike.baidu.com/item/%E6%88%91%E7%9A%84%E9%81%99%E9%81%A0%E7%9A%84%E6%B8%85%E5%B9%B3%E7%81%A3/20484471",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "1c07182d298270946783abf83f2b9f76e72e5abd7ffc1f7acfaef35fd46d2449",
+          "title": "为什么会有《我的遥远的清平湾》",
+          "url": "https://njucml.nju.edu.cn/5c/7f/c22623a351359/page.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P29": "selected",
+        "P30": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《我的遥远的清平湾》史铁生 书评",
+        "史铁生 我的遥远的清平湾 赏析 评论 写作研究",
+        "《我的遥远的清平湾》论文 知青文学 叙事 研究 知网 学术",
+        "史铁生 我的遥远的清平湾 人民文学 经典 重读 陶文俊 或 批评家 评论 生命哲学",
+        "《我的遥远的清平湾》 名作欣赏 王春林 知青文学中的日常叙事 重读"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P30-B8",
+      "capture_sha256": "7115ebdc812f8a6c081ea8812c64aac2df040e89a92e7670d0d0ac616c88f53b",
+      "P29": {
+        "candidates": [
+          "W5",
+          "W6"
+        ],
+        "model": [
+          "W5",
+          "W6"
+        ],
+        "final": [
+          "W5",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "1628a96198093fdecf361857aac025590598844983853310dfe450055aa7b101",
+          "candidates": [
+            "W5",
+            "W6"
+          ],
+          "model": [
+            "W5",
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P30": {
+        "candidates": [
+          "W5",
+          "W6"
+        ],
+        "model": [
+          "W5",
+          "W6"
+        ],
+        "final": [
+          "W5",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "1628a96198093fdecf361857aac025590598844983853310dfe450055aa7b101",
+          "candidates": [
+            "W5",
+            "W6"
+          ],
+          "model": [
+            "W5",
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "e491c9cb2908872caa5eed33f3d6417abca663fef368696e9159f5d3fd4aad78",
+          "title": "一分钟读一本书《鲜血梅花》余华",
+          "url": "https://www.toutiao.com/article/7497869416432960039/",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "b271137b67353fa33fdcdc0b23a877d8364c53e7b76d6db9bd33d568bc0edead",
+          "title": "鲜血梅花 编辑",
+          "url": "https://www.koudaibk.com/doc-view-18528.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "7ff8c76cdffdee7db9b8373441f40735c8f50d029d263041a1e4ac00b6f326ba",
+          "title": "余华文选",
+          "url": "http://www.shuku.net/novels/yuhua/yuhua01.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "e9a43d2708b409c70a41ff1d0e450dbf2bcec69dd4a47327adf693a88e5c07f9",
+          "title": "《鲜血梅花》:作家余华唯一的武侠小说",
+          "url": "https://www.toutiao.com/article/7644887673009685007/",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "011d52695229efd2e43800da3aade7d7ddcc34821db76e16a9f6a86056eb6fbc",
+          "title": "鲜血梅花:出门远行是一种精神漂泊 ——读余华《鲜血梅花》有感",
+          "url": "https://www.yinxiangqingyang.com/2025/0421/886454.shtml",
+          "P29": {
+            "eligible": true,
+            "selected": true
+          },
+          "P30": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "24abe4b33845c2759df2545b66107585dfef0a10fda73adf56c5c9219abfe3f0",
+          "title": "读《鲜血梅花》有感",
+          "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_237626bedef05052&faker=1",
+          "P29": {
+            "eligible": true,
+            "selected": true
+          },
+          "P30": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "12fc6f22489cf8676455e3bf9c6d2892dbbd253f9cdca398ec23fe9e68d4361f",
+          "title": "在意义的地基上钻孔——余华《鲜血梅花》",
+          "url": "https://zhongwen.hytc.edu.cn/info/1048/22895.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "47658a63a826de15208c752c640f4cbd72d131729af2068c9fdeabcc266f0752",
+          "title": "鲜血梅花:出门远行,一场精神的漂泊",
+          "url": "https://paper.wlxww.com/html/2025-04/23/content_3061661.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "cbfb8549b7202832ab7a60477441968649e70809537e51fecc40aa7769c159bb",
+          "title": "余华唯一一部武侠小说《鲜血梅花》:一场没有快意恩仇的江湖行",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=afa769b980a8d141c9cfd736",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "6aa86d565b94903b13d383384979b565487fa65b4b69c39fedc9a104e1c5b71f",
+          "title": "出门远行是一种精神漂泊",
+          "url": "https://k.sina.com.cn/article_7517400647_1c0126e4705906uh7i.html",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "05b20f37268e6df182c89e9ca1cfcef22baf6da02787c1ab35a8e53c9ca552d5",
+          "title": "鮮血梅花",
+          "url": "https://share.readmoo.com/book/1077030",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "5a243ecf14988b7ea3840c740026597acada8523c17acdfea6a882585d128073",
+          "title": "张清华给中文系本科生讲课:评余华的三部短篇小说",
+          "url": "https://humanity.hust.edu.cn/info/1108/1507.htm",
+          "P29": {
+            "eligible": false,
+            "selected": false
+          },
+          "P30": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P29": "selected",
+        "P30": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "余华《鲜血梅花》书评",
+        "余华 鲜血梅花 评论 短篇小说集",
+        "广西大学 \"传统武侠框架之下，隐藏着主体的迷茫\" 余华 鲜血梅花",
+        "《鲜血梅花》的先锋性 余华 论文 学报"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

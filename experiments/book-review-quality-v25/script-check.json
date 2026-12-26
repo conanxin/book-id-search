@@ -1,0 +1,72 @@
+{
+  "method": "post-hoc OpenCC t2s, distinct windows of 24 characters, 300 common and 80% of smaller set",
+  "totals": {
+    "P25": 7,
+    "P26": 8
+  },
+  "pairs": [
+    {
+      "task": "P26-B1",
+      "a": "W2",
+      "b": "W8",
+      "left": 1873,
+      "right": 1828,
+      "common": 0,
+      "same": false
+    },
+    {
+      "task": "P26-B2",
+      "a": "W12",
+      "b": "W3",
+      "left": 3508,
+      "right": 1644,
+      "common": 0,
+      "same": false
+    },
+    {
+      "task": "P26-B2",
+      "a": "W12",
+      "b": "W4",
+      "left": 3508,
+      "right": 1934,
+      "common": 0,
+      "same": false
+    },
+    {
+      "task": "P26-B2",
+      "a": "W3",
+      "b": "W4",
+      "left": 1644,
+      "right": 1934,
+      "common": 0,
+      "same": false
+    },
+    {
+      "task": "P26-B8",
+      "a": "W3",
+      "b": "W11",
+      "left": 1594,
+      "right": 1963,
+      "common": 0,
+      "same": false
+    },
+    {
+      "task": "P26-B8",
+      "a": "W3",
+      "b": "W12",
+      "left": 1594,
+      "right": 1606,
+      "common": 0,
+      "same": false
+    },
+    {
+      "task": "P26-B8",
+      "a": "W11",
+      "b": "W12",
+      "left": 1963,
+      "right": 1606,
+      "common": 1517,
+      "same": true
+    }
+  ]
+}

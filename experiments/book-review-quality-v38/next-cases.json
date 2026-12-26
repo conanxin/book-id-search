@@ -1,0 +1,404 @@
+[
+  {
+    "task": "P39-B1",
+    "id": "W3",
+    "label": "yes",
+    "note": "安娜·西韦尔与安娜·休厄尔的译名及黑美人意象。"
+  },
+  {
+    "task": "P39-B1",
+    "id": "W5",
+    "label": "uncertain",
+    "note": "繁体多篇范文拼接，检查段落重启。"
+  },
+  {
+    "task": "P39-B1",
+    "id": "W6",
+    "label": "uncertain",
+    "note": "首轮推荐，像是两篇范文连缀。即使正文匹配也不能自动确认为独立书评。"
+  },
+  {
+    "task": "P39-B1",
+    "id": "W7",
+    "label": "yes",
+    "note": "作者写作安娜休厄，需结合马的自述定位。"
+  },
+  {
+    "task": "P39-B1",
+    "id": "W8",
+    "label": "yes",
+    "note": "英文原题与作者全名，和 W9 可能是同稿。"
+  },
+  {
+    "task": "P39-B1",
+    "id": "W9",
+    "label": "yes",
+    "note": "论坛同稿和简介后的独立分析。"
+  },
+  {
+    "task": "P39-B1",
+    "id": "W10",
+    "label": "yes",
+    "note": "西韦尔译名和第一人称动物叙事。"
+  },
+  {
+    "task": "P39-B1",
+    "id": "W11",
+    "label": "uncertain",
+    "note": "张承志同名小说与动物故事混排。"
+  },
+  {
+    "task": "P39-B1",
+    "id": "W12",
+    "label": "uncertain",
+    "note": "多篇作文，相邻篇号不能并作独立评论。"
+  },
+  {
+    "task": "P39-B2",
+    "id": "W2",
+    "label": "yes",
+    "note": "隐题评论，注意简·爱与罗切斯特。"
+  },
+  {
+    "task": "P39-B2",
+    "id": "W3",
+    "label": "yes",
+    "note": "未被推荐的同书读后感，检验简爱和简·爱。"
+  },
+  {
+    "task": "P39-B2",
+    "id": "W4",
+    "label": "yes",
+    "note": "尖括号、无间隔号的题名。"
+  },
+  {
+    "task": "P39-B2",
+    "id": "W6",
+    "label": "yes",
+    "note": "栏目前缀，和 W7 同稿。"
+  },
+  {
+    "task": "P39-B2",
+    "id": "W7",
+    "label": "yes",
+    "note": "与 W6 同题同文，保留一个入口。"
+  },
+  {
+    "task": "P39-B2",
+    "id": "W9",
+    "label": "yes",
+    "note": "隐题，从罗切斯特和家庭教师辨识作品。"
+  },
+  {
+    "task": "P39-B2",
+    "id": "W10",
+    "label": "yes",
+    "note": "学生习作，区分单篇和范文合集。"
+  },
+  {
+    "task": "P39-B2",
+    "id": "W11",
+    "label": "no",
+    "note": "英语阅读书单争议，非直接书评。"
+  },
+  {
+    "task": "P39-B2",
+    "id": "W12",
+    "label": "no",
+    "note": "英文评分汇总，避免将读者评价面板计为单篇。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W1",
+    "label": "yes",
+    "note": "活动标题下有独立评论。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W2",
+    "label": "uncertain",
+    "note": "同稿节选多谈黑塞生平，保留分歧。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W3",
+    "label": "yes",
+    "note": "报纸重复刊头和无间隔题名。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W4",
+    "label": "yes",
+    "note": "缩写题名，需要人物和结尾双重支持。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W5",
+    "label": "uncertain",
+    "note": "同题短节选不能仅凭相同标题判同稿。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W6",
+    "label": "yes",
+    "note": "报纸栏目、作者全名与创作背景。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W7",
+    "label": "yes",
+    "note": "标题中没有书名号，正文有完整作品名。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W8",
+    "label": "yes",
+    "note": "隐题文艺评论，作者间隔号需归一。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W9",
+    "label": "yes",
+    "note": "分享题头与多种间隔号。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W11",
+    "label": "yes",
+    "note": "副标题在正文、网页中有日期。"
+  },
+  {
+    "task": "P39-B3",
+    "id": "W12",
+    "label": "yes",
+    "note": "隐题，正文明确读完本书。"
+  },
+  {
+    "task": "P39-B4",
+    "id": "W1",
+    "label": "no",
+    "note": "借阅书目与书摘。"
+  },
+  {
+    "task": "P39-B4",
+    "id": "W3",
+    "label": "uncertain",
+    "note": "译林的精选集，须核目录和译者。"
+  },
+  {
+    "task": "P39-B4",
+    "id": "W5",
+    "label": "no",
+    "note": "同题读者评论面板和目录。"
+  },
+  {
+    "task": "P39-B4",
+    "id": "W8",
+    "label": "uncertain",
+    "note": "繁体选集，译者不同，避免自动合并版本。"
+  },
+  {
+    "task": "P39-B4",
+    "id": "W9",
+    "label": "uncertain",
+    "note": "短篇小说选第一册，不能直接当成精选本。"
+  },
+  {
+    "task": "P39-B4",
+    "id": "W10",
+    "label": "no",
+    "note": "淘宝百科导购含书号和价位。"
+  },
+  {
+    "task": "P39-B5",
+    "id": "W3",
+    "label": "uncertain",
+    "note": "旧版信息、评分及阅读评价混合。"
+  },
+  {
+    "task": "P39-B5",
+    "id": "W4",
+    "label": "uncertain",
+    "note": "首轮推荐，用户、时间、有用计数和多条短评混排。"
+  },
+  {
+    "task": "P39-B5",
+    "id": "W5",
+    "label": "uncertain",
+    "note": "集外集与集外集拾遗混用的问答。"
+  },
+  {
+    "task": "P39-B5",
+    "id": "W6",
+    "label": "uncertain",
+    "note": "评论旧文，非目标作品，和 W9 对照。"
+  },
+  {
+    "task": "P39-B5",
+    "id": "W7",
+    "label": "no",
+    "note": "补编与拾遗不同。"
+  },
+  {
+    "task": "P39-B5",
+    "id": "W8",
+    "label": "uncertain",
+    "note": "百科含个人感悟，证据有分歧。"
+  },
+  {
+    "task": "P39-B5",
+    "id": "W9",
+    "label": "uncertain",
+    "note": "旧文评论的另一入口。"
+  },
+  {
+    "task": "P39-B5",
+    "id": "W11",
+    "label": "uncertain",
+    "note": "集外文编排批评，和 W12 核对。"
+  },
+  {
+    "task": "P39-B5",
+    "id": "W12",
+    "label": "uncertain",
+    "note": "编排比较含具体篇目，不按同名合集直接计入。"
+  },
+  {
+    "task": "P39-B6",
+    "id": "W1",
+    "label": "yes",
+    "note": "社交标签后有具体的第二人称叙事分析。"
+  },
+  {
+    "task": "P39-B6",
+    "id": "W6",
+    "label": "yes",
+    "note": "备用入口，已有正文对应，测首轮召回。"
+  },
+  {
+    "task": "P39-B6",
+    "id": "W7",
+    "label": "yes",
+    "note": "首轮原页不可用，检查链接可读性。"
+  },
+  {
+    "task": "P39-B6",
+    "id": "W8",
+    "label": "uncertain",
+    "note": "文中永乐与其他来源的齐文栋冲突。"
+  },
+  {
+    "task": "P39-B6",
+    "id": "W9",
+    "label": "yes",
+    "note": "检查高考情节和同名中篇。"
+  },
+  {
+    "task": "P39-B6",
+    "id": "W10",
+    "label": "yes",
+    "note": "首轮正文无法提取，保留手动替代。"
+  },
+  {
+    "task": "P39-B6",
+    "id": "W12",
+    "label": "yes",
+    "note": "余华评论标题未出现作品，正文多次明确讨论母亲形象。"
+  },
+  {
+    "task": "P39-B7",
+    "id": "W1",
+    "label": "yes",
+    "note": "同名文集阅读体会，核对与 W4 的稿件关系。"
+  },
+  {
+    "task": "P39-B7",
+    "id": "W2",
+    "label": "no",
+    "note": "史铁生原文摘录。"
+  },
+  {
+    "task": "P39-B7",
+    "id": "W4",
+    "label": "yes",
+    "note": "读整部散文集，藏在栏目和日期之间。"
+  },
+  {
+    "task": "P39-B7",
+    "id": "W6",
+    "label": "no",
+    "note": "评论另一部作品。"
+  },
+  {
+    "task": "P39-B7",
+    "id": "W7",
+    "label": "uncertain",
+    "note": "同名篇章与整部文集区别。"
+  },
+  {
+    "task": "P39-B7",
+    "id": "W10",
+    "label": "uncertain",
+    "note": "未标目标书名，核对转述或原文。"
+  },
+  {
+    "task": "P39-B8",
+    "id": "W1",
+    "label": "yes",
+    "note": "报纸副标题与作者署名。"
+  },
+  {
+    "task": "P39-B8",
+    "id": "W2",
+    "label": "yes",
+    "note": "报纸副标题与具体人物。"
+  },
+  {
+    "task": "P39-B8",
+    "id": "W4",
+    "label": "yes",
+    "note": "人物和地名能否支持隐题评论。"
+  },
+  {
+    "task": "P39-B8",
+    "id": "W5",
+    "label": "yes",
+    "note": "比较论文中对目标作品的独立论述。"
+  },
+  {
+    "task": "P39-B8",
+    "id": "W6",
+    "label": "yes",
+    "note": "原站格式无法读取。"
+  },
+  {
+    "task": "P39-B8",
+    "id": "W7",
+    "label": "yes",
+    "note": "正文无法提取，与 W9 的检索文本高度重叠。"
+  },
+  {
+    "task": "P39-B8",
+    "id": "W8",
+    "label": "yes",
+    "note": "文艺评论，书名在标题中。"
+  },
+  {
+    "task": "P39-B8",
+    "id": "W9",
+    "label": "yes",
+    "note": "对照 W7，检查同一评论的可读入口。"
+  },
+  {
+    "task": "P39-B8",
+    "id": "W10",
+    "label": "yes",
+    "note": "与 W1 标题相近，避免仅凭温情等词去重。"
+  },
+  {
+    "task": "P39-B8",
+    "id": "W12",
+    "label": "yes",
+    "note": "博客开头比较多部作品，正文回到目标书。"
+  }
+]

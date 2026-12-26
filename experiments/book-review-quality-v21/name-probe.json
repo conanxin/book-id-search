@@ -1,0 +1,264 @@
+{
+  "attribution": {
+    "task": "P22-B1",
+    "id": "W4",
+    "actual": true,
+    "swapped": true,
+    "swapped_masked": false,
+    "actual_masked": true
+  },
+  "shifts": [
+    {
+      "task": "P22-B2",
+      "id": "W2",
+      "label": "uncertain",
+      "v": "简·奥斯丁",
+      "author": [
+        true,
+        false
+      ],
+      "eligible": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "P22-B2",
+      "id": "W5",
+      "label": "yes",
+      "v": "简·奥斯丁",
+      "author": [
+        true,
+        false
+      ],
+      "eligible": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "P22-B2",
+      "id": "W6",
+      "label": "no",
+      "v": "简·奥斯丁",
+      "author": [
+        false,
+        true
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B2",
+      "id": "W9",
+      "label": "yes",
+      "v": "简·奥斯丁",
+      "author": [
+        false,
+        true
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B3",
+      "id": "W3",
+      "label": "yes",
+      "v": "弗吉尼亚·伍尔夫",
+      "author": [
+        false,
+        true
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B3",
+      "id": "W4",
+      "label": "yes",
+      "v": "弗吉尼亚·伍尔夫",
+      "author": [
+        false,
+        true
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B3",
+      "id": "W8",
+      "label": "no",
+      "v": "弗吉尼亚·伍尔夫",
+      "author": [
+        false,
+        true
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B3",
+      "id": "W9",
+      "label": "no",
+      "v": "弗吉尼亚·伍尔夫",
+      "author": [
+        false,
+        true
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B4",
+      "id": "W1",
+      "label": "no",
+      "v": "扎迪·史密斯",
+      "author": [
+        true,
+        false
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B4",
+      "id": "W4",
+      "label": "yes",
+      "v": "扎迪·史密斯",
+      "author": [
+        false,
+        true
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B4",
+      "id": "W5",
+      "label": "no",
+      "v": "扎迪·史密斯",
+      "author": [
+        true,
+        false
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B4",
+      "id": "W6",
+      "label": "yes",
+      "v": "扎迪·史密斯",
+      "author": [
+        true,
+        false
+      ],
+      "eligible": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "P22-B4",
+      "id": "W9",
+      "label": "yes",
+      "v": "扎迪·史密斯",
+      "author": [
+        false,
+        true
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B5",
+      "id": "W3",
+      "label": "yes",
+      "v": "西奥多·德莱赛",
+      "author": [
+        true,
+        false
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B5",
+      "id": "W4",
+      "label": "yes",
+      "v": "西奥多·德莱赛",
+      "author": [
+        true,
+        false
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B5",
+      "id": "W6",
+      "label": "yes",
+      "v": "西奥多·德莱赛",
+      "author": [
+        true,
+        false
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B5",
+      "id": "W8",
+      "label": "yes",
+      "v": "西奥多·德莱赛",
+      "author": [
+        true,
+        false
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    },
+    {
+      "task": "P22-B5",
+      "id": "W12",
+      "label": "no",
+      "v": "西奥多·德莱赛",
+      "author": [
+        false,
+        true
+      ],
+      "eligible": [
+        false,
+        false
+      ]
+    }
+  ]
+}
