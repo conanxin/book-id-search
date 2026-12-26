@@ -1,0 +1,48 @@
+[
+  {
+    "task": "P23-B1",
+    "matched": [],
+    "ids": [],
+    "pairs": [],
+    "distinct": 0
+  },
+  {
+    "task": "P23-B3",
+    "matched": [
+      "W4"
+    ],
+    "ids": [
+      "W4"
+    ],
+    "pairs": [],
+    "distinct": 1
+  },
+  {
+    "task": "P23-B4",
+    "matched": [
+      "W10",
+      "W1"
+    ],
+    "ids": [
+      "W10",
+      "W1"
+    ],
+    "pairs": [
+      {
+        "a": "W10",
+        "b": "W1",
+        "left": 3458,
+        "right": 1120,
+        "common": 0
+      }
+    ],
+    "distinct": 2
+  },
+  {
+    "task": "P23-B5",
+    "matched": [],
+    "ids": [],
+    "pairs": [],
+    "distinct": 0
+  }
+]

@@ -1,0 +1,2185 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P34",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 66,
+      "no": 15,
+      "uncertain": 15
+    },
+    "P33": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 11,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 15,
+        "no": 1,
+        "uncertain": 0
+      },
+      "requests": 6,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P34": {
+      "proposed_outside": 0,
+      "supplemental_calls": 0,
+      "selected": {
+        "yes": 15,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 19,
+        "no": 1,
+        "uncertain": 0
+      },
+      "requests": 7,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 4,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 4,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P34-B1",
+      "capture_sha256": "b99480a1806c00930408b06626b78553a3e51af5827833f9c17225204d0a496d",
+      "P33": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W4"
+        ],
+        "model": [
+          "W3",
+          "W4"
+        ],
+        "final": [
+          "W3",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "f637d8b62fd2ffb8dc7db09ac9ee4de7df120f3f8a300f0e7d89444373f20ab4",
+          "candidates": [
+            "W1",
+            "W3",
+            "W4"
+          ],
+          "model": [
+            "W3",
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P34": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W4"
+        ],
+        "model": [
+          "W3",
+          "W4"
+        ],
+        "final": [
+          "W3",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "f637d8b62fd2ffb8dc7db09ac9ee4de7df120f3f8a300f0e7d89444373f20ab4",
+          "candidates": [
+            "W1",
+            "W3",
+            "W4"
+          ],
+          "model": [
+            "W3",
+            "W4"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "c9a8a435b801ecaf70b1abc20d3403749583b66032148fb0025e28f47a809f1c",
+          "title": "評《苦行記》:馬克·吐溫的“大話西游”",
+          "url": "https://culture.people.com.cn/BIG5/n/2014/0102/c172318-24002604.html",
+          "P33": {
+            "eligible": true,
+            "selected": false
+          },
+          "P34": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "2f892b23400b771f6b7d428459f77daf2a4a97d2b5075dcf015c3aa3ca8f6e39",
+          "title": "书名 《苦行记》",
+          "url": "https://old.library.sh.cn/dzyd/spxc/list.asp?spid=6523",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "a3b4725b305cb1122d10e5e21dc47cf50a535b9868afce8d6d22d714fd64ed6b",
+          "title": "评马克·吐温《苦行记》:美国西部的民间传奇",
+          "url": "https://www.chinanews.com.cn/cul/2014/04-07/6035403.shtml",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "f56959aff06e6f50a75d6b74fc800bd10dd518dd349ff905ed81595c314a02d7",
+          "title": "评《苦行记》:马克·吐温的“大话西游”",
+          "url": "https://www.chinanews.com.cn/cul/2014/01-02/5687595.shtml",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "6bf20266f50f0f5f72f9a4edebba9c3f5421c058958fa8a2292a5ef6fbb208d4",
+          "title": "《苦行記》:記錄馬克·吐溫美國西部的冒險生活",
+          "url": "https://culture.people.com.cn/BIG5/n/2014/0106/c172318-24034946.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "22e3babebeedb7f2f127490e3956539606dca0060718a9511d7160d50089b5df",
+          "title": "美国西部的民间传奇",
+          "url": "https://epaper.gmw.cn/gmrb/html/2014-04/07/nw.D110000gmrb_20140407_5-07.htm",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "4f282a7fe93b93d53d116c690ede5ffad6d97902a7f7f3025e3f753863b46522",
+          "title": "《苦行记》:记录马克·吐温美国西部的冒险生活",
+          "url": "https://www.chinanews.com.cn/cul/2014/01-06/5700884.shtml",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "e4492296904b3fca4fcef30edd63ad632ff98470adbfd9bd2c4d184a55887723",
+          "title": "《苦行记》:马克·吐温的“大话西游”?(张萍实)",
+          "url": "https://www.chinawriter.com.cn/wxpl/2014/2014-01-02/187007.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "f8760584a9ad6a5819e9a7864ba7bbb494cbfff4b7a0d550afb753d887c29de1",
+          "title": "苦行记",
+          "url": "https://baike.baidu.com/item/%E8%8B%A6%E8%A1%8C%E8%AE%B0/9187483",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "a46be16a59770945eb042f8a9cc3fafa66f92d5e5a8dd4e1551705b6566e162f",
+          "title": "马克·吐温的“大话西游”",
+          "url": "https://artsbj.cn/shuping/96974.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "f91bbad4f8b333f4b06aa474b19f8f3a0548aff7c11dcec71140540b03f52d83",
+          "title": "《苦行记》〔美〕马克·吐温",
+          "url": "https://www.gcores.com/talks/821786",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "38403943c91333d3451368c2bf05a3966ecae92b519bbffc0bfdd2a4dd317c48",
+          "title": "苦行記",
+          "url": "https://twwiki.net/wiki/yy7vnqo3yn2ownq.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W1",
+        "W5"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P33": "selected",
+        "P34": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "马克·吐温《苦行记》书评",
+        "马克·吐温 苦行记 读后感 赏析",
+        "马克·吐温《苦行记》\"Roughing It\" 论文 研究 学术",
+        "《苦行记》 豆瓣 读书 短评 推荐"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P34-B2",
+      "capture_sha256": "955ba40b7c399bc5bfaf2db8afdc1a91cb5ef95ee63400f8015bc246016f5b31",
+      "P33": {
+        "candidates": [
+          "W2"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a68337b62f0930694a8c86d9365b0e1419a9bbaa33d607e72cc719a432cd303b",
+          "candidates": [
+            "W2"
+          ],
+          "model": [
+            "W2"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P34": {
+        "candidates": [
+          "W2"
+        ],
+        "model": [
+          "W2"
+        ],
+        "final": [
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "a68337b62f0930694a8c86d9365b0e1419a9bbaa33d607e72cc719a432cd303b",
+          "candidates": [
+            "W2"
+          ],
+          "model": [
+            "W2"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "e50c84b504847dab6000a9ddb0c37c4cd1fe032bda3f401fdd90808a65c1cb24",
+          "title": "戀愛中的女人-D.H. 勞倫斯",
+          "url": "https://www.justgirl.me/?p=3470",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "8a724936a80760b4223ffff02c48db458625dba3e199bf1bcf4332a40f017fcc",
+          "title": "重读劳伦斯《恋爱中的女人》:百年前的“恋爱清醒指南”,现在看仍爽到飞起",
+          "url": "https://d.mffb.com.cn/a/505740.html",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "36ea09f7d14baeaef3a59cf3ddca3534708e0b2775e303a3ca4f6b343160596f",
+          "title": "品读《恋爱中的女人》②:劳伦斯的“反内耗圣经”,藏着当代人的救赎密码",
+          "url": "https://d.mffb.com.cn/a/503855.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "6186088d249ce3672261404a7d818311e0e790b57298c42b78f2b69040079e4f",
+          "title": "二元生命的对抗与共生 —— 读《恋爱中的女人》(英国文学)",
+          "url": "https://d.mffb.com.cn/a/536251.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "424ad7e1beb0a09c920db35703085f2aeb5b0fbaee4c95cc932e7916f95e1097",
+          "title": "《恋爱中的女人》",
+          "url": "https://blog.sina.com.cn/s/blog_6722173f0100scyu.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "d659879920916eada302574ce236f854bd164028be7f3693b175ee609c17d229",
+          "title": "恋爱中的女人",
+          "url": "https://pickbuy.tongji.edu.cn/Baseinfo/Product?ID=10002838",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "no",
+          "input_sha256": "c556a076d347e259907d426c0ad9f31e9f2ddaa706b549949f30aa5a7e1d7b6a",
+          "title": "《戀愛中的女人》:性愛小說之父勞倫斯最偉大的長篇小說之一",
+          "url": "https://read01.com/Lm4QEx.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "6e0390a0aeb91406cca141585c0472ab32e869ac6c95832000c18625e23b210f",
+          "title": "品读《恋爱中的女人》④:作品的结构与语言,藏着百年爆款密码",
+          "url": "https://d.mffb.com.cn/a/504842.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "fd640d8c8e3716c7bf8d8fc25e1cc2aef5b7136d3401d129c6d2969fcb2b0ed9",
+          "title": "阮炜:“咒骂”甚于“洞见”——评《恋爱中的女人》",
+          "url": "https://www.aisixiang.com/data/51848.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "28b68e6bb163592a793e5a6f07f56549740866f1116b4befb1dfb1b05381838c",
+          "title": "戀愛中的女人",
+          "url": "http://factpedia.org/index.php?title=%E6%81%8B%E7%88%B1%E4%B8%AD%E7%9A%84%E5%A5%B3%E4%BA%BA&variant=zh-hant",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "0ca8f4a61fa8d6b2f7521475d9fe590e7809f0582d231816f969a626f1753d95",
+          "title": "Review of Lady Chatterley’s Lover by D.H. Lawrence",
+          "url": "https://lspopovich.com/2021/11/18/review-of-lady-chatterleys-lover-by-d-h-lawrence/",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "45cffc4fa027bdf3e9ccbb119c3e818af86a958790a69dd28641abd940131ed5",
+          "title": "Lady Chatterley's Lover",
+          "url": "https://embed.letterboxd.com/mediapundit/film/lady-chatterleys-lover-2022/",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P33": "selected",
+        "P34": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "戴维·劳伦斯 恋爱中的女人 书评",
+        "David Lawrence \"Lady Chatterley's Lover\" review criticism analysis",
+        "劳伦斯 《恋爱中的女人》 论文 书评 导读 学术",
+        "\"Women in Love\" D.H. Lawrence 1921 critical study analysis Brangwen"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P34-B3",
+      "capture_sha256": "0647433d5947a452e02364682fadd3b8a4df83f749ca8c8ac0dd0d3f8f5e7b50",
+      "P33": {
+        "candidates": [
+          "W8",
+          "W9",
+          "W10"
+        ],
+        "model": [
+          "W9",
+          "W8"
+        ],
+        "final": [
+          "W9",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b749f76734d4af737cb2682e220dd36183a10858a5485c4483c205c207e5dce6",
+          "candidates": [
+            "W8",
+            "W9",
+            "W10"
+          ],
+          "model": [
+            "W9",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P34": {
+        "candidates": [
+          "W8",
+          "W9",
+          "W10"
+        ],
+        "model": [
+          "W9",
+          "W8"
+        ],
+        "final": [
+          "W9",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "b749f76734d4af737cb2682e220dd36183a10858a5485c4483c205c207e5dce6",
+          "candidates": [
+            "W8",
+            "W9",
+            "W10"
+          ],
+          "model": [
+            "W9",
+            "W8"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "f8a3fd86f4d5479fec7a5d92820f8eb060de3b50f4a2ebccbf58d289fdb7c6aa",
+          "title": "在自己的节奏里尽情生长",
+          "url": "https://m.thepaper.cn/newsDetail_forward_33538822",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "c166acae444a8949426d42ec5b721f8e442031dc56557f747db31c5b24de96fb",
+          "title": "文学评论 自我之旅:孤独淌过生命河流",
+          "url": "https://s.cyol.com/articles/2022-07/07/content_DWamqdS3.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "531cd0472b0a66269bf6caf6eb3263520ee4375cdf4cf5761b918ec2ce46d95c",
+          "title": "今日荐书:讲述一生经历的《悉达多》",
+          "url": "https://www.peopleapp.com/rmharticle/30015951476",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "e287176b771355956329393572ab190ab35a12763d946e55228087d6b754e56b",
+          "title": "书香政协赵 方 精品好书推荐",
+          "url": "http://www.tengzhou.gov.cn/zzq/dqjg2022/tzzx/ztzl/sds/202308/t20230830_1746671.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "97061ea0f06fdc37a21aa36a4dcc0ed09c3a2967a3ff2620a869e8319c762115",
+          "title": "《悉达多》:建立一种由精神主宰的生活",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2022-11/23/nw.D110000zhdsb_20221123_1-13.htm",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "032c7ce4be2f6fd0a9f19c1a992ef38bfb1f4d746bf46c7823b8b50b9dd5936b",
+          "title": "生命是一场自我塑造的修行(何蕊)",
+          "url": "https://article.xuexi.cn/articles/index.html?art_id=3751744443357488205",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "fc85ced9d40196b7f13741b7472875da71a6d8b74c95c12184e11df653fb364a",
+          "title": "书评《悉达多》:谁在渡河时遗落了上岸的船票?",
+          "url": "http://xhgz.org.cn/Home/NaviInfo/cd0518ad-0863-495b-a893-3688ff25d7ce",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "6b4577b8d852a5090f1a7e198a7018bf81d7bda61eaee7f26baf9eec9f3f8009",
+          "title": "大学生书评大赛从迷失到自我觉醒——读赫尔曼·黑塞《悉达多》有感",
+          "url": "https://m.toutiao.com/article/7459960238163231251/",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "74a97e814285bd065ee9fc2ac048a866f8a21aff34519cb65e2cc1c18bf09ac4",
+          "title": "吾道一以贯之——读黑塞《悉达多》(刘蔚)",
+          "url": "https://www.chinawriter.com.cn/wxpl/2014/2014-01-07/187661.html",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "912ce2769db05daeb65b1652f5a1394aac8aa6b8212e8eae309394e745e20add",
+          "title": "遍历山河 自渡方成圆满——读《悉达多》有感",
+          "url": "https://news.hubeidaily.net/mobile/c_5707009.html",
+          "P33": {
+            "eligible": true,
+            "selected": false
+          },
+          "P34": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "211d320b647d45e07c9094ac8c6ad7a5e79daaca0634265e02eb6c36f4d769ae",
+          "title": "Hermann Hesse, “Siddhartha” – review by Ron Dart",
+          "url": "https://www.clarion-journal.com/hermann-hesse-siddhartha-review-by-ron-dart/",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "acf4ea57bcf70667f3223a8afd106b7014670353eeb16394a6c6b734f583c197",
+          "title": "Siddhartha by Hermann Hesse — Summary & Review",
+          "url": "https://stefanmotz.com/books/siddhartha-hermann-hesse",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W10"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P33": "selected",
+        "P34": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "悉达多 黑塞 书评",
+        "Siddhartha Hermann Hesse book review analysis",
+        "《悉达多》 黑塞 论文 研究 意象 河流 精神分析 学术",
+        "Siddhartha Hermann Hesse analysis critique Britannica literary study"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P34-B4",
+      "capture_sha256": "2937f0c5d93683caa57a9c02fd62f2a4b004420e2057e35fb368bd901a21c9dc",
+      "P33": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P34": {
+        "candidates": [
+          "W5",
+          "W6",
+          "W7",
+          "W8"
+        ],
+        "model": [
+          "W7",
+          "W8",
+          "W5",
+          "W6"
+        ],
+        "final": [
+          "W7",
+          "W8",
+          "W5",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "c063821975cf80ae281f710857cc02cc1a8acd3c32ccfe78c7b7a89a108949b4",
+          "candidates": [
+            "W5",
+            "W6",
+            "W7",
+            "W8"
+          ],
+          "model": [
+            "W7",
+            "W8",
+            "W5",
+            "W6"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "fcea0cf9f38aef76475397256aa1437eb26b5502a44ad654898eaecadf7a575b",
+          "title": "《刀锋》:穷人生活的理想追求与穿透人类思维",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=f483ebd15c9f72d63710c664",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "b91f2d8062456ef96fdde19d7fd645649c74078516f8c21f76cd3e263f297f96",
+          "title": "刀锋",
+          "url": "https://www.dedao.cn/ebook/reviews?id=bBVDEXGGLn7eB51b8NjVRqDoQJPMk3aX2qWadYrXmAxE4Ov92lgzK6ZypxLqdQjp",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "f0f38e3e23b6f9afd96fdc521ba71a35925be703641933f7a301e708f31feb92",
+          "title": "刀锋难躲,好在玫瑰真实 书评",
+          "url": "https://thepaper.cn/newsDetail_forward_6954851",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "b0a13f2549ecb38a32640eca2c23b8cddd1be84829b5f60d5e84cc122a99b0b4",
+          "title": "马莉媛:读《刀锋》有感",
+          "url": "https://www.whbltzx.cn/wlbltzx/ylfc/202511/4d066f80266c48899cfbfb49856f1b3e.shtml",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "886fbeecd505577c3cfa8c9c4109466428d3bc9d5ac686c3cbd130e9127985f6",
+          "title": "悦读石子漾起的涟漪——读毛姆《刀锋》有感余启红专栏",
+          "url": "https://www.peopleapp.com/rmharticle/30019478440",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "469567d1d142e3080d776c3200fb3928fca2e1874b944420e7a347a063064c74",
+          "title": "“淡人”拉里——读毛姆《刀锋》",
+          "url": "https://szb.gnrbs.cn/html/2024-08/21/content_95768_17733175.htm",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "e0fc93fcc7dd71622d7d04d020b794fcdc6541f7373216e666c4200601cac5d9",
+          "title": "毛姆《刀锋》:他创作生涯晚期最重要的作品",
+          "url": "https://www.peopleapp.com/rmharticle/30018362415",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "ea6b5fb20da76a5a5d8e4b95a9c47432c36644262ed4c22e668a46f7edb9e3e2",
+          "title": "读《刀锋》有感",
+          "url": "https://sjsqfy.bjcourt.gov.cn/article/detail/2020/06/id/5324633.shtml",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "dff0e28364a7bedf501349b212c3750c5dd4014b5b594880fe53402fecbed47c",
+          "title": "得救之道,道如刀锋",
+          "url": "http://szb.xnnews.com.cn/xnrb/html/2017-03/24/content_227444.htm",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "c48101870d9508fd7f2232cb98bbc7843c22f7abd67e891114200652933893a6",
+          "title": "刀锋难躲,好在玫瑰真实",
+          "url": "https://article.xuexi.cn/articles/index.html?art_id=13577977335440045973",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "b6b568a9061585bbe7def4a2d372b4276c0e750cf8f14af6b63966f59c00a528",
+          "title": "得救之道 道如刀锋--《刀锋》读后感",
+          "url": "http://xnnews.com.cn/wenyu/whdt/201703/t20170324_95305.shtml",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "98ab49f0b23f1bc91a968ae9e16e9371b3298427630616045abedf3bbfd07e87",
+          "title": "加餐旧貌新颜:《刀锋》的另一种读法 - 三联中读",
+          "url": "https://ny.zdline.cn/app/articleDetail.do?artId=174992&uid=2219000&reqtime=1682506084973&vcode=aa01142289700fd0f463e6233c2f7566&appVer=5.0.0",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P33": "no_candidates",
+        "P34": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《刀锋》毛姆 书评",
+        "毛姆 《刀锋》 读后感 赏析",
+        "《刀锋》毛姆 书评 The Razor's Edge review Maugham",
+        "三联中读 《刀锋》 加餐 毛姆 解读 主题结构"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P34-B5",
+      "capture_sha256": "d69dca07f726454dbb7bb258c55c81220d10df8d8a138c6facce1c4ff1362d79",
+      "P33": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "P34": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true,
+        "outside": [],
+        "first": null,
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "6c69a64fafa02f4b176eaa8a6cd569b2abaf6f17a6f2a3e554a2dd8c0606c710",
+          "title": "三閒集:一場場精采的文學思想論辯",
+          "url": "https://isbn.tw/9786263575905",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "69fcbc32bff93be384f01f3d9c64eaff8011dda1565bbae772d538d235391248",
+          "title": "鲁迅自编文集:三闲集",
+          "url": "https://baike.baidu.com/item/%E4%B8%89%E9%96%92%E9%9B%86/61582028",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "f46a8cd169b968a4de05117984141508eb4f3e9c7227b645c2d91a1347941704",
+          "title": "三闲集",
+          "url": "https://www.shubanread.com/book/san-xian-ji",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "b39b307c5a6b8a1a832ee83c417e1e9e9870f6d6b12a2b3bec63d8037b4c4e8b",
+          "title": "三闲集",
+          "url": "https://baike.baidu.com/view/901194",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "0c758a86ad09891de18d1e045b2ef52f5b0aaeaf133445ce5f59e6c460567e5f",
+          "title": "三闲集",
+          "url": "https://www.kekeshici.com/shicizhoubian/wenxuecidian/dierjuan/10122.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "0c756d669e0475949b1b033d347eaf9f6d452a55a7d88f5be6a0870c207838ea",
+          "title": "鲁迅的《三闲集》——读书散记之二",
+          "url": "https://luxunlib.com/documents/3459/",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "af1fa6f7be132fb6f9e889722d3df8c8f9cbf0ed22c5fbb8607f1ea74f72ef77",
+          "title": "读鲁迅先生《三闲集》的一点感想",
+          "url": "https://blog.sina.com.cn/s/blog_640db2c40101f9al.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "22b6b17bb4c87628bfae3630cdbb632e0f905a1244f876603361ce3ea4ed19c9",
+          "title": "三閒集:一場場精采的文學思想論辯",
+          "url": "https://www.hamibook.com.tw/Stores/index/2/123100/new_desc/0100360674",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "1bf3c25f510732cc50c1fa9cfe2acbdcb42950acbbfa603bbe42db356fd63329",
+          "title": "《三闲集》 ——鲁迅最近的杂感散文集",
+          "url": "http://www.zhonghuadiancang.com/xueshuzaji/19659/357564.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "d305cb998f19485c949f6f526437c88fb2f439b1aaf8cf85a79f96ea27756660",
+          "title": "闲暇:灵魂静放的时刻",
+          "url": "http://news.enorth.com.cn/system/2012/08/25/009887192.shtml",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "8077db95ea00f79d9ad731170ea538ea03895c3d30221b4e281b4fd88646b241",
+          "title": "我与《三闲集》:难忘“闲读鲁迅”发表于四级报纸 作者 徐景洲",
+          "url": "https://www.163.com/dy/article/IU2B04OR0541B2G9.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "555ee1a716ce590b95d037289103f8cc4edb510b48804f770ac34b63f13c3c50",
+          "title": "我与《三闲集》:难忘“闲读鲁迅”发表于四级报纸 作者 徐景洲",
+          "url": "https://k.sina.com.cn/article_1188883224_46dceb18001019obq.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [],
+      "copies": [],
+      "outcomes": {
+        "P33": "no_candidates",
+        "P34": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "《三闲集》鲁迅 书评 研究",
+        "三闲集 杂文集 评论 读后感",
+        "《三闲集》 瞿秋白 鲁迅 杂文 研究 论文",
+        "三闲集 革命文学论争 思想研究 论文 期刊"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P34-B6",
+      "capture_sha256": "2c91aabcd052763c0ab01321fd80bf4f02a9e2dcfda8c16da02e4bb2584c0783",
+      "P33": {
+        "candidates": [
+          "W2",
+          "W7",
+          "W8"
+        ],
+        "model": [
+          "W7",
+          "W2"
+        ],
+        "final": [
+          "W7",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "e94eab5e34ee3ef2fa37fb23d25129a4452f83aab7977dab4474880c4d453da9",
+          "candidates": [
+            "W2",
+            "W7",
+            "W8"
+          ],
+          "model": [
+            "W7",
+            "W2"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P34": {
+        "candidates": [
+          "W2",
+          "W7",
+          "W8"
+        ],
+        "model": [
+          "W7",
+          "W2"
+        ],
+        "final": [
+          "W7",
+          "W2"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "e94eab5e34ee3ef2fa37fb23d25129a4452f83aab7977dab4474880c4d453da9",
+          "candidates": [
+            "W2",
+            "W7",
+            "W8"
+          ],
+          "model": [
+            "W7",
+            "W2"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "ac2b0d98f8d7200bb91a9255797bdc1d0615e0c72ceffe0420020d3d64fd3383",
+          "title": "战友重逢",
+          "url": "https://baike.baidu.com/item/%E6%88%B0%E5%8F%8B%E9%87%8D%E9%80%A2/4834758",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "b81593c50538a17ca181e1fa18ed3cfef749ba4b567c1f6171353bec8b1b5366",
+          "title": "莫言文章《战友重逢》,是不是在丑化英烈形象?",
+          "url": "https://www.shanzhy.com/hswh/bjzm/19733.html",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "263f6614b2648e0628e00fda3e2308a30c4ed30b21e242e8a3f4149e367265f0",
+          "title": "不能忘记的岁月",
+          "url": "https://crec.joyhua.cn/ZTB/20140618/html/content_20140618004013.htm",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "ed3948330e54aaf63d37e5f7d928e39c1d4dd280d513c7eff39224d90e490970",
+          "title": "战友重逢",
+          "url": "https://baike.baidu.com/item/%E6%88%98%E5%8F%8B%E9%87%8D%E9%80%A2/4834758",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "09a89acc60cddc9ee8ba1628f5dcf1e393f42becb8930f818b5650c775de86e7",
+          "title": "战友重逢",
+          "url": "https://baike.baidu.com/item/%E8%8E%AB%E8%A8%80%E7%B2%BE%E5%93%81:%E6%88%98%E5%8F%8B%E9%87%8D%E9%80%A2/12133761",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "no",
+          "input_sha256": "743545e2f44f042947c3d34ed0f6d7139b88c47f61ae2125a6b6766c7eab464d",
+          "title": "战友重逢",
+          "url": "https://www.book345.com/detail/9787533949150-%E6%88%98%E5%8F%8B%E9%87%8D%E9%80%A2",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "94dfa82a25033705dd716ec3162fb10ac86cc8ae1bde6ced3466fcf7d5a48ef8",
+          "title": "反历史书写的《战友重逢》",
+          "url": "http://xueshu.qikan.com.cn/preview/1/14/29970",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "f608637f6a8280fe1c39e4218ae3cdc28fda685501e4a18f85872232885bed89",
+          "title": "战友重逢",
+          "url": "https://baike.sogou.com/v63024766.htm",
+          "P33": {
+            "eligible": true,
+            "selected": false
+          },
+          "P34": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "df05d520be2b388d65372a1d58baac425bc92f3b04fc280ac92f68c1d99585f8",
+          "title": "莫言盯上我们军魂,必欲把革命文化先进文化最后一块基石彻底砸碎",
+          "url": "https://www.toutiao.com/article/7675278424918835735/",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "aa7c24c2f5f5a2880a79c531fa6880d63680acf06dffd59854549724d5f1ef5c",
+          "title": "莫言的中篇小说《战友重逢》,首发于1991年的《长城》文学双月刊,后经-今日头条",
+          "url": "https://m.toutiao.com/w/1873906220950531/?use_new_style=1",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "1b7f827da5228ae68b94805a200f8c01a1b68a52de6847f11f2a3dda4115af83",
+          "title": "问灵魂 烈士陵园里的战友重逢 战 友 重 逢",
+          "url": "https://m.toutiao.com/w/1828625175921731/",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "d664e664e053638d20c2fadbd94bf0d8e6d47cf300d890bfa3377c94cfac5d3f",
+          "title": "莫言《战友重逢》经典语录",
+          "url": "https://m.ruiwen.com/yulu/6357997.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W8"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P33": "selected",
+        "P34": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "莫言 战友重逢 书评",
+        "《战友重逢》 读后感 莫言",
+        "《战友重逢》 莫言 论文 叙事 战争 研究 期刊",
+        "莫言 战友重逢 豆瓣 读书 短评 评语"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P34-B7",
+      "capture_sha256": "4f94289d885bcf8f1a4dd50334116e996e6b96e85787a2652cf6acd2b8e35404",
+      "P33": {
+        "candidates": [
+          "W1",
+          "W5",
+          "W8",
+          "W11"
+        ],
+        "model": [
+          "W8",
+          "W5",
+          "W1"
+        ],
+        "final": [
+          "W8",
+          "W5",
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "5d653e3b7cc72518fae0831c672538110c6425c4daed59c329f9dc5582308544",
+          "candidates": [
+            "W1",
+            "W5",
+            "W8",
+            "W11"
+          ],
+          "model": [
+            "W8",
+            "W5",
+            "W1"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P34": {
+        "candidates": [
+          "W1",
+          "W5",
+          "W8",
+          "W11"
+        ],
+        "model": [
+          "W8",
+          "W5",
+          "W1"
+        ],
+        "final": [
+          "W8",
+          "W5",
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "5d653e3b7cc72518fae0831c672538110c6425c4daed59c329f9dc5582308544",
+          "candidates": [
+            "W1",
+            "W5",
+            "W8",
+            "W11"
+          ],
+          "model": [
+            "W8",
+            "W5",
+            "W1"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "6b8763d52fd10f5d13593d8a2f2c2ffd527ee10155a6597c81fd17d2dc2a6e2e",
+          "title": "人性之思与心魂之舞——解读史铁生长篇新作《我的丁一之旅》",
+          "url": "http://www.cnpubg.com/book/2007/0301/12039.shtml",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "uncertain",
+          "input_sha256": "0c565875f8a281bcb800b95981da62dfe84d931c088bac78707c4901598ae02e",
+          "title": "我的丁一之旅",
+          "url": "https://www.dedao.cn/ebook/reviews?id=BpM1nLOerPa1XOp27zqQ8KGR56loVWrvnaWdLygv94jYmnENDxAMZJBkbNzEblgQ",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "f6c8c6c569414da7b92811b5c72473a8adea0bcda1116ac421224463cc14299a",
+          "title": "《我的丁一之旅》:行魂的人生游思,探问不可思议的爱情",
+          "url": "https://www.toutiao.com/article/7080141451480269319",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "4285bd9d1cf9c5368ea707b481dc498d5a43a2898627c07ccd297c1d00669fec",
+          "title": "我的丁一之旅",
+          "url": "https://twwiki.net/wiki/v85jokw38n2kqq.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "d6b72c9f2181274ea58fcc1947ae884722aa1564ee1dc501f59c41e1e995bd05",
+          "title": "史铁生:理想主义者的爱情哲学——评史铁生《我的丁一之旅》",
+          "url": "http://www.cnpubg.com/book/2006/0127/12067.shtml",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "8deed91b9af4dcf8094dc0bc766edc526e45b39429f0ec0dab20599a9f61bd11",
+          "title": "创造奇迹的写作——史铁生长篇小说《我的丁一之旅》",
+          "url": "http://www.cnpubg.com/book/2006/0411/12040.shtml",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "9cfbee8c0b3f1153f9130d1c90afafa39fd5776e6cd329528e0d5c94dadcffe3",
+          "title": "爱的情感的灵魂督察——论史铁生长篇小说《我的丁一之旅》",
+          "url": "https://www.chinawriter.com.cn/n1/2021/1130/c404030-32295455.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "94bddb083c343a648ad6f36cb1cfdb143432c57525f97428b517119569cc2869",
+          "title": "生命的回归与返魅——读史铁生《我的丁一之旅》/ 李永中",
+          "url": "https://gh.scnu.edu.cn/redbud/a/20191202/166.html",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "3516f0434757c0c2c8b7ef06c3fb07a3a9ba80ab7d78e13c4e3d3841326b4b3c",
+          "title": "倾听历史与现实的声音",
+          "url": "https://vip.chinawriter.com.cn/member/gongbaoyan/viewarchives_505390.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "8a4d743a39dc6d799bf967966a4c0f81413728ab8ad6fbc5b7639f704da3d863",
+          "title": "《我的丁一之旅》:有关生命本真的思索",
+          "url": "http://www.cnpubg.com/book/2008/0112/12028.shtml",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "8a82c495d826d832bd6ba1940376b8889443d4f9c5e4448bace0dcba7521260c",
+          "title": "《我的丁一之旅》读后感",
+          "url": "https://m.diyifanwen.com/Qitafanwen/duhougan/20070923152451401.htm",
+          "P33": {
+            "eligible": true,
+            "selected": false
+          },
+          "P34": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "c9407d0dd422d75dbb9e4ba4902cb2b76da29e53ecf9085b30c1d610b9722980",
+          "title": "我的丁一之旅",
+          "url": "https://detail.dangdang.com/21087539.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W7",
+        "W11"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P33": "selected",
+        "P34": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "史铁生《我的丁一之旅》书评",
+        "\"我的丁一之旅\" 史铁生 评论 读后感",
+        "《我的丁一之旅》 论文 研究 史铁生 长篇小说 叙事 评析",
+        "史铁生 我的丁一之旅 学术论文 CNKI 行魂 爱情 精神分析"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P34-B8",
+      "capture_sha256": "9da80424426642fb6075107ee5c32a9a21b3736aac58a1540648082766069807",
+      "P33": {
+        "candidates": [
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W9"
+        ],
+        "final": [
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "bfb0f5ed89977ad6b2ab0e6dae4552273650bc20bd1938697322f7b6248248c2",
+          "candidates": [
+            "W9",
+            "W11"
+          ],
+          "model": [
+            "W9"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "P34": {
+        "candidates": [
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W9"
+        ],
+        "final": [
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true,
+        "outside": [],
+        "first": {
+          "digest": "bfb0f5ed89977ad6b2ab0e6dae4552273650bc20bd1938697322f7b6248248c2",
+          "candidates": [
+            "W9",
+            "W11"
+          ],
+          "model": [
+            "W9"
+          ],
+          "valid": true,
+          "outside": []
+        },
+        "extra": null
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "uncertain",
+          "input_sha256": "fb5aad9dd18b13c4297fd51ca1bd0ec76f5d0b7b81a55f63cba6d8a13f9a68b0",
+          "title": "故乡天下黄花",
+          "url": "https://baike.baidu.com/item/%E6%95%85%E4%B9%A1%E5%A4%A9%E4%B8%8B%E9%BB%84%E8%8A%B1/10783671",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "f0eac9612d2eb1d9f971b09886a508e30c355533fa7586f43b10050fda0941ba",
+          "title": "我真的不是在讲笑话 可你们都在笑",
+          "url": "https://m.cyol.com/gb/articles/2021-07/30/content_6aPMYCjxW.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "247601676859aad28b55b53f665e6da5bd5ff20316a0e1f53af2b9a64b40b00a",
+          "title": "故乡天下黄花(典藏版)",
+          "url": "https://www.dedao.cn/ebook/reviews?id=ZykJDGjQ7AOLNa642rbP8dkEgemKDwdbnxWXoVRjpBxl95MJzqvYGynZ18MEl5Bo",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "862d797f093f2fb74712e6ea1ac3686f46551d0c595ebea5ed5f2f3b1771b8f6",
+          "title": "好书推荐第92期——《故乡天下黄花》作者:刘震云",
+          "url": "https://lib.hbesxy.edu.cn/info/1090/3385.htm",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "979d86f88c8c4c20624f03ecc295fd946ad434983605269854d1cbeb798982f1",
+          "title": "图书馆好书推荐《故乡天下黄花》:沉默的土地,喧哗的人心",
+          "url": "https://www.aycc.edu.cn/tsg/contents/204/23526.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "b02abfbe41e3c7a9a47f2a3d885c53cdc2e556f40c9f474e01b6e15b5954357d",
+          "title": "《故乡天下黄花》",
+          "url": "http://www.zdxqn.zju.edu.cn/redir.php?catalog_id=5710&object_id=6022",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "e10aa9512357b371121f6644771c01d225a29ea005659a043ece2d3be59b256b",
+          "title": "《故乡天下黄花》:一个村庄里的中国缩影",
+          "url": "https://www.toutiao.com/article/6763202340557160974/",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "uncertain",
+          "input_sha256": "a79ee2b46d27f7597c3f33913a9b3a726e0c023e102af6760e34b2b146ab76eb",
+          "title": "故鄉天下黃花",
+          "url": "https://www.newton.com.tw/wiki/%E6%95%85%E9%84%89%E5%A4%A9%E4%B8%8B%E9%BB%83%E8%8A%B1",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "34ae6c9bc41d217c2e77f7199743acebd228b4468e6e7f2d742dc7e8623072f3",
+          "title": "真实望故乡——评刘震云《故乡天下黄花》",
+          "url": "https://www.goodmood.asia/work?id=296529",
+          "P33": {
+            "eligible": true,
+            "selected": true
+          },
+          "P34": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "0f8a6c636a8831f2f354598d2625a43e183a4b60f2cc742060eecc15680cdcb9",
+          "title": "一回到延津,刘震云的笔就重了",
+          "url": "https://www.chinawriter.com.cn/n1/2021/0803/c404030-32180186.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "15891b46f0013985633d25b739d497ecde9f6fde26c5b0439f8add500f8a07e8",
+          "title": "读《故乡天下黄花》:在“一地鸡毛”里,找到穿越迷雾的清醒底色",
+          "url": "https://c.m.163.com/news/a/K3DHK19605564YAW.html",
+          "P33": {
+            "eligible": true,
+            "selected": false
+          },
+          "P34": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "d6d075f154aeac54a442832f7b280c31f52b7b257dc70cc4be05296fa65cf702",
+          "title": "故乡天下黄花的读后感大全",
+          "url": "https://www.wenzhangba.com/yuanchuangjingxuan/202104/1189548.html",
+          "P33": {
+            "eligible": false,
+            "selected": false
+          },
+          "P34": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "options": [
+        "W11"
+      ],
+      "copies": [],
+      "outcomes": {
+        "P33": "selected",
+        "P34": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "刘震云 故乡天下黄花 书评",
+        "《故乡天下黄花》评论 读后感 刘震云",
+        "故乡天下黄花 论文 研究 刘震云 新历史小说 叙事",
+        "《故乡天下黄花》 论文 知网 期刊 评析"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

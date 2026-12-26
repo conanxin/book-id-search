@@ -1,0 +1,1942 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P20",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 63,
+      "no": 21,
+      "uncertain": 12
+    },
+    "P19": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 14,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 15,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 7,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P20": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 14,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 15,
+        "no": 0,
+        "uncertain": 1
+      },
+      "requests": 7,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "failed": [],
+  "tasks": [
+    {
+      "task": "P20-B1",
+      "capture_sha256": "4a2a689566e1d00acce1554925b9c9eacbc34a68ae1766c23bee3ecb91defce5",
+      "P19": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "P20": {
+        "candidates": [],
+        "model": null,
+        "final": [],
+        "duplicates": [],
+        "requested": false,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "cf111e08f0edbf65dca3d43f3d41324a36c5df95d6570d1c6bec684343dec741",
+          "title": "浅谈屠格涅夫笔下的罗亭",
+          "url": "https://blog.sina.cn/dpool/blog/s/blog_d85015670102w1lm.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "ce928a66fab796dcb854af16c46a31d4d9c5f95b152514533a9e2a4761a2ce2c",
+          "title": "天问荐书(三)屠格涅夫《罗亭》",
+          "url": "https://ccxy.hubu.edu.cn/info/1023/2465.htm",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "e4f222a56a9767c81a8a1cc969d42f7db9c0f63788254b9158e14f7dfba8f758",
+          "title": "罗亭",
+          "url": "https://baike.sogou.com/v5829259.htm",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "f52b20952f9dc62d6abe2a00a2eee4bd1ed147eccbb81c0f8e95639b8fc2e805",
+          "title": "从《罗亭》浅析屠格涅夫的艺术创作手法",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=045b9b90f98362890832d8c0",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "3a9dfc7e4c025b723eae0fb73a6d920086affa2532aaf1509a4f2a5e655d1ed0",
+          "title": "罗亭",
+          "url": "https://baike.baidu.com/item/%E7%BD%97%E4%BA%AD/16088",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "1efbddb6c8c56da59944f76fa65d6dbc6385cc30d3d2ed196f072a4af360b0e0",
+          "title": "人生不应只空谈理想——读《罗亭》有感",
+          "url": "https://www.sina.cn/news/detail/5249973388052608.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "480149944e7e26d1b9cdb5b9b12903a274816e9440de96640985daa4b13bf852",
+          "title": "罗亭",
+          "url": "https://www.book345.com/detail/9787108063830-%E7%BD%97%E4%BA%AD",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "b3efd0a6288564ccdf1145b133c398c01b1e2489f2574cccf9d951b6aa5b647f",
+          "title": "第一节 理想与现实矛盾主题——基于长篇小说《罗亭》",
+          "url": "https://m.inf.qq.com/read/1059330595/6",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "8602794efaa3d554a4764600a3fa1ffb659aa59f185df0b30eae0a6d81d6caad",
+          "title": "《罗亭》:不是恃才傲物的穷书生,而是跪在现实面前理想的殉道者",
+          "url": "https://www.toutiao.com/article/6811421671040221700",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "5fe787bb09c29802d8435ad2187dda6111363ee6eb5e59ce4cd4cf17c615c133",
+          "title": "時代的反映與諷刺– –談屠格涅夫《羅亭》的人物塑造 歐宗智 圖/李冠河",
+          "url": "https://www.ksnews.com.tw/e/166434",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "981b3e639f088fb657e03b3a6bf5b9066e70b5545b8c079d128dbaf631476943",
+          "title": "Rudin",
+          "url": "https://wikipedia.com/wiki/Rudin",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "5d74303d5b02bd0b2d0b341fbdfd0d11f0fa364db8249b3c3a3dff3ddbc13ddc",
+          "title": "Роман И. Тургенева \"Рудин\" в литературоведении Китая",
+          "url": "http://repository.rudn.ru/ru/records/manual/record/60460",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P19": "no_candidates",
+        "P20": "no_candidates"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "queries": [
+        "屠格涅夫《罗亭》书评 研究评论",
+        "И.С. Тургенев «Рудин» критика отзыв анализ романа",
+        "罗亭 屠格涅夫 论文 硕士论文 多余人 形象分析 知网",
+        "《罗亭》 导读 赏析 教学 屠格涅夫 中文 研究 论文"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P20-B2",
+      "capture_sha256": "b5c9c014da193856f33b34c94901e58f319663542e1a9f10a75d2ad56f39e75d",
+      "P19": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P20": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "e1c0de2cef104fda8b82758c8ee0a0e31c27179bc6f7d0b76d8f082f85d06356",
+          "title": "用文字为情绪谱写迷茫交响乐",
+          "url": "https://thepaper.cn/newsDetail_forward_25041689",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "d7025f4b5eda11f1dc7612223ebc418b6a377f599b3894d0fe7cabd03425e1e2",
+          "title": "海明威的巴黎:他要掀起一场“文学革命”",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0113/c404092-30524596.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "d351de0a4cd1fddb1efa65186f0ad62a4888a05f59a5cf30721e9163a11242db",
+          "title": "一代过去,一代又来,地却永远长存‖海明威,太阳照常升起",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=121b5b2a5ccb1f5bb9eeb327",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "c885b2b8bbb0066e5c1752846b12939c50eb9740cedd38f19d291a1ce33f152b",
+          "title": "读海明威《太阳照常升起》:人的一生一定要思考的几个问题",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=7e0fcb27b490f6f4468d8d51",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "190bcd5acc9d7e7e54783795eda5ff5489263d869d6727fae4b4bcb1c349a865",
+          "title": "太阳照常升起(海明威文集)",
+          "url": "https://www.dedao.cn/ebook/reviews?id=V5R16yPmaYOMqGRAv82jkX4KDe175w74jK0rbx6pNgznl9VZPLJQyEBodb89mqoO",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "6d33083aac4c3d315b7634e7e2ad3b3969b6fd826fac04eb84cb27d2c83018d4",
+          "title": "《太阳照常升起》读书心得",
+          "url": "https://m.ruiwen.com/xindetihui/1869157.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "44305d9b1cf0a52cee31cd02ddfa54a4e34e7d99429642e689a6a19b79a4d8e2",
+          "title": "拳擊､鬥牛､寫作 20年代的海明威活躍得像個自媒體大號",
+          "url": "https://m.chinanews.com/wap/detail/cht/zw/8936550.shtml",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "6688f83fdcbc791d3cbbcd58a98878e0259ab44306d70ea7b54f8053d308de0b",
+          "title": "整个巴黎属于我 纪念海明威诞辰120周年(连载②)",
+          "url": "https://m.thepaper.cn/wap/resource/v3/jsp/newsDetail_forward_3847334",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "7cb5b82226d1d61e993f0707e3136690b5f3c33ca1f6ef24900bd1ed9e305473",
+          "title": "書評書序《太陽照常升起》——迷失與節制之間的現代寓言",
+          "url": "https://vocus.cc/article/690edfd8fd89780001dde869",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "ce4d3e06e34bc951091ad3dd54312794461e327eb4aa2773930fceda10d6bf54",
+          "title": "好读丨在迷惘中探寻生命的存在形式——读《太阳照常升起》有感",
+          "url": "https://tzapp.taizhou.com.cn/webDetails/news?id=3475322&tenantId=64",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "8d38e1e1f150f679c9a3aa0b8a5c9b4f5b9a9f4ac2464de546d027b2579dac20",
+          "title": "The Sun Also Rises",
+          "url": "https://www.peopleandmedia.com/?p=283298",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "421519b243b0eb111b937e255300bdddea7610bcc2de319f20b65ef6a32112aa",
+          "title": "The Sun Also Rises",
+          "url": "https://www.buzzverdict.com/books/the-sun-also-rises",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P19": "selected",
+        "P20": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "太阳照常升起 海明威 书评",
+        "The Sun Also Rises Hemingway book review criticism",
+        "Peter L. Hays \"Hemingway's The Sun Also Rises: A Critical Study\" book review",
+        "海明威 《太阳照常升起》 学术论文 研究 迷惘的一代 女性 批评"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P20-B3",
+      "capture_sha256": "754207eb78fc0da83597bb9ea2932ccbc3d2f2318b3d59f35cff0659ccba9df3",
+      "P19": {
+        "candidates": [
+          "W1",
+          "W12"
+        ],
+        "model": [
+          "W1",
+          "W12"
+        ],
+        "final": [
+          "W1",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P20": {
+        "candidates": [
+          "W1",
+          "W12"
+        ],
+        "model": [
+          "W1",
+          "W12"
+        ],
+        "final": [
+          "W1",
+          "W12"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "0aa01a7a67b2d52f7528db00f272571db036cbac57ef030639f7a3622acaa4b5",
+          "title": "每日阅读读一本好书之《茶花女》",
+          "url": "https://w.dzwww.com/p/pd5jFd5y4Gd.html",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "b515acab29018560f3d907bb30ebe33b095f7670c941f51e1f96b9ae05a3f33a",
+          "title": "小仲马诞辰200周年茶花女:一个女人心死前的24小时",
+          "url": "https://www.chinawriter.com.cn/n1/2024/0729/c404091-40287489.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "9c3b08b8d3f68701ca140971a7cb4c5b8e09f319f1a5a1b3b550c8af3ee0b3d9",
+          "title": "荐书于茶花绽放处见初心——致大学生的宝藏图书《茶花女》",
+          "url": "https://xyh.univs.cn/a/xyh_xyh_ahsfdxxywltxz/251113/2023667.shtml?source=xyh",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "03a50e856a1a830442f3ce589914792b54c654ccab7d9880e290393c74823ddf",
+          "title": "《茶花女》纯粹挚爱,看透人性与情爱",
+          "url": "https://chuaishu.com/article/40.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "d11733b9b12a7e3bd808db924ac70af1ad0a59685b3fa2792c16e09e7efd4dd9",
+          "title": "茶花女(小仲馬創作長篇小說)",
+          "url": "https://newton.com.tw/wiki/%E8%8C%B6%E8%8A%B1%E5%A5%B3",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "50869632bda8141eb03a5b68c3f44cd70c6a382f30a3e650caaa1180a2ddb239",
+          "title": "尘埃生纯白风月见真心:论《茶花女》的身世隐喻人性突围时代永恒",
+          "url": "https://www.ql1d.com/general/27709640.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "aafbbb4d88d6878a83ef1091bdca88a44123d49aef75ad1c918bfdf8704b6bb2",
+          "title": "茶花女",
+          "url": "https://www.allhistory.com/article/new/59edc2421bc922198476639a?id=5910698f55b542257a03cc73&name=%E8%8C%B6%E8%8A%B1%E5%A5%B3&main=true",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "no",
+          "input_sha256": "9a5322046eed30f690f2c62f4af42cdf16dee3710180a36e27581e8482c8925a",
+          "title": "茶花女[小仲馬創作長篇小說]",
+          "url": "http://www.jendow.com.tw/wiki/%E8%8C%B6%E8%8A%B1%E5%A5%B3",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "c43a8e5ef800ce69869b8d96d10823a67701d9d7396dcfea664750866d345cbb",
+          "title": "最美的爱情",
+          "url": "https://barb.sznews.com/PC/content/202003/10/content_830530.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "9a043922ac4fb5f223841e3f6d7350e93d9e2d2c6c93077de3f2b4991e50a3c9",
+          "title": "名著:《茶花女》文学价值",
+          "url": "https://www.zhengguannews.cn/zghnews/416880.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "27cac83a2a67903bf10b7888b108dfb9c40f98fad1453201ec17334d5366b9ef",
+          "title": "《茶花女》讀後感範文",
+          "url": "http://www.mingyanjiaju.org/qitafanwen/duhougan/9733412.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "6c163b03aa0ce7eeb259c546778b0be9348f036918e617b9c1da5cfeca59e6fb",
+          "title": "《茶花女》读后感",
+          "url": "http://lic.fafl.cn/index.php?a=show&c=index&catid=425&id=127&m=content",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "outcomes": {
+        "P19": "selected",
+        "P20": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "茶花女 书评 评析",
+        "《茶花女》小仲马 读后感 赏析 豆瓣",
+        "《茶花女》 论文 叙事结构 研究 期刊",
+        "茶花女 豆瓣 读书 短评 评分 版本"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P20-B4",
+      "capture_sha256": "60d1a23f3dfe09099a47a5df0315e6252a476900d842f49b9429ed555704c4b9",
+      "P19": {
+        "candidates": [
+          "W4",
+          "W8"
+        ],
+        "model": [
+          "W4",
+          "W8"
+        ],
+        "final": [
+          "W4",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P20": {
+        "candidates": [
+          "W4",
+          "W8"
+        ],
+        "model": [
+          "W4",
+          "W8"
+        ],
+        "final": [
+          "W4",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "34e305bb3f865897440b8bf2dc241b5f57f6d9df15b9e46940594a7a5f2d4bfa",
+          "title": "在欲望爆发的那一刻",
+          "url": "https://article.xuexi.cn/articles/index.html?art_id=7764522820069862603&item_id=7764522820069862603&pid=",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "678cef5992f9054462a3bd8788ea80d0683afe80cdedaae72d0997f10587d23c",
+          "title": "《麦克白》:“愚人所讲的故事”",
+          "url": "https://www.chinawriter.com.cn/2014/2014-10-16/221501.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "no",
+          "input_sha256": "62ad9f3443ca46408038f3cd80521891030fc2e06693e4564bc92d8107f10f0d",
+          "title": "“美丑”辩证下悲剧效果的强化",
+          "url": "https://www.chinawriter.com.cn/2015/2015-03-11/236308.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "8860b73e1117c5663fe966927ebfa1933a62a3c19b42e68fe19ae93a3e940d8b",
+          "title": "权欲深渊中的人性沉沦 命运魔咒下的悲剧挽歌——评莎士比亚《麦克白》",
+          "url": "https://www.dushu263.com/?p=497/",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "f96f1277bf5caad32d038c508d8ad74cf624e41f518c97ef25b480889b42116e",
+          "title": "性格､意识､历史——《麦克白》的20世纪前期批评研究",
+          "url": "https://www.zzqklm.com/w/yl/9229.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "a1901dd7604f9171e06158a028423122e350be9fc5f247ce0f8a31fb00d24469",
+          "title": "《麦克白》:血色欲望的黑色寓言",
+          "url": "https://www.chinawriter.com.cn/n1/2017/0405/c404093-29189621.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "21ee008e5fced54b623333688328e6e0880f0eb3d89d6ac14cc1be53b1882537",
+          "title": "西方批评线索中的《麦克白》及其经典化过程",
+          "url": "https://search.napstic.cn/literature/degree/0620120200182301",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "52ef590ea30289f42c0090c22d0d329b71b2d986d633d04859d10462a8996e3b",
+          "title": "《麦克白》读后感:野心､罪恶与宿命的终极博弈",
+          "url": "http://www.ucedu.org.cn/show-7385.html",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "no",
+          "input_sha256": "b605a768dbd929704f3e7a490fd5e53d2505a2734e6affa2b5beb8205228ef05",
+          "title": "麦克白",
+          "url": "https://baike.baidu.com/item/%E9%BA%A6%E5%85%8B%E7%99%BD/2741",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "8f477b2bc5ab9c2eed270a4b48a7e38e0941eee8b0e442edcaeb63898612f6ff",
+          "title": "试析莎士比亚《麦克白》中的人性悲剧和艺术之美",
+          "url": "http://xueshu.qikan.com.cn/preview/1/238/2578102",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "8deac3290469c3bae27f4353f8660e9bb2e52977e140b1582cb8e0f8d773ce99",
+          "title": "麦克白(莎士比亚全集·英汉双语本)",
+          "url": "https://www.dedao.cn/ebook/detail?id=N4yqKRVn1jAJaMyOQ2YorRp6DvXm7weLnp3GBKLzkPq5gdxEV98eNbZl467ovjzg",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "c616a705295b72ddf58ef7e29ffb5934dc3f9adb9ceaeb0f2ec8e364b9edf80b",
+          "title": "荐读 小寒专辑:人生如戏,戏如人生",
+          "url": "http://www.lfculture.cn/sys-nd/15837.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P19": "selected",
+        "P20": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《麦克白》莎士比亚 书评 研究 评论",
+        "麦克白 威廉·莎士比亚 读后感 文学评论 豆瓣",
+        "《麦克白》 研究论文 期刊 莎士比亚 悲剧 意象 主题分析",
+        "Macbeth criticism study Shakespeare tragedy scholarship interpretation"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P20-B5",
+      "capture_sha256": "af8d6ed84f8196f9961975660e2c89361da580abb963bf7ed1a087ae16aa03ca",
+      "P19": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P20": {
+        "candidates": [
+          "W4"
+        ],
+        "model": [
+          "W4"
+        ],
+        "final": [
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "no",
+          "input_sha256": "f2abd178417fc54d6fa0d2d9b4bf39b57d07d7f091ae70fc98425785bb193487",
+          "title": "狄更斯的这部名著让我们收获幸福",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11241172",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "e7890ae22d153c4c3288b5afd6b0fb432efd02d87626b7618f8a9c9509191130",
+          "title": "圣诞颂歌",
+          "url": "https://www.dedao.cn/ebook/reviews?id=yVEDA2bKO27MKbRardAGJ1N4ln9BLVwgG4w8ZQyXmYqg5PpkEjxovze6DB84dpj6",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "f8c2bfd8bb3226013fbd3176467bc64cd218dce8946d02d77500def4436e1812",
+          "title": "從《聖誕頌歌》再思｢一夜悔改｣",
+          "url": "https://theblessingsfoundation.org/en?p=11454",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "6549af79adb060731964bc557acdda68dbe6b2eb5151137d36414597b5bba4cc",
+          "title": "圣诞颂歌(第三级)(轻松英语名作欣赏)",
+          "url": "https://iyc.unipus.cn/reviewsController/detail/43146",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "d247f03876ea8cae38df78d2e1d100f273c20dd8595c510712974d2059c95c55",
+          "title": "圣诞颂歌",
+          "url": "https://www.dedao.cn/eBook/yVEDA2bKO27MKbRardAGJ1N4ln9BLVwgG4w8ZQyXmYqg5PpkEjxovze6DB84dpj6?source=douban",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "4ab3d427cc8946a39a32b2815b8c28fd9d9d83e147417067d30400a23aefc4df",
+          "title": "一个吝啬的人在圣诞夜的奇遇和追悔",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11701742",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "5a8d8ca1f147ed752b2ea272c96fca9fbf571a9b73338c1a9c6b755c9d262d0d",
+          "title": "节日的恩典",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11823470",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "af37867872a59dcf17933dc7b23ead7da06a6f999209b59bab8f5ecfd36b81f4",
+          "title": "生活是场梦如梦幻泡影",
+          "url": "https://baike.baidu.com/planet/issue?issueId=11733561",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "6ebbb495e27a444bd57d5a0af3594a63768be9e3f6bbe9628b3e308511a7c784",
+          "title": "一个吝啬鬼变大暖男的感人故事",
+          "url": "https://iyc.unipus.cn/reviewsController/detail/21171",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "341bff8fe64aca671dc4760a2d51a0e94ce49b2491496c185049d3ade6d4b476",
+          "title": "《圣诞颂歌》读后感",
+          "url": "https://www.bilibili.com/read/cv44431450",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "no",
+          "input_sha256": "60424df50e1bbc00c33e8851ace8c59f92eb8c3da0019fc2acb5bb2c05af69cf",
+          "title": "A Christmas Carol (Critical Scripts) by Charles Dickens",
+          "url": "https://goodreads.com/book/show/136790146/reviews",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "398b0f2a480b7a21fa80c43764d27f3188704f0aefab9290a684aa41a75dfb07",
+          "title": "A Christmas Carol",
+          "url": "https://luvembooks.com/books/classics/a-christmas-carol",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P19": "selected",
+        "P20": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《圣诞颂歌》狄更斯 书评 读后感",
+        "A Christmas Carol Charles Dickens book review criticism",
+        "Christmas Carol Dickens scholarly criticism Victorian studies journal article Scrooge redemption analysis"
+      ],
+      "search_calls": 3
+    },
+    {
+      "task": "P20-B6",
+      "capture_sha256": "e0760473a3c7b66f4b0880aca5111213f7b0be26dd5b77383014730914174017",
+      "P19": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W9"
+        ],
+        "model": [
+          "W9",
+          "W3",
+          "W1"
+        ],
+        "final": [
+          "W9",
+          "W3",
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P20": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W9"
+        ],
+        "model": [
+          "W9",
+          "W3",
+          "W1"
+        ],
+        "final": [
+          "W9",
+          "W3",
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "9ea86f88498b42506b6cf574a879c8b888f4666fcfa7d7e1bc56706366e059bc",
+          "title": "《我的大学》读后感(陈晨)",
+          "url": "http://www.lyps.wj.czedu.cn/html/article102058.html",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "no",
+          "input_sha256": "bc0fe83659998e9991930f1d1d5b6779808b29f95ecd2e07f45559561cf1648d",
+          "title": "《我的大学》文/胡文峰 编辑/谦坤 晋粤传奇平台",
+          "url": "https://www.zdwx.com//news/show_4368323.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "0e327aa290ad29f5b19e6e9b2ac11b284db2f6525b04f06efec15188721f5339",
+          "title": "《我的大學》讀後感",
+          "url": "https://www.mingyanjiaju.org/zuowen/chuyiduhougan/2034474.html",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "54c417d1d7591e1a183ba6c2df89aec55c048f41ea60880275ed86310df819a4",
+          "title": "似水年華的美好記憶——《我的大學》其書其人",
+          "url": "https://kknews.cc/zh-mo/education/o3aogg6.amp",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "uncertain",
+          "input_sha256": "a7b496539886296f1adb07c087042ed830e7c35e0a270d3b25a4d5d7a2a2405c",
+          "title": "《我的大学》读书心得总结",
+          "url": "https://m.diyifanwen.com/fanwen/dushuxindetihui/14631970.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "e96028ff504773d8492558b32839d02ee83b4399fc900721eee6b9956233f711",
+          "title": "青春筑梦书海游,大学岁月心路通",
+          "url": "https://vip.chinawriter.com.cn/member/yf15065783779/viewarchives_647951.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "0ca9fc0b2fb285f02e2e9b5cdce0abd02489340eef8001a7ec84484953ee48b4",
+          "title": "《我的大学》读书心得",
+          "url": "https://dongming.sdsjyy.cn/studio/index.php?id=232110&r=studio/post/view&sid=300431",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "d21bde211ca3dbc5374b290762469bc664b30ced92c5208f5ca5a18eab1dddbf",
+          "title": "《我的大学》读书心得",
+          "url": "https://m.ruiwen.com/xindetihui/1409288.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "10303f2bbb5abfc37404d98847c036adb6449a3592e1b933aea70f48bf47a888",
+          "title": "用读书点亮大学生活——读高尔基《我的大学》有感",
+          "url": "https://news.upc.edu.cn/info/1441/69189.htm",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "f0b682f4be2a204ddd3bd1fd651796fa115d99f0c47ac0f1d9ed6267046b73e9",
+          "title": "艺评丨肖亦翅:细腻笔触绽放金色年华——读志在飞长篇小说《我的大学》",
+          "url": "https://m.voc.com.cn/xhn/news/202311/20359752.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "0b7e01807e09d6d2a1e1529e9c8c98e98e41b06d7f2519246fc6ad5e37b5cf90",
+          "title": "《我的大学》读后感500字作文大全",
+          "url": "http://cll.newdu.com/c/90599.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "6374b381541807cff494799c0ecde1df6345fa59b000431897ea40efefd41117",
+          "title": "《我的大学》读后感",
+          "url": "https://www.laixinews.com/epaper/Html/2017-08-16/42058.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P19": "selected",
+        "P20": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "《我的大学》书评",
+        "我的大学 读后感 reviews",
+        "高尔基 《我的大学》 文学评论 研究 论文 分析",
+        "《我的大学》 出版社 图书信息 高尔基 自传体三部曲",
+        "豆瓣读书 我的大学 高尔基 评分 短评"
+      ],
+      "search_calls": 5
+    },
+    {
+      "task": "P20-B7",
+      "capture_sha256": "eeb04246d2e35cbe2692b00233efb06c9266a17e6912b5e9a49d2ae7dddcc83b",
+      "P19": {
+        "candidates": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "model": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "final": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P20": {
+        "candidates": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "model": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "final": [
+          "W2",
+          "W4",
+          "W9"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "503bd77f9bebdc7069d3525f4aaa122802bc02bf3cd7dfdef44daa9b467467b1",
+          "title": "“‘世纪末’的果汁”——《野草》的外来影响与鲁迅的创造",
+          "url": "https://image.chinawriter.com.cn/n1/2024/0326/c404063-40203040.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "79f43bea91f029abd3d3fb1559fcf1e81a0bec983488cfbdf66547a227cf80d4",
+          "title": "重读《野草》:现代心灵及身体与言及文之关系",
+          "url": "https://www.chinawriter.com.cn/GB/n1/2022/0322/c419384-32380683.html",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "0a954b2b5f95d1f913d68449643302d8b4eda68c8514caf7d4b13c5baaf9bbbe",
+          "title": "从《野草》走向鲁迅的灵魂(百家谈)",
+          "url": "https://paper.people.com.cn/rmrbhwb/html/2020-11/19/content_2019115.htm",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "374ac2120ccb09bb6ed71f93daf0316e916b3d02de81400afc134b353bd1ba75",
+          "title": "重读《野草》:主体性和矛盾性",
+          "url": "https://www.chinawriter.com.cn/n1/2020/1105/c419384-31919420.html",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0a5ed8386a05ee543b7d8db84249668008206e3fcfc1317d0e1265fb4690fb52",
+          "title": "郜元宝:破《野草》之“特异”",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0604/c404030-31118926.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "f9b611293ba57577ef42f7b9ffb38677e3118988abab73ae66deab061c25b1d6",
+          "title": "作为“思想锻炼”的《野草》与鲁迅研究",
+          "url": "https://www.chinawriter.com.cn/n1/2021/1204/c441527-32299546.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "760641b07deae5e06ed299c4f33ffbd2067db49b05d43f888b45fa9d9b4e14d4",
+          "title": "從《野草》走向魯迅的靈魂(百家談)",
+          "url": "https://sh.people.com.cn/BIG5/n2/2020/1119/c350122-34426085.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "39f589f7babe6ae6aa7a4d6272f70c3005498181a6cde38d216f10d43da955e9",
+          "title": "《野草》:如此浪漫 如此悲凉 如此热血(叶俊彪)",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=8904259264657811331&item_id=8904259264657811331",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "1bc7881441d73c51c5f12914d1061f88f89b793802517ca0f1ad954559e67bc5",
+          "title": "《野草》与“永久性诗歌”",
+          "url": "https://ep.ycwb.com/epaper/ycwb/h5/html5/2026-01/11/content_2979_738134.htm",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "d0b4d8c7bd75fb2663c56c1783ea55780872bc471aa6ba656941169ad447e20b",
+          "title": "离世隔空的抒情与想象",
+          "url": "https://news.haiwainet.cn/n/2021/0707/c3541089-32152803.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "61ce3c09735a257eededfdbf933d480a90377242bfa0ec94d328f55de23eedea",
+          "title": "【荐读时刻】《野草》诗性和哲学的融合,看鲁迅灵魂的真和深",
+          "url": "https://www.culturedc.cn/web2.1/news-detail.html?resId=10077668",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "uncertain",
+          "input_sha256": "d6df70a8ff210f234c2850505605a8ceab5da6edd5c42c8d52182eea4800064f",
+          "title": "羊城红色诗词第十二期:《野草》题辞",
+          "url": "https://www.gzjjjc.gov.cn/ljgzw/ztzl/bwcxmmh/ychssq/content/post_28331.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P19": "selected",
+        "P20": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "鲁迅 野草 书评 研究评论",
+        "《野草》 鲁迅 散文诗 评论 赏析",
+        "郜元宝 野草 外典 再谈 论文",
+        "李长之 鲁迅与野草 书评"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P20-B8",
+      "capture_sha256": "57a10a1846ce65c1075500bdda90f1ef22bfe76e6f2a8dd0491cd6fca544eaca",
+      "P19": {
+        "candidates": [
+          "W4",
+          "W6",
+          "W8",
+          "W11"
+        ],
+        "model": [
+          "W4",
+          "W8"
+        ],
+        "final": [
+          "W4",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P20": {
+        "candidates": [
+          "W4",
+          "W6",
+          "W8",
+          "W11"
+        ],
+        "model": [
+          "W4",
+          "W8"
+        ],
+        "final": [
+          "W4",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "893c173fedd18b6092055722a7c550a589a36e07d745252fa91bbdfe99a7b136",
+          "title": "寒夜里的微光:巴金笔下的时代悲歌与人性挣扎",
+          "url": "https://m.qlwb.com.cn/detail/27056706.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "204c140744df29880450dd6396f107cc37f5fdb21b38bbb0a40096467dd282fc",
+          "title": "巴金《寒夜》出版70年,重温并思考“获得幸福的路该怎么走”",
+          "url": "https://www.chinawriter.com.cn/n1/2017/0925/c403994-29555775.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "uncertain",
+          "input_sha256": "f69101e3bb5f58ee994995f7c594c8deedc0fa13a7c12909fabd24196d037526",
+          "title": "巴金小說:寒夜",
+          "url": "http://literature-house.blogspot.com/2016/07/blog-post.html?m=1",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "663589554a17906031697d5ca860eaae4b9707381ddcc3e23c37183cfb17868b",
+          "title": "家构模式·文本旨意·艺术范式——《寒夜》新探",
+          "url": "https://sdsdwkxb.cnu.edu.cn/gkll/2020n/2021d4q_d42c5c55bed94493a9d317bd5bc85b0b/85a4de4d852a47fab4a883d96fe1a25d.htm",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "no",
+          "input_sha256": "c7546b3a4e4ac59af158cca6ccaba5f80887cb6146b048b51941054ac0a9eb74",
+          "title": "《寒夜》--“好书推荐”第六十九期",
+          "url": "https://www.huhst.edu.cn/tsg/info/1117/7616.htm",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "1591aa4e0ac58da604da3cc97590897e1178a12cf0170e802678fa532b8fe37e",
+          "title": "还有很长的路要走《寒夜》:“夜的确太冷了,她需要温暖”",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=229718be4b2ebd3efe26ae5e",
+          "P19": {
+            "eligible": true,
+            "selected": false
+          },
+          "P20": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "1df435c51531c329318048fb2e1c6e257a76a9c0a6180e74e89e77b17e0e7365",
+          "title": "周末阅读——《寒夜》",
+          "url": "https://www.peopleapp.com/rmharticle/30021655529",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "f8d5077115bce6cdaacae4d720b72f6a882c3033423946d18e5a477b72d0d615",
+          "title": "读巴金《寒夜》",
+          "url": "https://sd.tobacco.gov.cn/p91/2374886.html",
+          "P19": {
+            "eligible": true,
+            "selected": true
+          },
+          "P20": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "2739c16195abfb4144ff8abef67399ff1c5bc3418e443ec6be83450e19d42fe4",
+          "title": "《寒夜》,一部感人至深的平民史诗",
+          "url": "https://paper.eastobacco.com/html/2015-11/08/content_28_1.htm",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "uncertain",
+          "input_sha256": "60350b9b4f21d127765cb77443253d49412acc53742f4a2b06a0aa976e9ab937",
+          "title": "巴金作品《寒夜》合评",
+          "url": "https://m.dushu.com/showbook/133325/1915717.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "uncertain",
+          "input_sha256": "1db6ca967a0d81b3e00a9c669077f930d416f03e402aeee7d2f9cadc78f8f63a",
+          "title": "《寒夜》",
+          "url": "https://szzy.7lue.cn/read/56fc99656ea3bdd4271b2362639cb502/Text-chapter29.xhtml",
+          "P19": {
+            "eligible": true,
+            "selected": false
+          },
+          "P20": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "88de42bc17e3c0a3043e84ecfc53d9186b7819ffb004467b0faf39eefa9496b1",
+          "title": "寒夜",
+          "url": "https://www.baikeshiji.com/book/17802/332847.html",
+          "P19": {
+            "eligible": false,
+            "selected": false
+          },
+          "P20": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "outcomes": {
+        "P19": "selected",
+        "P20": "selected"
+      },
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "queries": [
+        "巴金 《寒夜》 书评",
+        "巴金 寒夜 中篇小说 评析 赏析"
+      ],
+      "search_calls": 2
+    }
+  ]
+}

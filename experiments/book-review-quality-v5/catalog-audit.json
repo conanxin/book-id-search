@@ -1,0 +1,51 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P6",
+  "method": "Read only three matching IDs in the original local source. Replayed the unchanged scripts/parse-line.ts, then compared all seven historical public catalog fields, including ID. The line hashes exclude CR/LF. No full raw lines or local paths published.",
+  "source_mutated": false,
+  "importer_changed": false,
+  "records": [
+    {
+      "id": "40400627_164008344175",
+      "source_line": 3819595,
+      "raw_line_sha256": "652d3b6499194ff01f84bfddb23d665d36fcf17495613de18499a3d140b60afc",
+      "comma_split_fields": 12,
+      "first_field_after_title_empty": true,
+      "all_public_fields_match_snapshot": true,
+      "parse_warnings": [
+        "field_count_high:12",
+        "missing_publisher",
+        "missing_isbn",
+        "missing_year"
+      ],
+      "finding": "Title is followed by an empty field. A publisher fragment, company suffix and year were joined into the author field. The raw line provides no personal author credit. No author inferred."
+    },
+    {
+      "id": "40752262_164020014290",
+      "source_line": 3901022,
+      "raw_line_sha256": "0e2d6f4c9322a2cfa74a7ea7faa8ef893108427116f2ed1d23801f0714f4135c",
+      "comma_split_fields": 13,
+      "first_field_after_title_empty": false,
+      "all_public_fields_match_snapshot": true,
+      "parse_warnings": [
+        "field_count_high:13",
+        "missing_publisher",
+        "missing_year"
+      ],
+      "finding": "The subtitle spills across unescaped commas. The raw line also contains a separate complete responsibility segment, publisher and year. The existing bounded comparison remains a hint."
+    },
+    {
+      "id": "40752266_164020014141",
+      "source_line": 3901024,
+      "raw_line_sha256": "ff727557c46b37e774cf329bfea9dfe375ab52de8921b8f005cbbbea1aaca5e7",
+      "comma_split_fields": 13,
+      "first_field_after_title_empty": false,
+      "all_public_fields_match_snapshot": true,
+      "parse_warnings": [
+        "field_count_high:13",
+        "missing_publisher",
+        "missing_year"
+      ],
+      "finding": "The subtitle spills across unescaped commas. Both authors are present together in one field. Preserve joint credit and do not use just one coauthor."
+    }
+  ]
+}

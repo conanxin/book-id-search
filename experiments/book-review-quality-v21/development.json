@@ -1,0 +1,151 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P22",
+  "calls": 4,
+  "pages": 7,
+  "rows": [
+    {
+      "task": "P21-B1",
+      "original": "1fd076204226718a439e4e17931dfd1008d509c3033354977824616cc06aff6f",
+      "previous": [],
+      "candidates": [
+        "W7",
+        "W9",
+        "W10",
+        "W11"
+      ],
+      "model": [
+        "W7",
+        "W9",
+        "W10"
+      ],
+      "status": "selected",
+      "selected": [
+        "W7",
+        "W9",
+        "W10"
+      ],
+      "audit": [
+        {
+          "id": "W7",
+          "url": "https://k.sina.com.cn/article_1627888924_m61079d1c033019xnq.html",
+          "selected": true,
+          "receipt_sha256": "0e853d8b1258fea22045fdd98f717191443139845d4578a22cb437fc04f0c558",
+          "correspondence": "match",
+          "chars": 2121,
+          "truncated": false,
+          "text_sha256": "c0b72cf57292991b8f1b731fc3bbdc4fc33c8dc7a4c3bc58b63977d12fceb184"
+        },
+        {
+          "id": "W9",
+          "url": "https://www.meipian.cn/5npjrhg6",
+          "selected": true,
+          "receipt_sha256": "d0385da265db01ccfea3febe1a2b930592719d4aea847bc87a00a91573af332a",
+          "correspondence": "match",
+          "chars": 1313,
+          "truncated": false,
+          "text_sha256": "255892473ee1e123f09b0182e3899f522c2aaa74f54bad4fdead32eb566451f5"
+        },
+        {
+          "id": "W10",
+          "url": "https://www.zhongkao.com/e/20110728/4e3136692a5e4.shtml",
+          "selected": true,
+          "receipt_sha256": "f2f86ccb4823e51aa0d7958b1ada4d8a293d7a5f9dc49acd3d49a38aba68d526",
+          "correspondence": "match",
+          "chars": 3803,
+          "truncated": false,
+          "text_sha256": "5f7da8b49b2bb842df71cfc9aa1fc8290946ded061d896576666919bbb69bb46"
+        }
+      ]
+    },
+    {
+      "task": "P21-B2",
+      "original": "3ec3516c612e4c50b4fe192ad2fd196b211dc3e51a0a377eb15992cc2fc71f1a",
+      "previous": [],
+      "candidates": [
+        "W6"
+      ],
+      "model": [
+        "W6"
+      ],
+      "status": "selected",
+      "selected": [
+        "W6"
+      ],
+      "audit": [
+        {
+          "id": "W6",
+          "url": "https://www.wellnovel.com/jingdian/wgxs/4029.html",
+          "selected": true,
+          "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+          "error": "BOOK_SOURCE_UNAVAILABLE"
+        }
+      ]
+    },
+    {
+      "task": "P21-B3",
+      "original": "4b86695708deafc417971c4b08449d9fccc8c299545e8c1683a84746205f976e",
+      "previous": [
+        "W11"
+      ],
+      "candidates": [
+        "W8",
+        "W11"
+      ],
+      "model": [
+        "W8",
+        "W11"
+      ],
+      "status": "selected",
+      "selected": [
+        "W8",
+        "W11"
+      ],
+      "audit": [
+        {
+          "id": "W8",
+          "url": "https://yuwen.chazidian.com/xiangxi-122095/",
+          "selected": true,
+          "receipt_sha256": "9b382ad7feb809299d4cdb3bfc8cc0b4e6e3a11342525dfa19ef3b7ed7f2cbc7",
+          "correspondence": "match",
+          "chars": 3862,
+          "truncated": false,
+          "text_sha256": "4fdbebad82f53f6117f1e63db4d1428d2c19bd7d12c170e6487ed99c7d473983"
+        },
+        {
+          "id": "W11",
+          "url": "https://www.lingceed.com/blog/ib-chinese-a-bian-se-long-zuo-pin-zhu-ti-fen-xi",
+          "selected": true,
+          "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+          "error": "BOOK_SOURCE_UNAVAILABLE"
+        }
+      ]
+    },
+    {
+      "task": "P21-B6",
+      "original": "e5c559055e4b068557ce1a574a1383a1c19a92529464d53f5b9e0e81b8da2a6a",
+      "previous": [],
+      "candidates": [
+        "W8"
+      ],
+      "model": [
+        "W8"
+      ],
+      "status": "selected",
+      "selected": [
+        "W8"
+      ],
+      "audit": [
+        {
+          "id": "W8",
+          "url": "https://www.chinawriter.com.cn/wgwy/2016/2016-05-11/272019.html",
+          "selected": true,
+          "receipt_sha256": "58ead919a404152655580eeb4949aba103981c9a6249ea2d15f1b517069dada6",
+          "correspondence": "match",
+          "chars": 3581,
+          "truncated": false,
+          "text_sha256": "a501a065ca87d74162739b1666bdd21226c62fcd4831af1d7208d8df85283285"
+        }
+      ]
+    }
+  ]
+}

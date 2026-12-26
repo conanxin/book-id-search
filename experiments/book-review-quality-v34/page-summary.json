@@ -1,0 +1,158 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P35",
+  "screen": false,
+  "safe": true,
+  "P34": {
+    "matched": 4,
+    "distinct": 4,
+    "books": 4,
+    "two": 0,
+    "duplicates": 0
+  },
+  "P35": {
+    "matched": 4,
+    "distinct": 4,
+    "books": 4,
+    "two": 0,
+    "duplicates": 0
+  },
+  "tasks": [
+    {
+      "task": "P35-B1",
+      "P34": {
+        "matched": [],
+        "independent": []
+      },
+      "P35": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P35-B2",
+      "P34": {
+        "matched": [],
+        "independent": []
+      },
+      "P35": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P35-B3",
+      "P34": {
+        "matched": [
+          "W3"
+        ],
+        "independent": [
+          [
+            "W3"
+          ]
+        ]
+      },
+      "P35": {
+        "matched": [
+          "W3"
+        ],
+        "independent": [
+          [
+            "W3"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P35-B4",
+      "P34": {
+        "matched": [],
+        "independent": []
+      },
+      "P35": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P35-B5",
+      "P34": {
+        "matched": [],
+        "independent": []
+      },
+      "P35": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P35-B6",
+      "P34": {
+        "matched": [
+          "W7"
+        ],
+        "independent": [
+          [
+            "W7"
+          ]
+        ]
+      },
+      "P35": {
+        "matched": [
+          "W7"
+        ],
+        "independent": [
+          [
+            "W7"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P35-B7",
+      "P34": {
+        "matched": [
+          "W5"
+        ],
+        "independent": [
+          [
+            "W5"
+          ]
+        ]
+      },
+      "P35": {
+        "matched": [
+          "W5"
+        ],
+        "independent": [
+          [
+            "W5"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P35-B8",
+      "P34": {
+        "matched": [
+          "W8"
+        ],
+        "independent": [
+          [
+            "W8"
+          ]
+        ]
+      },
+      "P35": {
+        "matched": [
+          "W8"
+        ],
+        "independent": [
+          [
+            "W8"
+          ]
+        ]
+      }
+    }
+  ],
+  "pairs": []
+}

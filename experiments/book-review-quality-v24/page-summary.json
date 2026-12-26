@@ -1,0 +1,213 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P25",
+  "screen": false,
+  "safe": true,
+  "P24": {
+    "matched": 7,
+    "distinct": 6,
+    "books": 3,
+    "two": 3,
+    "duplicates": 0
+  },
+  "P25": {
+    "matched": 7,
+    "distinct": 6,
+    "books": 3,
+    "two": 3,
+    "duplicates": 0
+  },
+  "tasks": [
+    {
+      "task": "P25-B1",
+      "P24": {
+        "matched": [],
+        "independent": []
+      },
+      "P25": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P25-B2",
+      "P24": {
+        "matched": [],
+        "independent": []
+      },
+      "P25": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P25-B3",
+      "P24": {
+        "matched": [
+          "W3",
+          "W7"
+        ],
+        "independent": [
+          [
+            "W7"
+          ],
+          [
+            "W3"
+          ]
+        ]
+      },
+      "P25": {
+        "matched": [
+          "W3",
+          "W7"
+        ],
+        "independent": [
+          [
+            "W7"
+          ],
+          [
+            "W3"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P25-B4",
+      "P24": {
+        "matched": [],
+        "independent": []
+      },
+      "P25": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P25-B5",
+      "P24": {
+        "matched": [
+          "W3",
+          "W6"
+        ],
+        "independent": [
+          [
+            "W3"
+          ],
+          [
+            "W6"
+          ]
+        ]
+      },
+      "P25": {
+        "matched": [
+          "W3",
+          "W6"
+        ],
+        "independent": [
+          [
+            "W3"
+          ],
+          [
+            "W6"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P25-B6",
+      "P24": {
+        "matched": [],
+        "independent": []
+      },
+      "P25": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P25-B7",
+      "P24": {
+        "matched": [],
+        "independent": []
+      },
+      "P25": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P25-B8",
+      "P24": {
+        "matched": [
+          "W3",
+          "W4",
+          "W5"
+        ],
+        "independent": [
+          [
+            "W4"
+          ],
+          [
+            "W3"
+          ]
+        ]
+      },
+      "P25": {
+        "matched": [
+          "W3",
+          "W4",
+          "W5"
+        ],
+        "independent": [
+          [
+            "W4"
+          ],
+          [
+            "W3"
+          ]
+        ]
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "task": "P25-B3",
+      "a": "W3",
+      "b": "W7",
+      "left": 1774,
+      "right": 2583,
+      "common": 0
+    },
+    {
+      "task": "P25-B5",
+      "a": "W3",
+      "b": "W6",
+      "left": 2781,
+      "right": 1472,
+      "common": 0
+    },
+    {
+      "task": "P25-B8",
+      "a": "W3",
+      "b": "W4",
+      "left": 1347,
+      "right": 1145,
+      "common": 0
+    },
+    {
+      "task": "P25-B8",
+      "a": "W3",
+      "b": "W5",
+      "left": 1347,
+      "right": 789,
+      "common": 0
+    },
+    {
+      "task": "P25-B8",
+      "a": "W4",
+      "b": "W5",
+      "left": 1145,
+      "right": 789,
+      "common": 0
+    }
+  ]
+}

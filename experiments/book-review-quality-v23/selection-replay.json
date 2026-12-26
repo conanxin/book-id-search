@@ -1,0 +1,263 @@
+[
+  {
+    "task": "P24-B1",
+    "responses": [
+      {
+        "version": "P23",
+        "proposed": [
+          "W5"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W5"
+          ],
+          "P24": [
+            "W5"
+          ]
+        }
+      },
+      {
+        "version": "P24",
+        "proposed": [
+          "W5"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W5"
+          ],
+          "P24": [
+            "W5"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P24-B2",
+    "responses": [
+      {
+        "version": "P23",
+        "proposed": [
+          "W8"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W8"
+          ],
+          "P24": [
+            "W8"
+          ]
+        }
+      },
+      {
+        "version": "P24",
+        "proposed": [
+          "W8"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W8"
+          ],
+          "P24": [
+            "W8"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P24-B3",
+    "responses": [
+      {
+        "version": "P23",
+        "proposed": [
+          "W4"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W4"
+          ],
+          "P24": [
+            "W4"
+          ]
+        }
+      },
+      {
+        "version": "P24",
+        "proposed": [
+          "W4"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W4"
+          ],
+          "P24": [
+            "W4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P24-B4",
+    "responses": [
+      {
+        "version": "P23",
+        "proposed": [
+          "W2"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W2"
+          ],
+          "P24": [
+            "W2"
+          ]
+        }
+      },
+      {
+        "version": "P24",
+        "proposed": [
+          "W2"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W2"
+          ],
+          "P24": [
+            "W2"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P24-B5",
+    "responses": [
+      {
+        "version": "P23",
+        "proposed": [
+          "W2"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W2"
+          ],
+          "P24": [
+            "W2"
+          ]
+        }
+      },
+      {
+        "version": "P24",
+        "proposed": [
+          "W2"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W2"
+          ],
+          "P24": [
+            "W2"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P24-B6",
+    "responses": []
+  },
+  {
+    "task": "P24-B7",
+    "responses": [
+      {
+        "version": "P23",
+        "proposed": [
+          "W9",
+          "W3"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W9",
+            "W3"
+          ],
+          "P24": [
+            "W9",
+            "W3"
+          ]
+        }
+      },
+      {
+        "version": "P24",
+        "proposed": [
+          "W9",
+          "W3"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W9",
+            "W3"
+          ],
+          "P24": [
+            "W9",
+            "W3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "task": "P24-B8",
+    "responses": [
+      {
+        "version": "P23",
+        "proposed": [
+          "W11",
+          "W12"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W11",
+            "W12"
+          ],
+          "P24": [
+            "W11",
+            "W12"
+          ]
+        }
+      },
+      {
+        "version": "P24",
+        "proposed": [
+          "W11",
+          "W12"
+        ],
+        "outside": [],
+        "replay": {
+          "P23": [
+            "W11",
+            "W12"
+          ],
+          "P24": [
+            "W11",
+            "W12"
+          ]
+        }
+      }
+    ]
+  }
+]

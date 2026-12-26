@@ -1,0 +1,120 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P32",
+  "protocol_sha256": "b8628a86deb7abeb83cd2568bed147d376c50587879fb5958afc1855f09e919e",
+  "capture_commit": "f5092f65431dbb1904dd2677768b6ff0b572d87e",
+  "automatic_retries": 0,
+  "runs": [
+    {
+      "task": "P32-B1",
+      "attempt": 1,
+      "stage": "finish",
+      "started_at": "2026-12-18T04:16:40.771027+00:00",
+      "finished_at": "2026-12-18T04:17:08.013917+00:00",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "digest": "790c21399fe34f71af687b3456b4c15bcddd0c3c0200b5b36c3c809bca9214b7",
+      "search_ok": true
+    },
+    {
+      "task": "P32-B2",
+      "attempt": 1,
+      "stage": "finish",
+      "started_at": "2026-12-18T04:17:08.014465+00:00",
+      "finished_at": "2026-12-18T04:17:29.622786+00:00",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "digest": "80f7d98dfb3b409549aacc862d7a09cda823c044c7670bf28ffe12dc8ac69267",
+      "search_ok": true
+    },
+    {
+      "task": "P32-B3",
+      "attempt": 1,
+      "stage": "finish",
+      "started_at": "2026-12-18T04:17:29.623098+00:00",
+      "finished_at": "2026-12-18T04:18:06.062258+00:00",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "digest": "7ec281985eede25592249f04d2bd58114712f0aa2d14817b2c57ecb8621efa6f",
+      "search_ok": true
+    },
+    {
+      "task": "P32-B4",
+      "attempt": 1,
+      "stage": "finish",
+      "started_at": "2026-12-18T04:18:06.062903+00:00",
+      "finished_at": "2026-12-18T04:18:35.269203+00:00",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "digest": "4223d9423eeb3d78a288407b9bc617f22ab49f75b318c483d7544520c7742542",
+      "search_ok": true
+    },
+    {
+      "task": "P32-B5",
+      "attempt": 1,
+      "stage": "finish",
+      "started_at": "2026-12-18T04:18:35.269597+00:00",
+      "finished_at": "2026-12-18T04:19:07.124358+00:00",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 0
+      },
+      "digest": "ac0a91549f9824e50379bc11a86b7d9cb502af4b22812e0b3a924f9f550b22e3",
+      "search_ok": true
+    },
+    {
+      "task": "P32-B6",
+      "attempt": 1,
+      "stage": "finish",
+      "started_at": "2026-12-18T04:19:07.125222+00:00",
+      "finished_at": "2026-12-18T04:19:35.408876+00:00",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "digest": "9e1b3f4acd2049abd7dc096ba29d715b058d5fa2857fcbc1d0b6d41995ccff5f",
+      "search_ok": true
+    },
+    {
+      "task": "P32-B7",
+      "attempt": 1,
+      "stage": "finish",
+      "started_at": "2026-12-18T04:19:35.409511+00:00",
+      "finished_at": "2026-12-18T04:19:57.517920+00:00",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "digest": "d464686e6438b25dc1da8cb661f1a68e2c7625d2a57ab0df9e548cf440f9590f",
+      "search_ok": true
+    },
+    {
+      "task": "P32-B8",
+      "attempt": 1,
+      "stage": "finish",
+      "started_at": "2026-12-18T04:19:57.518547+00:00",
+      "finished_at": "2026-12-18T04:20:35.965313+00:00",
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 1
+      },
+      "digest": "55476e5e7d2e0e0754539ba21a33580ea0cf3687a112671cd1a26e0e23e1ef54",
+      "search_ok": true
+    }
+  ]
+}
