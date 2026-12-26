@@ -1,0 +1,350 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P17",
+  "parent_commit": "1652f83276a4112c170ba8bb0dcaa55bff1e5910",
+  "scope": "direct_book_review",
+  "question": "查找直接评论这本书的书评或研究，并提供可核对的网页来源。",
+  "budgets": {
+    "search_requests": 8,
+    "selection_requests_max": 16,
+    "page_read_attempts_max": 72,
+    "automatic_retries": 0
+  },
+  "selection": "Ordered title groups, first exact title in first 20 public catalog results with numeric 8_12 ID. First five require a leading full country tag from the declared comparison list and 1–4 Han segments separated by middle dots followed by 著 or 原著. Remaining three require a primary name from 巴金, 鲁迅, 蔡崇达, 余华, 刘震云, 马伯庸 followed by 著. Exclude 等编編改译譯述绘繪校注 before 著. No replacement based on provider results.",
+  "comparison": "One search per title. Alternate selection order. Reuse only identical selector messages for that title. Keep catalog and search messages equal within a pair. Replay 74 historical batches, 880 positions separately from fresh results. Four development cases and author permutations are diagnostics only. No retries.",
+  "rubric": {
+    "yes": "Visible independent analysis or evaluation focused on this work, including a distinct substantial section of a comparative essay.",
+    "no": "Other work, copied description, shopping/catalog/ratings collection, interview, list or course recommendation without distinct independent criticism.",
+    "uncertain": "Insufficient text, uncertain focus, mixed evidence or page type not resolved. Exclude from confusion matrices and retain for review. Mixed compilations of multiple reader essays count as uncertain. Explicit shopping, catalog and rating panels count as no."
+  },
+  "labels": "Developer-assistant annotation of catalog/title/excerpt without viewing model or gate outputs. Frozen labels. Not independently verified. Label the pooled, shuffled visible title/excerpt pairs once per exact SHA-256. Source and article counts differ. Use the catalog author as well as the title. Exclude a different book with the same title. No page reads. One primary assistant. Do not treat development fixtures or synthetic controls as independent human labels.",
+  "screen": "All calls complete, zero P16 proposals outside candidates, no increase in selected no or uncertain and no loss in distinct matched provisional positives per title. Require a strict increase in distinct matched positives overall or decrease in selected no, uncertain or duplicate matched positive positions. Ties are inconclusive. No changes to rules after seeing new cases.",
+  "pages": "Attempt every selected URL in either arm once, plus one unselected contrast per book (negative, else uncertain, else any). Use in-app correspondence=match and provisional yes for the primary metric. Within each book and arm group matched positives by connected components, edges require at least 300 common distinct 24-character windows and 80% containment of the smaller set after stripping non-letter/digit characters. Exclude placeholders, failures and text mismatches. Review the resulting pages separately without relabeling.",
+  "groups": [
+    [
+      "在人间",
+      "我的大学",
+      "母亲",
+      "海燕"
+    ],
+    [
+      "钢铁是怎样炼成的",
+      "静静的顿河",
+      "青年近卫军",
+      "卓娅和舒拉的故事"
+    ],
+    [
+      "复活",
+      "罪与罚",
+      "少年维特的烦恼",
+      "浮士德",
+      "茨威格小说选"
+    ],
+    [
+      "红与黑",
+      "欧也妮·葛朗台",
+      "羊脂球",
+      "包法利夫人",
+      "高老头"
+    ],
+    [
+      "雪国",
+      "罗生门",
+      "人间失格",
+      "我是猫",
+      "吾国与吾民"
+    ],
+    [
+      "春",
+      "秋",
+      "寒夜"
+    ],
+    [
+      "药",
+      "故乡",
+      "彷徨"
+    ],
+    [
+      "命运",
+      "文城",
+      "一句顶一万句",
+      "长安的荔枝"
+    ]
+  ],
+  "attempts": [
+    {
+      "query": "在人间",
+      "count": 20,
+      "position": 8
+    },
+    {
+      "query": "钢铁是怎样炼成的",
+      "count": 20,
+      "position": 4
+    },
+    {
+      "query": "复活",
+      "count": 20,
+      "position": 6
+    },
+    {
+      "query": "红与黑",
+      "count": 20
+    },
+    {
+      "query": "欧也妮·葛朗台",
+      "count": 20
+    },
+    {
+      "query": "羊脂球",
+      "count": 20,
+      "position": 19
+    },
+    {
+      "query": "雪国",
+      "count": 20,
+      "position": 4
+    },
+    {
+      "query": "春",
+      "count": 20,
+      "position": 1
+    },
+    {
+      "query": "药",
+      "count": 20,
+      "position": 4
+    },
+    {
+      "query": "命运",
+      "count": 20
+    },
+    {
+      "query": "文城",
+      "count": 20
+    },
+    {
+      "query": "一句顶一万句",
+      "count": 20,
+      "position": 1
+    }
+  ],
+  "tasks": [
+    {
+      "task": "P17-B1",
+      "query": "在人间",
+      "book_id": "13889898_000015462304",
+      "expected_catalog": {
+        "id": "13889898_000015462304",
+        "title": "在人间",
+        "author": "（苏联）高尔基著；陈述，孙永林译",
+        "publisher": "南京：江苏文艺出版社",
+        "year": 2015,
+        "pages": 288,
+        "isbn": "9787539979847"
+      },
+      "order": [
+        "P16",
+        "P17"
+      ]
+    },
+    {
+      "task": "P17-B2",
+      "query": "钢铁是怎样炼成的",
+      "book_id": "13059083_000007829654",
+      "expected_catalog": {
+        "id": "13059083_000007829654",
+        "title": "钢铁是怎样炼成的",
+        "author": "（苏联）尼·奥斯特洛夫斯基原著；武雪娜改写；刘振君绘画",
+        "publisher": "北京：连环画出版社",
+        "year": 2010,
+        "pages": 152,
+        "isbn": "7505610521"
+      },
+      "order": [
+        "P17",
+        "P16"
+      ]
+    },
+    {
+      "task": "P17-B3",
+      "query": "复活",
+      "book_id": "13578300_000015107156",
+      "expected_catalog": {
+        "id": "13578300_000015107156",
+        "title": "复活",
+        "author": "（俄罗斯）托尔斯泰原著；孙如意改写",
+        "publisher": "北京：北京少年儿童出版社",
+        "year": 2014,
+        "pages": 156,
+        "isbn": "9787530138809"
+      },
+      "order": [
+        "P16",
+        "P17"
+      ]
+    },
+    {
+      "task": "P17-B4",
+      "query": "羊脂球",
+      "book_id": "11948832_000004905736",
+      "expected_catalog": {
+        "id": "11948832_000004905736",
+        "title": "羊脂球",
+        "author": "（法国）莫泊桑著",
+        "publisher": "上海：上海人民美术出版社",
+        "year": 2007,
+        "pages": 305,
+        "isbn": "9787532252190"
+      },
+      "order": [
+        "P17",
+        "P16"
+      ]
+    },
+    {
+      "task": "P17-B5",
+      "query": "雪国",
+      "book_id": "11839360_000005455336",
+      "expected_catalog": {
+        "id": "11839360_000005455336",
+        "title": "雪国",
+        "author": "（日本）川端康成著；叶渭渠译",
+        "publisher": "北京：人民文学出版社",
+        "year": 2002,
+        "pages": 110,
+        "isbn": "7020035841"
+      },
+      "order": [
+        "P16",
+        "P17"
+      ]
+    },
+    {
+      "task": "P17-B6",
+      "query": "春",
+      "book_id": "13029799_000006853662",
+      "expected_catalog": {
+        "id": "13029799_000006853662",
+        "title": "春",
+        "author": "巴金著",
+        "publisher": "北京：线装书局",
+        "year": 2009,
+        "pages": 362,
+        "isbn": "9787512000087"
+      },
+      "order": [
+        "P17",
+        "P16"
+      ]
+    },
+    {
+      "task": "P17-B7",
+      "query": "药",
+      "book_id": "12344005_000000724648",
+      "expected_catalog": {
+        "id": "12344005_000000724648",
+        "title": "药",
+        "author": "鲁迅著；张凡夫绘图",
+        "publisher": "通俗读物出版社",
+        "year": 1955,
+        "pages": 14,
+        "isbn": ""
+      },
+      "order": [
+        "P16",
+        "P17"
+      ]
+    },
+    {
+      "task": "P17-B8",
+      "query": "一句顶一万句",
+      "book_id": "12189149_000006702452",
+      "expected_catalog": {
+        "id": "12189149_000006702452",
+        "title": "一句顶一万句",
+        "author": "刘震云著",
+        "publisher": "武汉：长江文艺出版社",
+        "year": 2009,
+        "pages": 362,
+        "isbn": "9787535439765"
+      },
+      "order": [
+        "P17",
+        "P16"
+      ]
+    }
+  ],
+  "controls": [
+    "long-country",
+    "short-country",
+    "quoted-speaker",
+    "author"
+  ],
+  "baseline_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "3a88da37f3416fcc94c8caff269ad6c3b4f9be0d4a7e2efa6eb750c4ab5a8b75",
+    "apps/api/src/ai/book-web-review-candidate.ts": "15d35d03fdea0c328b2813f993ca376ea00bea356ece37e548d1d60fc4a423db",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358",
+    "apps/api/src/ai/book-web-review-duplicates.ts": "76d1c1b974875a2367a435adf80533ff00b020058c801f736c0ef02fe275379c",
+    "apps/api/src/ai/book-web-review-identity.ts": "c6540aea81d517ec0428535ce60afc2a1ae11665452a95d919b36cce28dacd1f",
+    "apps/api/src/ai/book-web-review-argument.ts": "4f8dfc79d0e76f41dca852d6a37bbb39ee071923d63c9c5930ea62ba74dfd08a",
+    "apps/api/src/ai/book-web-review-forms.ts": "01849f280663fe0aa122f72bcc56e585543c63943a06660c4a291f07c04a1596"
+  },
+  "frozen_at": "2026-12-17T06:20:51.434194+00:00",
+  "frozen_source_hashes": {
+    "apps/api/src/ai/book-web-research.ts": "3a88da37f3416fcc94c8caff269ad6c3b4f9be0d4a7e2efa6eb750c4ab5a8b75",
+    "apps/api/src/ai/book-web-review-candidate.ts": "2e074ebd87025b200403cd199276bd095299c641fa304229885b30ea14f02f05",
+    "apps/api/src/ai/book-web-research.test.ts": "c674bd3c453e8630c969b6f3a4ef28986bb40930da047e4148afc2de49372649",
+    "apps/api/src/ai/book-web-review-candidate.test.ts": "3f1eb45bbc1044068301e687ba49c73f2031884b312782450a7550c3aee8f4d9",
+    "apps/api/src/ai/book-web-source-clues.ts": "fb2f55e494457c8211306cf4fea3a7acfda7c05348652262ed0d09108fe28aa4",
+    "apps/api/src/ai/book-web-review-passage.ts": "fd349c3d765ea8faab2bc991056f20f6e9ee6c7f648789504122e18b2b8fa358",
+    "apps/api/src/ai/minimax-web-search.ts": "da57fbc0991c38793f0b53fe95252331de0e0a23e0c3ec746679502976272cc0",
+    "experiments/book-review-quality-v6/results.json": "e1ca08832aee7b9180e5ae82d81fe533b9ce60988d769ec2a01728c6f5ef90c4",
+    "apps/api/src/ai/book-web-source-text-context.ts": "533f811159e4febb4156385915e7940ebea9dd53dc2b56c4179b63863d529ad0",
+    "apps/api/src/ai/minimax.ts": "02a58c0727a98d0473b6accc32c9562dba0f4530a0a53f4bd5d3660940a88b06",
+    "experiments/book-review-quality-v7/results.json": "6f27f07c1433aee22e91a2d67c3a6a917e9df2e03220b82b7bf7d2874ea2529c",
+    "apps/api/src/ai/book-web-review-duplicates.ts": "76d1c1b974875a2367a435adf80533ff00b020058c801f736c0ef02fe275379c",
+    "experiments/book-review-quality-v8/results.json": "b14911a1aa02c2702bd9ab22476f01c0ae1823660dfe090376e117d83dee4071",
+    "experiments/book-review-quality-v8/replay.json": "83c2d7ef10a5dbf8513e3b1cdffd01ec7908b4f23f957b1dae10dd9dec0d712c",
+    "experiments/book-review-quality-v9/results.json": "f04047dd39fd3c3e2bf1b4a0a6673791473eef36166de91ac5e9a55d4418f596",
+    "experiments/book-review-quality-v9/replay.json": "52cbc9378233167a6ce1991e7c26b292254b5e6107a1d19eb5ecdae75e96f37d",
+    "apps/api/src/ai/book-web-source.ts": "c609064726a4e708316d26add65de47aab9e06ca93d6eb478d921c6a6df9f6ee",
+    "apps/api/src/ai/web-source-fetch.ts": "c6e556e88f11586c5bd67eb9f196757b71566a7160d3b6cb40c59895ec966cd0",
+    "experiments/book-review-quality-v10/replay.json": "e01018847bdc2b6a0f51df4170083bbb49019402674f7dd39223a850213a11bd",
+    "experiments/book-review-quality-v10/results.json": "5826c4bfdda0f91e018acc2f9c31f3c45b9f401960b72e9e8c64a220dbcc8325",
+    "apps/api/src/ai/book-web-review-identity.ts": "c6540aea81d517ec0428535ce60afc2a1ae11665452a95d919b36cce28dacd1f",
+    "apps/api/src/ai/book-web-review-argument.ts": "4f8dfc79d0e76f41dca852d6a37bbb39ee071923d63c9c5930ea62ba74dfd08a",
+    "apps/api/src/ai/book-web-review-duplicates.test.ts": "781153db6e6e8a24676f6ec327c3c132f029029b7c521256a719ea8e148b1b8c",
+    "apps/web/src/library/BookWebSourceReader.tsx": "b30427ca793050094559b46aa35c06f3d85ff484888893b5faed51bd1e07a9b8",
+    "apps/web/src/library/BookWebResearch.tsx": "7150b7f152b9f699c90e46f2ded5adc18d7cc7ede569cbbadde92fec5a7de73e",
+    "apps/web/src/library/bookWebSourceOverlap.ts": "0ca44d26b872549749b50ffdaf7f9cb5985086219d6b6d0d3c24c58521280182",
+    "apps/web/src/library/BookWebSourceReader.test.tsx": "2cf2747428eec3e94f474c17e8bed9a5f565f683588c2d443ffaeb08d602f029",
+    "apps/web/src/library/bookWebSourceReader.test.ts": "280a6989fb13be018c5a429530bbbc3f57e559fdb2e4b9804cff5571da846a6c",
+    "experiments/book-review-quality-v11/replay.json": "879ce64da2e0187553ba849ae20d88cdeb5e06bb602ad8ad812e06aaa66f10ec",
+    "experiments/book-review-quality-v11/results.json": "db3072b4eeac85e921a3aee6b9516ea8dd91a2d51206f6883e666d7ec948b40d",
+    "apps/api/src/ai/book-web-source.test.ts": "67e49e546fd03fad14fbe35a0ac6146a395ba089fd2095de6337b7828ed681a2",
+    "apps/api/src/ai/book-web-review-forms.ts": "01849f280663fe0aa122f72bcc56e585543c63943a06660c4a291f07c04a1596",
+    "apps/api/src/ai/book-web-review-forms.test.ts": "9bec8bf0f6ebd02353b48bad23e1f87276607b7baafa2dc23d2d86fddbc86086",
+    "apps/api/src/ai/book-web-review-literature.test.ts": "0a157540e338f05eb9da739ed383bb03a9c15c148a47bd09402c1888d9ef8107",
+    "experiments/book-review-quality-v12/results.json": "a11af61fee075bfd734e92f59db245ebf885abcbec37cf5d95edf7f3cf4eb23d",
+    "experiments/book-review-quality-v12/replay.json": "1b66e2be04c6f6eae24a414131fcfbe544dc325b75d900c6990c744fe685d071",
+    "experiments/book-review-quality-v13/results.json": "77a318fec8623464d87dbe8c5181877bdc79fa6c618b8ade153d2087c61676ae",
+    "experiments/book-review-quality-v13/replay.json": "43b840de5a07d417293016087ea28cdeec2daddaf276271dfe66f555ceb5c212",
+    "experiments/book-review-quality-v14/replay.json": "52f56af5a322bdbd20681f9da246c8d82d559075952ebe67928b3690d12eb991",
+    "experiments/book-review-quality-v14/results.json": "05ea510949bd1f6eb2c77474ff6df2a192b304c548986ff37ad13841e9185c4a",
+    "experiments/book-review-quality-v14/archived-selection.json": "9d01206e7bad7e8214183eef6bce478ad9064801107d1558fcfcc35e79737ce4",
+    "apps/api/src/ai/book-web-review-eligibility.test.ts": "6e5df40baf6b3344d488ca32d49e33b9f873770aef24887c8dc4e9de3415752e",
+    "experiments/book-review-quality-v15/results.json": "0550b553f8c6043a197d82cbd65e99e5055da6f35ba4e73259bbc2a31b0a796c",
+    "experiments/book-review-quality-v15/replay.json": "64f2a4ea4471652a5e79b7d4e7ec1e0e620650f685398967315655d8d5b3dadf",
+    "experiments/book-review-quality-v16/baseline.ts": "d093ded08ef867039131a22adaaa7ccb17b8adb56b662e0add63ad94f1be89dc",
+    "experiments/book-review-quality-v16/evaluate.ts": "99eb0fa4ca515e3bde65dbed3565ce065f54b837e07a0032ed08b1e6debf85a3",
+    "experiments/book-review-quality-v16/capture.ts": "4dfeef85e45218d270f5aa6895f521a70856c555089441b3f5d1f5275f02608a",
+    "experiments/book-review-quality-v16/challenge.ts": "5504cc3cb45eacd56c985bf2e503ce884b3a9b130ea3d5ba1d880bf4371ee5b5",
+    "experiments/book-review-quality-v16/check-pages.ts": "2a79b6b830afb825d7509d2f1bef82690bb6ed84b9f5ceb616bd5932d12881e0",
+    "experiments/book-review-quality-v16/verify.mjs": "e2251f29eaa1378b5cfcf3c8d76263b1863cf0652213da969a85fd7ffae5e5dc",
+    "experiments/book-review-quality-v16/controls.ts": "0ba77a4adf81e3dcd8e0f731a695e2ea06856c96af138f19fe6477ed70f5433b",
+    "experiments/book-review-quality-v16/selection-replay.ts": "717158c4c64c7f0f18ade6f665228723b987cc1a7f5ca2ef6bdf2bfae487ae1d",
+    "experiments/book-review-quality-v16/page-summary.mjs": "9b37632a0736f9f634096df3648d146e97dd85325c9f0436dd448c3caaa716c4"
+  },
+  "outcomes": "Keep all planned attempts. Separate capture, search and research failures from paired successes. On each paired arm distinguish no_sources, no_candidates, selection_failed, filtered_all, abstained and selected. Search failure is unpaired. Empty results or zero eligible candidates remain paired with zero selections. Missing captures, search failures, research errors and invalid selections fail the full screen.",
+  "negatives": "Include ambiguous short Chinese titles and a separate deliberately mismatched author stress test on each successful search using each of the seven other catalog credits with ISBN removed. Report candidate exposures separately. A wrong author may still be mentioned by a real source. Historic labels and constructed controls are never pooled with the fresh screen."
+}

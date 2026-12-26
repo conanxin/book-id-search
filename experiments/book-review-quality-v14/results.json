@@ -1,0 +1,1968 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P15",
+  "unique_inputs": 96,
+  "summary": {
+    "batches": 8,
+    "sources": 96,
+    "returned": {
+      "yes": 89,
+      "no": 4,
+      "uncertain": 3
+    },
+    "P14": {
+      "proposed_outside": 4,
+      "selected": {
+        "yes": 18,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 32,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 8,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "P15": {
+      "proposed_outside": 0,
+      "selected": {
+        "yes": 19,
+        "no": 0,
+        "uncertain": 0
+      },
+      "eligible": {
+        "yes": 32,
+        "no": 0,
+        "uncertain": 0
+      },
+      "requests": 8,
+      "invalid": 0,
+      "unavailable_replay": 0,
+      "duplicate_positions": 0
+    },
+    "newly_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_eligible": {
+      "yes": 0,
+      "no": 0,
+      "uncertain": 0
+    },
+    "newly_selected": {
+      "yes": 3,
+      "no": 0,
+      "uncertain": 0
+    },
+    "lost_selected": {
+      "yes": 2,
+      "no": 0,
+      "uncertain": 0
+    }
+  },
+  "tasks": [
+    {
+      "task": "P15-B1",
+      "capture_sha256": "d2a41a65afbc06ad4e348a96ac9e5ca1e3974a4293ef0c0de7fe08d7b5dc815d",
+      "P14": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P15": {
+        "candidates": [
+          "W6"
+        ],
+        "model": [
+          "W6"
+        ],
+        "final": [
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "656653f2dfdf2f930b27c243d34cdd055c3d3b58e4607e4f94a2bccd796110cd",
+          "title": "2025雨果《巴黎圣母院》读书心得和感想",
+          "url": "https://m.diyifanwen.com/fanwen/dushuxindetihui/18706984.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "4601ea15122b5485157f4a8231b489862ba74a33255886c749908ebef1789fa5",
+          "title": "书评:《巴黎圣母院》",
+          "url": "https://www.thuer.cn/2024-03/%E4%B9%A6%E8%AF%84-%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%AF%8D%E9%99%A2/",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "8d319627bdc05ba215ea1b14425935fd124102effc36500f2b36938c782f606c",
+          "title": "《巴黎圣母院》译者李玉民:文学与建筑两座丰碑并立",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0417/c405057-31035113.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "c96cf67871acc0b940eea527a3805824256fafe96a5edc36056c8bca5741b0e5",
+          "title": "人们期待一个怎样的新生的巴黎圣母院?",
+          "url": "https://wap.peopleapp.com/article/7426568/7257205",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "e34e04ed9512156568e7e17d10c84a9ba06d7e60186834e8e86c72e6a7318c0d",
+          "title": "世界名著之巴黎圣母院",
+          "url": "https://baike.baidu.com/planet/issue?issueId=12170594",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "0ab271c0ee04ad2557d8622408f73c345c775f7e6b843d147911475835d37f2b",
+          "title": "《巴黎圣母院》演绎善恶美丑的交响乐",
+          "url": "https://wenyi.gmw.cn/2019-04/22/content_32764655.htm",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "931349793103acfae2f03b11dac26692c33d074e3b22b41ffd52aba2d553fa1e",
+          "title": "梅松与雨果的《巴黎圣母院》",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0902/c404092-31331895.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "bd1c57a49ea3f4c39daabeb1a06d4dbbe44418352e64d440f5a3483aff5d24cb",
+          "title": "《巴黎圣母院》:悲情城市中的人性光辉",
+          "url": "https://m.gmw.cn/baijia/2020-05/29/33872176.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "b1b110ab47146d4bc818ffbf2888cb5261e7bce30060c49644040cd61263c877",
+          "title": "【书籍月度推荐第十三期】巴黎圣母院",
+          "url": "http://fj.lylccourt.gov.cn/article/detail/2014/11/id/1491213.shtml",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "71fe397a0b6bb8775cba5b9065dcdf39b34188fe1f06ae8f4527bea0e412fc5c",
+          "title": "好书推荐第28期——《巴黎圣母院》 作者:维克多·雨果",
+          "url": "https://lib.hbesxy.edu.cn/info/1090/3183.htm",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "5ece2ec4c1e38588c9f94ef065234f8c60c8d303c0c376181f1179ffee8ed501",
+          "title": "The Adaptable Educator’s Book Review – The Hunchback of Notre-Dame by Victor Hug",
+          "url": "https://renminds.org/2025/07/29/the-adaptable-educators-book-review-the-hunchback-of-notre-dame-by-victor-hugo",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "6abfc6a7dc4e16e7a7f1639b618e87654baea5676772b39a457182f750d0b9f1",
+          "title": "Victor Hugo e il romanticismo francese",
+          "url": "https://www.vivigreen.art/victor-hugo-e-il-romanticismo-francese",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "巴黎圣母院 雨果 书评",
+        "Notre-Dame de Paris Victor Hugo book review analysis",
+        "《巴黎圣母院》雨果 论文 研究 解读 现代性 中世纪主义",
+        "雨果 巴黎圣母院 导读 赏析 人民文学出版社 评价 美丑对照"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P15-B2",
+      "capture_sha256": "dd9a0f08f4520747090cf737a80045ca34fc835e2701f533eefe43cdec1d4565",
+      "P14": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W3",
+          "W8",
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P15": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "5cbccbf28909be5d7cfdeaa13f9a27c7a545ff43f46aa976922d14a00383cb51",
+          "title": "《小妇人》:不够甜蜜圆满的女性故事何以动人",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0217/c404102-31589780.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "b3920e01da03d76dbfb16db3718b928a59f083150b5f18b42470ec16e2474c02",
+          "title": "在平凡中生长的女性力量——读《小妇人》有感",
+          "url": "https://m.qlwb.com.cn/detail/27905610.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "2dfa2c275129e84baf02b5ba29b4638a527f414128715fda14b0cd733ad5f3b2",
+          "title": "愤怒的小妇人:奥尔科特的“双面写作”",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0907/c404092-31851590.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "7ab52a58da0c66e1ac6f1f02ae6fe22ab22da60cb13760458c4b6fd51e0bec3d",
+          "title": "路易沙的家",
+          "url": "https://www.gmw.cn/01ds/2007-07/18/content_642699.htm",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "3dbfb2d25727408c3c2a7fb5c835af7f09455ae6da263bb5a7eae1e02280ea0b",
+          "title": "烟火岁月里的女性成长 温柔坚守中的生命光芒——评奥尔科特《小妇人》",
+          "url": "https://www.dushu263.com/?p=508/",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "6b078af2f6c93f1b7a462d3c3a7b81107d636c1cdc6fb4116a07031a08f487df",
+          "title": "《小妇人》:马奇家四姐妹追求女性平等的不寻常之路",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=294b5d3c83124a2ad5c9cded",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "9d8a4a7f131af013ce4fe4cb5ca48fc9265b702dd2c2d5338c24c54cf962ac13",
+          "title": "影响孩子们一生的经典——小妇人",
+          "url": "http://www.lylib.net/html/2013/hstj_0105/2194.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "15a53e07a98a8eebd99501282ee8795d68e2b22212b35859b50e8636acebffbc",
+          "title": "《小妇人》:女性的困惑与抉择,舍弃与争取",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0831/c431803-31842464.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "1b34a1874b1d3447207b285451bd8b1df37fd9b9d6a249292126888f62d78711",
+          "title": "【书香法院】开启精神成长,丰富灵魂征途,从品读《小妇人》开始",
+          "url": "http://www.jxmsfycourt.gov.cn/public/detail.php?id=357",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "no",
+          "input_sha256": "3a766e1addc32d73db76a221cefaad9851fa4c4b53c5c9bfde0e7a9e1d5f1fcd",
+          "title": "经典《小妇人》的现代翻新与重构",
+          "url": "https://m.gmw.cn/baijia/2020-11/03/34333319.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "8037264fcd7656cb9b3f6a141e76f3a3ea2828d1d827d3a6df89277716565d9e",
+          "title": "Little Women by Louisa May Alcott [A Review]",
+          "url": "https://weneedtotalkaboutbooks.com/2019/06/05/little-women-by-louisa-may-alcott-a-review/comment-page-1",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "eef5bbb83fd9ec63918d084f0166e4477de9a2079b257f23656b73838419e149",
+          "title": "Little Women",
+          "url": "https://kindredowl.com/reviews/book_little-women_1868",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "小妇人 路易莎·梅·奥尔科特 书评",
+        "Little Women Louisa May Alcott book review criticism",
+        "Little Women Alcott feminist scholarship literary criticism Jo March marriage analysis",
+        "《小妇人》 论文 乔 马奇 女性 解读 学术"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P15-B3",
+      "capture_sha256": "b15602c4132d631c9515199d4279d25a42ffdb4be67d5a79babfc6e01fca25c3",
+      "P14": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W9",
+          "W3"
+        ],
+        "final": [],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P15": {
+        "candidates": [
+          "W5"
+        ],
+        "model": [
+          "W5"
+        ],
+        "final": [
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "bda9582dfd50573a70ff1a11fe82908798e8344dbaa04656d11fe0c1c08c620c",
+          "title": "透过存在主义视角看待人生——《局外人》",
+          "url": "https://dxs.moe.gov.cn/zx/a/ds_xcjs/230625/1844614.shtml",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "80e3f41bd795a0867cf62e7dd74ec61aebd204c358060220a0e5dc1e5177c385",
+          "title": "一个人一本书:《局外人》",
+          "url": "https://yzjkq.jsjc.gov.cn/wenhua/202104/t20210406_947291.shtml",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "c8cdee65d958d3307fd23bc9bb71c304f376a427eb7d1e882c8ff272dd75cfcb",
+          "title": "《局外人》:为什么它是加缪作品的起点",
+          "url": "https://www.chinawriter.com.cn/n1/2019/0321/c404092-30987690.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "uncertain",
+          "input_sha256": "c6c26db36ecc8e13542538386199305de012c2f2848e9fb7c8ac973c36b3d5d3",
+          "title": "好书推荐第一期之《局外人》",
+          "url": "https://www.nmeerguna.jcy.gov.cn/swgk/dwgk/202006/t20200603_2847025.shtml",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "ccadba8890d7a655d92c414e35fedea1cc36dd156ac03eb982a28b62fd32c2c2",
+          "title": "谁在制造“局外人”读《局外人》有感",
+          "url": "https://www.legalweekly.cn/rwjs/2026-09/03/content_9451361.html",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "8d7740a2f7dc38017e84ceda4d255c17312b6cbfb9f373c8e3589a25f896d342",
+          "title": "读懂《局外人》:我们每个人 都是世界的 “默尔索”",
+          "url": "http://www.hazhenping.jcy.gov.cn/sitesources/zpxjcy/page_pc/zxdt/article3bcb0f5a7ff7496082f461d79caf1c07.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "7ce042b1b4b4d5c62273e178d402f21b80aaa965805c269796a24e67f2e199d4",
+          "title": "世俗之中,何为真正的“真实”?——浅读加缪《局外人》",
+          "url": "https://www.66wz.com/wendu/system/2026/07/08/105800245.shtml",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "ab8f9dd3bc9d3ac7832f5328977b77c7fe5199bb854e18f8a5cac6570ec0d190",
+          "title": "朱国华:《局外人》的几种读法",
+          "url": "https://www.chinawriter.com.cn/n1/2022/0702/c404092-32464095.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "d0c4ee10974f1a2bdb465a0c5a18f305b341dae09f7eaff6b0cd43101133834c",
+          "title": "《局外人》的几种读法",
+          "url": "https://xuebaosk.sysu.edu.cn/zh/article/doi/10.13471/j.cnki.jsysusse.2022.02.001",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "7c3229a7bc215e7be27b32e5ebf184e01fcdf3c953d20320a9ec1370e071fcbc",
+          "title": "【文学评论】自我“局外”的局外人——读加缪小说《局外人》‖奉友湘",
+          "url": "https://scsqw.org.cn/whzh/whpl/content_173736",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "b3b1ed043c826da41ff05c2f9c33752cbf66dd818f3cbf177d41dd26df72fe9a",
+          "title": "Camus' L'Étranger: implications of translation titles - 'The Outsider', 'The Str",
+          "url": "https://philosophomuse.blogspot.com/2025/11",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "no",
+          "input_sha256": "ea49ffb634de902766ebeb6553752054cd9ccd24df1eb605087424761ceded34",
+          "title": "The Stranger (L’Étranger) Review",
+          "url": "https://thepeoplesmovies.com/the-stranger-review",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "加缪《局外人》书评 研究 评论",
+        "Camus The Stranger L'Étranger review criticism analysis",
+        "《局外人》加缪 论文 学术 解读 默尔索 荒诞 审判 论文",
+        "Camus \"The Stranger\" critical reception 1942 reviews \"New York Times\" France soir Pascal Piaud"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P15-B4",
+      "capture_sha256": "f22a83773465af22126424472c5c481b0aacf8bc42d8f7bbc1b39c0757f8fdcd",
+      "P14": {
+        "candidates": [
+          "W1",
+          "W4",
+          "W5",
+          "W6",
+          "W11"
+        ],
+        "model": [
+          "W6",
+          "W4",
+          "W5"
+        ],
+        "final": [
+          "W6",
+          "W4",
+          "W5"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P15": {
+        "candidates": [
+          "W1",
+          "W4",
+          "W5",
+          "W6",
+          "W11"
+        ],
+        "model": [
+          "W6",
+          "W5",
+          "W4"
+        ],
+        "final": [
+          "W6",
+          "W5",
+          "W4"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "dbd59f89598062115b81ca1a00dc37e0070b35b9ff936eba61a2cd33e903740b",
+          "title": "从“傻子”的形象说开去——重读《尘埃落定》",
+          "url": "https://wyb.chinawriter.com.cn/content/202004/20/content54372.html",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "96b51a925c338ee509bf626176b976ece7d0455c8f7bdef8d95fc308d728fbec",
+          "title": "德吉草:民族问题和宗教问题需谨慎把握",
+          "url": "https://wenyi.gmw.cn/2017-06/23/content_34036492.htm",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "6d7d3292c36728af39c4b82c1cae8282b226dcdfb00fa8b2e419c06414cdaa8b",
+          "title": "真正的尘埃落定是走向和解",
+          "url": "https://epaper.cqrb.cn/paper/cqrb/202412/30/content_479884.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "3f1e3c1aa59591bdfb9111b302af5e9ea1f20148493ef983e58ee30da7470333",
+          "title": "再读《尘埃落定》",
+          "url": "https://tag.chinawriter.com.cn/member/woswmt/viewarchives_398231.html",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "f06b82e57d8c2b2098caf9096977920e45b8c5a82f4500ee103248cf0f2042e8",
+          "title": "重读《尘埃落定》:从“傻子”的形象说开去",
+          "url": "https://www.chinawriter.com.cn/n1/2020/0420/c429370-31679643.html",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "3c202961577d20f4218e69c525ea87f96224a0513250efe0e7bb32c77b1673bb",
+          "title": "李建军:像蝴蝶一样飞舞的绣花碎片——评阿来《尘埃落定》",
+          "url": "https://www.toutiao.com/article/7370669344101057059",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "uncertain",
+          "input_sha256": "41f9cc8185063d5f53aa57394d939f1cfe246bc6ec45a1490346d61ff637123a",
+          "title": "《尘埃落定》:传达经典来临的消息",
+          "url": "https://www.gmw.cn/01ds/1998-04/01/GB/192^DS208.htm",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "aba68bdcd30279bf41a086a1a0516f4fe86e5c65e432ec445845f4ea6e638a7c",
+          "title": "阿来《尘埃落定》:真我的复活",
+          "url": "https://www.chinawriter.com.cn/n1/2017/0706/c404014-29387257.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "uncertain",
+          "input_sha256": "06ec66f4cc366f585c32a5ea47a46489265843b06e01a2ff21620a9ea3099905",
+          "title": "《尘埃落定》,依然是一本新书",
+          "url": "https://www.chinawriter.com.cn/n1/2025/0819/c403994-40545348.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "aac8af862c11a07ece5f0f459f789f9d5e73832abf1f7dbc66822e567395d822",
+          "title": "尘埃落定",
+          "url": "https://comment.dangdang.com/comment/detail/1/23661403/338821337",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "faad3d75698d9180837d935d595547eab0513cb4972340c433f9d89ea945a950",
+          "title": "读《尘埃落定》有感心得",
+          "url": "https://m.diyifanwen.com/xindetihui/20583338.html",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "e2aac554b3f77150a0fc65525a502e06d99bb359ed4981e0ca6da18cb6220efd",
+          "title": "《尘埃落定》的经典化",
+          "url": "https://wap.ipub.exuezhe.com/Wz/Wz_main/74128",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "《尘埃落定》阿来 书评 文学评论",
+        "阿来 尘埃落定 读后感 评析 小说研究",
+        "《尘埃落定》学术论文 叙事 研究 茅盾文学奖 评语",
+        "李建军 尘埃落定 评 阿来 质疑性批评 中国现代文学研究丛刊"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P15-B5",
+      "capture_sha256": "3586278dc067c9bc910faad1b6395ffcbfeacf0b7fb5e5737d22c794df16b502",
+      "P14": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W3",
+          "W5",
+          "W6",
+          "W7",
+          "W8",
+          "W10",
+          "W12"
+        ],
+        "model": [
+          "W12",
+          "W10",
+          "W8",
+          "W6"
+        ],
+        "final": [
+          "W12",
+          "W10",
+          "W8",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P15": {
+        "candidates": [
+          "W1",
+          "W2",
+          "W3",
+          "W5",
+          "W6",
+          "W7",
+          "W8",
+          "W10",
+          "W12"
+        ],
+        "model": [
+          "W12",
+          "W6",
+          "W2",
+          "W8"
+        ],
+        "final": [
+          "W12",
+          "W6",
+          "W2",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "bde95a2680714851bb12f1611062b07d3b2d4583545e9196f335c6b5e27ee32d",
+          "title": "【世界读书日】读《茶馆》有感",
+          "url": "https://m.thepaper.cn/baijiahao_17837200",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "e7707fb9b1e394cf9c4db4843781a46b1bbaa66e0d27ce054ac855835d207d84",
+          "title": "《茶馆》读后感",
+          "url": "http://tz.zjjcy.gov.cn/art/2017/6/23/art_3536_49167.html",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "a9915c9e338c8ecb5508c208de764ff03eb9a193aed2d81a5b72b19491313433",
+          "title": "读《茶馆》有感",
+          "url": "http://www.hfxfy.hbfy.gov.cn/DocManage/ViewDoc?docId=02ab5a18-63e8-4623-b571-64a43f7f6cfa",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "488bae1052d54da3e7a634f223324feef4466905eec32d2faba18a16efb4655e",
+          "title": "轮台阅时光大茶馆里的市井万象(第十四期)_腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20260906A0AAV200",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "5f9bc9748991068a7e579c0b640f6ac04d356e3f1d21ee37dc675bfce05ec6fd",
+          "title": "《茶馆》读后感(三)",
+          "url": "https://slt.ah.gov.cn/tsdw/shhhdglj/wmcj/122959391.html",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "283e917ec0e489e279bab479f89434c7473448802b5ed9ccd0cf76cbed8e9655",
+          "title": "《茶馆》读后感(五)",
+          "url": "https://slt.ah.gov.cn/tsdw/shhhdglj/wmcj/122977241.html",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "5f2e0915d3b5bc1f12a4818d5c08ff3820ea7848de8ef3e9e5d9472b95f066af",
+          "title": "书香法院一起读好书(二十七)小人物见证时代变迁——读《茶馆》有感",
+          "url": "http://scmszy.scssfw.gov.cn/article/detail/2022/05/id/6678928.shtml",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "edf53d0baee6f88c188850de015685eca311479fb85254af1033ea9e92af9916",
+          "title": "【精彩畅听】《茶馆》:大时代与小人物的悲歌",
+          "url": "http://shiquan.sxplsc.org.cn/gzdt/202207/t20220721_1100395.htm",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "0820f8e2eacbba2957f46d2f25c4e8f587c9148b140babf75f89b6e6d067d3d0",
+          "title": "《茶馆》故事里的人生百态",
+          "url": "http://yqnews.com.cn/jy/zp/202505/t20250508_2059694.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "bdffcc53c6fe9ccc33d594b6016493ab9c7579a1bb242295db8f907c173d9247",
+          "title": "老舍《茶馆》——以小人物的悲剧来“埋葬”旧时代",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=edc68a0a7e391d11fa86a1ec",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "2e2c12164ecef243207be625524bcd4dbd36fcfca3fefab53d2e3c5b781539bc",
+          "title": "论《茶馆》的现代特征",
+          "url": "http://www.laoshexue.com/NewsDetail.aspx?ID=763",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "2c424c27625fe434ff34bc2bd1740b941b5af156652d4d7d661d55ea92a2e826",
+          "title": "从《茶馆》看老舍的民族文化悲情",
+          "url": "http://www.laoshexue.com/NewsDetail.aspx?ID=845",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "老舍《茶馆》书评 赏析",
+        "《茶馆》老舍 研究评论 论文 戏剧",
+        "《茶馆》1957年《收获》创刊号 焦菊隐 座谈会 文艺报 争议 研究",
+        "《茶馆》老舍 剧评 演出 评论 百年 中国话剧 名剧赏析"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P15-B6",
+      "capture_sha256": "bc609c1e3074d45f20d54da0e86124984625349e5e2263fa1534530daa7345aa",
+      "P14": {
+        "candidates": [
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W9",
+          "W11"
+        ],
+        "final": [
+          "W9",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P15": {
+        "candidates": [
+          "W9",
+          "W11"
+        ],
+        "model": [
+          "W9",
+          "W11"
+        ],
+        "final": [
+          "W9",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "993ffbddabefa7c046c588675b0668937f26367f5fb499b26a03e6e1dc8dbb24",
+          "title": "余华《第七天》:荒谬现实的记录者",
+          "url": "https://www.chinawriter.com.cn/n1/2018/1107/c404030-30387913.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "9fa131c59a04c80a9a469ba661adefc10c9ad12e7a017baf431bd1079e54a461",
+          "title": "荒诞有余但带给人希望",
+          "url": "https://www.people.com.cn/24hour/n/2013/0705/c25408-22085090.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "463d97bb88ed6a092153a1a91bbac86e835739ce6a6ba2442742d04ee6e37f83",
+          "title": "余华长篇小说《第七天》此岸的世界 彼岸的视点",
+          "url": "https://www.chinawriter.com.cn/2013/2013-06-28/165811.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "6a8e3993747bcff9b53c813d39fdcc1cc061b4fd7e4f0fbdaecdb12cd65885bb",
+          "title": "余華《第七天》:杰作還是敗筆?",
+          "url": "https://culture.people.com.cn/BIG5/n/2013/0627/c172318-21990696.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "44f986c34ee2f4cfa7681c2b0009d65c09ccd0c67fe70b47c614da3cb54317ab",
+          "title": "余华《第七天》:杰作还是败笔?",
+          "url": "https://www.chinawriter.com.cn/wxpl/2013/2013-06-27/165656.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "c8bafc26c636e266285a44369f6e7823a0ebff146355b02a56c9681cf8867419",
+          "title": "陕图高新馆区丨馆员荐书:余华《第七天》——用一种很特别的方式来理解生死",
+          "url": "https://sxlib.org.cn/hd/hdbd/202311/t20231117_1128997.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "2977c0314adea3dd679e5b6a35eb29fbe45b5165c849ff9f07cecbcb93449053",
+          "title": "余华长篇小说《第七天》此岸的世界 彼岸的视点(洪治纲)",
+          "url": "https://www.chinawriter.com.cn/wxpl/2013/2013-06-28/165697.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "85dcac5a8d92df5f7ce14a21fda9839b87df574e25d62bfcab39f767192009e7",
+          "title": "余华《第七天》:杰作还是败笔?",
+          "url": "https://www.people.com.cn/24hour/n/2013/0627/c25408-21985020.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "bf7a7ed229acb36109c6112d71df673fcfa442cba83a9579836e099211e8d297",
+          "title": "評余華《第七天》:故事真實的卻喪失真實的魅力",
+          "url": "https://culture.people.com.cn/BIG5/n/2013/0628/c172318-22011453.html",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "6b317eac69e92323f0acbc3cb95b29ffa1fc6ebc47ecb37c5bdeb54494b4dd38",
+          "title": "這一次,他站到現實中間來了——讀余華新作《第七天》",
+          "url": "https://theory.people.com.cn/BIG5/n/2013/0709/c40531-22136441.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "852713c2b32765c625a77411a97f777d5321c1b0556d836fb3288825c6fd5481",
+          "title": "【书香代表】《第七天》读后感",
+          "url": "http://www.jaqrd.gov.cn/DocHtml/1/24/01/00006304.html",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "91bef9e23ed50a81079a8e2e1dad67cc13457772f76bd72ffba8df8b7776ea61",
+          "title": "【高谈阔论】对于《第七天》,我真心希望是我错了",
+          "url": "https://www.workercn.cn/papers/grrb/2013/07/01/7/news-3.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "余华 第七天 书评",
+        "《第七天》余华 读后感 评论 小说"
+      ],
+      "search_calls": 2
+    },
+    {
+      "task": "P15-B7",
+      "capture_sha256": "0bc5a900877bcb3be04d1d5b66de3339320c1e677488f7ea2f2c4ecd16ffeeed",
+      "P14": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W4",
+          "W5",
+          "W6",
+          "W9",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W4",
+          "W5",
+          "W12",
+          "W6"
+        ],
+        "final": [
+          "W4",
+          "W5",
+          "W12",
+          "W6"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P15": {
+        "candidates": [
+          "W1",
+          "W3",
+          "W4",
+          "W5",
+          "W6",
+          "W9",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W5",
+          "W12",
+          "W6",
+          "W1"
+        ],
+        "final": [
+          "W5",
+          "W12",
+          "W6",
+          "W1"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "a00d265e97890a2aefe5bb8233ecde1c4944f329c0de650059dbc8fd00c7fa5a",
+          "title": "在记忆与遗忘之间 ——读莫言的《生死疲劳》",
+          "url": "https://m.qlwb.com.cn/detail/26985985.html",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "5bcbb94e2aa29f2af8882a5dba49d2dcfec210fdb98c3f1a3c3d41c8f7b85882",
+          "title": "贵州省图书馆好书推荐《生死疲劳》——莫言",
+          "url": "https://gzstv.cn/a/423e5f96081a4a19b25c60986499ca47",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "d164167d1c74cf1d3d7630e3eee4fa6f624289643f62a608b13588319235f65e",
+          "title": "飘零而执着的人生之舟——读莫言《生死疲劳》有感",
+          "url": "https://www.jimei.gov.cn/ywkd/jmbxw/xjc/202202/t20220207_831016.htm",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "yes",
+          "input_sha256": "0435ae1695b8403a489c3d42e66ba3e1c132cd123f98478f019b6ddbe4b550d7",
+          "title": "文艺评论 段爱松:莫言《生死疲劳》超拔的后现代主义拓展",
+          "url": "http://wl.km.gov.cn/c/2023-09-22/4778105.shtml",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "f2f559afc6e62a0602212d5d07fca4d3de678f81768d443ab4c45cbeef304885",
+          "title": "书名 《生死疲劳》",
+          "url": "https://old.library.sh.cn/dzyd/spxc/list.asp?spid=2269",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "a19077739f76b10130fed6e611a7ae8a2278f0df6454f2aa76512dda9396875c",
+          "title": "莫言《生死疲劳》:超拔的后现代主义拓展",
+          "url": "https://www.chinawriter.com.cn/n1/2023/0131/c448914-32615194.html",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "e65cf1612a8e8a8f82eba34fa726a0b96d932f5006031b2a3f75ffff5653c3a6",
+          "title": "褪尽轮回虚妄——读莫言长篇小说《生死疲劳》有感",
+          "url": "https://www.crecg.com/web/qywh90/10196760/2026102815212127177/index.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "6117c6c111ba7424e96d8f686f2c18d3efda3d60b2ee0746f309087bd1f95339",
+          "title": "《生死疲劳》:土地·生命·轮回",
+          "url": "https://www.chinawriter.com.cn/n1/2018/0419/c404031-29937451.html",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "b31b2071865ed3a4b2c435a7ad82af7247758c36f0eb2f02a2eb97212387ab46",
+          "title": "悦享书萃︱(三十七)湘潭司法行政青年胡莹与你一起分享《生死疲劳》",
+          "url": "https://xtsf.xiangtan.gov.cn/15771/19169/content_1311421.html",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "c0b6bffc91709827d5655101eaedef3ed2d428937b2da27d9bb9d496272de5a9",
+          "title": "莫言推荐《生死疲劳》:全面代表个人写作风格",
+          "url": "https://www.chinanews.com.cn/cul/2012/10-15/4247366.shtml",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "4ef1762defb4f47ae6a6610ab11e3fb22b5554a45049b39f8f526eefe077eb2f",
+          "title": "马云:莫言《生死疲劳》的超验想象与叙事狂欢",
+          "url": "https://www.aisixiang.com/data/81236.html?utm_source=openai",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "9aea4b9b0e468f6597fe4736dae278a1c275c5ad7b2d6ce3bd06c3fcc8e6e397",
+          "title": "杨晓帆:安置记忆的“历史”——读《生死疲劳》兼谈莫言长篇创作的有效期问题",
+          "url": "https://www.chinawriter.com.cn/n1/2016/0916/c404030-28718568.html",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "莫言 生死疲劳 书评",
+        "生死疲劳 莫言 文学评论 研究",
+        "生死疲劳 叙事研究 论文 陈思和 \"历史—家族\" 民间叙事模式",
+        "读后感 生死疲劳 莫言 豆瓣 评价"
+      ],
+      "search_calls": 4
+    },
+    {
+      "task": "P15-B8",
+      "capture_sha256": "8a23c9c3bc49607b4734c46f4a50cce5c9f0fd09835a6961fb1255a2157c0e2a",
+      "P14": {
+        "candidates": [
+          "W5",
+          "W6",
+          "W8",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W6",
+          "W8",
+          "W11"
+        ],
+        "final": [
+          "W6",
+          "W8",
+          "W11"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "P15": {
+        "candidates": [
+          "W5",
+          "W6",
+          "W8",
+          "W11",
+          "W12"
+        ],
+        "model": [
+          "W6",
+          "W11",
+          "W8"
+        ],
+        "final": [
+          "W6",
+          "W11",
+          "W8"
+        ],
+        "duplicates": [],
+        "requested": true,
+        "valid": true
+      },
+      "rows": [
+        {
+          "id": "W1",
+          "label": "yes",
+          "input_sha256": "62ef34721343b75020d7fe9494beb4939ba38a7e04552ebb6d291968453748ce",
+          "title": "王小波《黄金时代》:荒诞的时代,压抑的人性,肆意张狂的灵魂",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=fb156e673af75a6144fc2c33",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W2",
+          "label": "yes",
+          "input_sha256": "a68c68149e3e67182a883e3f8a467d93701fdf3b9ed4db303d43119474643fad",
+          "title": "“荒诞骑士”的黄金时代",
+          "url": "https://www.chinagscourt.gov.cn/Show/12851",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W3",
+          "label": "yes",
+          "input_sha256": "7a6ed6b29deb92cde9f4b4e917e36661018d066ae916cb496547f1762b23f9f8",
+          "title": "荐书《黄金时代》:聪明的头脑,丰沛的情感,永远的王小波(上)",
+          "url": "https://www.peopleapp.com/rmharticle/30023487572",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W4",
+          "label": "no",
+          "input_sha256": "0ea04372cf161613831538772938886b5ad2102822368dc5b7f75e730ebf0a4f",
+          "title": "黄金时代",
+          "url": "https://www.dedao.cn/ebook/reviews?id=rEQKv6PKN7rEo2Gxg96ZjApyMvQVlw5Bll0Xb14PJzDkYaReqd8n5LOmB8d7egBx",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W5",
+          "label": "yes",
+          "input_sha256": "0bd27857091a984ad33d38fe07b3d27009e1c95ae56a17016f3b204546988537",
+          "title": "【读后感】《黄金时代》:用逻辑对抗荒谬 用幽默化解沉重",
+          "url": "https://shaanxi.chinatax.gov.cn/art/2025/11/28/art_3470_709709.html",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        },
+        {
+          "id": "W6",
+          "label": "yes",
+          "input_sha256": "db32236c653186c4173e8a57f98709887547fb636c032637dac96ac7bde094da",
+          "title": "《黄金时代》是一部文学精品",
+          "url": "https://www.ihwrm.com/index/doc/info/doc_id/4152167.html",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W7",
+          "label": "yes",
+          "input_sha256": "613fe9f3757e71723087e3290e320c66684c3f0de76faf9965c17b85a651bf32",
+          "title": "《黄金时代》:王小波笔下匪夷所思的生活",
+          "url": "https://baike.baidu.com/tashuo/browse/content?id=e5a23826bab8680f7bac37dd",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W8",
+          "label": "yes",
+          "input_sha256": "327f912df26e201c5e1eeb3ffb7408029983c4d7db66885cdd071208b4d410f1",
+          "title": "流年似水,有的事情一下子就过去了,有的事情很久也过不去——读《黄金时代》有感",
+          "url": "https://youth.sdut.edu.cn/2023/1124/c6983a504211/page.htm",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W9",
+          "label": "yes",
+          "input_sha256": "0b47eedd06e6d981a796137f267c9c1991b7038c3bd39b8afbde87c47e326434",
+          "title": "【青团·读书】 青团荐好书(第三十七期)《黄金时代》:于荒诞岁月里,守住永不屈服的生命力",
+          "url": "https://xgc.hiu.net.cn/info/1035/6690.htm",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W10",
+          "label": "yes",
+          "input_sha256": "08eea4a276924a33c11c76ac25c566977598006128df82c594d62fe797ea38b0",
+          "title": "好书推荐之《黄金时代》",
+          "url": "https://tsg.gdsspt.edu.cn/info/1036/1338.htm",
+          "P14": {
+            "eligible": false,
+            "selected": false
+          },
+          "P15": {
+            "eligible": false,
+            "selected": false
+          }
+        },
+        {
+          "id": "W11",
+          "label": "yes",
+          "input_sha256": "d841ce657fbdbd57c7d23f4328990ef4d9138bc2ca675ff79e683585b692616a",
+          "title": "王小波《黄金时代》:正常人欲反写一个时代",
+          "url": "https://so.html5.qq.com/page/real/search_news?docid=70000021_3216278e7cc00252&faker=1",
+          "P14": {
+            "eligible": true,
+            "selected": true
+          },
+          "P15": {
+            "eligible": true,
+            "selected": true
+          }
+        },
+        {
+          "id": "W12",
+          "label": "yes",
+          "input_sha256": "943afabf2b511c65754944af7e3e2fe399ab1d3faa4330649bf00097ba6e837d",
+          "title": "《黄金时代》王小波-读后感,经典语录,读书笔记-豆瓣评分9.6",
+          "url": "http://www.aodingsy.com/?p=3501",
+          "P14": {
+            "eligible": true,
+            "selected": false
+          },
+          "P15": {
+            "eligible": true,
+            "selected": false
+          }
+        }
+      ],
+      "counts": {
+        "catalog": 1,
+        "search": 1,
+        "selector": 2
+      },
+      "queries": [
+        "《黄金时代》王小波 书评",
+        "王小波 黄金时代 读后感 评论 小说",
+        "《黄金时代》王小波 学术论文 研究 荒诞 叙事 评析",
+        "黄金时代 王小波 豆瓣 书评 热门 评论"
+      ],
+      "search_calls": 4
+    }
+  ]
+}

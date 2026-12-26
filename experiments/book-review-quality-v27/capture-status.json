@@ -1,0 +1,114 @@
+[
+  {
+    "task": "P28-B1",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 0
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P28-B2",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 0
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P28-B3",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 0
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P28-B4",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 1
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P28-B5",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 0
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P28-B6",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 1
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P28-B7",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 1
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  },
+  {
+    "task": "P28-B8",
+    "accepted": true,
+    "stage": "finish",
+    "status": "complete",
+    "counts": {
+      "catalog": 1,
+      "search": 1,
+      "selector": 1
+    },
+    "policy": null,
+    "exit_code": 0,
+    "code": null
+  }
+]

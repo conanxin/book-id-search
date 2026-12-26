@@ -1,0 +1,153 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P19",
+  "screen": false,
+  "safe": true,
+  "P18": {
+    "matched": 4,
+    "distinct": 3,
+    "books": 2,
+    "duplicates": 0
+  },
+  "P19": {
+    "matched": 4,
+    "distinct": 3,
+    "books": 2,
+    "duplicates": 0
+  },
+  "tasks": [
+    {
+      "task": "P19-B1",
+      "P18": {
+        "matched": [],
+        "independent": []
+      },
+      "P19": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P19-B2",
+      "P18": {
+        "matched": [],
+        "independent": []
+      },
+      "P19": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P19-B3",
+      "P18": {
+        "matched": [],
+        "independent": []
+      },
+      "P19": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P19-B4",
+      "P18": {
+        "matched": [],
+        "independent": []
+      },
+      "P19": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P19-B5",
+      "P18": {
+        "matched": [],
+        "independent": []
+      },
+      "P19": {
+        "matched": [],
+        "independent": []
+      }
+    },
+    {
+      "task": "P19-B6",
+      "P18": {
+        "matched": [
+          "W6"
+        ],
+        "independent": []
+      },
+      "P19": {
+        "matched": [
+          "W6"
+        ],
+        "independent": []
+      }
+    },
+    {
+      "task": "P19-B7",
+      "P18": {
+        "matched": [
+          "W1"
+        ],
+        "independent": [
+          [
+            "W1"
+          ]
+        ]
+      },
+      "P19": {
+        "matched": [
+          "W1"
+        ],
+        "independent": [
+          [
+            "W1"
+          ]
+        ]
+      }
+    },
+    {
+      "task": "P19-B8",
+      "P18": {
+        "matched": [
+          "W7",
+          "W9"
+        ],
+        "independent": [
+          [
+            "W9"
+          ],
+          [
+            "W7"
+          ]
+        ]
+      },
+      "P19": {
+        "matched": [
+          "W7",
+          "W9"
+        ],
+        "independent": [
+          [
+            "W9"
+          ],
+          [
+            "W7"
+          ]
+        ]
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "task": "P19-B8",
+      "a": "W7",
+      "b": "W9",
+      "left": 868,
+      "right": 2318,
+      "common": 0
+    }
+  ]
+}

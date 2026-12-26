@@ -1,0 +1,8 @@
+[
+  {"task":"P20-B1","id":"W6","expected":true,"contrast":"短书名的直接属格署名。保留书名号、作者姓名边界与同名作者对照。"},
+  {"task":"P20-B1","id":"W10","expected":true,"contrast":"繁体标题中的完整姓氏与人物塑造论点。对照图注作者和文章撰稿人。"},
+  {"task":"P20-B4","id":"W10","expected":true,"contrast":"分析剧本文本中的人物塑造。用同书 W2 的舞台改编评论作对照。"},
+  {"task":"P20-B4","id":"W2","expected":false,"contrast":"只谈舞台改编的评论，即使文本提及原著也不直接认作原著评论。"},
+  {"task":"P20-B7","id":"W5","expected":true,"contrast":"作者和书名均明确，独立讨论各篇的文体归属，不能只靠标题里的书评字样。"},
+  {"task":"P20-B8","id":"W9","expected":true,"contrast":"人物命运与写实手法的评价。对照只复述作品情节的资料卡。"}
+]

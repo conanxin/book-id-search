@@ -1,0 +1,110 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P24",
+  "calls": 3,
+  "pages": 4,
+  "rows": [
+    {
+      "task": "P23-B1",
+      "original": "d273bc3b0e84b0960e971d99275e2421b1a007979955be952e109e8ec6342606",
+      "previous": [],
+      "candidates": [
+        "W3"
+      ],
+      "model": [
+        "W3"
+      ],
+      "status": "selected",
+      "selected": [
+        "W3"
+      ],
+      "audit": [
+        {
+          "id": "W3",
+          "url": "https://www.wellnovel.com/jingdian/wgxs/3935.html",
+          "selected": true,
+          "receipt_sha256": "eeaee613c8179b24be9ed3ed7c1f7ad09e5f845a0578fbf5df6012992e8f8b05",
+          "error": "BOOK_SOURCE_UNAVAILABLE"
+        }
+      ]
+    },
+    {
+      "task": "P23-B3",
+      "original": "4d1ca88d45f44fc1a5f7126151525495fd68251a803a93c0abc8df4d722873f2",
+      "previous": [],
+      "candidates": [
+        "W4",
+        "W8"
+      ],
+      "model": [
+        "W4"
+      ],
+      "status": "selected",
+      "selected": [
+        "W4"
+      ],
+      "audit": [
+        {
+          "id": "W4",
+          "url": "https://cssn.cn/wx/wx_wgwx/202208/t20220802_5443147.shtml",
+          "selected": true,
+          "receipt_sha256": "f50ea2a64a889922b5c33aae0cd13d47b2baf5dacdc6d5d05af34e16d7302de3",
+          "correspondence": "match",
+          "chars": 9253,
+          "truncated": false,
+          "text_sha256": "9b484832214b0441031b0b5df95cb4bf6a8c23ab202b1607b86b2e573837d834"
+        }
+      ]
+    },
+    {
+      "task": "P23-B4",
+      "original": "50b0584c4ad5536036f9eff87a21ff941fbfc8da0e57657f9b826b1a51974232",
+      "previous": [],
+      "candidates": [
+        "W1",
+        "W2",
+        "W10"
+      ],
+      "model": [
+        "W10",
+        "W1"
+      ],
+      "status": "selected",
+      "selected": [
+        "W10",
+        "W1"
+      ],
+      "audit": [
+        {
+          "id": "W10",
+          "url": "https://cssn.cn/skgz/bwyc/202308/t20230804_5677054.shtml",
+          "selected": true,
+          "receipt_sha256": "febdb22e7e05a4aa0665c9e1ffeeaafbe7a0ab5e8ed3275a5cbb4ab948561b05",
+          "correspondence": "match",
+          "chars": 4049,
+          "truncated": false,
+          "text_sha256": "8ffa7757675921161aca6a9e26d47b2be8b99db7a224dba79e4def1c4ae78928"
+        },
+        {
+          "id": "W1",
+          "url": "https://zjfzb.zjol.com.cn/html/2026-11/02/content_4531191.htm",
+          "selected": true,
+          "receipt_sha256": "b96ceb0777e867f1555d04f8d106dc6cb1fe4f525cdb912d533dc6fcde637233",
+          "correspondence": "match",
+          "chars": 1337,
+          "truncated": false,
+          "text_sha256": "56dd1a570b355624034d8f97119770b0acf7de2500c75e9bbe2f15bc85d98218"
+        }
+      ]
+    },
+    {
+      "task": "P23-B5",
+      "original": "e617f1c5c3e8956f07c119cfbfd755325337e0cdea5a9b9469878c9ff48173bd",
+      "previous": [],
+      "candidates": [],
+      "model": null,
+      "status": "no_candidates",
+      "selected": [],
+      "audit": []
+    }
+  ]
+}

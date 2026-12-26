@@ -1,0 +1,30 @@
+{
+  "positions": 96,
+  "added": [
+    {
+      "task": "P23-B1",
+      "id": "W6",
+      "label": "no"
+    },
+    {
+      "task": "P23-B2",
+      "id": "W4",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B2",
+      "id": "W5",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B4",
+      "id": "W2",
+      "label": "yes"
+    },
+    {
+      "task": "P23-B4",
+      "id": "W9",
+      "label": "yes"
+    }
+  ]
+}

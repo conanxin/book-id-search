@@ -1,0 +1,15 @@
+{
+  "task_id": "BOOK_REVIEW_EVIDENCE_P36",
+  "rows": [
+    {
+      "task": "P36-B3",
+      "sourceId": "W1",
+      "choices": [
+        {
+          "id": "W12",
+          "label": "yes"
+        }
+      ]
+    }
+  ]
+}
